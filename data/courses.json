@@ -1,700 +1,700 @@
 {
-  "courses": [
+ "courses": [
+  {
+   "id": "생활영어-bbc-easy-english-conversations",
+   "title": "생활영어 · BBC Easy English Conversations",
+   "lessons": [
     {
-      "id": "생활영어-bbc-easy-english-conversations",
-      "title": "생활영어 · BBC Easy English Conversations",
-      "lessons": [
-        {
-          "videoId": "I_tRSrPru94",
-          "title": "How to introduce yourself: Easy English Conversations 💬 Episode 1",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 56,
-          "ko": "claude"
-        },
-        {
-          "videoId": "31y2Bq1RYQA",
-          "title": "Saying where you're from: Easy English Conversations 💬 Episode 2",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 53,
-          "ko": "claude"
-        },
-        {
-          "videoId": "on_1sS6Ii8M",
-          "title": "How to talk about your home town: Easy English Conversations 💬 Episode 3",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 83,
-          "ko": "claude"
-        },
-        {
-          "videoId": "bq6GBbh3uhU",
-          "title": "How to talk about your daily routine: Easy English Conversations 💬 Episode 4",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 79,
-          "ko": "claude"
-        },
-        {
-          "videoId": "SHXPpsIJTb0",
-          "title": "Asking for and giving directions: Easy English Conversations 💬 Episode 5",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 68,
-          "ko": "claude"
-        },
-        {
-          "videoId": "aiUGN3TDvw4",
-          "title": "How to talk about activities: Easy English Conversations 💬 Episode 6",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 52,
-          "ko": "claude"
-        },
-        {
-          "videoId": "wUF33157hYI",
-          "title": "How to talk about likes and dislikes: Easy English Conversations 💬 Episode 7",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 73,
-          "ko": "claude"
-        },
-        {
-          "videoId": "sMg4vj6ugSs",
-          "title": "Describing the weather where you are: Easy English Conversations 💬 Episode 8",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 65,
-          "ko": "claude"
-        },
-        {
-          "videoId": "1vUTq-Pd4Vs",
-          "title": "Talking about ability: Easy English Conversations 💬 Episode 9",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 60,
-          "ko": "claude"
-        },
-        {
-          "videoId": "ceOhxZjDt-g",
-          "title": "Learn how to describe things: Easy English Conversations 💬 Episode 10",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 87,
-          "ko": "claude"
-        },
-        {
-          "videoId": "81MmK177K_c",
-          "title": "Learn to talk about the time! Easy English Conversations 💬 Episode 11",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 74,
-          "ko": "claude"
-        },
-        {
-          "videoId": "gCs4knrlnD4",
-          "title": "Talk about your habits with Easy English Conversations 💬 Episode 12",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 78,
-          "ko": "claude"
-        },
-        {
-          "videoId": "kTf0V4HyFtM",
-          "title": "Talk about what you did last weekend: Easy English Conversations 💬 Episode 13",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 83,
-          "ko": "claude"
-        },
-        {
-          "videoId": "yyClpj_GJDc",
-          "title": "How to talk about your feelings! Easy English Conversations 💬 Episode 14",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 74,
-          "ko": "claude"
-        },
-        {
-          "videoId": "v9EU41cuhHY",
-          "title": "How to describe your family: Easy English Conversations 💬 Episode 15",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 92,
-          "ko": "claude"
-        },
-        {
-          "videoId": "osDr7To4Ml4",
-          "title": "How to talk about personality in English! Easy English Conversations 💬 Episode 16",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 97,
-          "ko": "claude"
-        },
-        {
-          "videoId": "9OzIMC6XCiE",
-          "title": "How to describe people in English! Easy English Conversations Episode 17",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 110,
-          "ko": "claude"
-        },
-        {
-          "videoId": "5VGtCbFclgk",
-          "title": "How to compare things in English - Easy English Conversations 💬 Episode 18",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 101,
-          "ko": "claude"
-        },
-        {
-          "videoId": "2mnL9jPVzsk",
-          "title": "Talking about clothes shopping: Easy English Conversations Episode 19",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 140,
-          "ko": "claude"
-        },
-        {
-          "videoId": "Te-UyphkKRk",
-          "title": "Describing your home: Easy English Conversations Episode 20",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 95,
-          "ko": "claude"
-        },
-        {
-          "videoId": "XRZMlJRqhvw",
-          "title": "A walk in the park: The English We Speak",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 25,
-          "ko": "claude"
-        },
-        {
-          "videoId": "tzaYt9N6J2I",
-          "title": "The best of both worlds: The English We Speak",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 30,
-          "ko": "claude"
-        },
-        {
-          "videoId": "SuV-uETO1hc",
-          "title": "Up your game: The English We Speak",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 45,
-          "ko": "claude"
-        },
-        {
-          "videoId": "BiaUB9bz8jc",
-          "title": "Have a go - The English We Speak",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 35,
-          "ko": "claude"
-        },
-        {
-          "videoId": "u5vTi-nrMnI",
-          "title": "Step on it: The English We Speak",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 26,
-          "ko": "claude"
-        },
-        {
-          "videoId": "PrYU7hY0MYM",
-          "title": "Wing it - The English We Speak",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 28,
-          "ko": "claude"
-        },
-        {
-          "videoId": "DdIRNtbdKnM",
-          "title": "Just the ticket: The English we Speak",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 28,
-          "ko": "claude"
-        },
-        {
-          "videoId": "LLI4JWe7yGg",
-          "title": "A wake-up call: The English We Speak",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 22,
-          "ko": "claude"
-        },
-        {
-          "videoId": "HRjIzEmaKVs",
-          "title": "What does 'small talk' mean?",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 32,
-          "ko": "claude"
-        },
-        {
-          "videoId": "qUAOipD_eME",
-          "title": "Not Gonna Lie: The English We Speak",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 39,
-          "ko": "claude"
-        }
-      ]
+     "videoId": "I_tRSrPru94",
+     "title": "How to introduce yourself: Easy English Conversations 💬 Episode 1",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 56,
+     "ko": "claude"
     },
     {
-      "id": "초중급-회화-bbc-real-easy-english",
-      "title": "초중급 회화 · BBC Real Easy English",
-      "lessons": [
-        {
-          "videoId": "z5H_dK2b7K0",
-          "title": "Do you like weddings? 💍 | Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 80,
-          "ko": "claude"
-        },
-        {
-          "videoId": "LMtpF7ZQqGA",
-          "title": "Octopuses or dolphins? 🐙🐬 Which is your favourite? | Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 64,
-          "ko": "claude"
-        },
-        {
-          "videoId": "VFA53-P4yPo",
-          "title": "Tips for feeling confident in job interviews 🤝 | Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 64,
-          "ko": "claude"
-        },
-        {
-          "videoId": "KHimUkNBDiQ",
-          "title": "What are your favourite famous sites? 🎡 | Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 91,
-          "ko": "claude"
-        },
-        {
-          "videoId": "I4G9TjlbdtM",
-          "title": "Films at home or at the cinema - which is better? 🍿 | Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 91,
-          "ko": "claude"
-        },
-        {
-          "videoId": "0W6PymVdXVw",
-          "title": "I enjoy flying ✈️ but airports are stressful 🛄 | Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 68,
-          "ko": "claude"
-        },
-        {
-          "videoId": "UcfT3qOhyF0",
-          "title": "\"I love autumn!\" 🍁🍄🎃 | Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 78,
-          "ko": "claude"
-        },
-        {
-          "videoId": "HHLfkHkUc14",
-          "title": "Neil's difficult summer job in Canada 🫛 | Practise your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 69,
-          "ko": "claude"
-        },
-        {
-          "videoId": "P3jsDVjil2o",
-          "title": "Our favourite sweet foods 🍦🍭🍫  Practise your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 92,
-          "ko": "claude"
-        },
-        {
-          "videoId": "E3G-dsvZHGU",
-          "title": "When is it OK to complain? ☝️😠 | Practise your listening skills with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 82,
-          "ko": "claude"
-        },
-        {
-          "videoId": "q4JyFF46528",
-          "title": "Do you like cleaning? 🚽🧹🧽 | Improve your listening skills with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 92,
-          "ko": "claude"
-        },
-        {
-          "videoId": "BFJsSnEEGrI",
-          "title": "How do you take your coffee? ☕🥛🍯 Improve your listening skills with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 84,
-          "ko": "claude"
-        },
-        {
-          "videoId": "qfQ61oYIbxY",
-          "title": "Are you in a good or bad mood? 🤩😡 Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 77,
-          "ko": "claude"
-        },
-        {
-          "videoId": "ChYnYM0txRk",
-          "title": "Do you like spicy food? 🌶️🥵 Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 73,
-          "ko": "claude"
-        },
-        {
-          "videoId": "bGxdYW_6rjQ",
-          "title": "What are the pros and cons of living in a city?🏙️: Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 74,
-          "ko": "claude"
-        },
-        {
-          "videoId": "W_yFHgHafKM",
-          "title": "How to talk about your family tree in English🌳🤗: Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 70,
-          "ko": "claude"
-        },
-        {
-          "videoId": "n0rrgJ4MGdY",
-          "title": "A real conversation in easy English about hair 💇‍♀️💈: Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 82,
-          "ko": "claude"
-        },
-        {
-          "videoId": "6Bzmb8uFQz4",
-          "title": "What's your dream job? 🤩🧑‍🚒🧑‍🚀 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 64,
-          "ko": "claude"
-        },
-        {
-          "videoId": "3FP-RbqWB_s",
-          "title": "The things we throw away 🗑️♻️🙀 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 79,
-          "ko": "claude"
-        },
-        {
-          "videoId": "60DxmhYEyHI",
-          "title": "😳🙈🫣 Do you get embarrassed easily? | Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 99,
-          "ko": "claude"
-        },
-        {
-          "videoId": "Z6pHAPhiQqM",
-          "title": "🚜🌳 Do you like to relax in the countryside? | Improve your listening with Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 82,
-          "ko": "claude"
-        },
-        {
-          "videoId": "z0qA_5vDl0g",
-          "title": "Are you a tidy or messy person?🧹🪣🧼 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 68,
-          "ko": "claude"
-        },
-        {
-          "videoId": "M_HGq2smydM",
-          "title": "How English speakers talk about brothers and sisters 👦🧬👧 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 69,
-          "ko": "claude"
-        },
-        {
-          "videoId": "vx_r_9Z7DrY",
-          "title": "What are you doing this summer? 🏖️😎 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 72,
-          "ko": "claude"
-        },
-        {
-          "videoId": "j64n3KdIob0",
-          "title": "How to talk about your brain 🧠🤓💆 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 75,
-          "ko": "claude"
-        },
-        {
-          "videoId": "Gct6PU-D5qw",
-          "title": "Learn the language of secrets 🤫🤐🙊 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 88,
-          "ko": "claude"
-        },
-        {
-          "videoId": "fLB70DZdqIE",
-          "title": "Don't worry! Learn the language you need to talk about your worries 😕🤦😬 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 81,
-          "ko": "claude"
-        },
-        {
-          "videoId": "TL61VKkme14",
-          "title": "Talking about meetings 🗓️🤝👔 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 61,
-          "ko": "claude"
-        },
-        {
-          "videoId": "_5x_h23rXWE",
-          "title": "Talking about lunch 🥪🍴🥗 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 76,
-          "ko": "claude"
-        },
-        {
-          "videoId": "s8YxQkCCwAc",
-          "title": "Talking about creativity 🧑‍🎨🪡📷 Real Easy English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 59,
-          "ko": "claude"
-        }
-      ]
+     "videoId": "31y2Bq1RYQA",
+     "title": "Saying where you're from: Easy English Conversations 💬 Episode 2",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 53,
+     "ko": "claude"
     },
     {
-      "id": "bbc-6-minute-english",
-      "title": "BBC 6 Minute English",
-      "lessons": [
-        {
-          "videoId": "h-NZcQF7jgI",
-          "title": "Learning from different generations ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 68,
-          "ko": "claude"
-        },
-        {
-          "videoId": "-ukHyqiEH1U",
-          "title": "Could vaccines cure cancer? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 70,
-          "ko": "claude"
-        },
-        {
-          "videoId": "npka43vhwNo",
-          "title": "Is aircon the answer to a heating world? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 86,
-          "ko": "claude"
-        },
-        {
-          "videoId": "pjFlVc-EDzc",
-          "title": "What should you eat for a better night’s sleep? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 66,
-          "ko": "claude"
-        },
-        {
-          "videoId": "CelIpn03m1w",
-          "title": "Why gold is so valuable ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 65,
-          "ko": "claude"
-        },
-        {
-          "videoId": "9ZdPuQtQyUU",
-          "title": "Is this the end of British drinking culture? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 72,
-          "ko": "claude"
-        },
-        {
-          "videoId": "GDwLjLHsGGg",
-          "title": "What can science tell us about the pain of a broken heart? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 75,
-          "ko": "claude"
-        },
-        {
-          "videoId": "1VQNMDSzWpE",
-          "title": "What is that unpleasant feeling on our skin and is scratching good for us? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 69,
-          "ko": "claude"
-        },
-        {
-          "videoId": "-XcALxwXJVY",
-          "title": "Can apps teach you a language? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 64,
-          "ko": "claude"
-        },
-        {
-          "videoId": "rCIs5x0SGTY",
-          "title": "How do you feel when someone says 'no'? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 84,
-          "ko": "claude"
-        },
-        {
-          "videoId": "xwseWCSXD3Y",
-          "title": "How are smell adjectives different? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 75,
-          "ko": "claude"
-        },
-        {
-          "videoId": "SC_opiKLohg",
-          "title": "Sharing the road with driverless cars ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 69,
-          "ko": "claude"
-        },
-        {
-          "videoId": "D9jZMLm72a8",
-          "title": "Who does the housework? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 63,
-          "ko": "claude"
-        },
-        {
-          "videoId": "sv9DItmJvlI",
-          "title": "How do climate scientists make predictions? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 69,
-          "ko": "claude"
-        },
-        {
-          "videoId": "0XccoTXPu_c",
-          "title": "What if athletes were allowed to take drugs? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 65,
-          "ko": "claude"
-        },
-        {
-          "videoId": "ut3b9qDHvEQ",
-          "title": "Children in war zones ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 57,
-          "ko": "claude"
-        },
-        {
-          "videoId": "MSJMJxd1udk",
-          "title": "How do footballers cope with high-pressure scenarios? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 66,
-          "ko": "claude"
-        },
-        {
-          "videoId": "hb1CBEENiPQ",
-          "title": "Should we cycle more? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 62,
-          "ko": "claude"
-        },
-        {
-          "videoId": "vxoPApiNZBU",
-          "title": "Rude emails ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 58,
-          "ko": "claude"
-        },
-        {
-          "videoId": "-idY8F7LOSE",
-          "title": "Stress-free family meals ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 73,
-          "ko": "claude"
-        },
-        {
-          "videoId": "Q0Cgk4kKDfQ",
-          "title": "Is Gen Z getting less intelligent? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 64,
-          "ko": "claude"
-        },
-        {
-          "videoId": "oHxs1dCUXlI",
-          "title": "Is our health being affected by microplastics? ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 61,
-          "ko": "claude"
-        },
-        {
-          "videoId": "m7IlyBEyi3c",
-          "title": "Limiting screen time for children ⏲️ 6 Minute English",
-          "channel": "BBC Learning English",
-          "duration": null,
-          "sentences": 70,
-          "ko": "claude"
-        }
-      ]
+     "videoId": "on_1sS6Ii8M",
+     "title": "How to talk about your home town: Easy English Conversations 💬 Episode 3",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 83,
+     "ko": "claude"
     },
     {
-      "id": "ted-명강의",
-      "title": "TED 명강의",
-      "lessons": [
-        {
-          "videoId": "arj7oStGLkU",
-          "title": "Inside the Mind of a Master Procrastinator | Tim Urban | TED",
-          "channel": "TED",
-          "duration": null,
-          "sentences": 153,
-          "ko": "youtube-ko"
-        }
-      ]
+     "videoId": "bq6GBbh3uhU",
+     "title": "How to talk about your daily routine: Easy English Conversations 💬 Episode 4",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 79,
+     "ko": "claude"
+    },
+    {
+     "videoId": "SHXPpsIJTb0",
+     "title": "Asking for and giving directions: Easy English Conversations 💬 Episode 5",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 68,
+     "ko": "claude"
+    },
+    {
+     "videoId": "aiUGN3TDvw4",
+     "title": "How to talk about activities: Easy English Conversations 💬 Episode 6",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 52,
+     "ko": "claude"
+    },
+    {
+     "videoId": "wUF33157hYI",
+     "title": "How to talk about likes and dislikes: Easy English Conversations 💬 Episode 7",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 73,
+     "ko": "claude"
+    },
+    {
+     "videoId": "sMg4vj6ugSs",
+     "title": "Describing the weather where you are: Easy English Conversations 💬 Episode 8",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 65,
+     "ko": "claude"
+    },
+    {
+     "videoId": "1vUTq-Pd4Vs",
+     "title": "Talking about ability: Easy English Conversations 💬 Episode 9",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 60,
+     "ko": "claude"
+    },
+    {
+     "videoId": "ceOhxZjDt-g",
+     "title": "Learn how to describe things: Easy English Conversations 💬 Episode 10",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 87,
+     "ko": "claude"
+    },
+    {
+     "videoId": "81MmK177K_c",
+     "title": "Learn to talk about the time! Easy English Conversations 💬 Episode 11",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 74,
+     "ko": "claude"
+    },
+    {
+     "videoId": "gCs4knrlnD4",
+     "title": "Talk about your habits with Easy English Conversations 💬 Episode 12",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 78,
+     "ko": "claude"
+    },
+    {
+     "videoId": "kTf0V4HyFtM",
+     "title": "Talk about what you did last weekend: Easy English Conversations 💬 Episode 13",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 83,
+     "ko": "claude"
+    },
+    {
+     "videoId": "yyClpj_GJDc",
+     "title": "How to talk about your feelings! Easy English Conversations 💬 Episode 14",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 74,
+     "ko": "claude"
+    },
+    {
+     "videoId": "v9EU41cuhHY",
+     "title": "How to describe your family: Easy English Conversations 💬 Episode 15",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 92,
+     "ko": "claude"
+    },
+    {
+     "videoId": "osDr7To4Ml4",
+     "title": "How to talk about personality in English! Easy English Conversations 💬 Episode 16",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 97,
+     "ko": "claude"
+    },
+    {
+     "videoId": "9OzIMC6XCiE",
+     "title": "How to describe people in English! Easy English Conversations Episode 17",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 110,
+     "ko": "claude"
+    },
+    {
+     "videoId": "5VGtCbFclgk",
+     "title": "How to compare things in English - Easy English Conversations 💬 Episode 18",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 101,
+     "ko": "claude"
+    },
+    {
+     "videoId": "2mnL9jPVzsk",
+     "title": "Talking about clothes shopping: Easy English Conversations Episode 19",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 140,
+     "ko": "claude"
+    },
+    {
+     "videoId": "Te-UyphkKRk",
+     "title": "Describing your home: Easy English Conversations Episode 20",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 95,
+     "ko": "claude"
+    },
+    {
+     "videoId": "XRZMlJRqhvw",
+     "title": "A walk in the park: The English We Speak",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 25,
+     "ko": "claude"
+    },
+    {
+     "videoId": "tzaYt9N6J2I",
+     "title": "The best of both worlds: The English We Speak",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 30,
+     "ko": "claude"
+    },
+    {
+     "videoId": "SuV-uETO1hc",
+     "title": "Up your game: The English We Speak",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 45,
+     "ko": "claude"
+    },
+    {
+     "videoId": "BiaUB9bz8jc",
+     "title": "Have a go - The English We Speak",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 35,
+     "ko": "claude"
+    },
+    {
+     "videoId": "u5vTi-nrMnI",
+     "title": "Step on it: The English We Speak",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 26,
+     "ko": "claude"
+    },
+    {
+     "videoId": "PrYU7hY0MYM",
+     "title": "Wing it - The English We Speak",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 28,
+     "ko": "claude"
+    },
+    {
+     "videoId": "DdIRNtbdKnM",
+     "title": "Just the ticket: The English we Speak",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 28,
+     "ko": "claude"
+    },
+    {
+     "videoId": "LLI4JWe7yGg",
+     "title": "A wake-up call: The English We Speak",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 22,
+     "ko": "claude"
+    },
+    {
+     "videoId": "HRjIzEmaKVs",
+     "title": "What does 'small talk' mean?",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 32,
+     "ko": "claude"
+    },
+    {
+     "videoId": "qUAOipD_eME",
+     "title": "Not Gonna Lie: The English We Speak",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 39,
+     "ko": "claude"
     }
-  ]
+   ]
+  },
+  {
+   "id": "초중급-회화-bbc-real-easy-english",
+   "title": "초중급 회화 · BBC Real Easy English",
+   "lessons": [
+    {
+     "videoId": "z5H_dK2b7K0",
+     "title": "Do you like weddings? 💍 | Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 80,
+     "ko": "claude"
+    },
+    {
+     "videoId": "LMtpF7ZQqGA",
+     "title": "Octopuses or dolphins? 🐙🐬 Which is your favourite? | Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 64,
+     "ko": "claude"
+    },
+    {
+     "videoId": "VFA53-P4yPo",
+     "title": "Tips for feeling confident in job interviews 🤝 | Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 64,
+     "ko": "claude"
+    },
+    {
+     "videoId": "KHimUkNBDiQ",
+     "title": "What are your favourite famous sites? 🎡 | Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 91,
+     "ko": "claude"
+    },
+    {
+     "videoId": "I4G9TjlbdtM",
+     "title": "Films at home or at the cinema - which is better? 🍿 | Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 91,
+     "ko": "claude"
+    },
+    {
+     "videoId": "0W6PymVdXVw",
+     "title": "I enjoy flying ✈️ but airports are stressful 🛄 | Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 68,
+     "ko": "claude"
+    },
+    {
+     "videoId": "UcfT3qOhyF0",
+     "title": "\"I love autumn!\" 🍁🍄🎃 | Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 78,
+     "ko": "claude"
+    },
+    {
+     "videoId": "HHLfkHkUc14",
+     "title": "Neil's difficult summer job in Canada 🫛 | Practise your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 69,
+     "ko": "claude"
+    },
+    {
+     "videoId": "P3jsDVjil2o",
+     "title": "Our favourite sweet foods 🍦🍭🍫  Practise your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 92,
+     "ko": "claude"
+    },
+    {
+     "videoId": "E3G-dsvZHGU",
+     "title": "When is it OK to complain? ☝️😠 | Practise your listening skills with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 82,
+     "ko": "claude"
+    },
+    {
+     "videoId": "q4JyFF46528",
+     "title": "Do you like cleaning? 🚽🧹🧽 | Improve your listening skills with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 92,
+     "ko": "claude"
+    },
+    {
+     "videoId": "BFJsSnEEGrI",
+     "title": "How do you take your coffee? ☕🥛🍯 Improve your listening skills with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 84,
+     "ko": "claude"
+    },
+    {
+     "videoId": "qfQ61oYIbxY",
+     "title": "Are you in a good or bad mood? 🤩😡 Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 77,
+     "ko": "claude"
+    },
+    {
+     "videoId": "ChYnYM0txRk",
+     "title": "Do you like spicy food? 🌶️🥵 Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 73,
+     "ko": "claude"
+    },
+    {
+     "videoId": "bGxdYW_6rjQ",
+     "title": "What are the pros and cons of living in a city?🏙️: Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 74,
+     "ko": "claude"
+    },
+    {
+     "videoId": "W_yFHgHafKM",
+     "title": "How to talk about your family tree in English🌳🤗: Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 70,
+     "ko": "claude"
+    },
+    {
+     "videoId": "n0rrgJ4MGdY",
+     "title": "A real conversation in easy English about hair 💇‍♀️💈: Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 82,
+     "ko": "claude"
+    },
+    {
+     "videoId": "6Bzmb8uFQz4",
+     "title": "What's your dream job? 🤩🧑‍🚒🧑‍🚀 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 64,
+     "ko": "claude"
+    },
+    {
+     "videoId": "3FP-RbqWB_s",
+     "title": "The things we throw away 🗑️♻️🙀 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 79,
+     "ko": "claude"
+    },
+    {
+     "videoId": "60DxmhYEyHI",
+     "title": "😳🙈🫣 Do you get embarrassed easily? | Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 99,
+     "ko": "claude"
+    },
+    {
+     "videoId": "Z6pHAPhiQqM",
+     "title": "🚜🌳 Do you like to relax in the countryside? | Improve your listening with Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 82,
+     "ko": "claude"
+    },
+    {
+     "videoId": "z0qA_5vDl0g",
+     "title": "Are you a tidy or messy person?🧹🪣🧼 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 68,
+     "ko": "claude"
+    },
+    {
+     "videoId": "M_HGq2smydM",
+     "title": "How English speakers talk about brothers and sisters 👦🧬👧 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 69,
+     "ko": "claude"
+    },
+    {
+     "videoId": "vx_r_9Z7DrY",
+     "title": "What are you doing this summer? 🏖️😎 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 72,
+     "ko": "claude"
+    },
+    {
+     "videoId": "j64n3KdIob0",
+     "title": "How to talk about your brain 🧠🤓💆 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 75,
+     "ko": "claude"
+    },
+    {
+     "videoId": "Gct6PU-D5qw",
+     "title": "Learn the language of secrets 🤫🤐🙊 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 88,
+     "ko": "claude"
+    },
+    {
+     "videoId": "fLB70DZdqIE",
+     "title": "Don't worry! Learn the language you need to talk about your worries 😕🤦😬 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 81,
+     "ko": "claude"
+    },
+    {
+     "videoId": "TL61VKkme14",
+     "title": "Talking about meetings 🗓️🤝👔 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 61,
+     "ko": "claude"
+    },
+    {
+     "videoId": "_5x_h23rXWE",
+     "title": "Talking about lunch 🥪🍴🥗 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 76,
+     "ko": "claude"
+    },
+    {
+     "videoId": "s8YxQkCCwAc",
+     "title": "Talking about creativity 🧑‍🎨🪡📷 Real Easy English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 59,
+     "ko": "claude"
+    }
+   ]
+  },
+  {
+   "id": "bbc-6-minute-english",
+   "title": "BBC 6 Minute English",
+   "lessons": [
+    {
+     "videoId": "h-NZcQF7jgI",
+     "title": "Learning from different generations ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 68,
+     "ko": "claude"
+    },
+    {
+     "videoId": "-ukHyqiEH1U",
+     "title": "Could vaccines cure cancer? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 70,
+     "ko": "claude"
+    },
+    {
+     "videoId": "npka43vhwNo",
+     "title": "Is aircon the answer to a heating world? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 86,
+     "ko": "claude"
+    },
+    {
+     "videoId": "pjFlVc-EDzc",
+     "title": "What should you eat for a better night’s sleep? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 66,
+     "ko": "claude"
+    },
+    {
+     "videoId": "CelIpn03m1w",
+     "title": "Why gold is so valuable ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 65,
+     "ko": "claude"
+    },
+    {
+     "videoId": "9ZdPuQtQyUU",
+     "title": "Is this the end of British drinking culture? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 72,
+     "ko": "claude"
+    },
+    {
+     "videoId": "GDwLjLHsGGg",
+     "title": "What can science tell us about the pain of a broken heart? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 75,
+     "ko": "claude"
+    },
+    {
+     "videoId": "1VQNMDSzWpE",
+     "title": "What is that unpleasant feeling on our skin and is scratching good for us? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 69,
+     "ko": "claude"
+    },
+    {
+     "videoId": "-XcALxwXJVY",
+     "title": "Can apps teach you a language? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 64,
+     "ko": "claude"
+    },
+    {
+     "videoId": "rCIs5x0SGTY",
+     "title": "How do you feel when someone says 'no'? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 84,
+     "ko": "claude"
+    },
+    {
+     "videoId": "xwseWCSXD3Y",
+     "title": "How are smell adjectives different? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 75,
+     "ko": "claude"
+    },
+    {
+     "videoId": "SC_opiKLohg",
+     "title": "Sharing the road with driverless cars ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 69,
+     "ko": "claude"
+    },
+    {
+     "videoId": "D9jZMLm72a8",
+     "title": "Who does the housework? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 63,
+     "ko": "claude"
+    },
+    {
+     "videoId": "sv9DItmJvlI",
+     "title": "How do climate scientists make predictions? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 69,
+     "ko": "claude"
+    },
+    {
+     "videoId": "0XccoTXPu_c",
+     "title": "What if athletes were allowed to take drugs? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 65,
+     "ko": "claude"
+    },
+    {
+     "videoId": "ut3b9qDHvEQ",
+     "title": "Children in war zones ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 57,
+     "ko": "claude"
+    },
+    {
+     "videoId": "MSJMJxd1udk",
+     "title": "How do footballers cope with high-pressure scenarios? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 66,
+     "ko": "claude"
+    },
+    {
+     "videoId": "hb1CBEENiPQ",
+     "title": "Should we cycle more? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 62,
+     "ko": "claude"
+    },
+    {
+     "videoId": "vxoPApiNZBU",
+     "title": "Rude emails ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 58,
+     "ko": "claude"
+    },
+    {
+     "videoId": "-idY8F7LOSE",
+     "title": "Stress-free family meals ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 73,
+     "ko": "claude"
+    },
+    {
+     "videoId": "Q0Cgk4kKDfQ",
+     "title": "Is Gen Z getting less intelligent? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 64,
+     "ko": "claude"
+    },
+    {
+     "videoId": "oHxs1dCUXlI",
+     "title": "Is our health being affected by microplastics? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 61,
+     "ko": "claude"
+    },
+    {
+     "videoId": "m7IlyBEyi3c",
+     "title": "Limiting screen time for children ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 70,
+     "ko": "claude"
+    }
+   ]
+  },
+  {
+   "id": "ted-명강의",
+   "title": "TED 명강의",
+   "lessons": [
+    {
+     "videoId": "arj7oStGLkU",
+     "title": "Inside the Mind of a Master Procrastinator | Tim Urban | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 153,
+     "ko": "youtube-ko"
+    }
+   ]
+  }
+ ]
 }
