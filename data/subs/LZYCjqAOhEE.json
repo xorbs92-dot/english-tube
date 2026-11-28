@@ -1,0 +1,429 @@
+{
+ "videoId": "LZYCjqAOhEE",
+ "title": "Making cities feel quieter ⏲️ 6 Minute English",
+ "channel": "BBC Learning English",
+ "enSource": "manual",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 7.76,
+   "e": 11.96,
+   "en": "Hello. This is 6 Minute English from BBC Learning English. I'm Neil.",
+   "ko": "안녕하세요. BBC Learning English의 6 Minute English예요. 저는 닐이에요."
+  },
+  {
+   "s": 11.96,
+   "e": 13.4,
+   "en": "And I'm Georgie.",
+   "ko": "저는 조지예요."
+  },
+  {
+   "s": 13.4,
+   "e": 19.16,
+   "en": "Neil, I'm going to play you two sound recordings, and I want you to tell me how you feel when you hear them.",
+   "ko": "닐, 녹음 두 개를 들려줄 테니 들으면서 어떤 기분이 드는지 말해 줘요."
+  },
+  {
+   "s": 19.16,
+   "e": 20.04,
+   "en": "OK.",
+   "ko": "좋아요."
+  },
+  {
+   "s": 20.04,
+   "e": 21.76,
+   "en": "First this...",
+   "ko": "먼저 이거..."
+  },
+  {
+   "s": 26.04,
+   "e": 28.12,
+   "en": "And now this.",
+   "ko": "그리고 이거요."
+  },
+  {
+   "s": 31.88,
+   "e": 36.08,
+   "en": "Oh, well, that first clip made me feel really relaxed.",
+   "ko": "아, 첫 번째 소리는 정말 편안했어요."
+  },
+  {
+   "s": 36.08,
+   "e": 38.16,
+   "en": "But the second one – oh, it's horrible!",
+   "ko": "그런데 두 번째는, 아, 끔찍해요!"
+  },
+  {
+   "s": 38.16,
+   "e": 40.24,
+   "en": "I felt quite stressed out actually.",
+   "ko": "사실 꽤 스트레스받았어요."
+  },
+  {
+   "s": 40.24,
+   "e": 45.6,
+   "en": "Oh no! Well, this little experiment shows how much we are affected by the noise around us.",
+   "ko": "저런! 이 작은 실험은 우리가 주변 소음에 얼마나 영향을 받는지 보여 줘요."
+  },
+  {
+   "s": 45.6,
+   "e": 50.8,
+   "en": "And that's a problem if you're one of the four billion people around the world who live in cities.",
+   "ko": "그리고 전 세계 도시에 사는 40억 명 중 한 명이라면 그건 문제예요."
+  },
+  {
+   "s": 50.8,
+   "e": 61.52,
+   "en": "Yes, whether it's the rattle of train tracks, honking car horns, or the roar of aeroplanes overhead, modern cities are full of noise and this can have serious effects.",
+   "ko": "네, 기찻길의 덜컹거림이든, 빵빵대는 자동차 경적이든, 머리 위 비행기의 굉음이든, 현대 도시는 소음으로 가득하고 이건 심각한 영향을 줄 수 있어요."
+  },
+  {
+   "s": 61.52,
+   "e": 72.96,
+   "en": "The World Health Organisation reports that by 2050, around 2.5 billion people will experience hearing loss, and exposure to loud noise has been linked to stress and anxiety.",
+   "ko": "세계보건기구는 2050년까지 약 25억 명이 청력 손실을 겪을 거라고 보고하고, 큰 소음 노출은 스트레스와 불안과 관련이 있대요."
+  },
+  {
+   "s": 72.96,
+   "e": 81.04,
+   "en": "In this episode, we'll be hearing about ways to make our cities quieter, more relaxing places, using some useful new words and phrases.",
+   "ko": "이번 에피소드에서는 유용한 새 단어와 표현을 쓰면서 도시를 더 조용하고 편안한 곳으로 만드는 방법을 알아볼 거예요."
+  },
+  {
+   "s": 81.04,
+   "e": 88.6,
+   "en": "And remember, you'll find all the vocabulary along with a quiz and worksheet on our website, bbclearningenglish.com.",
+   "ko": "그리고 모든 어휘와 퀴즈, 워크시트는 우리 웹사이트 bbclearningenglish.com에 있어요."
+  },
+  {
+   "s": 88.6,
+   "e": 91.32,
+   "en": "But now I have a question for you, Georgie.",
+   "ko": "그런데 질문이 있어요, 조지."
+  },
+  {
+   "s": 91.32,
+   "e": 94.12,
+   "en": "Sound is measured in units called decibels.",
+   "ko": "소리는 데시벨이라는 단위로 측정해요."
+  },
+  {
+   "s": 94.12,
+   "e": 98.04,
+   "en": "But how many decibels would it be if I whispered?",
+   "ko": "제가 속삭이면 몇 데시벨일까요?"
+  },
+  {
+   "s": 98.04,
+   "e": 100.6,
+   "en": "A whisper is speaking like this.",
+   "ko": "속삭임은 이렇게 말하는 거예요."
+  },
+  {
+   "s": 100.6,
+   "e": 107.04,
+   "en": "Is it: a) 3 decibels, b) 13 decibels, or c) 30 decibels?",
+   "ko": "a) 3데시벨, b) 13데시벨, c) 30데시벨 중 무엇일까요?"
+  },
+  {
+   "s": 107.04,
+   "e": 108.68,
+   "en": "Oh, that's really hard.",
+   "ko": "아, 정말 어렵네요."
+  },
+  {
+   "s": 108.68,
+   "e": 111.36,
+   "en": "I'll go for b) 13 decibels.",
+   "ko": "b) 13데시벨로 할게요."
+  },
+  {
+   "s": 111.36,
+   "e": 115.2,
+   "en": "Well, we'll find out the answer at the end of the programme.",
+   "ko": "음, 프로그램 끝에 답을 알아봐요."
+  },
+  {
+   "s": 115.2,
+   "e": 129.44,
+   "en": "Let's start in one of the noisiest cities in the world – Mumbai in India, where daytime noise levels regularly hit 80 decibels, which is over 20 decibels higher than World Health Organisation recommendations.",
+   "ko": "세계에서 가장 시끄러운 도시 중 하나인 인도 뭄바이부터 시작해 봐요. 낮 소음이 자주 80데시벨에 이르는데, 세계보건기구 권고치보다 20데시벨 넘게 높아요."
+  },
+  {
+   "s": 129.44,
+   "e": 138.96,
+   "en": "Listen to Mumbai native Chhavi Sachdev share her experiences of living in this noisy city with BBC World Service programme People Fixing the World.",
+   "ko": "뭄바이 토박이 차비 삭데브가 BBC 월드 서비스 프로그램 People Fixing the World에서 이 시끄러운 도시에 사는 경험을 이야기하는 걸 들어 봐요."
+  },
+  {
+   "s": 138.96,
+   "e": 141.96,
+   "en": "I mean, India in general is just really loud.",
+   "ko": "그러니까 인도는 전반적으로 정말 시끄러워요."
+  },
+  {
+   "s": 141.96,
+   "e": 143.36,
+   "en": "We are a loud people.",
+   "ko": "우리는 시끄러운 사람들이에요."
+  },
+  {
+   "s": 143.36,
+   "e": 147.4,
+   "en": "We dress loud, we talk loud, we celebrate loud, we watch movies loud.",
+   "ko": "옷도 요란하게 입고, 말도 크게 하고, 축하도 시끄럽게 하고, 영화도 크게 틀어 봐요."
+  },
+  {
+   "s": 147.4,
+   "e": 157.68,
+   "en": "When people ask me what I miss about living abroad, I tell them it's the quiet, because after 12 years of living in the US and Europe, when I got back, I realised I couldn't handle it anymore.",
+   "ko": "사람들이 외국 생활에서 뭐가 그립냐고 물으면 조용함이라고 해요. 미국과 유럽에서 12년을 살다가 돌아왔더니 더는 감당이 안 되더라고요."
+  },
+  {
+   "s": 157.68,
+   "e": 160.16,
+   "en": "I'd gotten used to lower levels of noise.",
+   "ko": "더 낮은 소음에 익숙해져 있었던 거죠."
+  },
+  {
+   "s": 160.16,
+   "e": 164.48,
+   "en": "Chhavi says, Indians talk loud, celebrate loud and dress loud.",
+   "ko": "차비는 인도 사람들이 말도 크게, 축하도 시끄럽게, 옷도 요란하게(dress loud) 입는다고 해요."
+  },
+  {
+   "s": 164.48,
+   "e": 169.12,
+   "en": "To dress loud means to wear clothes with bright colours and large, bold patterns.",
+   "ko": "dress loud는 밝은 색에 크고 대담한 무늬의 옷을 입는다는 뜻이에요."
+  },
+  {
+   "s": 169.12,
+   "e": 174.64,
+   "en": "When Chhavi returned to India after living overseas, she says she couldn't handle the noise.",
+   "ko": "차비는 외국에서 살다가 인도로 돌아왔을 때 소음을 감당할 수 없었다고(couldn't handle) 말해요."
+  },
+  {
+   "s": 174.64,
+   "e": 179.04,
+   "en": "If you can't handle something, you find it difficult to deal or cope with.",
+   "ko": "뭔가를 handle 할 수 없다면 그걸 다루거나 견디기 어렵다는 거예요."
+  },
+  {
+   "s": 179.04,
+   "e": 182.84,
+   "en": "So, what can be done to tackle noise in cities like Mumbai?",
+   "ko": "그럼 뭄바이 같은 도시의 소음을 해결하려면 뭘 할 수 있을까요?"
+  },
+  {
+   "s": 182.84,
+   "e": 188.32,
+   "en": "One interesting approach involves using sound itself to make things feel quieter.",
+   "ko": "흥미로운 방법 하나는 소리 자체를 이용해서 더 조용하게 느껴지게 하는 거예요."
+  },
+  {
+   "s": 188.32,
+   "e": 195.4,
+   "en": "Soundscaping is the idea of adding certain sounds to busy public spaces so that they sound and feel more relaxing.",
+   "ko": "사운드스케이핑은 붐비는 공공장소에 특정 소리를 더해서 더 편안하게 들리고 느껴지게 하는 아이디어예요."
+  },
+  {
+   "s": 195.4,
+   "e": 202.4,
+   "en": "Sound artist Charles Montambault lives near the Parc des Madelinots, a busy city park in Montreal, Canada.",
+   "ko": "사운드 아티스트 샤를 몽탕보는 캐나다 몬트리올의 붐비는 도시 공원인 마들리노 공원 근처에 살아요."
+  },
+  {
+   "s": 202.4,
+   "e": 210.16,
+   "en": "Charles was inspired to recreate the ocean sounds he heard on holiday in the Magdalen Islands in his city park back home.",
+   "ko": "샤를은 마들렌 제도로 휴가 갔을 때 들었던 바다 소리를 고향의 도시 공원에 재현하고 싶다는 영감을 받았어요."
+  },
+  {
+   "s": 210.16,
+   "e": 220.6,
+   "en": "On BBC World Service programme People Fixing the World, he tells reporter Natasha Fernandes that these sounds included ocean waves and some unusual-sounding sand.",
+   "ko": "BBC 월드 서비스 프로그램 People Fixing the World에서 그는 기자 나타샤 페르난데스에게 그 소리에 파도 소리와 특이한 소리를 내는 모래가 있었다고 말해요."
+  },
+  {
+   "s": 220.6,
+   "e": 223.52,
+   "en": "The sand on the Magdalen Islands can sing.",
+   "ko": "마들렌 제도의 모래는 노래를 할 수 있어요."
+  },
+  {
+   "s": 223.52,
+   "e": 232.12,
+   "en": "When you walk into the sand firmly, the sand makes some squeaky sounds, so that's one sound that is kind of funny, kind of special.",
+   "ko": "모래를 꾹꾹 밟으며 걸으면 모래가 끽끽 소리를 내요. 좀 웃기고 좀 특별한 소리죠."
+  },
+  {
+   "s": 232.12,
+   "e": 241.52,
+   "en": "Inside the small park, surrounded by busy roads, Charles and his team set up an immersive sound installation in the form of speakers planted in flower beds.",
+   "ko": "붐비는 도로로 둘러싸인 작은 공원 안에 샤를과 그의 팀은 화단에 스피커를 심어 몰입형 사운드 설치 작품을 만들었어요."
+  },
+  {
+   "s": 241.52,
+   "e": 248.72,
+   "en": "So, the installation was really to make this park a little quieter by adding some quiet noises.",
+   "ko": "그러니까 그 설치 작품은 조용한 소리를 더해서 이 공원을 조금 더 조용하게 만들려는 거였어요."
+  },
+  {
+   "s": 248.72,
+   "e": 258.52,
+   "en": "So, it's counterintuitive, but you can make a park less noisy by adding some calmer sounds.",
+   "ko": "직관에 반하는 것 같지만, 더 차분한 소리를 더하면 공원을 덜 시끄럽게 만들 수 있어요."
+  },
+  {
+   "s": 258.52,
+   "e": 264.92,
+   "en": "The sand on the Magdalen Islands is squeaky – it makes a high-pitched sound called a squeak when stepped on.",
+   "ko": "마들렌 제도의 모래는 squeaky해요. 밟으면 squeak라는 높은 소리를 내요."
+  },
+  {
+   "s": 264.92,
+   "e": 271.6,
+   "en": "Charles played recordings of this sand, ocean waves and other relaxing sounds through speakers hidden in the park.",
+   "ko": "샤를은 이 모래 소리, 파도 소리, 그리고 다른 편안한 소리의 녹음을 공원에 숨겨 둔 스피커로 틀었어요."
+  },
+  {
+   "s": 271.6,
+   "e": 277.8,
+   "en": "He created an art installation – a work of art designed to give people an interactive experience.",
+   "ko": "그는 art installation을 만들었어요. 사람들에게 상호작용하는 경험을 주도록 만든 예술 작품이에요."
+  },
+  {
+   "s": 277.8,
+   "e": 283.8,
+   "en": "By adding more relaxing sounds, Charles' installation actually made the park feel quieter.",
+   "ko": "더 편안한 소리를 더함으로써 샤를의 설치 작품은 실제로 공원을 더 조용하게 느껴지게 했어요."
+  },
+  {
+   "s": 283.8,
+   "e": 290.24,
+   "en": "It's an example of something that's counterintuitive, meaning it happens differently from how you would expect.",
+   "ko": "이건 counterintuitive한 것의 예예요. 예상과 다르게 일어난다는 뜻이에요."
+  },
+  {
+   "s": 290.24,
+   "e": 291.56,
+   "en": "What a great idea!",
+   "ko": "정말 좋은 아이디어네요!"
+  },
+  {
+   "s": 291.56,
+   "e": 298.64,
+   "en": "And similar soundscapes are now helping city dwellers relax in other cities too, including Tokyo and Barcelona.",
+   "ko": "그리고 비슷한 사운드스케이프가 지금 도쿄와 바르셀로나를 비롯한 다른 도시들에서도 도시 사람들의 휴식을 돕고 있어요."
+  },
+  {
+   "s": 298.64,
+   "e": 303.76,
+   "en": "Now Neil, you asked me a question about a very quiet sound – a whisper.",
+   "ko": "자 닐, 아주 조용한 소리, 속삭임에 대해 질문했죠."
+  },
+  {
+   "s": 303.76,
+   "e": 306.52,
+   "en": "So, are you going to reveal the correct answer?",
+   "ko": "정답을 밝혀 줄 거예요?"
+  },
+  {
+   "s": 306.52,
+   "e": 310.52,
+   "en": "I asked you how loud a whisper is.",
+   "ko": "속삭임이 얼마나 큰지 물었죠."
+  },
+  {
+   "s": 310.52,
+   "e": 313.16,
+   "en": "Yes, and I said 13 decibels.",
+   "ko": "네, 저는 13데시벨이라고 했어요."
+  },
+  {
+   "s": 313.16,
+   "e": 316.08,
+   "en": "Well, 13 is an unlucky number and you are wrong.",
+   "ko": "음, 13은 불길한 숫자인데, 틀렸어요."
+  },
+  {
+   "s": 316.08,
+   "e": 317.32,
+   "en": "Ah!",
+   "ko": "아!"
+  },
+  {
+   "s": 317.32,
+   "e": 320.04,
+   "en": "It was actually 30.",
+   "ko": "사실은 30이었어요."
+  },
+  {
+   "s": 320.04,
+   "e": 325.72,
+   "en": "OK. Let's recap the vocabulary we've learned, starting with decibel – the unit for measuring sound.",
+   "ko": "좋아요. 배운 어휘를 정리해 봐요. decibel부터요. 소리를 측정하는 단위예요."
+  },
+  {
+   "s": 325.72,
+   "e": 330.72,
+   "en": "Someone who dresses loud likes to wear clothes with bright colours and bold designs.",
+   "ko": "dresses loud 하는 사람은 밝은 색과 대담한 디자인의 옷 입는 걸 좋아해요."
+  },
+  {
+   "s": 330.72,
+   "e": 334.32,
+   "en": "If you can't handle something, you find it difficult to deal with.",
+   "ko": "뭔가를 can't handle 하면 그걸 다루기 어렵다는 거예요."
+  },
+  {
+   "s": 334.32,
+   "e": 340.28,
+   "en": "An art installation is an artwork designed to create an interactive experience in a certain space.",
+   "ko": "art installation은 특정 공간에서 상호작용하는 경험을 만들도록 설계된 예술 작품이에요."
+  },
+  {
+   "s": 340.28,
+   "e": 345.92,
+   "en": "The adjective squeaky describes things which make a high-pitched sound like a mouse.",
+   "ko": "형용사 squeaky는 쥐처럼 높은 소리를 내는 것을 묘사해요."
+  },
+  {
+   "s": 345.92,
+   "e": 347.32,
+   "en": "Squeak, squeak!",
+   "ko": "찍찍!"
+  },
+  {
+   "s": 347.32,
+   "e": 353.12,
+   "en": "And finally, if you call something counterintuitive, you mean it happens differently from how you would expect.",
+   "ko": "그리고 마지막으로 뭔가를 counterintuitive라고 하면 예상과 다르게 일어난다는 뜻이에요."
+  },
+  {
+   "s": 353.12,
+   "e": 364.36,
+   "en": "Once again, our six minutes are up, but if you'd like to hear more about this and many other trending topics, you'll find more episodes and learning activities on our website, bbclearningenglish.com.",
+   "ko": "이번에도 6분이 다 됐네요. 이런 주제와 다른 많은 화제에 대해 더 듣고 싶다면 우리 웹사이트 bbclearningenglish.com에서 더 많은 에피소드와 학습 활동을 찾아보세요."
+  },
+  {
+   "s": 364.36,
+   "e": 365.28,
+   "en": "See you again soon.",
+   "ko": "곧 또 만나요."
+  },
+  {
+   "s": 365.28,
+   "e": 367.04,
+   "en": "But for now, it's goodbye.",
+   "ko": "오늘은 여기까지예요."
+  },
+  {
+   "s": 367.04,
+   "e": 368.32,
+   "en": "Goodbye...!",
+   "ko": "안녕...!"
+  }
+ ]
+}

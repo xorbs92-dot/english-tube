@@ -679,6 +679,62 @@
      "duration": null,
      "sentences": 70,
      "ko": "claude"
+    },
+    {
+     "videoId": "vOuhs1mA0xo",
+     "title": "How advertisers make us spend money ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 77,
+     "ko": "claude"
+    },
+    {
+     "videoId": "Cq8v437OWyU",
+     "title": "The power of poetry ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 64,
+     "ko": "claude"
+    },
+    {
+     "videoId": "dgFm7A8pyzo",
+     "title": "Living with debt ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 68,
+     "ko": "claude"
+    },
+    {
+     "videoId": "LZYCjqAOhEE",
+     "title": "Making cities feel quieter ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 70,
+     "ko": "claude"
+    },
+    {
+     "videoId": "_PIlvBI9rXY",
+     "title": "How reading shapes your brain ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 73,
+     "ko": "claude"
+    },
+    {
+     "videoId": "QdE63sYqwd8",
+     "title": "Why are we all so stressed? ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 67,
+     "ko": "claude"
+    },
+    {
+     "videoId": "qI2LxF5sR2c",
+     "title": "Love the food you hate ⏲️ 6 Minute English",
+     "channel": "BBC Learning English",
+     "duration": null,
+     "sentences": 63,
+     "ko": "claude"
     }
    ]
   },
@@ -693,6 +749,126 @@
      "duration": null,
      "sentences": 153,
      "ko": "youtube-ko"
+    },
+    {
+     "videoId": "qp0HIF3SfI4",
+     "title": "How Great Leaders Inspire Action | Simon Sinek | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 215,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "iCvmsMzlF7o",
+     "title": "The Power of Vulnerability | Brené Brown | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 226,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "Ks-_Mh1QhMc",
+     "title": "Your Body Language May Shape Who You Are | Amy Cuddy | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 245,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "iG9CE55wbtY",
+     "title": "Do schools kill creativity? | Sir Ken Robinson | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 256,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "8KkKuTCFvzI",
+     "title": "What Makes a Good Life? Lessons from the Longest Study on Happiness | Robert Waldinger | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 92,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "eIho2S0ZahI",
+     "title": "How to Speak So That People Want to Listen | Julian Treasure | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 142,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "UNP03fDSj1U",
+     "title": "Try something new for 30 days - Matt Cutts",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 24,
+     "ko": "claude"
+    },
+    {
+     "videoId": "H14bBuluwB8",
+     "title": "Grit: The Power of Passion and Perseverance | Angela Lee Duckworth | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 56,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "RcGyVTAoXEU",
+     "title": "How to Make Stress Your Friend | Kelly McGonigal | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 137,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "rrkrvAUbU9Y",
+     "title": "The puzzle of motivation | Dan Pink | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 220,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "fLJsdqxnZb0",
+     "title": "The happy secret to better work | Shawn Achor",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 134,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "86x-u-tz0MA",
+     "title": "Your elusive creative genius | Elizabeth Gilbert",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 176,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "R1vskiVDwl4",
+     "title": "Celeste Headlee: 10 ways to have a better conversation | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 139,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "5J6jAC6XxAI",
+     "title": "Why you should define your fears instead of your goals | Tim Ferriss | TED",
+     "channel": "TED",
+     "duration": null,
+     "sentences": 144,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "5MgBikgcWnY",
+     "title": "The first 20 hours -- how to learn anything | Josh Kaufman | TEDxCSU",
+     "channel": "TEDx Talks",
+     "duration": null,
+     "sentences": 180,
+     "ko": "claude"
     }
    ]
   }

@@ -1,0 +1,387 @@
+{
+ "videoId": "qI2LxF5sR2c",
+ "title": "Love the food you hate ⏲️ 6 Minute English",
+ "channel": "BBC Learning English",
+ "enSource": "manual",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 7.72,
+   "e": 11.52,
+   "en": "Hello. This is 6 Minute English from BBC Learning English.",
+   "ko": "안녕하세요. BBC Learning English의 6 Minute English예요."
+  },
+  {
+   "s": 11.52,
+   "e": 12.36,
+   "en": "I'm Neil.",
+   "ko": "저는 닐이에요."
+  },
+  {
+   "s": 12.36,
+   "e": 13.6,
+   "en": "And I'm Becca.",
+   "ko": "저는 베카예요."
+  },
+  {
+   "s": 13.6,
+   "e": 19.2,
+   "en": "Neil, are there any foods that you used to really hate in the past but now don't mind?",
+   "ko": "닐, 예전엔 정말 싫었는데 지금은 괜찮은 음식 있어요?"
+  },
+  {
+   "s": 19.2,
+   "e": 26.6,
+   "en": "Yes, actually there's a Japanese food called umeboshi which, when I first tried it, I really didn't like.",
+   "ko": "네, 사실 우메보시라는 일본 음식이 있는데, 처음 먹었을 때 정말 싫었어요."
+  },
+  {
+   "s": 26.6,
+   "e": 31.48,
+   "en": "But after a while, I got used to it and actually now, I really love it. How about you?",
+   "ko": "그런데 시간이 지나면서 익숙해졌고 지금은 정말 좋아해요. 베카는요?"
+  },
+  {
+   "s": 31.48,
+   "e": 33.68,
+   "en": "A similar story to me with olives.",
+   "ko": "저도 올리브가 비슷해요."
+  },
+  {
+   "s": 33.68,
+   "e": 39.28,
+   "en": "I used to really hate olives, but as I've grown older, I've also grown to love them.",
+   "ko": "예전엔 올리브가 정말 싫었는데, 나이가 들면서 좋아하게 됐어요."
+  },
+  {
+   "s": 39.28,
+   "e": 48.72,
+   "en": "Well, in this episode, we'll be learning from food experts about why there are some foods we just hate and whether it's possible to learn to love them.",
+   "ko": "음, 이번 에피소드에서는 음식 전문가들에게 왜 정말 싫은 음식이 있는지, 그리고 그걸 좋아하게 되는 게 가능한지 배워 볼 거예요."
+  },
+  {
+   "s": 48.72,
+   "e": 58.12,
+   "en": "Yes, and as usual, you can find a transcript for this episode along with all the vocabulary and a worksheet on our website, bbclearningenglish.com.",
+   "ko": "네, 그리고 늘 그렇듯 이번 에피소드의 대본과 모든 어휘, 워크시트는 우리 웹사이트 bbclearningenglish.com에 있어요."
+  },
+  {
+   "s": 58.12,
+   "e": 60.32,
+   "en": "Okay, the question for you, Becca.",
+   "ko": "좋아요, 베카한테 질문이에요."
+  },
+  {
+   "s": 60.32,
+   "e": 66.16,
+   "en": "What word means to have a fear of new things, such as trying new foods.",
+   "ko": "새로운 음식을 먹어 보는 것처럼 새로운 것을 두려워하는 걸 뜻하는 단어는 뭘까요?"
+  },
+  {
+   "s": 66.16,
+   "e": 72.88,
+   "en": "Is it a) aerophobia, b) claustrophobia, or c) neophobia?",
+   "ko": "a) aerophobia(비행 공포증), b) claustrophobia(폐소 공포증), c) neophobia(새것 공포증) 중 무엇일까요?"
+  },
+  {
+   "s": 72.88,
+   "e": 78.52,
+   "en": "Well, Neil, I'll go for c) neophobia because neo sounds like 'new'.",
+   "ko": "음, 닐, c) neophobia로 할게요. neo가 'new'처럼 들리거든요."
+  },
+  {
+   "s": 78.52,
+   "e": 82.08,
+   "en": "That's clever thinking but let's see. Now though, back to food.",
+   "ko": "영리한 생각이지만 두고 봐요. 자, 다시 음식 얘기로 돌아가요."
+  },
+  {
+   "s": 82.08,
+   "e": 85.84,
+   "en": "Some experts have said that we can teach ourselves to like new things.",
+   "ko": "어떤 전문가들은 우리가 새로운 걸 좋아하도록 스스로를 훈련할 수 있다고 말해요."
+  },
+  {
+   "s": 85.84,
+   "e": 96.12,
+   "en": "Ruth Alexander asks Doctor Dana Small of McGill University, where our dislike of certain foods comes from in this BBC World Service programme, The Food Chain.",
+   "ko": "루스 알렉산더가 BBC 월드 서비스 프로그램 The Food Chain에서 맥길 대학교의 데이나 스몰 박사에게 특정 음식을 싫어하는 게 어디서 오는지 물어요."
+  },
+  {
+   "s": 96.12,
+   "e": 102.64,
+   "en": "Are food dislikes learned or genetic, hard-wired in some way?",
+   "ko": "음식을 싫어하는 건 학습된 건가요, 유전적인 건가요, 어떤 식으로든 타고난(hard-wired) 건가요?"
+  },
+  {
+   "s": 102.64,
+   "e": 107.4,
+   "en": "Ah, both! So, there are many reasons why you can dislike a food.",
+   "ko": "아, 둘 다예요! 음식을 싫어하는 데는 여러 이유가 있어요."
+  },
+  {
+   "s": 107.4,
+   "e": 113.84,
+   "en": "For example, you could, via genetics, smell coriander or taste coriander differently.",
+   "ko": "예를 들어 유전 때문에(via genetics) 고수 냄새나 맛을 다르게 느낄 수 있어요."
+  },
+  {
+   "s": 113.84,
+   "e": 114.88,
+   "en": "Uh so, that's genetic.",
+   "ko": "그러니까 그건 유전적인 거죠."
+  },
+  {
+   "s": 114.88,
+   "e": 118.4,
+   "en": "But there's also a really strong learning component.",
+   "ko": "하지만 학습 요소도 정말 커요."
+  },
+  {
+   "s": 118.4,
+   "e": 128.36,
+   "en": "Dana explains that how we taste or smell something can be different depending on our genetics. However, how we taste or smell something can also be learnt.",
+   "ko": "데이나는 우리가 맛이나 냄새를 느끼는 방식이 유전에 따라 다를 수 있다고 설명해요. 하지만 맛이나 냄새를 느끼는 방식은 학습될 수도 있어요."
+  },
+  {
+   "s": 128.36,
+   "e": 135.76,
+   "en": "Ruth asked if a dislike for certain food is hard-wired, and Dana confirmed that this is sometimes the case.",
+   "ko": "루스는 특정 음식을 싫어하는 게 hard-wired 한지 물었고, 데이나는 가끔 그렇다고 확인해 줬어요."
+  },
+  {
+   "s": 135.76,
+   "e": 144.6,
+   "en": "The adjective hard-wired describes automatically thinking or behaving in a particular way, for instance, because it's genetic.",
+   "ko": "형용사 hard-wired는 예를 들어 유전적이라서 자동으로 특정 방식으로 생각하거나 행동하는 걸 묘사해요."
+  },
+  {
+   "s": 144.6,
+   "e": 149.0,
+   "en": "And Dana says that you could taste food differently to others via genetics.",
+   "ko": "그리고 데이나는 유전을 통해(via) 다른 사람과 음식 맛을 다르게 느낄 수 있다고 해요."
+  },
+  {
+   "s": 149.0,
+   "e": 152.92,
+   "en": "The preposition via means by the way of or by the use of.",
+   "ko": "전치사 via는 ~을 거쳐서, ~을 이용해서라는 뜻이에요."
+  },
+  {
+   "s": 152.92,
+   "e": 156.16,
+   "en": "For example, I get to work via a train.",
+   "ko": "예를 들어 저는 기차를 타고 출근해요."
+  },
+  {
+   "s": 156.16,
+   "e": 161.36,
+   "en": "So there are lots of different reasons why we dislike some foods, but can we change that?",
+   "ko": "그러니까 우리가 어떤 음식을 싫어하는 데는 여러 이유가 있는데, 그걸 바꿀 수 있을까요?"
+  },
+  {
+   "s": 161.36,
+   "e": 168.08,
+   "en": "Let's listen to dietitian Claire Thornton Wood explaining on the BBC World Service programme, The Food Chain.",
+   "ko": "영양사 클레어 손턴 우드가 BBC 월드 서비스 프로그램 The Food Chain에서 설명하는 걸 들어 봐요."
+  },
+  {
+   "s": 168.08,
+   "e": 179.48,
+   "en": "One of the the really good techniques that we might use is something called masking, where you dip a food that you don't like into something that you do like.",
+   "ko": "우리가 쓰는 정말 좋은 방법 하나는 마스킹(masking)이라는 건데, 싫어하는 음식을 좋아하는 것에 찍어 먹는 거예요."
+  },
+  {
+   "s": 179.48,
+   "e": 191.84,
+   "en": "For those parents who really say they like everything, we actually get chocolate covered insects and we offer those and actually people do eat them and try them.",
+   "ko": "뭐든 다 좋아한다고 말하는 부모님들께는 실제로 초콜릿을 입힌 곤충을 드려요. 그러면 사람들이 정말 먹어 보고 맛봐요."
+  },
+  {
+   "s": 191.84,
+   "e": 204.72,
+   "en": "And I think it's the concept that it's an insect but usually they find that once they eat it, there isn't anything inherently unpleasant about it. It's a little bit like eating just a bit of crunchy chocolate.",
+   "ko": "곤충이라는 개념이 문제인 것 같아요. 보통 먹어 보면 본질적으로(inherently) 불쾌한 건 없다는 걸 알게 돼요. 그냥 바삭한 초콜릿을 조금 먹는 것 같아요."
+  },
+  {
+   "s": 204.72,
+   "e": 206.48,
+   "en": "Claire uses masking.",
+   "ko": "클레어는 마스킹을 써요."
+  },
+  {
+   "s": 206.48,
+   "e": 214.84,
+   "en": "Masking is the act of stopping something from being seen. In Claire's clinic, she masks the disliked foods with something that is liked.",
+   "ko": "masking은 무언가가 보이지 않게 가리는 행위예요. 클레어의 클리닉에서는 싫어하는 음식을 좋아하는 것으로 가려요."
+  },
+  {
+   "s": 214.84,
+   "e": 221.04,
+   "en": "Yes, and what parents usually find out is that the food they dislike isn't inherently bad.",
+   "ko": "네, 그리고 부모님들이 보통 알게 되는 건 싫어하던 음식이 본질적으로 나쁜 건 아니라는 거예요."
+  },
+  {
+   "s": 221.04,
+   "e": 226.76,
+   "en": "The adverb inherently describes something that exists in a way which is natural or essential.",
+   "ko": "부사 inherently는 자연스럽거나 본질적인 방식으로 존재하는 것을 묘사해요."
+  },
+  {
+   "s": 226.76,
+   "e": 235.56,
+   "en": "So, insects aren't inherently unpleasant to eat, some of us think they are because the concept of eating them could be strange to us culturally.",
+   "ko": "그러니까 곤충이 본질적으로 먹기 불쾌한 건 아닌데, 우리 중 일부는 먹는다는 개념 자체가 문화적으로 낯설어서 그렇게 생각할 수 있어요."
+  },
+  {
+   "s": 235.56,
+   "e": 239.24,
+   "en": "We talked about how people sometimes fear trying new food.",
+   "ko": "사람들이 가끔 새로운 음식을 먹어 보는 걸 두려워한다는 얘기를 했죠."
+  },
+  {
+   "s": 239.24,
+   "e": 242.0,
+   "en": "Claire talks about where these fears might come from.",
+   "ko": "클레어는 이런 두려움이 어디서 오는지 이야기해요."
+  },
+  {
+   "s": 242.0,
+   "e": 252.16,
+   "en": "For instance, just say that you had eaten prawns in the past and you had become unwell from eating them, you know, you had what you call a dodgy prawn.",
+   "ko": "예를 들어 예전에 새우를 먹고 탈이 났다고 해 봐요. 그러니까 상한 새우(a dodgy prawn)를 먹은 거죠."
+  },
+  {
+   "s": 252.16,
+   "e": 260.76,
+   "en": "There's a good chance that you might actually associate that with eating the prawn and think, oh, I don't want to eat the prawn again because it's going to make me unwell.",
+   "ko": "그러면 그걸 새우 먹는 것과 연결해서 '아, 새우 또 먹기 싫어, 또 아플 거야'라고 생각할 가능성이 커요."
+  },
+  {
+   "s": 260.76,
+   "e": 264.04,
+   "en": "So, that's the sort of fear based avoidance.",
+   "ko": "그게 일종의 두려움에서 오는 회피(avoidance)예요."
+  },
+  {
+   "s": 264.04,
+   "e": 269.36,
+   "en": "Claire said that you're likely to have a fear of a food if you've had a bad experience with it.",
+   "ko": "클레어는 어떤 음식으로 안 좋은 경험을 하면 그 음식을 두려워하게 될 가능성이 크다고 말했어요."
+  },
+  {
+   "s": 269.36,
+   "e": 274.48,
+   "en": "She uses the example of eating a dodgy prawn, which would make you unwell.",
+   "ko": "그녀는 몸을 아프게 하는 상한 새우를 먹는 예를 들어요."
+  },
+  {
+   "s": 274.48,
+   "e": 279.12,
+   "en": "If something is dodgy, it's generally bad or has a bad reputation.",
+   "ko": "뭔가가 dodgy 하면 대체로 나쁘거나 평판이 안 좋은 거예요."
+  },
+  {
+   "s": 279.12,
+   "e": 286.68,
+   "en": "But when we talk about food, it could mean that it's undercooked, old or has been left out, therefore making you sick.",
+   "ko": "하지만 음식 얘기를 할 때는 덜 익었거나, 오래됐거나, 밖에 방치돼서 탈이 나게 할 수 있다는 뜻일 수 있어요."
+  },
+  {
+   "s": 286.68,
+   "e": 289.4,
+   "en": "In fact, we may avoid dodgy things.",
+   "ko": "실제로 우리는 dodgy한 것들을 피할(avoid) 수 있어요."
+  },
+  {
+   "s": 289.4,
+   "e": 291.92,
+   "en": "To avoid is to keep away from something.",
+   "ko": "avoid는 무언가로부터 멀리하는 거예요."
+  },
+  {
+   "s": 291.92,
+   "e": 295.2,
+   "en": "So, avoidance is the act of keeping away.",
+   "ko": "그러니까 avoidance는 멀리하는 행위예요."
+  },
+  {
+   "s": 295.2,
+   "e": 298.92,
+   "en": "Now, Neil, That reminds me of the question you asked earlier.",
+   "ko": "자 닐, 그러고 보니 아까 했던 질문이 생각나네요."
+  },
+  {
+   "s": 298.92,
+   "e": 310.08,
+   "en": "Ah, yes. I asked you what word means to have a fear of new things, and you answered, c) neophobia. And, Becca, I'm pleased to say your answer was correct!",
+   "ko": "아, 네. 새로운 것을 두려워하는 걸 뜻하는 단어가 뭔지 물었고, c) neophobia라고 답했죠. 그리고 베카, 기쁘게도 정답이에요!"
+  },
+  {
+   "s": 310.08,
+   "e": 311.84,
+   "en": "So, my thinking was right!",
+   "ko": "제 생각이 맞았네요!"
+  },
+  {
+   "s": 311.84,
+   "e": 312.88,
+   "en": "That's great.",
+   "ko": "잘됐네요."
+  },
+  {
+   "s": 312.88,
+   "e": 326.08,
+   "en": "Now let's have a recap of the language we've learnt in this episode, starting with 'hard-wired', which describes automatically thinking or behaving in a particular way, because of genetics, for example.",
+   "ko": "이제 이번 에피소드에서 배운 표현을 정리해 봐요. 'hard-wired'부터요. 예를 들어 유전 때문에 자동으로 특정 방식으로 생각하거나 행동하는 걸 묘사해요."
+  },
+  {
+   "s": 326.08,
+   "e": 330.24,
+   "en": "'Via' is a preposition that means by way of or by use of.",
+   "ko": "'Via'는 ~을 거쳐서, ~을 이용해서라는 뜻의 전치사예요."
+  },
+  {
+   "s": 330.24,
+   "e": 334.88,
+   "en": "We had 'masking', that's hiding or stopping something from being seen.",
+   "ko": "'masking'도 나왔는데, 무언가를 숨기거나 보이지 않게 하는 거예요."
+  },
+  {
+   "s": 334.88,
+   "e": 340.32,
+   "en": "The adverb 'inherently' describes something that exists in a way which is natural or essential.",
+   "ko": "부사 'inherently'는 자연스럽거나 본질적인 방식으로 존재하는 것을 묘사해요."
+  },
+  {
+   "s": 340.32,
+   "e": 345.72,
+   "en": "We also had 'avoidance', that is the act of keeping away from something.",
+   "ko": "'avoidance'도 나왔는데, 무언가로부터 멀리하는 행위예요."
+  },
+  {
+   "s": 345.76,
+   "e": 351.8,
+   "en": "And finally, when we talk about food, 'dodgy' means something that can make you unwell.",
+   "ko": "그리고 마지막으로 음식 얘기를 할 때 'dodgy'는 탈이 나게 할 수 있는 걸 뜻해요."
+  },
+  {
+   "s": 351.84,
+   "e": 359.56,
+   "en": "Once again, our six minutes are up, but head over to our website, bbclearningenglish.com for a quiz and worksheet for this episode.",
+   "ko": "이번에도 6분이 다 됐네요. 우리 웹사이트 bbclearningenglish.com에서 이번 에피소드의 퀴즈와 워크시트를 풀어 보세요."
+  },
+  {
+   "s": 359.6,
+   "e": 361.76,
+   "en": "See you there soon. But for now, it's goodbye.",
+   "ko": "곧 거기서 만나요. 오늘은 여기까지예요."
+  },
+  {
+   "s": 361.76,
+   "e": 362.84,
+   "en": "Goodbye.",
+   "ko": "안녕."
+  }
+ ]
+}

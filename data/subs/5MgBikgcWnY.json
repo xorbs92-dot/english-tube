@@ -1,0 +1,1089 @@
+{
+ "videoId": "5MgBikgcWnY",
+ "title": "The first 20 hours -- how to learn anything | Josh Kaufman | TEDxCSU",
+ "channel": "TEDx Talks",
+ "enSource": "manual",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 0.0,
+   "e": 7.0,
+   "en": "Transcriber: Gustavo Rocha Reviewer: Marssi Draw",
+   "ko": "자막: 구스타보 로샤 검토: 마르시 드로"
+  },
+  {
+   "s": 9.0,
+   "e": 11.06,
+   "en": "Hi everyone.",
+   "ko": "안녕하세요, 여러분."
+  },
+  {
+   "s": 11.82,
+   "e": 16.62,
+   "en": "Two year ago, my life changed forever.",
+   "ko": "2년 전, 제 삶은 완전히 바뀌었습니다."
+  },
+  {
+   "s": 16.62,
+   "e": 23.03,
+   "en": "My wife Kelsey and I welcomed our daughter Lela into the world.",
+   "ko": "아내 켈시와 저는 딸 렐라를 세상에 맞이했어요."
+  },
+  {
+   "s": 23.03,
+   "e": 27.46,
+   "en": "Now, becoming a parent is an amazing experience.",
+   "ko": "부모가 된다는 건 정말 놀라운 경험이에요."
+  },
+  {
+   "s": 27.46,
+   "e": 30.7,
+   "en": "Your whole world changes over night.",
+   "ko": "하룻밤 사이에 세상 전체가 바뀌죠."
+  },
+  {
+   "s": 30.7,
+   "e": 33.28,
+   "en": "And all of your priorities change immediately.",
+   "ko": "그리고 모든 우선순위가 즉시 바뀌어요."
+  },
+  {
+   "s": 33.28,
+   "e": 39.29,
+   "en": "So fast that it makes it really difficult to process sometimes.",
+   "ko": "너무 빨라서 가끔은 받아들이기가 정말 힘들어요."
+  },
+  {
+   "s": 39.29,
+   "e": 46.82,
+   "en": "Now, you also have to learn a tremendous amount about being a parent like, for example, how to dress your child.",
+   "ko": "부모가 되는 법에 대해서도 엄청나게 많이 배워야 해요. 예를 들면 아이 옷 입히는 법 같은 거요."
+  },
+  {
+   "s": 47.95,
+   "e": 50.09,
+   "en": "This was new to me.",
+   "ko": "저한텐 처음 해 보는 일이었어요."
+  },
+  {
+   "s": 50.09,
+   "e": 53.84,
+   "en": "This is an actual outfit, I thought this was a good idea.",
+   "ko": "이건 실제로 입혔던 옷인데, 저는 좋은 생각이라고 여겼죠."
+  },
+  {
+   "s": 53.84,
+   "e": 64.41,
+   "en": "And even Lela knows that it's not a good idea. (Laughter) So there is so much to learn and so much craziness all at once.",
+   "ko": "렐라조차 좋은 생각이 아니라는 걸 알아요. (웃음) 그러니까 배울 것도 많고 정신없는 일도 한꺼번에 많아요."
+  },
+  {
+   "s": 64.41,
+   "e": 71.22,
+   "en": "And to add to the craziness, Kelsey and I both work from home, we're entrepreneurs, we run our own businesses.",
+   "ko": "게다가 켈시와 저는 둘 다 재택근무를 해요. 사업가라서 각자 자기 사업을 하거든요."
+  },
+  {
+   "s": 71.22,
+   "e": 76.99,
+   "en": "So, Kelsey develops courses online for yoga teachers.",
+   "ko": "켈시는 요가 강사를 위한 온라인 강좌를 만들어요."
+  },
+  {
+   "s": 76.99,
+   "e": 78.33,
+   "en": "I'm an author.",
+   "ko": "저는 작가고요."
+  },
+  {
+   "s": 78.33,
+   "e": 80.78,
+   "en": "And so, I'm working from home, Kelsey's working from home.",
+   "ko": "그러니까 저도 집에서 일하고 켈시도 집에서 일해요."
+  },
+  {
+   "s": 80.78,
+   "e": 86.72,
+   "en": "We have an infant and we're trying to make sure that everything gets done that needs done.",
+   "ko": "갓난아기가 있고, 해야 할 일이 다 끝나도록 애쓰고 있죠."
+  },
+  {
+   "s": 86.72,
+   "e": 91.11,
+   "en": "And life is really, really busy.",
+   "ko": "그리고 삶이 정말, 정말 바빠요."
+  },
+  {
+   "s": 92.36,
+   "e": 109.77,
+   "en": "And a couple of weeks into this amazing experience, when the sleep deprivation really kicked in, like around week eight, I had this thought, and it was the same thought that parents across the ages, internationally,",
+   "ko": "이 놀라운 경험을 시작하고 몇 주 지나 수면 부족이 제대로 시작됐을 때, 그러니까 8주째쯤, 이런 생각이 들었어요. 시대를 막론하고 전 세계 부모들이 했던 바로 그 생각이죠."
+  },
+  {
+   "s": 109.77,
+   "e": 118.05,
+   "en": "everybody has had this thought, which is: I am never going to have free time ever again.",
+   "ko": "누구나 해 본 생각이에요. 바로 '나는 다시는 자유 시간을 갖지 못할 거야'라는 거죠."
+  },
+  {
+   "s": 119.18,
+   "e": 122.4,
+   "en": "Somebody said it's true.",
+   "ko": "누가 그거 사실이라고 하네요."
+  },
+  {
+   "s": 122.4,
+   "e": 129.87,
+   "en": "It's not exactly true, but it feels really, really true in that moment.",
+   "ko": "정확히 사실은 아니지만, 그 순간엔 정말, 정말 사실처럼 느껴져요."
+  },
+  {
+   "s": 129.87,
+   "e": 139.43,
+   "en": "And this was really disconcerning to me, because one of the things that I enjoy more than anything else is learning new things.",
+   "ko": "그리고 이건 저를 정말 불안하게 했어요. 제가 무엇보다 즐기는 일 중 하나가 새로운 걸 배우는 거거든요."
+  },
+  {
+   "s": 139.43,
+   "e": 145.16,
+   "en": "Getting curious about something and diving in and fiddling around and learning through trial and error.",
+   "ko": "뭔가에 호기심이 생겨서 뛰어들고, 이리저리 만져 보고, 시행착오를 거치며 배우는 거요."
+  },
+  {
+   "s": 145.16,
+   "e": 148.44,
+   "en": "And eventually becoming pretty good at something.",
+   "ko": "그리고 결국엔 꽤 잘하게 되는 거죠."
+  },
+  {
+   "s": 148.44,
+   "e": 156.41,
+   "en": "And without this free time, I didn't know how I was ever going to do that ever again.",
+   "ko": "그런데 자유 시간이 없으면 다시는 그걸 어떻게 할 수 있을지 몰랐어요."
+  },
+  {
+   "s": 156.41,
+   "e": 162.07,
+   "en": "And so, I'm a big geek, I want to keep learning things, I want to keep growing.",
+   "ko": "저는 엄청난 괴짜라서 계속 배우고 계속 성장하고 싶어요."
+  },
+  {
+   "s": 162.07,
+   "e": 173.52,
+   "en": "And so what I've decided to do was, go to the library, and go to the bookstore, and look at what research says about how we learn and how we learn quickly.",
+   "ko": "그래서 도서관과 서점에 가서 우리가 어떻게 배우는지, 어떻게 빨리 배우는지에 대한 연구를 찾아보기로 했어요."
+  },
+  {
+   "s": 173.52,
+   "e": 176.83,
+   "en": "And I read a bunch of books, I read a bunch of websites.",
+   "ko": "책도 잔뜩 읽고 웹사이트도 잔뜩 읽었어요."
+  },
+  {
+   "s": 176.83,
+   "e": 183.04,
+   "en": "And tried to answer this question, how long does it take to acquire a new skill?",
+   "ko": "그리고 이 질문에 답하려고 했죠. 새로운 기술을 익히는 데 얼마나 걸릴까?"
+  },
+  {
+   "s": 183.04,
+   "e": 185.12,
+   "en": "You know what I found?",
+   "ko": "뭘 알게 됐는지 아세요?"
+  },
+  {
+   "s": 185.12,
+   "e": 189.44,
+   "en": "10,000 hours!",
+   "ko": "1만 시간!"
+  },
+  {
+   "s": 189.44,
+   "e": 191.2,
+   "en": "Anybody ever heard this?",
+   "ko": "이거 들어 보신 분 있나요?"
+  },
+  {
+   "s": 191.2,
+   "e": 197.93,
+   "en": "It takes 10,000 hours. If you want to learn something new, if you want to be good at it, it's going to take 10,000 hours to get there.",
+   "ko": "1만 시간이 걸린다는 거예요. 새로운 걸 배우고 싶고 그걸 잘하고 싶다면 거기까지 가는 데 1만 시간이 걸린다고요."
+  },
+  {
+   "s": 197.93,
+   "e": 201.45,
+   "en": "And I read this in book after book, in website after website.",
+   "ko": "책마다, 웹사이트마다 이 얘기를 읽었어요."
+  },
+  {
+   "s": 201.46,
+   "e": 210.8,
+   "en": "And my mental experience of reading all of this stuff was like: No!!",
+   "ko": "그리고 이걸 다 읽으면서 제 머릿속은 이랬어요. 안 돼!!"
+  },
+  {
+   "s": 210.8,
+   "e": 214.54,
+   "en": "I don't have time! I don't have 10,000 hours.",
+   "ko": "난 시간이 없어! 1만 시간이 없다고."
+  },
+  {
+   "s": 214.54,
+   "e": 219.09,
+   "en": "I am never going to be able to learn anything new.",
+   "ko": "나는 다시는 새로운 걸 배울 수 없을 거야."
+  },
+  {
+   "s": 219.09,
+   "e": 223.48,
+   "en": "Ever again. (Laughter) But that's not true.",
+   "ko": "절대로. (웃음) 하지만 그건 사실이 아니에요."
+  },
+  {
+   "s": 223.48,
+   "e": 232.42,
+   "en": "So, 10,000 hours, just to give you a rough order of magnitude, 10,000 hours is a full-time job for five years.",
+   "ko": "1만 시간이 어느 정도인지 대략 감을 잡아 보면, 5년 동안 전업으로 일하는 시간이에요."
+  },
+  {
+   "s": 232.42,
+   "e": 234.01,
+   "en": "That's a long time.",
+   "ko": "긴 시간이죠."
+  },
+  {
+   "s": 234.01,
+   "e": 240.44,
+   "en": "And we've all had the experience of learning something new, and it didn't take us anywhere close to that amount of time, right?",
+   "ko": "그리고 우리 모두 새로운 걸 배워 봤지만 그만큼 오래 걸린 적은 없잖아요, 그렇죠?"
+  },
+  {
+   "s": 240.44,
+   "e": 243.5,
+   "en": "So, what's up? There's something kinda funky going on here.",
+   "ko": "그럼 뭐가 문제일까요? 여기 뭔가 좀 이상한 게 있어요."
+  },
+  {
+   "s": 243.5,
+   "e": 249.42,
+   "en": "What the research says and what we expect, and have experiences, they don't match up.",
+   "ko": "연구가 말하는 것과 우리가 기대하고 경험하는 것이 맞지 않아요."
+  },
+  {
+   "s": 249.42,
+   "e": 259.72,
+   "en": "And what I found, here's the wrinkle: The 10,000 hour rule came out of studies of expert-level performance.",
+   "ko": "그리고 제가 찾은 함정은 이거예요. 1만 시간의 법칙은 전문가 수준의 수행에 대한 연구에서 나왔어요."
+  },
+  {
+   "s": 259.72,
+   "e": 264.23,
+   "en": "There's a professor at Florida State University, his name is K. Anders Ericsson.",
+   "ko": "플로리다 주립대학교에 안데르스 에릭슨이라는 교수가 있어요."
+  },
+  {
+   "s": 264.23,
+   "e": 266.73,
+   "en": "He is the originator of the 10,00 hour rule.",
+   "ko": "그가 1만 시간 법칙을 처음 만든 사람이에요."
+  },
+  {
+   "s": 266.73,
+   "e": 275.76,
+   "en": "And where that came from is, he studied professional athletes, world class musicians, chess grand masters.",
+   "ko": "그 법칙이 나온 배경은, 그가 프로 운동선수, 세계적인 음악가, 체스 그랜드마스터를 연구했다는 거예요."
+  },
+  {
+   "s": 275.76,
+   "e": 280.77,
+   "en": "All of this ultra competitive folks in ultra-high performing fields.",
+   "ko": "초고성과 분야에서 극도로 경쟁적인 사람들이죠."
+  },
+  {
+   "s": 280.77,
+   "e": 286.81,
+   "en": "And he tried to figure out how long does it take to get to the top of those kinds of fields.",
+   "ko": "그리고 그런 분야의 정상에 오르는 데 얼마나 걸리는지 알아내려고 했어요."
+  },
+  {
+   "s": 286.81,
+   "e": 297.25,
+   "en": "And what he found is, the more deliberate practice, the more time that those individuals spend practicing the elements of whatever it is that they do, the more time you spend, the better you get.",
+   "ko": "그가 알아낸 건, 의도적인 연습을 많이 할수록, 그러니까 자기 분야의 요소를 연습하는 데 시간을 많이 쓸수록 더 잘하게 된다는 거였어요."
+  },
+  {
+   "s": 297.25,
+   "e": 305.1,
+   "en": "And the folks at the tippy top of their fields put in around 10,000 hours of practice.",
+   "ko": "그리고 각 분야 최정상에 있는 사람들은 약 1만 시간을 연습했어요."
+  },
+  {
+   "s": 305.1,
+   "e": 309.44,
+   "en": "Now, we were talking about the game of telephone a little bit earlier.",
+   "ko": "아까 전화 게임(말 전달 게임) 얘기를 잠깐 했었죠."
+  },
+  {
+   "s": 309.44,
+   "e": 321.59,
+   "en": "Here's what happened: an author by the name of Malcolm Gladwell wrote a book in 2007 called \"Outliers: The Story of Success\", and the central piece of that book was the 10,000 hour rule.",
+   "ko": "이런 일이 일어났어요. 말콤 글래드웰이라는 작가가 2007년에 '아웃라이어: 성공의 기회를 발견한 사람들'이라는 책을 썼는데, 그 책의 핵심이 1만 시간 법칙이었어요."
+  },
+  {
+   "s": 321.59,
+   "e": 327.37,
+   "en": "Practice a lot, practice well, and you will do extremely well, you will reach the top of your field.",
+   "ko": "많이 연습하고 잘 연습하면 아주 잘하게 되고, 자기 분야의 정상에 오를 거라는 거죠."
+  },
+  {
+   "s": 327.37,
+   "e": 341.86,
+   "en": "So, the message, what Dr. Ericsson was actually saying is, it takes 10,000 hours to get at the top of an ultra competitive field in a very narrow subject, that's what that means.",
+   "ko": "그러니까 에릭슨 박사가 실제로 한 말은, 아주 좁은 주제의 극도로 경쟁적인 분야에서 정상에 오르려면 1만 시간이 걸린다는 거였어요."
+  },
+  {
+   "s": 341.86,
+   "e": 350.06,
+   "en": "But here's what happened: ever since Outliers came out, immediately came out, reached the top of best seller lists, stayed there for three solid months.",
+   "ko": "그런데 이런 일이 생겼어요. '아웃라이어'가 나오자마자 베스트셀러 1위에 올라 석 달 내내 그 자리를 지켰어요."
+  },
+  {
+   "s": 350.06,
+   "e": 354.17,
+   "en": "All of a sudden the 10,000 hour rule was everywhere.",
+   "ko": "갑자기 1만 시간 법칙이 어디에나 있었죠."
+  },
+  {
+   "s": 354.17,
+   "e": 360.02,
+   "en": "And a society-wide game of telephone started to be played.",
+   "ko": "그리고 사회 전체가 전화 게임을 하기 시작했어요."
+  },
+  {
+   "s": 360.02,
+   "e": 375.67,
+   "en": "So this message, it takes 10,000 hours to reach the top of an ultra competitive field, became, it takes 10,000 hours to become an expert at something, which became, it takes 10,000 hours to become good at something,",
+   "ko": "그래서 '극도로 경쟁적인 분야의 정상에 오르려면 1만 시간이 걸린다'는 메시지가 '무언가의 전문가가 되려면 1만 시간이 걸린다'가 됐고, 그게 '무언가를 잘하려면 1만 시간이 걸린다'가 됐고,"
+  },
+  {
+   "s": 375.67,
+   "e": 381.45,
+   "en": "which became, it takes 10,000 hours to learn something.",
+   "ko": "그게 다시 '무언가를 배우려면 1만 시간이 걸린다'가 됐어요."
+  },
+  {
+   "s": 381.45,
+   "e": 388.6,
+   "en": "But that last statement, it takes 10,000 hours to learn something, is not true. It's not true.",
+   "ko": "하지만 마지막 말, 무언가를 배우려면 1만 시간이 걸린다는 건 사실이 아니에요. 사실이 아닙니다."
+  },
+  {
+   "s": 388.6,
+   "e": 399.52,
+   "en": "So, what the research actually says -- I spent a lot of time here at the CSU library in the cognitive psychology stacks 'cause I'm a geek.",
+   "ko": "그래서 연구가 실제로 말하는 건 -- 저는 괴짜라서 여기 CSU 도서관의 인지 심리학 서가에서 시간을 많이 보냈어요."
+  },
+  {
+   "s": 399.52,
+   "e": 408.04,
+   "en": "And when you actually look at the studies of skill acquisition, you see over and over a graph like this.",
+   "ko": "그리고 기술 습득에 관한 연구를 실제로 보면 이런 그래프가 계속 반복해서 나와요."
+  },
+  {
+   "s": 408.04,
+   "e": 417.17,
+   "en": "Now, researchers, whether they're studying a motor skill, something you do physically or a mental skill, they like to study things that they can time.",
+   "ko": "연구자들은 운동 기술, 즉 몸으로 하는 것이든, 정신적 기술이든, 시간을 잴 수 있는 걸 연구하길 좋아해요."
+  },
+  {
+   "s": 417.17,
+   "e": 419.19,
+   "en": "'Cause you can quantify that, right?",
+   "ko": "수치화할 수 있으니까요, 그렇죠?"
+  },
+  {
+   "s": 419.19,
+   "e": 433.36,
+   "en": "So, they'll give research participants a little task, something that requires physical arrangement, or something that requires learning a little mental trick, and they'll time how long a participant takes to complete the skill.",
+   "ko": "그래서 참가자들에게 몸을 움직여야 하는 작은 과제나 작은 정신적 요령을 배워야 하는 과제를 주고, 그 기술을 끝내는 데 얼마나 걸리는지 재요."
+  },
+  {
+   "s": 433.36,
+   "e": 443.05,
+   "en": "And here's what this graph says, when you start -- so when researchers gave participants a task, it took them a really long time, 'cause it was new and they were horrible.",
+   "ko": "그리고 이 그래프가 말하는 건, 처음 시작할 때 -- 그러니까 연구자들이 과제를 주면 처음엔 정말 오래 걸려요. 새롭고 형편없으니까요."
+  },
+  {
+   "s": 443.05,
+   "e": 446.65,
+   "en": "With a little bit of practice, they get better and better and better.",
+   "ko": "조금 연습하면 점점 더 나아지고 나아지고 나아져요."
+  },
+  {
+   "s": 446.65,
+   "e": 450.63,
+   "en": "And that early part of practice is really, really efficient.",
+   "ko": "그리고 연습 초반은 정말, 정말 효율적이에요."
+  },
+  {
+   "s": 450.63,
+   "e": 456.02,
+   "en": "People get good at things with just a little bit of practice.",
+   "ko": "사람들은 조금만 연습해도 잘하게 돼요."
+  },
+  {
+   "s": 456.02,
+   "e": 465.74,
+   "en": "Now, what's interesting to note is that, for skills that we want to learn for ourselves, we don't care so much about time, right?",
+   "ko": "흥미로운 점은, 우리가 스스로 배우고 싶은 기술에선 시간은 별로 신경 쓰지 않는다는 거예요, 그렇죠?"
+  },
+  {
+   "s": 465.74,
+   "e": 469.28,
+   "en": "We just care about how good we are, whatever good happens to mean.",
+   "ko": "그냥 얼마나 잘하느냐, 그 '잘한다'가 뭘 뜻하든 그게 중요하죠."
+  },
+  {
+   "s": 469.28,
+   "e": 481.27,
+   "en": "So if we relabel performance time to how good you are, the graph flips, and you get his famous and widely known, this is the learning curve.",
+   "ko": "그래서 수행 시간을 '얼마나 잘하는가'로 바꾸면 그래프가 뒤집히고, 그 유명하고 널리 알려진 학습 곡선이 나와요."
+  },
+  {
+   "s": 481.27,
+   "e": 486.57,
+   "en": "And the story of the learning curve is when you start, you're grossly incompetent and you know it, right?",
+   "ko": "학습 곡선이 말하는 건, 처음 시작할 땐 완전히 서툴고 스스로도 그걸 안다는 거예요, 그렇죠?"
+  },
+  {
+   "s": 488.63,
+   "e": 492.0,
+   "en": "With a little bit of practice, you get really good, really quick.",
+   "ko": "조금 연습하면 정말 빨리 정말 잘하게 돼요."
+  },
+  {
+   "s": 492.0,
+   "e": 495.71,
+   "en": "So that early level of improvement is really fast.",
+   "ko": "그러니까 초반의 향상은 정말 빨라요."
+  },
+  {
+   "s": 495.71,
+   "e": 504.66,
+   "en": "And then at a certain point you reach a plateau, and the subsequent games become much harder to get, they take more time to get.",
+   "ko": "그러다 어느 지점에서 정체기에 도달하고, 그다음 향상은 훨씬 얻기 어려워지고 시간도 더 걸려요."
+  },
+  {
+   "s": 504.66,
+   "e": 508.62,
+   "en": "Now, my question is, I want that, right?",
+   "ko": "제가 원하는 건 이거예요, 그렇죠?"
+  },
+  {
+   "s": 508.62,
+   "e": 517.57,
+   "en": "How long does it take from starting something and being grossly incompetent and knowing it to being reasonably good?",
+   "ko": "무언가를 시작해서 완전히 서툴고 그걸 아는 상태에서 꽤 괜찮게 하는 상태가 되기까지 얼마나 걸릴까?"
+  },
+  {
+   "s": 517.58,
+   "e": 522.33,
+   "en": "In hopefully, as short a period of time as possible.",
+   "ko": "가능한 한 짧은 시간 안에요."
+  },
+  {
+   "s": 522.33,
+   "e": 524.54,
+   "en": "So, how long does that take?",
+   "ko": "그럼 얼마나 걸릴까요?"
+  },
+  {
+   "s": 524.54,
+   "e": 529.52,
+   "en": "Here's what my research says: 20 hours.",
+   "ko": "제 연구 결과는 이래요. 20시간."
+  },
+  {
+   "s": 529.52,
+   "e": 535.74,
+   "en": "That's it. You can go from knowing nothing about any skill that you can think of.",
+   "ko": "그게 다예요. 떠올릴 수 있는 어떤 기술이든 아무것도 모르는 상태에서 시작할 수 있어요."
+  },
+  {
+   "s": 535.74,
+   "e": 539.17,
+   "en": "Want to learn a language? Want to learn how to draw?",
+   "ko": "언어를 배우고 싶나요? 그림 그리는 법을 배우고 싶나요?"
+  },
+  {
+   "s": 539.17,
+   "e": 542.29,
+   "en": "Want to learn how to juggle flaming chainsaws?",
+   "ko": "불붙은 전기톱으로 저글링하는 법을 배우고 싶나요?"
+  },
+  {
+   "s": 543.32,
+   "e": 550.96,
+   "en": "If you put 20 hours of focused deliberate practice into that thing, you will be astounded.",
+   "ko": "그것에 집중적이고 의도적인 연습을 20시간 투자하면 깜짝 놀랄 거예요."
+  },
+  {
+   "s": 550.96,
+   "e": 554.13,
+   "en": "Astounded at how good you are.",
+   "ko": "자기가 얼마나 잘하는지에 놀랄 거예요."
+  },
+  {
+   "s": 554.13,
+   "e": 559.96,
+   "en": "20 hours is doable, that's about 45 minutes a day for about a month.",
+   "ko": "20시간은 할 만해요. 한 달 정도 하루에 45분쯤이에요."
+  },
+  {
+   "s": 559.96,
+   "e": 562.07,
+   "en": "Even skipping a couple days, here and there.",
+   "ko": "여기저기서 며칠 빼먹어도요."
+  },
+  {
+   "s": 562.07,
+   "e": 565.22,
+   "en": "20 hours isn't that hard to accumulate.",
+   "ko": "20시간을 모으는 건 그렇게 어렵지 않아요."
+  },
+  {
+   "s": 565.22,
+   "e": 568.1,
+   "en": "Now, there's a method to doing this.",
+   "ko": "그런데 여기엔 방법이 있어요."
+  },
+  {
+   "s": 568.1,
+   "e": 573.04,
+   "en": "Because it's not like you can just start fiddling around for about 20 hours and expect these massive improvements.",
+   "ko": "그냥 20시간 정도 이것저것 만지작거린다고 엄청난 향상을 기대할 수 있는 건 아니니까요."
+  },
+  {
+   "s": 573.04,
+   "e": 575.71,
+   "en": "There's a way to practice intelligently.",
+   "ko": "똑똑하게 연습하는 방법이 있어요."
+  },
+  {
+   "s": 575.71,
+   "e": 583.59,
+   "en": "There's a way to practice efficiently, that will make sure that you invest those 20 hours in the most effective way that you possibly can.",
+   "ko": "그 20시간을 가능한 한 가장 효과적으로 투자하도록 해 주는 효율적인 연습 방법이 있어요."
+  },
+  {
+   "s": 583.59,
+   "e": 591.36,
+   "en": "And here's the method, it applies to anything: The first is to deconstruct the skill.",
+   "ko": "그리고 그 방법은 무엇에든 적용돼요. 첫째는 기술을 분해하는 거예요."
+  },
+  {
+   "s": 591.36,
+   "e": 602.07,
+   "en": "Decide exactly what you want to be able to do when you're done, and then look into the skill and break it down into smaller pieces.",
+   "ko": "다 끝났을 때 정확히 뭘 할 수 있고 싶은지 정한 다음, 그 기술을 살펴보고 더 작은 조각으로 나누세요."
+  },
+  {
+   "s": 602.07,
+   "e": 610.64,
+   "en": "Most of the things that we think of as skills are actually big bundles of skills that require all sorts of different things.",
+   "ko": "우리가 기술이라고 생각하는 것 대부분은 사실 온갖 다른 것들이 필요한 기술 묶음이에요."
+  },
+  {
+   "s": 610.64,
+   "e": 621.37,
+   "en": "The more you can break apart the skill, the more you're able to decide, what are the parts of this skill that would actually help me get to what I want?",
+   "ko": "기술을 잘게 나눌수록 내가 원하는 걸 이루는 데 실제로 도움이 될 부분이 뭔지 더 잘 정할 수 있어요."
+  },
+  {
+   "s": 621.37,
+   "e": 623.76,
+   "en": "And then you can practice those first.",
+   "ko": "그러면 그것부터 연습할 수 있죠."
+  },
+  {
+   "s": 623.76,
+   "e": 631.5,
+   "en": "And if you practice the most important things first, you'll be able to improve your performance in the least amount of time possible.",
+   "ko": "가장 중요한 것부터 연습하면 가능한 한 가장 짧은 시간에 실력을 높일 수 있어요."
+  },
+  {
+   "s": 631.5,
+   "e": 634.27,
+   "en": "The second is, learn enough to self correct.",
+   "ko": "둘째는 스스로 고칠 수 있을 만큼만 배우는 거예요."
+  },
+  {
+   "s": 634.27,
+   "e": 638.47,
+   "en": "So, get three to five resources about what it is you're trying to learn.",
+   "ko": "배우려는 것에 대한 자료를 3~5개 구하세요."
+  },
+  {
+   "s": 638.47,
+   "e": 643.72,
+   "en": "Could be book, could be DVDs, could be courses, could be anything.",
+   "ko": "책이든 DVD든 강좌든 뭐든 돼요."
+  },
+  {
+   "s": 643.72,
+   "e": 648.95,
+   "en": "But don't use those as a way to procrastinate on practice.",
+   "ko": "하지만 그걸 연습을 미루는 수단으로 쓰지는 마세요."
+  },
+  {
+   "s": 648.95,
+   "e": 650.59,
+   "en": "I know I do this, right?",
+   "ko": "제가 그러거든요, 그렇죠?"
+  },
+  {
+   "s": 650.59,
+   "e": 657.62,
+   "en": "Get like 20 books about the topic, like, \"I'm going to start learning how to program a computer when I complete these 20 books\".",
+   "ko": "그 주제에 관한 책을 20권쯤 사서 '이 20권을 다 읽으면 프로그래밍을 배우기 시작할 거야' 하는 거죠."
+  },
+  {
+   "s": 657.62,
+   "e": 660.09,
+   "en": "No. That's procrastination.",
+   "ko": "아니에요. 그건 미루기예요."
+  },
+  {
+   "s": 660.09,
+   "e": 670.91,
+   "en": "What you want to do is learn just enough that you can actually practice and self correct or self edit as you practice.",
+   "ko": "해야 할 건 실제로 연습하면서 스스로 고치고 다듬을 수 있을 만큼만 배우는 거예요."
+  },
+  {
+   "s": 670.91,
+   "e": 679.63,
+   "en": "So the learning becomes a way of getting better at noticing when you're making a mistake and then doing something a little different.",
+   "ko": "그러면 배움이 실수를 할 때 알아차리고 조금 다르게 해 보는 걸 더 잘하게 되는 수단이 돼요."
+  },
+  {
+   "s": 679.63,
+   "e": 684.11,
+   "en": "The third is to remove barriers to practice.",
+   "ko": "셋째는 연습을 막는 장애물을 없애는 거예요."
+  },
+  {
+   "s": 684.11,
+   "e": 686.55,
+   "en": "Distractions, television, internet.",
+   "ko": "방해 요소, 텔레비전, 인터넷."
+  },
+  {
+   "s": 686.55,
+   "e": 693.31,
+   "en": "All of these things that get in the way of you actually sitting down and doing the work.",
+   "ko": "실제로 앉아서 일하는 걸 방해하는 이 모든 것들이요."
+  },
+  {
+   "s": 693.31,
+   "e": 706.27,
+   "en": "And the more you're able to use just a little bit of willpower to remove the distractions that are keeping you from practicing, the more likely you are to actually sit down and practice, right?",
+   "ko": "연습을 막는 방해 요소를 없애는 데 의지력을 조금만 쓸 수 있다면, 실제로 앉아서 연습할 가능성이 커지죠, 그렇죠?"
+  },
+  {
+   "s": 706.27,
+   "e": 711.47,
+   "en": "And the fourth is to practice for at least 20 hours.",
+   "ko": "그리고 넷째는 최소 20시간 연습하는 거예요."
+  },
+  {
+   "s": 711.47,
+   "e": 714.77,
+   "en": "Now, most skills have what I call a frustration barrier.",
+   "ko": "대부분의 기술에는 제가 '좌절의 벽'이라고 부르는 게 있어요."
+  },
+  {
+   "s": 714.77,
+   "e": 718.08,
+   "en": "You know, the grossly-incompetent- and-knowing-it part?",
+   "ko": "아시죠, 완전히 서툴고 그걸 스스로 아는 단계요."
+  },
+  {
+   "s": 718.08,
+   "e": 722.37,
+   "en": "That's really, really frustrating. We don't like to feel stupid.",
+   "ko": "그건 정말, 정말 답답해요. 우리는 바보 같은 기분을 싫어하거든요."
+  },
+  {
+   "s": 722.37,
+   "e": 727.31,
+   "en": "And feeling stupid is a barrier to us actually sitting down and doing the work.",
+   "ko": "그리고 바보 같은 기분은 우리가 실제로 앉아서 일하는 걸 막는 장벽이에요."
+  },
+  {
+   "s": 727.31,
+   "e": 743.03,
+   "en": "So, by pre-committing to practicing whatever it is that you want to do for at least 20 hours, you will be able to overcome that initial frustration barrier and stick with the practice long enough to actually reap the rewards.",
+   "ko": "그러니까 하고 싶은 게 뭐든 최소 20시간은 연습하겠다고 미리 다짐하면, 처음의 좌절의 벽을 넘어서 실제로 보상을 거둘 만큼 오래 연습을 이어 갈 수 있어요."
+  },
+  {
+   "s": 743.03,
+   "e": 745.37,
+   "en": "That's it! It's not rocket science.",
+   "ko": "그게 다예요! 대단히 어려운 일이 아니에요."
+  },
+  {
+   "s": 745.37,
+   "e": 750.48,
+   "en": "Four very simple steps that you can use to learn anything.",
+   "ko": "뭐든 배울 수 있는 아주 간단한 네 단계예요."
+  },
+  {
+   "s": 751.47,
+   "e": 757.7,
+   "en": "Now, this is easy to talk about in theory, but it's more fun to talk about in practice.",
+   "ko": "이론으로 말하긴 쉽지만, 실제로 해 보는 얘기가 더 재밌죠."
+  },
+  {
+   "s": 757.7,
+   "e": 764.16,
+   "en": "So one of the things that I've wanted to learn how to do for a long time is play the ukulele.",
+   "ko": "그래서 제가 오랫동안 배우고 싶었던 것 중 하나가 우쿨렐레 연주예요."
+  },
+  {
+   "s": 764.16,
+   "e": 772.26,
+   "en": "Has anybody seen Jake Shimabukuro's TEDTalk where he plays the ukulele and makes it sound like -- he's like a ukulele god.",
+   "ko": "제이크 시마부쿠로의 TED 강연 보신 분 있나요? 우쿨렐레로 마치 -- 우쿨렐레의 신 같아요."
+  },
+  {
+   "s": 772.26,
+   "e": 774.03,
+   "en": "It's amazing.",
+   "ko": "정말 놀라워요."
+  },
+  {
+   "s": 774.03,
+   "e": 777.21,
+   "en": "I saw it, I was like, \"That is so cool!\"",
+   "ko": "그걸 보고 '정말 멋지다!' 했어요."
+  },
+  {
+   "s": 777.21,
+   "e": 781.37,
+   "en": "It's such a neat instrument. I would really like to learn how to play.",
+   "ko": "정말 멋진 악기예요. 연주하는 법을 꼭 배우고 싶었어요."
+  },
+  {
+   "s": 781.37,
+   "e": 789.82,
+   "en": "And so I decided that to test this theory I wanted to put 20 hours into practicing ukulele and see where it got.",
+   "ko": "그래서 이 이론을 시험하려고 우쿨렐레 연습에 20시간을 투자해서 어디까지 가는지 보기로 했어요."
+  },
+  {
+   "s": 789.82,
+   "e": 797.7,
+   "en": "And so the first thing about playing the ukulele is, in order to practice, you have to have one, right?",
+   "ko": "우쿨렐레 연주의 첫 번째는, 연습하려면 우쿨렐레가 있어야 한다는 거죠, 그렇죠?"
+  },
+  {
+   "s": 797.7,
+   "e": 801.79,
+   "en": "So, I got an ukulele and -- My lovely assistant?",
+   "ko": "그래서 우쿨렐레를 구했고 -- 제 사랑스러운 조수님?"
+  },
+  {
+   "s": 804.53,
+   "e": 809.97,
+   "en": "Thank you sir. I think I need the chord here.",
+   "ko": "고마워요. 여기 코드가 필요할 것 같네요."
+  },
+  {
+   "s": 811.58,
+   "e": 817.2,
+   "en": "It's not just an ukulele, it's an electric ukulele. (Laughter) Yeah.",
+   "ko": "그냥 우쿨렐레가 아니라 전자 우쿨렐레예요. (웃음) 네."
+  },
+  {
+   "s": 820.63,
+   "e": 825.19,
+   "en": "So, the first couple hours are just like the first couple hours of anything.",
+   "ko": "처음 몇 시간은 무엇이든 처음 몇 시간과 똑같아요."
+  },
+  {
+   "s": 825.2,
+   "e": 828.55,
+   "en": "You have to get the tools that you are using to practice.",
+   "ko": "연습에 쓸 도구를 갖춰야 해요."
+  },
+  {
+   "s": 828.55,
+   "e": 830.62,
+   "en": "You have to make sure they're available.",
+   "ko": "그 도구를 쓸 수 있는 상태로 만들어야 하고요."
+  },
+  {
+   "s": 830.62,
+   "e": 832.58,
+   "en": "My ukulele didn't come with strings attached.",
+   "ko": "제 우쿨렐레는 줄이 안 달려서 왔어요."
+  },
+  {
+   "s": 832.58,
+   "e": 834.55,
+   "en": "I had to figure out how to put those on.",
+   "ko": "줄을 어떻게 끼우는지 알아내야 했죠."
+  },
+  {
+   "s": 834.55,
+   "e": 836.51,
+   "en": "Like, that's kind of important, right?",
+   "ko": "그게 꽤 중요하잖아요, 그렇죠?"
+  },
+  {
+   "s": 836.51,
+   "e": 844.51,
+   "en": "And learning how to tune, learning how to make sure that all of the things that need to be done in order to start practicing get done, right?",
+   "ko": "그리고 조율하는 법을 배우고, 연습을 시작하기 위해 해야 할 일들이 다 되도록 하는 법을 배워야 하죠, 그렇죠?"
+  },
+  {
+   "s": 844.51,
+   "e": 856.0,
+   "en": "Now, one of the things when I was ready to actually start practicing was I looked in online databases and songbooks for how to play songs.",
+   "ko": "실제로 연습을 시작할 준비가 됐을 때 한 일 중 하나는 온라인 자료와 노래책에서 노래 연주하는 법을 찾아본 거예요."
+  },
+  {
+   "s": 856.0,
+   "e": 872.47,
+   "en": "And they say, okay, ukuleles, you can play more than one string at a time, so you can play chords, that's cool, you are accompanying yourself, yay you. (Laughter) And when I started looking at songs, I had an ukulele chord book that had like hundreds of chords.",
+   "ko": "거기선 이렇게 말해요. 좋아요, 우쿨렐레는 한 번에 여러 줄을 칠 수 있으니 코드를 칠 수 있어요, 멋지죠, 혼자 반주를 하는 거예요, 잘했어요. (웃음) 그리고 노래를 찾아보기 시작했을 때, 코드가 수백 개나 있는 우쿨렐레 코드 책이 있었어요."
+  },
+  {
+   "s": 872.47,
+   "e": 875.53,
+   "en": "Looking at this and \"Wow, that's intimidating\".",
+   "ko": "이걸 보고 '와, 겁나네' 했죠."
+  },
+  {
+   "s": 875.53,
+   "e": 882.71,
+   "en": "But when you look at the actual songs, you see the same chords over and over, right?",
+   "ko": "그런데 실제 노래들을 보면 같은 코드가 계속 반복되는 게 보여요, 그렇죠?"
+  },
+  {
+   "s": 882.71,
+   "e": 892.42,
+   "en": "As it turns out, playing the ukulele is kind of like doing anything, There's a very small set of things that are really important and techniques that you'll use all the time.",
+   "ko": "알고 보니 우쿨렐레 연주도 다른 무엇과 비슷해요. 정말 중요하고 늘 쓰게 되는 기술은 아주 소수예요."
+  },
+  {
+   "s": 892.42,
+   "e": 900.23,
+   "en": "And in most songs you'll use four, maybe five chords, and that's it, that's the song.",
+   "ko": "그리고 대부분의 노래에서 코드 네 개, 많아야 다섯 개를 쓰고, 그게 다예요. 그게 노래예요."
+  },
+  {
+   "s": 900.23,
+   "e": 904.99,
+   "en": "You don't have to know hundreds, as long as you know the four or the five.",
+   "ko": "네 개나 다섯 개만 알면 수백 개를 알 필요가 없어요."
+  },
+  {
+   "s": 904.99,
+   "e": 919.2,
+   "en": "So, while I was doing my research, I found a wonderful little medley of pop songs by a band called Axis of Awesome. (Whistles) -- Somebody knows it. --",
+   "ko": "그래서 조사하다가 Axis of Awesome이라는 밴드의 멋진 팝송 메들리를 발견했어요. (휘파람) -- 아는 분이 있네요. --"
+  },
+  {
+   "s": 919.2,
+   "e": 933.06,
+   "en": "And what Axis of Awesome says is that you can learn, or you can play pretty much any pop song of the past five decades, if you know four chords, and those chords are G, D, Em and C.",
+   "ko": "Axis of Awesome의 말에 따르면, 코드 네 개만 알면 지난 50년간의 팝송은 거의 다 칠 수 있대요. 그 코드는 G, D, Em, C예요."
+  },
+  {
+   "s": 933.06,
+   "e": 937.93,
+   "en": "Four chords pump out every pop song ever, right?",
+   "ko": "코드 네 개로 모든 팝송이 나온다는 거죠, 그렇죠?"
+  },
+  {
+   "s": 937.93,
+   "e": 939.4,
+   "en": "So I thought, this is cool!",
+   "ko": "그래서 생각했죠, 멋지다!"
+  },
+  {
+   "s": 939.4,
+   "e": 949.44,
+   "en": "I would like to play every pop song ever. (Laughter) So, that was the first song I decided to learn, and I would like to actually share it with you. Ready?",
+   "ko": "모든 팝송을 치고 싶다. (웃음) 그래서 그게 제가 처음 배우기로 한 곡이었고, 실제로 여러분께 들려 드리고 싶어요. 준비됐나요?"
+  },
+  {
+   "s": 949.45,
+   "e": 951.42,
+   "en": "(Applause) Alright.",
+   "ko": "(박수) 좋아요."
+  },
+  {
+   "s": 963.6,
+   "e": 974.65,
+   "en": "(Singing) Just a small town girl, living in a lonely world, she took the midnight train going anywhere.",
+   "ko": "(노래: 팝송 메들리)"
+  },
+  {
+   "s": 974.65,
+   "e": 985.01,
+   "en": "I heard that you settled down, (Laughter) that you found a girl, that you're married now.",
+   "ko": "(노래: 팝송 메들리) (웃음)"
+  },
+  {
+   "s": 985.01,
+   "e": 1002.23,
+   "en": "Every night in my dreams (Laughter) I see you, I feel you, that is how I know you go on. (Laughter) I won't hesitate no more, no more. It cannot wait, I'm yours.",
+   "ko": "(노래: 팝송 메들리) (웃음)"
+  },
+  {
+   "s": 1002.23,
+   "e": 1007.6,
+   "en": "'Cause you were amazing, we did amazing things.",
+   "ko": "(노래: 팝송 메들리)"
+  },
+  {
+   "s": 1007.6,
+   "e": 1023.4,
+   "en": "If I could, then I would, I'd go wherever you will -- Can you feel the love tonight. (Laughter) I can't live with or without you.",
+   "ko": "(노래: 팝송 메들리) (웃음)"
+  },
+  {
+   "s": 1023.4,
+   "e": 1031.87,
+   "en": "When I find myself -- When I find myself in times of trouble, mother Mary comes to me, Sometimes I feel like I don't have partner. No woman, no cry.",
+   "ko": "(노래: 팝송 메들리)"
+  },
+  {
+   "s": 1031.87,
+   "e": 1033.5,
+   "en": "Yeah mama, this surely is a dream.",
+   "ko": "(노래: 팝송 메들리)"
+  },
+  {
+   "s": 1033.5,
+   "e": 1038.86,
+   "en": "I come from a land down under. (Laughter) Once a jolly swagman camped by a billabong.",
+   "ko": "(노래: 팝송 메들리) (웃음)"
+  },
+  {
+   "s": 1038.86,
+   "e": 1055.93,
+   "en": "Hey, I just met you, and this is crazy, (Laughter) but here's my number, so call me Hey sexy lady, op, op, op, op, oppan gangnam style. (Laughter) It's time to say goodbye.",
+   "ko": "(노래: 팝송 메들리) (웃음)"
+  },
+  {
+   "s": 1055.93,
+   "e": 1065.79,
+   "en": "Closing time, every new beginning comes from some other beginning's end.",
+   "ko": "(노래: 팝송 메들리)"
+  },
+  {
+   "s": 1065.79,
+   "e": 1069.86,
+   "en": "(Singing and music ends) (Applause)",
+   "ko": "(노래와 음악이 끝남) (박수)"
+  },
+  {
+   "s": 1076.91,
+   "e": 1081.2,
+   "en": "Thank you, thank you.",
+   "ko": "고맙습니다, 고맙습니다."
+  },
+  {
+   "s": 1083.01,
+   "e": 1090.5,
+   "en": "I love that song. (Laughter) And I have a secret to share with you.",
+   "ko": "저 이 노래 정말 좋아해요. (웃음) 그리고 여러분께 비밀을 하나 알려 드릴게요."
+  },
+  {
+   "s": 1090.5,
+   "e": 1099.22,
+   "en": "So, by playing that song for you, I just hit my twentieth hour of practicing the ukulele.",
+   "ko": "방금 이 노래를 연주하면서 우쿨렐레 연습 20시간을 딱 채웠어요."
+  },
+  {
+   "s": 1099.22,
+   "e": 1103.21,
+   "en": "(Applause) Thank you.",
+   "ko": "(박수) 고맙습니다."
+  },
+  {
+   "s": 1104.93,
+   "e": 1110.75,
+   "en": "And so it's amazing, pretty much anything that you can think of, what do you want to do.",
+   "ko": "정말 놀라워요. 떠올릴 수 있는 거의 모든 것, 하고 싶은 게 뭐든요."
+  },
+  {
+   "s": 1110.75,
+   "e": 1121.0,
+   "en": "The major barrier to learn something new is not intellectual, it's not the process of you learning a bunch of little tips or tricks or things.",
+   "ko": "새로운 걸 배우는 데 가장 큰 장벽은 지적인 게 아니에요. 작은 팁이나 요령을 잔뜩 배우는 과정이 아니에요."
+  },
+  {
+   "s": 1121.0,
+   "e": 1124.75,
+   "en": "The major barrier's emotional. We're scared.",
+   "ko": "가장 큰 장벽은 감정이에요. 우리는 두려워요."
+  },
+  {
+   "s": 1124.75,
+   "e": 1131.54,
+   "en": "Feeling stupid doesn't feel good, in the beginning of learning anything new you feel really stupid.",
+   "ko": "바보 같은 기분은 좋지 않고, 새로운 걸 배우기 시작할 땐 정말 바보 같은 기분이 들어요."
+  },
+  {
+   "s": 1131.54,
+   "e": 1135.63,
+   "en": "So the major barrier's not intellectual, it's emotional.",
+   "ko": "그러니까 가장 큰 장벽은 지적인 게 아니라 감정적인 거예요."
+  },
+  {
+   "s": 1135.63,
+   "e": 1138.97,
+   "en": "But put 20 hours into anything.",
+   "ko": "하지만 무엇이든 20시간을 투자해 보세요."
+  },
+  {
+   "s": 1138.97,
+   "e": 1141.38,
+   "en": "It doesn't matter. What do you want to learn?",
+   "ko": "뭐든 상관없어요. 뭘 배우고 싶으세요?"
+  },
+  {
+   "s": 1141.38,
+   "e": 1144.85,
+   "en": "Do you want to learn a language? Want to learn how to cook?",
+   "ko": "언어를 배우고 싶나요? 요리를 배우고 싶나요?"
+  },
+  {
+   "s": 1144.85,
+   "e": 1147.11,
+   "en": "Want to learn how to draw?",
+   "ko": "그림 그리는 법을 배우고 싶나요?"
+  },
+  {
+   "s": 1147.11,
+   "e": 1150.86,
+   "en": "What turns you on? What lights you up?",
+   "ko": "무엇이 여러분을 설레게 하나요? 무엇이 여러분을 빛나게 하나요?"
+  },
+  {
+   "s": 1150.86,
+   "e": 1154.75,
+   "en": "Go out and do that thing. It only takes 20 hours.",
+   "ko": "나가서 그걸 하세요. 20시간이면 돼요."
+  },
+  {
+   "s": 1154.75,
+   "e": 1156.09,
+   "en": "Have fun.",
+   "ko": "즐기세요."
+  }
+ ]
+}

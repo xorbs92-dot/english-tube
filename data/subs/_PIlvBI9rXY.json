@@ -1,0 +1,447 @@
+{
+ "videoId": "_PIlvBI9rXY",
+ "title": "How reading shapes your brain ⏲️ 6 Minute English",
+ "channel": "BBC Learning English",
+ "enSource": "manual",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 8.32,
+   "e": 13.6,
+   "en": "Hello. Welcome to 6 Minute English from BBC Learning English. I'm Becca.",
+   "ko": "안녕하세요. BBC Learning English의 6 Minute English에 오신 걸 환영해요. 저는 베카예요."
+  },
+  {
+   "s": 13.6,
+   "e": 14.8,
+   "en": "And I'm Georgie.",
+   "ko": "저는 조지예요."
+  },
+  {
+   "s": 14.8,
+   "e": 23.08,
+   "en": "Remember, you can find all this episode's vocabulary along with a transcript and worksheet on our website, bbclearningenglish.com.",
+   "ko": "기억하세요, 이번 에피소드의 모든 어휘와 대본, 워크시트는 우리 웹사이트 bbclearningenglish.com에 있어요."
+  },
+  {
+   "s": 23.08,
+   "e": 25.08,
+   "en": "Now, Becca, do you read a lot?",
+   "ko": "자, 베카, 책 많이 읽어요?"
+  },
+  {
+   "s": 25.08,
+   "e": 27.16,
+   "en": "Hmm, I don't read often.",
+   "ko": "음, 자주 읽진 않아요."
+  },
+  {
+   "s": 27.16,
+   "e": 29.52,
+   "en": "I just feel like I don't have the time, Georgie.",
+   "ko": "그냥 시간이 없는 것 같아요, 조지."
+  },
+  {
+   "s": 29.52,
+   "e": 30.72,
+   "en": "How about yourself?",
+   "ko": "조지는요?"
+  },
+  {
+   "s": 30.72,
+   "e": 34.92,
+   "en": "I would love to read more, but I don't read very much at the moment.",
+   "ko": "더 읽고 싶은데 요즘은 많이 못 읽어요."
+  },
+  {
+   "s": 34.92,
+   "e": 40.76,
+   "en": "I read mostly before bed because I feel like it helps me relax and go to sleep.",
+   "ko": "주로 자기 전에 읽는데, 긴장을 풀고 잠드는 데 도움이 되는 것 같아서요."
+  },
+  {
+   "s": 40.76,
+   "e": 43.12,
+   "en": "And today we're talking all about reading.",
+   "ko": "그리고 오늘은 독서에 대해 이야기해요."
+  },
+  {
+   "s": 43.12,
+   "e": 50.84,
+   "en": "We'll be hearing from some experts about how reading can change our brains, and as usual we'll be learning some useful new words and phrases.",
+   "ko": "독서가 어떻게 우리 뇌를 바꿀 수 있는지 전문가들의 이야기를 들어 보고, 늘 그렇듯 유용한 새 단어와 표현도 배울 거예요."
+  },
+  {
+   "s": 50.84,
+   "e": 53.12,
+   "en": "Let's start with a quiz question.",
+   "ko": "퀴즈 문제로 시작해 봐요."
+  },
+  {
+   "s": 53.12,
+   "e": 64.52,
+   "en": "The longest novel in the world is widely thought to be by French author Marcel Proust, a book which, when translated into English, means Remembrance of Things Past.",
+   "ko": "세계에서 가장 긴 소설은 프랑스 작가 마르셀 프루스트의 작품이라고 널리 알려져 있어요. 영어로 번역하면 '지나간 일들의 기억'이라는 뜻의 책이에요."
+  },
+  {
+   "s": 64.52,
+   "e": 67.2,
+   "en": "But how many words does the book contain?",
+   "ko": "그런데 그 책에는 단어가 몇 개나 들어 있을까요?"
+  },
+  {
+   "s": 67.2,
+   "e": 74.88,
+   "en": "Is it a) 130,000, b) 1.3 million, or c) 13 million?",
+   "ko": "a) 13만, b) 130만, c) 1,300만 중 무엇일까요?"
+  },
+  {
+   "s": 74.88,
+   "e": 77.24,
+   "en": "OK. The longest novel in the world.",
+   "ko": "좋아요. 세계에서 가장 긴 소설이라."
+  },
+  {
+   "s": 77.24,
+   "e": 84.08,
+   "en": "I still think 13 million words sounds too many, so I'm going to go with b) 1.3 million.",
+   "ko": "그래도 1,300만 단어는 너무 많은 것 같으니까 b) 130만으로 할게요."
+  },
+  {
+   "s": 84.08,
+   "e": 86.8,
+   "en": "Alright. We'll find out at the end of the programme.",
+   "ko": "좋아요. 프로그램 끝에 알아봐요."
+  },
+  {
+   "s": 86.8,
+   "e": 90.32,
+   "en": "Now, we might think of reading as like speaking.",
+   "ko": "우리는 독서를 말하기와 비슷하게 생각할지도 몰라요."
+  },
+  {
+   "s": 90.32,
+   "e": 93.48,
+   "en": "We're born with the potential to do it and then we learn.",
+   "ko": "그걸 할 잠재력을 가지고 태어나서 배우는 거죠."
+  },
+  {
+   "s": 93.48,
+   "e": 94.52,
+   "en": "It's natural.",
+   "ko": "자연스러운 거예요."
+  },
+  {
+   "s": 94.52,
+   "e": 99.32,
+   "en": "If something is natural, it's something you were born with or that comes from nature.",
+   "ko": "뭔가가 natural 하다면 타고난 것이거나 자연에서 온 거예요."
+  },
+  {
+   "s": 99.32,
+   "e": 105.72,
+   "en": "But Maryanne Wolf, author of the book Reader Come Home, says that this isn't true.",
+   "ko": "그런데 'Reader Come Home'의 저자 메리앤 울프는 그게 사실이 아니라고 말해요."
+  },
+  {
+   "s": 105.72,
+   "e": 112.68,
+   "en": "We think of language as natural, and reading is written language so it must be natural.",
+   "ko": "우리는 언어를 자연스러운 것으로 생각하고, 독서는 글로 쓴 언어니까 당연히 자연스러울 거라고 생각해요."
+  },
+  {
+   "s": 112.68,
+   "e": 113.84,
+   "en": "But it isn't.",
+   "ko": "하지만 아니에요."
+  },
+  {
+   "s": 113.84,
+   "e": 116.6,
+   "en": "It isn't natural at all.",
+   "ko": "전혀 자연스럽지 않아요."
+  },
+  {
+   "s": 116.6,
+   "e": 129.04,
+   "en": "Scientific studies suggest that when we're born, our brains already have the networks that allow our eyes to see and our vocal cords to produce sounds, but not with the pathways we need to read.",
+   "ko": "과학 연구에 따르면 우리가 태어날 때 뇌에는 이미 눈으로 보고 성대로 소리를 내게 하는 신경망은 있지만, 읽는 데 필요한 경로는 없다고 해요."
+  },
+  {
+   "s": 129.04,
+   "e": 135.4,
+   "en": "Let's hear more from psychologist and neuroscientist Rebecca Gotlieb, speaking to the BBC World Service.",
+   "ko": "심리학자이자 신경과학자인 레베카 갓리브가 BBC 월드 서비스에서 한 이야기를 더 들어 봐요."
+  },
+  {
+   "s": 135.4,
+   "e": 142.04,
+   "en": "From an evolutionary timescale, our brain hasn't had enough time to develop a dedicated reading brain.",
+   "ko": "진화의 시간으로 보면, 우리 뇌는 읽기 전용 뇌를 발달시킬 시간이 충분하지 않았어요."
+  },
+  {
+   "s": 142.04,
+   "e": 153.8,
+   "en": "And so, to build a reading brain network, we co-opt parts of the brain involved in vision and auditory processing, and language, and attention and affect.",
+   "ko": "그래서 읽기 뇌 네트워크를 만들기 위해 시각과 청각 처리, 언어, 주의력, 감정에 관여하는 뇌 부위들을 끌어다 써요(co-opt)."
+  },
+  {
+   "s": 153.8,
+   "e": 156.64,
+   "en": "Reading is really a whole brain process.",
+   "ko": "독서는 정말 뇌 전체를 쓰는 과정이에요."
+  },
+  {
+   "s": 156.64,
+   "e": 162.16,
+   "en": "It involves activation in all four lobes of the cortex.",
+   "ko": "대뇌 피질의 네 엽이 모두 활성화돼요."
+  },
+  {
+   "s": 162.16,
+   "e": 172.96,
+   "en": "The process of developing a reading brain alters everything, from brain activity to brain structure and brain connectivity.",
+   "ko": "읽는 뇌를 발달시키는 과정은 뇌 활동부터 뇌 구조, 뇌 연결성까지 모든 걸 바꿔요."
+  },
+  {
+   "s": 172.96,
+   "e": 177.44,
+   "en": "The power of deep reading is really fundamental to our humanity.",
+   "ko": "깊이 읽기의 힘은 우리 인간다움의 근본이에요."
+  },
+  {
+   "s": 177.44,
+   "e": 182.24,
+   "en": "When we read deeply, we change our brains and we change who we are.",
+   "ko": "깊이 읽을 때 우리는 뇌를 바꾸고, 우리 자신을 바꿔요."
+  },
+  {
+   "s": 182.24,
+   "e": 187.48,
+   "en": "Rebecca says that our brains haven't evolved to include a dedicated reading brain.",
+   "ko": "레베카는 우리 뇌가 읽기 전용(dedicated) 뇌를 갖도록 진화하지 않았다고 말해요."
+  },
+  {
+   "s": 187.48,
+   "e": 191.68,
+   "en": "'Dedicated' here means designed and used for one particular purpose.",
+   "ko": "여기서 'dedicated'는 한 가지 특정한 목적을 위해 설계되고 쓰인다는 뜻이에요."
+  },
+  {
+   "s": 191.68,
+   "e": 199.12,
+   "en": "So, because we don't have a part of the brain designed specifically for reading, when we learn to read, we co-opt other parts of the brain.",
+   "ko": "그러니까 읽기만을 위해 설계된 뇌 부위가 없어서, 읽는 법을 배울 때 다른 뇌 부위를 co-opt 해요."
+  },
+  {
+   "s": 199.12,
+   "e": 203.84,
+   "en": "'Co-opt' here means to include someone or something, often against their will.",
+   "ko": "여기서 'co-opt'는 누군가나 무언가를, 흔히 그 의지와 상관없이 끌어들인다는 뜻이에요."
+  },
+  {
+   "s": 203.84,
+   "e": 214.68,
+   "en": "Right. Learning to read means using lots of different parts of the brain that are designed for other things, and this changes our brain structure compared to someone who hasn't learned to read.",
+   "ko": "맞아요. 읽기를 배운다는 건 다른 목적으로 설계된 여러 뇌 부위를 쓴다는 뜻이고, 그래서 읽기를 배우지 않은 사람과 비교해 뇌 구조가 달라져요."
+  },
+  {
+   "s": 214.68,
+   "e": 217.8,
+   "en": "And the language we read also shapes our brain.",
+   "ko": "그리고 우리가 읽는 언어도 뇌를 형성해요."
+  },
+  {
+   "s": 217.8,
+   "e": 224.92,
+   "en": "Chinese characters, for example, use symbols instead of letters of the alphabet to represent words and ideas.",
+   "ko": "예를 들어 한자는 알파벳 글자 대신 기호로 단어와 개념을 나타내요."
+  },
+  {
+   "s": 224.92,
+   "e": 232.32,
+   "en": "Research suggests that learning to read these symbols activates different areas of the brain to reading an alphabet-based system.",
+   "ko": "연구에 따르면 이런 기호를 읽는 법을 배우면 알파벳 기반 문자를 읽을 때와 다른 뇌 영역이 활성화된대요."
+  },
+  {
+   "s": 232.32,
+   "e": 238.04,
+   "en": "Scientists studied a bilingual man who could read and speak Chinese and English.",
+   "ko": "과학자들은 중국어와 영어를 읽고 말할 수 있는 이중 언어 사용자 남성을 연구했어요."
+  },
+  {
+   "s": 238.04,
+   "e": 244.16,
+   "en": "The man suffered a stroke, which affected parts of his brain, including his ability to read Chinese.",
+   "ko": "그 남성은 뇌졸중을 겪었는데, 한자를 읽는 능력을 포함해 뇌의 일부가 영향을 받았어요."
+  },
+  {
+   "s": 244.16,
+   "e": 248.24,
+   "en": "But amazingly, he was still able to read English.",
+   "ko": "그런데 놀랍게도 영어는 여전히 읽을 수 있었어요."
+  },
+  {
+   "s": 248.24,
+   "e": 252.64,
+   "en": "Maryanne Wolf explains more to the BBC World Service.",
+   "ko": "메리앤 울프가 BBC 월드 서비스에서 더 설명해요."
+  },
+  {
+   "s": 252.64,
+   "e": 268.0,
+   "en": "It's a beautiful example of how the brain's circuit reflects the requirements of Chinese, which inevitably means more visual memory and visual processing",
+   "ko": "뇌의 회로가 중국어의 요구 사항을 어떻게 반영하는지 보여 주는 아름다운 예예요. 그건 필연적으로 더 많은 시각 기억과 시각 처리를 뜻하죠."
+  },
+  {
+   "s": 268.0,
+   "e": 272.8,
+   "en": "of those beautifully intricate symbols or characters.",
+   "ko": "아름답고 정교한 기호, 즉 글자들을 처리하려면요."
+  },
+  {
+   "s": 272.8,
+   "e": 277.36,
+   "en": "Maryanne says that the brain's circuit is shaped by learning to read Chinese.",
+   "ko": "메리앤은 뇌의 회로(circuit)가 중국어 읽기를 배우면서 형성된다고 말해요."
+  },
+  {
+   "s": 277.36,
+   "e": 279.68,
+   "en": "A circuit is a system of connections.",
+   "ko": "circuit는 연결 체계예요."
+  },
+  {
+   "s": 279.68,
+   "e": 286.48,
+   "en": "The visual qualities of Chinese symbols inevitably mean more visual areas of the brain are developed.",
+   "ko": "한자의 시각적 특징 때문에 inevitably 뇌의 시각 영역이 더 발달해요."
+  },
+  {
+   "s": 286.48,
+   "e": 290.84,
+   "en": "Inevitably means in a way that cannot be stopped or avoided.",
+   "ko": "inevitably는 멈추거나 피할 수 없게, 필연적으로라는 뜻이에요."
+  },
+  {
+   "s": 290.84,
+   "e": 295.6,
+   "en": "Maryanne describes the symbolic Chinese characters as beautifully intricate.",
+   "ko": "메리앤은 상징적인 한자를 아름답고 정교하다(intricate)고 묘사해요."
+  },
+  {
+   "s": 295.6,
+   "e": 298.68,
+   "en": "If something is intricate, it has lots of detail.",
+   "ko": "뭔가가 intricate 하면 세부적인 부분이 아주 많은 거예요."
+  },
+  {
+   "s": 298.68,
+   "e": 309.96,
+   "en": "And something which also has lots of detail, or certainly lots of words – I asked you, Georgie, how many words are in Marcel Proust's Remembrance of Things Past.",
+   "ko": "그리고 세부적인 부분이 많은 것, 아니 확실히 단어가 많은 것 이야기가 나왔으니. 조지, 마르셀 프루스트의 '지나간 일들의 기억'에 단어가 몇 개 있는지 물었죠."
+  },
+  {
+   "s": 309.96,
+   "e": 312.2,
+   "en": "I said 1.3 million.",
+   "ko": "저는 130만이라고 했어요."
+  },
+  {
+   "s": 312.2,
+   "e": 313.88,
+   "en": "And you were correct!",
+   "ko": "그리고 맞혔어요!"
+  },
+  {
+   "s": 313.88,
+   "e": 314.56,
+   "en": "Yay!",
+   "ko": "야호!"
+  },
+  {
+   "s": 314.56,
+   "e": 321.24,
+   "en": "The book also contains lots of very long sentences, including one with over 900 words.",
+   "ko": "그 책에는 아주 긴 문장도 많은데, 900단어가 넘는 문장도 하나 있어요."
+  },
+  {
+   "s": 321.24,
+   "e": 323.16,
+   "en": "One sentence with 900 words?",
+   "ko": "한 문장에 900단어요?"
+  },
+  {
+   "s": 323.16,
+   "e": 324.52,
+   "en": "That is a lot.",
+   "ko": "엄청 많네요."
+  },
+  {
+   "s": 324.52,
+   "e": 333.52,
+   "en": "OK. It's time to recap the language we learned during this programme, starting with 'natural', which describes something you were born with or that comes from nature.",
+   "ko": "좋아요. 이번 프로그램에서 배운 표현을 정리할 시간이에요. 'natural'부터요. 타고났거나 자연에서 온 것을 묘사해요."
+  },
+  {
+   "s": 333.52,
+   "e": 338.72,
+   "en": "'Dedicated' can describe something that is designed and used for one particular purpose.",
+   "ko": "'Dedicated'는 한 가지 특정한 목적을 위해 설계되고 쓰이는 것을 묘사할 수 있어요."
+  },
+  {
+   "s": 338.72,
+   "e": 343.6,
+   "en": "If you co-opt someone or something, you involve them, sometimes against their will.",
+   "ko": "누군가나 무언가를 co-opt 하면 때로는 그 의지와 상관없이 끌어들이는 거예요."
+  },
+  {
+   "s": 343.6,
+   "e": 348.0,
+   "en": "A circuit is a system of connections – for example, in the brain.",
+   "ko": "circuit는 예를 들어 뇌 속의 연결 체계예요."
+  },
+  {
+   "s": 348.0,
+   "e": 351.6,
+   "en": "'Inevitably' means in a way that cannot be stopped or avoided.",
+   "ko": "'Inevitably'는 멈추거나 피할 수 없게라는 뜻이에요."
+  },
+  {
+   "s": 351.6,
+   "e": 355.52,
+   "en": "And 'intricate' describes something which has lots of detail.",
+   "ko": "그리고 'intricate'는 세부적인 부분이 아주 많은 것을 묘사해요."
+  },
+  {
+   "s": 355.52,
+   "e": 358.44,
+   "en": "That's it for this episode of 6 Minute English.",
+   "ko": "이번 6 Minute English는 여기까지예요."
+  },
+  {
+   "s": 358.44,
+   "e": 362.76,
+   "en": "Test what you've learnt with the worksheet on our website, bbclearningenglish.com.",
+   "ko": "우리 웹사이트 bbclearningenglish.com의 워크시트로 배운 걸 확인해 보세요."
+  },
+  {
+   "s": 362.76,
+   "e": 363.88,
+   "en": "Thanks for joining us.",
+   "ko": "함께해 주셔서 고마워요."
+  },
+  {
+   "s": 363.88,
+   "e": 364.76,
+   "en": "Goodbye!",
+   "ko": "안녕!"
+  },
+  {
+   "s": 364.76,
+   "e": 365.6,
+   "en": "Bye.",
+   "ko": "안녕."
+  }
+ ]
+}

@@ -1,0 +1,411 @@
+{
+ "videoId": "QdE63sYqwd8",
+ "title": "Why are we all so stressed? ⏲️ 6 Minute English",
+ "channel": "BBC Learning English",
+ "enSource": "manual",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 8.8,
+   "e": 12.4,
+   "en": "Hello. This is 6 minute English from BBC Learning English.",
+   "ko": "안녕하세요. BBC Learning English의 6 Minute English예요."
+  },
+  {
+   "s": 12.4,
+   "e": 13.24,
+   "en": "I'm Neil.",
+   "ko": "저는 닐이에요."
+  },
+  {
+   "s": 13.24,
+   "e": 14.48,
+   "en": "And I'm Becca.",
+   "ko": "저는 베카예요."
+  },
+  {
+   "s": 14.48,
+   "e": 19.08,
+   "en": "Worrying about work or exams, War and climate change in the news?",
+   "ko": "일이나 시험 걱정, 뉴스에 나오는 전쟁과 기후 변화?"
+  },
+  {
+   "s": 19.08,
+   "e": 22.2,
+   "en": "It's no wonder that modern life is stressful.",
+   "ko": "현대 생활이 스트레스투성이인 게 당연하죠."
+  },
+  {
+   "s": 22.2,
+   "e": 23.72,
+   "en": "What makes you stress, Neil?",
+   "ko": "닐은 뭐 때문에 스트레스받아요?"
+  },
+  {
+   "s": 23.72,
+   "e": 25.04,
+   "en": "Oh, good question.",
+   "ko": "아, 좋은 질문이에요."
+  },
+  {
+   "s": 25.04,
+   "e": 30.8,
+   "en": "I think not having enough time to do something, that really makes me stressed out.",
+   "ko": "뭔가를 할 시간이 부족할 때 정말 스트레스받는 것 같아요."
+  },
+  {
+   "s": 30.8,
+   "e": 32.16,
+   "en": "How about you?",
+   "ko": "베카는요?"
+  },
+  {
+   "s": 32.16,
+   "e": 40.44,
+   "en": "Um, when I'm trying to do something that I've never tried before and I'm not very good at it, that makes me feel really stressed.",
+   "ko": "음, 한 번도 해 본 적 없고 잘 못하는 걸 하려고 할 때 정말 스트레스받아요."
+  },
+  {
+   "s": 40.44,
+   "e": 42.76,
+   "en": "I find that stressful too.",
+   "ko": "저도 그런 게 스트레스예요."
+  },
+  {
+   "s": 42.76,
+   "e": 45.96,
+   "en": "And how do you cope with stressful situations, Neil?",
+   "ko": "그럼 스트레스받는 상황에 어떻게 대처해요, 닐?"
+  },
+  {
+   "s": 45.96,
+   "e": 56.64,
+   "en": "Well, I try to slow down, uh, pause, take a breath and think 'at some point, probably later today, everything will be okay again.'",
+   "ko": "음, 속도를 늦추고, 어, 잠깐 멈추고, 숨을 쉬면서 '언젠가, 아마 오늘 중으로 다 다시 괜찮아질 거야'라고 생각하려고 해요."
+  },
+  {
+   "s": 56.64,
+   "e": 58.48,
+   "en": "How about you? Yeah, same.",
+   "ko": "베카는요? 네, 저도 같아요."
+  },
+  {
+   "s": 58.48,
+   "e": 63.16,
+   "en": "But in my mind, I'm telling myself that 'I will be better at what I'm doing.",
+   "ko": "그런데 속으로 '나는 지금 하는 걸 더 잘하게 될 거야."
+  },
+  {
+   "s": 63.16,
+   "e": 64.8,
+   "en": "I just need to practice more.'",
+   "ko": "연습만 더 하면 돼'라고 스스로에게 말해요."
+  },
+  {
+   "s": 64.8,
+   "e": 72.08,
+   "en": "Hmm. Many young people who feel stressed about the modern world use the word overwhelm to describe their feelings.",
+   "ko": "음. 현대 사회에 스트레스를 느끼는 많은 젊은이가 자기 기분을 표현할 때 overwhelm이라는 단어를 써요."
+  },
+  {
+   "s": 72.08,
+   "e": 77.92,
+   "en": "And overwhelm was also the topic of a recent BBC World Service programme, What in the World.",
+   "ko": "그리고 overwhelm은 최근 BBC 월드 서비스 프로그램 What in the World의 주제이기도 했어요."
+  },
+  {
+   "s": 77.92,
+   "e": 81.04,
+   "en": "Here's Iqra Farooq and Claudia Hammond.",
+   "ko": "이크라 파루크와 클라우디아 해먼드의 이야기예요."
+  },
+  {
+   "s": 81.04,
+   "e": 91.16,
+   "en": "So overwhelm is an emotional state where you are struggling with your current situation. So, you might feel overloaded, you might feel you can't cope and that might be a temporary thing hopefully.",
+   "ko": "그러니까 overwhelm은 지금 상황을 감당하기 힘들어하는 감정 상태예요. 과부하가 걸린 것 같고, 대처할 수 없을 것 같은 기분이 들 수 있는데, 다행히 일시적일 수도 있어요."
+  },
+  {
+   "s": 91.16,
+   "e": 98.76,
+   "en": "But if it's not in the longer term, if that becomes more of a kind of chronic kind of stress, then that that might lead to burnout in the end.",
+   "ko": "하지만 오래 지속되면, 그게 일종의 만성(chronic) 스트레스가 되면, 결국 번아웃으로 이어질 수 있어요."
+  },
+  {
+   "s": 98.76,
+   "e": 105.96,
+   "en": "Feeling overwhelmed and unable to cope with life can become chronic, meaning that it lasts for a long time.",
+   "ko": "벅차고 삶을 감당할 수 없다는 느낌은 chronic, 즉 오래 지속될 수 있어요."
+  },
+  {
+   "s": 105.96,
+   "e": 111.92,
+   "en": "Overwhelm can lead to burnout, mental or physical exhaustion caused by working too hard.",
+   "ko": "overwhelm은 burnout으로 이어질 수 있어요. 너무 열심히 일해서 생기는 정신적 또는 육체적 탈진이에요."
+  },
+  {
+   "s": 111.92,
+   "e": 116.48,
+   "en": "So how can we manage the stress in our lives and feel happier and healthier?",
+   "ko": "그럼 우리 삶의 스트레스를 어떻게 관리해서 더 행복하고 건강해질 수 있을까요?"
+  },
+  {
+   "s": 116.48,
+   "e": 121.68,
+   "en": "That's what we'll be discussing in this episode, along with some useful new words and phrases.",
+   "ko": "이번 에피소드에서 유용한 새 단어와 표현과 함께 그걸 이야기해 볼 거예요."
+  },
+  {
+   "s": 121.68,
+   "e": 127.24,
+   "en": "You'll find all the vocabulary from this episode on our website bbclearningenglish.com.",
+   "ko": "이번 에피소드의 모든 어휘는 우리 웹사이트 bbclearningenglish.com에 있어요."
+  },
+  {
+   "s": 127.24,
+   "e": 130.92,
+   "en": "But before we start, I have a question for you, Neil.",
+   "ko": "그런데 시작하기 전에 질문이 있어요, 닐."
+  },
+  {
+   "s": 130.92,
+   "e": 135.12,
+   "en": "One simple way of combating stress is taking time to rest.",
+   "ko": "스트레스를 이겨 내는 간단한 방법 하나는 쉬는 시간을 갖는 거예요."
+  },
+  {
+   "s": 135.12,
+   "e": 145.04,
+   "en": "So, according to research conducted by BBC presenter and psychologist Claudia Hammond, which activity is thought to be the most restful?",
+   "ko": "BBC 진행자이자 심리학자인 클라우디아 해먼드의 연구에 따르면, 어떤 활동이 가장 휴식이 된다고 여겨질까요?"
+  },
+  {
+   "s": 145.04,
+   "e": 151.88,
+   "en": "Is it a) reading for pleasure, b) walking in nature, or c) listening to music?",
+   "ko": "a) 즐거움을 위한 독서, b) 자연 속 걷기, c) 음악 듣기 중 무엇일까요?"
+  },
+  {
+   "s": 151.88,
+   "e": 157.76,
+   "en": "Well, I think they're all quite relaxing, but I'm going to guess b) walking in nature.",
+   "ko": "음, 다 꽤 편안한 것 같은데, b) 자연 속 걷기라고 찍을게요."
+  },
+  {
+   "s": 157.76,
+   "e": 159.28,
+   "en": "I'm surprised, Neil!",
+   "ko": "의외네요, 닐!"
+  },
+  {
+   "s": 159.28,
+   "e": 163.16,
+   "en": "I know you love music. And we'll find out the answer later.",
+   "ko": "음악 좋아하잖아요. 답은 나중에 알아봐요."
+  },
+  {
+   "s": 163.16,
+   "e": 167.72,
+   "en": "One of the most stressful things facing many young people is exams.",
+   "ko": "많은 젊은이가 마주하는 가장 스트레스받는 일 중 하나가 시험이에요."
+  },
+  {
+   "s": 167.72,
+   "e": 185.72,
+   "en": "Here, Claudia Hammond offers some advice for managing exam stress to BBC World Service's What in the World: ... particularly in the exam itself, if you feel stressed, then just knowing that you well may well perform better while you're stressed that this... it concentrates the mind, it sharpens",
+   "ko": "여기서 클라우디아 해먼드가 BBC 월드 서비스 What in the World에서 시험 스트레스 관리에 대한 조언을 해요. ...특히 시험장에서 스트레스를 느낀다면, 스트레스받는 상태에서 오히려 더 잘할 수도 있다는 걸 아는 것만으로도... 그게 정신을 집중시키고 날카롭게 해 줘요."
+  },
+  {
+   "s": 185.72,
+   "e": 189.68,
+   "en": "and your nerves sharpen your thinking and allow you to really do your best.",
+   "ko": "그리고 긴장감이 생각을 날카롭게 해서 정말 최선을 다하게 해 줘요."
+  },
+  {
+   "s": 189.68,
+   "e": 192.72,
+   "en": "It's normal to feel nerves before an exam.",
+   "ko": "시험 전에 긴장하는(nerves) 건 정상이에요."
+  },
+  {
+   "s": 192.72,
+   "e": 199.96,
+   "en": "Nerves is an informal word for worry or anxiety, but according to Claudia., nerves aren't necessarily bad.",
+   "ko": "nerves는 걱정이나 불안을 뜻하는 비격식 단어인데, 클라우디아에 따르면 긴장이 꼭 나쁜 건 아니에요."
+  },
+  {
+   "s": 199.96,
+   "e": 203.36,
+   "en": "Yes, nerves can help concentrate the mind.",
+   "ko": "네, 긴장은 정신을 집중시키는 데 도움이 될 수 있어요."
+  },
+  {
+   "s": 203.36,
+   "e": 214.8,
+   "en": "The phrase concentrate or sharpen the mind means to think more clearly about something like an actor or an athlete feeling nerves before a big performance can help them do their best.",
+   "ko": "concentrate the mind나 sharpen the mind라는 표현은 무언가에 대해 더 명확하게 생각하게 한다는 뜻이에요. 큰 공연 전에 긴장하는 배우나 운동선수처럼 최선을 다하는 데 도움이 될 수 있죠."
+  },
+  {
+   "s": 214.8,
+   "e": 218.36,
+   "en": "Claudia recommends other ways to reduce stress as well.",
+   "ko": "클라우디아는 스트레스를 줄이는 다른 방법도 추천해요."
+  },
+  {
+   "s": 218.36,
+   "e": 226.28,
+   "en": "These include slowing down and accepting that it's okay to be good enough, rather than always trying for perfection.",
+   "ko": "속도를 늦추고, 늘 완벽을 추구하기보다 그만하면 괜찮다는 걸 받아들이는 거예요."
+  },
+  {
+   "s": 226.28,
+   "e": 236.12,
+   "en": "Here, she shares more tips with Iqra Farooq of BBC World Service's What in the World: I guess there's no one-size-fits-all as well when it comes to this.",
+   "ko": "여기서 그녀가 BBC 월드 서비스 What in the World의 이크라 파루크에게 팁을 더 알려 줘요. 이 문제에는 모두에게 맞는 정답(one-size-fits-all)도 없는 것 같아요."
+  },
+  {
+   "s": 236.12,
+   "e": 242.96,
+   "en": "So, if someone's listening and thinking, I want some top tips on just feeling overwhelmed generally in my life, what would you say to them?",
+   "ko": "그럼 누군가 듣고 있다가 '살면서 전반적으로 벅찬 기분에 대한 최고의 팁을 알고 싶어'라고 생각한다면 뭐라고 하시겠어요?"
+  },
+  {
+   "s": 242.96,
+   "e": 247.76,
+   "en": "So, first I would say except that your to-do-list is never going to end, it's always going to be there.",
+   "ko": "우선 할 일 목록(to-do list)은 절대 끝나지 않는다는 걸 받아들이라고 할 거예요. 늘 거기 있을 거예요."
+  },
+  {
+   "s": 247.76,
+   "e": 256.56,
+   "en": "So, even I know that might sound defeatist, but even if you get to the end of it today, tomorrow there will be something else on it. And that's just life, and that is just signs of a busy life.",
+   "ko": "패배주의적으로 들릴 수도 있지만, 오늘 끝까지 다 해도 내일은 또 뭔가가 생길 거예요. 그게 그냥 인생이고, 바쁘게 산다는 증거일 뿐이에요."
+  },
+  {
+   "s": 256.56,
+   "e": 261.8,
+   "en": "There are many ways to combat stress, not a one-size-fits-all solution.",
+   "ko": "스트레스를 이겨 내는 방법은 많고, 모두에게 맞는 해결책은 없어요."
+  },
+  {
+   "s": 261.8,
+   "e": 268.84,
+   "en": "The phrase one-size-fits-all describes trying to apply the same solution to many different problems.",
+   "ko": "one-size-fits-all이라는 표현은 서로 다른 많은 문제에 같은 해결책을 적용하려는 걸 묘사해요."
+  },
+  {
+   "s": 268.84,
+   "e": 276.88,
+   "en": "Claudia's final piece of advice is don't worry too much about your to-do-list, the list of all the items you have to do.",
+   "ko": "클라우디아의 마지막 조언은 해야 할 일을 모두 적은 할 일 목록을 너무 걱정하지 말라는 거예요."
+  },
+  {
+   "s": 276.88,
+   "e": 279.16,
+   "en": "Why? Because it never ends.",
+   "ko": "왜냐고요? 절대 끝나지 않으니까요."
+  },
+  {
+   "s": 279.16,
+   "e": 282.24,
+   "en": "Every day there will be something new to add to the list.",
+   "ko": "매일 목록에 추가할 새로운 게 생길 거예요."
+  },
+  {
+   "s": 282.24,
+   "e": 283.88,
+   "en": "So, why stress?",
+   "ko": "그러니 왜 스트레스를 받아요?"
+  },
+  {
+   "s": 283.88,
+   "e": 285.68,
+   "en": "Some good advice there, Neil.",
+   "ko": "좋은 조언이네요, 닐."
+  },
+  {
+   "s": 285.68,
+   "e": 288.96,
+   "en": "I think I'll try these techniques next time I feel stressed.",
+   "ko": "다음에 스트레스받으면 이 방법들을 써 봐야겠어요."
+  },
+  {
+   "s": 288.96,
+   "e": 295.12,
+   "en": "And speaking of ways to de-stress reminds me of my question I asked you earlier.",
+   "ko": "그리고 스트레스 푸는 방법 얘기가 나오니 아까 했던 질문이 생각나네요."
+  },
+  {
+   "s": 295.12,
+   "e": 303.68,
+   "en": "According to research conducted by BBC presenter and psychologist Claudia Hammond, which activity is thought of to be the most restful?",
+   "ko": "BBC 진행자이자 심리학자인 클라우디아 해먼드의 연구에 따르면, 어떤 활동이 가장 휴식이 된다고 여겨질까요?"
+  },
+  {
+   "s": 303.68,
+   "e": 306.6,
+   "en": "And you answered b) walking in nature.",
+   "ko": "그리고 b) 자연 속 걷기라고 답했죠."
+  },
+  {
+   "s": 306.6,
+   "e": 310.04,
+   "en": "Unfortunately, Neil, the answer is a) reading.",
+   "ko": "아쉽지만 닐, 정답은 a) 독서예요."
+  },
+  {
+   "s": 310.04,
+   "e": 313.2,
+   "en": "Ah well, reading is really relaxing as well.",
+   "ko": "아 그래요, 독서도 정말 편안하죠."
+  },
+  {
+   "s": 313.2,
+   "e": 321.0,
+   "en": "OK, let's recap the vocabulary from this episode, beginning with the adjective chronic, which means continuing for a long time.",
+   "ko": "좋아요, 이번 에피소드의 어휘를 정리해 봐요. 형용사 chronic부터요. 오래 계속된다는 뜻이에요."
+  },
+  {
+   "s": 321.0,
+   "e": 326.2,
+   "en": "Burnout is a feeling of physical or mental exhaustion caused by working too hard.",
+   "ko": "burnout은 너무 열심히 일해서 생기는 육체적 또는 정신적 탈진감이에요."
+  },
+  {
+   "s": 326.2,
+   "e": 333.8,
+   "en": "If you say that a difficult situation sharpens or concentrates someone's mind, you mean that it makes them think clearly.",
+   "ko": "어려운 상황이 누군가의 정신을 sharpen 하거나 concentrate 한다고 하면, 그 사람이 명확하게 생각하게 해 준다는 뜻이에요."
+  },
+  {
+   "s": 333.8,
+   "e": 337.84,
+   "en": "Nerves are an informal word for worry or anxiety.",
+   "ko": "nerves는 걱정이나 불안을 뜻하는 비격식 단어예요."
+  },
+  {
+   "s": 337.84,
+   "e": 344.92,
+   "en": "A one-size-fits-all approach tries to apply the same solution to all problems, rather than solving them individually.",
+   "ko": "one-size-fits-all 방식은 문제를 하나하나 해결하기보다 모든 문제에 같은 해결책을 적용하려는 거예요."
+  },
+  {
+   "s": 344.92,
+   "e": 349.32,
+   "en": "And finally, a to-do-list is a list of all the tasks you have to do.",
+   "ko": "그리고 마지막으로 to-do list는 해야 할 일을 모두 적은 목록이에요."
+  },
+  {
+   "s": 349.32,
+   "e": 362.16,
+   "en": "Of course, another way to beat stress is doing something you love, and if that's improving your English, then why not visit our website bbclearningenglish.com where you'll find loads more activities for doing just that.",
+   "ko": "물론 스트레스를 이기는 또 다른 방법은 좋아하는 걸 하는 거예요. 그게 영어 실력 늘리기라면 우리 웹사이트 bbclearningenglish.com에 와 보세요. 그걸 위한 활동이 훨씬 더 많이 있어요."
+  },
+  {
+   "s": 362.16,
+   "e": 366.72,
+   "en": "See you again next time, but for now it's goodbye. Bye.",
+   "ko": "다음에 또 만나요. 오늘은 여기까지예요. 안녕."
+  }
+ ]
+}
