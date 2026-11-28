@@ -2,6 +2,37 @@
  "videoId": "GDwLjLHsGGg",
  "words": [
   {
+   "w": "have your heart broken",
+   "ipa": "/hæv jər hɑːrt ˈbroʊkən/",
+   "pos": "숙어",
+   "ko": "실연당하다, 마음에 상처를 입다",
+   "ex": [
+    "She had her heart broken last year.",
+    "그녀는 작년에 실연당했어요."
+   ],
+   "find": "heart broken",
+   "i": 2,
+   "a": "4b37c253c023.m4a",
+   "xa": "1dd77667afe7.m4a",
+   "ab": "3f6213c337f5.m4a",
+   "xab": "44ff72227a51.m4a"
+  },
+  {
+   "w": "intense",
+   "ipa": "/ɪnˈtens/",
+   "pos": "형용사",
+   "ko": "강렬한, 극심한",
+   "ex": [
+    "I remember a really intense, sad emotion.",
+    "정말 강렬한 슬픔이 기억나요."
+   ],
+   "i": 5,
+   "a": "2ebcf03d7fcb.m4a",
+   "xa": "b54aa01069fe.m4a",
+   "ab": "366c79d5a768.m4a",
+   "xab": "4fdd100587ab.m4a"
+  },
+  {
    "w": "heartbreak",
    "ipa": "/ˈhɑːtbreɪk/",
    "pos": "명사",
@@ -15,6 +46,68 @@
    "xa": "99c8517558dd.m4a",
    "ab": "64a2a54f2518.m4a",
    "xab": "23ec09788382.m4a"
+  },
+  {
+   "w": "imaginary",
+   "ipa": "/ɪˈmædʒəneri/",
+   "pos": "형용사",
+   "ko": "상상의, 가상의",
+   "ex": [
+    "The pain isn't just imaginary.",
+    "그 고통은 상상에 그치는 게 아니에요."
+   ],
+   "i": 10,
+   "a": "84ddd1f63a14.m4a",
+   "xa": "8b6a29393456.m4a",
+   "ab": "4d3be924404e.m4a",
+   "xab": "1377fdd581d9.m4a"
+  },
+  {
+   "w": "fall in love",
+   "ipa": "/fɔːl ɪn lʌv/",
+   "pos": "숙어",
+   "ko": "사랑에 빠지다",
+   "ex": [
+    "They fell in love at university.",
+    "그들은 대학에서 사랑에 빠졌어요."
+   ],
+   "i": 11,
+   "a": "8673f02e2e98.m4a",
+   "xa": "0b1a990c4eaa.m4a",
+   "ab": "d79ff2a51698.m4a",
+   "xab": "7a9cef47c50e.m4a"
+  },
+  {
+   "w": "romantic partner",
+   "ipa": "/roʊˈmæntɪk ˈpɑːrtnər/",
+   "pos": "명사",
+   "ko": "연인, 애인",
+   "ex": [
+    "Looking at your romantic partner activates your brain.",
+    "연인을 보면 뇌가 활성화돼요."
+   ],
+   "find": "romantic partners?",
+   "i": 21,
+   "a": "b0c0f5955537.m4a",
+   "xa": "5085f34b7030.m4a",
+   "ab": "5f51ee08704a.m4a",
+   "xab": "9e7e82f7d8fb.m4a"
+  },
+  {
+   "w": "evolve",
+   "ipa": "/ɪˈvɑːlv/",
+   "pos": "동사",
+   "ko": "진화하다",
+   "ex": [
+    "Our brains have evolved to be this way.",
+    "우리 뇌는 이렇게 진화해 왔어요."
+   ],
+   "find": "evolved",
+   "i": 25,
+   "a": "76a1ed1c8941.m4a",
+   "xa": "46b4b1822fea.m4a",
+   "ab": "3b35b0f95aba.m4a",
+   "xab": "c24b1d4f7c4e.m4a"
   },
   {
    "w": "addicted to",
@@ -49,6 +142,37 @@
    "xab": "71c670b4abac.m4a"
   },
   {
+   "w": "metaphorically",
+   "ipa": "/ˌmetəˈfɔːrɪkli/",
+   "pos": "부사",
+   "ko": "비유적으로",
+   "ex": [
+    "We use 'addicted' metaphorically.",
+    "'addicted'를 비유적으로 써요."
+   ],
+   "i": 33,
+   "a": "199c165e6940.m4a",
+   "xa": "ff646be6f12d.m4a",
+   "ab": "405ddc558d2e.m4a",
+   "xab": "19bb05961b22.m4a"
+  },
+  {
+   "w": "light up",
+   "ipa": "/laɪt ʌp/",
+   "pos": "동사구",
+   "ko": "환해지다, 활성화되다",
+   "ex": [
+    "That part of the brain lit up.",
+    "뇌의 그 부분이 활성화됐어요."
+   ],
+   "find": "l(i|igh)t up",
+   "i": 40,
+   "a": "c07a8621a9c8.m4a",
+   "xa": "f99b551efc0c.m4a",
+   "ab": "2dd57fdf6139.m4a",
+   "xab": "a5cf04cf7710.m4a"
+  },
+  {
    "w": "social bonds",
    "ipa": "/ˈsəʊʃl bɒndz/",
    "pos": "명사",
@@ -65,6 +189,21 @@
    "xab": "1118355e0b0d.m4a"
   },
   {
+   "w": "likelihood",
+   "ipa": "/ˈlaɪklihʊd/",
+   "pos": "명사",
+   "ko": "가능성",
+   "ex": [
+    "Exercise increases your likelihood of living longer.",
+    "운동은 더 오래 살 가능성을 높여요."
+   ],
+   "i": 45,
+   "a": "6b0057b27b74.m4a",
+   "xa": "4bd5a541c2eb.m4a",
+   "ab": "0103d99a1030.m4a",
+   "xab": "79d6a1f69c27.m4a"
+  },
+  {
    "w": "longevity",
    "ipa": "/lɒnˈdʒevəti/",
    "pos": "명사",
@@ -78,6 +217,66 @@
    "xa": "74fa042796d6.m4a",
    "ab": "b2842607fc41.m4a",
    "xab": "91a471072548.m4a"
+  },
+  {
+   "w": "mortality",
+   "ipa": "/mɔːrˈtæləti/",
+   "pos": "명사",
+   "ko": "사망률, 죽음",
+   "ex": [
+    "Loneliness increases your mortality risk.",
+    "외로움은 사망 위험을 높여요."
+   ],
+   "i": 47,
+   "a": "a68af1e5013d.m4a",
+   "xa": "644fb66f43b7.m4a",
+   "ab": "da81d7286a53.m4a",
+   "xab": "49f83d42e776.m4a"
+  },
+  {
+   "w": "equivalent to",
+   "ipa": "/ɪˈkwɪvələnt tə/",
+   "pos": "표현",
+   "ko": "~와 맞먹는",
+   "ex": [
+    "It's equivalent to smoking.",
+    "그건 흡연과 맞먹어요."
+   ],
+   "i": 47,
+   "a": "d307795d8901.m4a",
+   "xa": "2bc1dbd5b620.m4a",
+   "ab": "d10fe21c8788.m4a",
+   "xab": "d92129469b9f.m4a"
+  },
+  {
+   "w": "overlap",
+   "ipa": "/ˌoʊvərˈlæp/",
+   "pos": "동사",
+   "ko": "겹치다",
+   "ex": [
+    "Our holidays overlap by two days.",
+    "우리 휴가가 이틀 겹쳐요."
+   ],
+   "i": 56,
+   "a": "384c44fb61f2.m4a",
+   "xa": "89ae1ad8a741.m4a",
+   "ab": "2bdd88a2b947.m4a",
+   "xab": "63061bf4e19f.m4a"
+  },
+  {
+   "w": "visceral",
+   "ipa": "/ˈvɪsərəl/",
+   "pos": "형용사",
+   "ko": "본능적인, 몸으로 느끼는",
+   "ex": [
+    "Heartbreak can feel like visceral pain.",
+    "실연은 몸이 아픈 것처럼 느껴질 수 있어요."
+   ],
+   "i": 56,
+   "a": "77801b04c46c.m4a",
+   "xa": "fa96c8811675.m4a",
+   "ab": "36650c051747.m4a",
+   "xab": "a6498c94e69f.m4a"
   },
   {
    "w": "ex",

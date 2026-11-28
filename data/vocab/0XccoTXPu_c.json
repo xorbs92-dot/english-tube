@@ -2,6 +2,36 @@
  "videoId": "0XccoTXPu_c",
  "words": [
   {
+   "w": "cheating",
+   "ipa": "/ˈtʃiːtɪŋ/",
+   "pos": "명사",
+   "ko": "부정행위, 속임수",
+   "ex": [
+    "Cheating in sport is wrong.",
+    "스포츠에서 부정행위는 잘못이에요."
+   ],
+   "i": 2,
+   "a": "5feba3f3e3c6.m4a",
+   "xa": "314ca9d1a293.m4a",
+   "ab": "16eb15a257bd.m4a",
+   "xab": "e2e77b2f93a4.m4a"
+  },
+  {
+   "w": "fare",
+   "ipa": "/fer/",
+   "pos": "명사",
+   "ko": "(교통) 요금",
+   "ex": [
+    "He didn't pay the bus fare.",
+    "그는 버스 요금을 안 냈어요."
+   ],
+   "i": 2,
+   "a": "ee507564f824.m4a",
+   "xa": "ee6fd2914b5d.m4a",
+   "ab": "282f2b504fcc.m4a",
+   "xab": "31a1b6dd33bf.m4a"
+  },
+  {
    "w": "doping",
    "ipa": "/ˈdəʊpɪŋ/",
    "pos": "명사",
@@ -33,6 +63,132 @@
    "xab": "fc6789613073.m4a"
   },
   {
+   "w": "be thrown out of",
+   "ipa": "/bi θroʊn aʊt əv/",
+   "pos": "숙어",
+   "ko": "~에서 쫓겨나다",
+   "ex": [
+    "He was thrown out of the sport.",
+    "그는 그 스포츠계에서 퇴출됐어요."
+   ],
+   "find": "thrown out of",
+   "i": 5,
+   "a": "8ca5c77c68e9.m4a",
+   "xa": "165d305c1914.m4a",
+   "ab": "ddfd1df1660b.m4a",
+   "xab": "3a162d6e721c.m4a"
+  },
+  {
+   "w": "banned substances",
+   "ipa": "/bænd ˈsʌbstənsɪz/",
+   "pos": "명사",
+   "ko": "금지 약물",
+   "ex": [
+    "He used banned substances.",
+    "그는 금지 약물을 썼어요."
+   ],
+   "i": 5,
+   "a": "4145c8c1e5b6.m4a",
+   "xa": "9957e674c31f.m4a",
+   "ab": "9088fc5cfd00.m4a",
+   "xab": "80d854998015.m4a"
+  },
+  {
+   "w": "turn upside down",
+   "ipa": "/tɜːrn ˌʌpsaɪd ˈdaʊn/",
+   "pos": "숙어",
+   "ko": "완전히 뒤집다",
+   "ex": [
+    "The news turned our plans upside down.",
+    "그 소식에 우리 계획이 완전히 뒤집혔어요."
+   ],
+   "find": "turned the debate about drugs in sport upside down|upside down",
+   "i": 6,
+   "a": "b33ccbe4f58f.m4a",
+   "xa": "3b9f9efb402e.m4a",
+   "ab": "f01e52d86c33.m4a",
+   "xab": "7c286bf930cc.m4a"
+  },
+  {
+   "w": "elite athlete",
+   "ipa": "/ɪˈliːt ˈæθliːt/",
+   "pos": "명사",
+   "ko": "엘리트 선수",
+   "ex": [
+    "Elite athletes train every day.",
+    "엘리트 선수들은 매일 훈련해요."
+   ],
+   "find": "elite athletes?",
+   "i": 7,
+   "a": "61812564b89f.m4a",
+   "xa": "0f92f99729b0.m4a",
+   "ab": "11b90c395e7b.m4a",
+   "xab": "2b9031a1e4f3.m4a"
+  },
+  {
+   "w": "battle it out",
+   "ipa": "/ˈbætəl ɪt aʊt/",
+   "pos": "숙어",
+   "ko": "끝까지 겨루다",
+   "ex": [
+    "The two teams battled it out for the title.",
+    "두 팀이 우승을 놓고 끝까지 겨뤘어요."
+   ],
+   "find": "battling it out|battle it out",
+   "i": 10,
+   "a": "99e004d7d7af.m4a",
+   "xa": "6deea4e82e7f.m4a",
+   "ab": "b3ed05001792.m4a",
+   "xab": "36a103f1c008.m4a"
+  },
+  {
+   "w": "be into",
+   "ipa": "/bi ˈɪntuː/",
+   "pos": "숙어",
+   "ko": "~에 빠져 있다, ~을 아주 좋아하다",
+   "ex": [
+    "If you're really into sport, you care about the rules.",
+    "스포츠를 정말 좋아한다면 규칙이 중요하죠."
+   ],
+   "find": "really into",
+   "i": 20,
+   "a": "5af2903b919f.m4a",
+   "xa": "2b787023574d.m4a",
+   "ab": "58a9f5f4573c.m4a",
+   "xab": "b4761772af12.m4a"
+  },
+  {
+   "w": "get caught out",
+   "ipa": "/ɡet kɔːt aʊt/",
+   "pos": "숙어",
+   "ko": "(잘못이) 들통나다",
+   "ex": [
+    "He was finally caught out.",
+    "그는 결국 들통났어요."
+   ],
+   "find": "caught out",
+   "i": 25,
+   "a": "e90d6a845229.m4a",
+   "xa": "2b47adf9fd2c.m4a",
+   "ab": "357c8e5643ef.m4a",
+   "xab": "0c3dc94bcdc7.m4a"
+  },
+  {
+   "w": "no exaggeration",
+   "ipa": "/noʊ ɪɡˌzædʒəˈreɪʃən/",
+   "pos": "표현",
+   "ko": "과장이 아닌",
+   "ex": [
+    "It's no exaggeration to say it changed my life.",
+    "그게 내 인생을 바꿨다고 해도 과장이 아니에요."
+   ],
+   "i": 29,
+   "a": "b6617e955c01.m4a",
+   "xa": "231cf13ecc23.m4a",
+   "ab": "82852c5ffda8.m4a",
+   "xab": "ec045402fa2a.m4a"
+  },
+  {
    "w": "it's fair to say",
    "ipa": "/ɪts feə tə seɪ/",
    "pos": "표현",
@@ -62,6 +218,36 @@
    "xa": "4e042d34290a.m4a",
    "ab": "51dbf0678548.m4a",
    "xab": "814560190a65.m4a"
+  },
+  {
+   "w": "mainstream",
+   "ipa": "/ˈmeɪnstriːm/",
+   "pos": "형용사",
+   "ko": "주류의",
+   "ex": [
+    "These drugs are banned in mainstream sport.",
+    "이 약물들은 주류 스포츠에서 금지돼 있어요."
+   ],
+   "i": 33,
+   "a": "0c3077f7f3c6.m4a",
+   "xa": "96138c9c6eb6.m4a",
+   "ab": "31b39617af60.m4a",
+   "xab": "c2a4e8a30ae3.m4a"
+  },
+  {
+   "w": "supervision",
+   "ipa": "/ˌsuːpərˈvɪʒən/",
+   "pos": "명사",
+   "ko": "감독, 관리",
+   "ex": [
+    "Drugs are taken under medical supervision.",
+    "약물은 의료진 감독하에 복용돼요."
+   ],
+   "i": 33,
+   "a": "3173bee724ee.m4a",
+   "xa": "c64df085495f.m4a",
+   "ab": "2243cc0e97ae.m4a",
+   "xab": "5757ad9d3658.m4a"
   },
   {
    "w": "cross the line",
@@ -110,6 +296,52 @@
    "xa": "770abfe7f3bd.m4a",
    "ab": "c61976073622.m4a",
    "xab": "839fd78c9a59.m4a"
+  },
+  {
+   "w": "integrity",
+   "ipa": "/ɪnˈteɡrəti/",
+   "pos": "명사",
+   "ko": "진실성, 온전함",
+   "ex": [
+    "It could harm the integrity of sport.",
+    "스포츠의 진정성을 해칠 수 있어요."
+   ],
+   "i": 41,
+   "a": "b04886a967aa.m4a",
+   "xa": "e76ac9ed0e0b.m4a",
+   "ab": "53f4f4a911b7.m4a",
+   "xab": "2604424cd0fe.m4a"
+  },
+  {
+   "w": "What's the point?",
+   "ipa": "/wʌts ðə pɔɪnt/",
+   "pos": "표현",
+   "ko": "무슨 의미가 있어?",
+   "ex": [
+    "If it's not fair, what's the point?",
+    "공정하지 않다면 무슨 의미가 있어?"
+   ],
+   "find": "what's the point",
+   "i": 51,
+   "a": "1fbfbfd72e53.m4a",
+   "xa": "e1f4e12bb945.m4a",
+   "ab": "556a135c8832.m4a",
+   "xab": "f8a2ad2bd66b.m4a"
+  },
+  {
+   "w": "consecutively",
+   "ipa": "/kənˈsekjətɪvli/",
+   "pos": "부사",
+   "ko": "연속으로",
+   "ex": [
+    "He won seven times consecutively.",
+    "그는 일곱 번 연속 우승했어요."
+   ],
+   "i": 53,
+   "a": "b1e9c9c8443b.m4a",
+   "xa": "9513823e950b.m4a",
+   "ab": "f8d2a5ad9c09.m4a",
+   "xab": "1ae66dbf727c.m4a"
   }
  ]
 }

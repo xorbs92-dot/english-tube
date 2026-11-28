@@ -2,6 +2,69 @@
  "videoId": "-XcALxwXJVY",
  "words": [
   {
+   "w": "language app",
+   "ipa": "/ˈlæŋɡwɪdʒ æp/",
+   "pos": "명사",
+   "ko": "언어 학습 앱",
+   "ex": [
+    "I practise Spanish with a language app every day.",
+    "매일 언어 학습 앱으로 스페인어를 연습해요."
+   ],
+   "find": "\\bapps?\\b",
+   "i": 2,
+   "a": "20cb7fbce2e9.m4a",
+   "xa": "e61a4d8413a7.m4a",
+   "ab": "a07e915711c2.m4a",
+   "xab": "ab2b56b3b3c6.m4a"
+  },
+  {
+   "w": "aim to",
+   "ipa": "/eɪm tə/",
+   "pos": "숙어",
+   "ko": "~하는 것을 목표로 하다",
+   "ex": [
+    "These apps aim to help you learn a language.",
+    "이 앱들은 언어 학습을 돕는 걸 목표로 해요."
+   ],
+   "find": "aim to",
+   "i": 2,
+   "a": "0c71e4cca52e.m4a",
+   "xa": "bf197c096102.m4a",
+   "ab": "af0fc7277110.m4a",
+   "xab": "17c270fc4eb2.m4a"
+  },
+  {
+   "w": "head to",
+   "ipa": "/hed tə/",
+   "pos": "동사구",
+   "ko": "~로 가다",
+   "ex": [
+    "Head to our website for a free worksheet.",
+    "무료 학습지는 웹사이트로 오세요."
+   ],
+   "find": "head to",
+   "i": 4,
+   "a": "f76a5e1083cc.m4a",
+   "xa": "61e9cb8f6be6.m4a",
+   "ab": "f8e4433c9348.m4a",
+   "xab": "0f34df6b1323.m4a"
+  },
+  {
+   "w": "repeated",
+   "ipa": "/rɪˈpiːtɪd/",
+   "pos": "형용사",
+   "ko": "반복되는",
+   "ex": [
+    "You learn a repeated set of words.",
+    "반복되는 단어 묶음을 배워요."
+   ],
+   "i": 14,
+   "a": "1f17cb15396b.m4a",
+   "xa": "bdefb2c7a961.m4a",
+   "ab": "1016bea4166a.m4a",
+   "xab": "ac31c702676d.m4a"
+  },
+  {
    "w": "implicit",
    "ipa": "/ɪmˈplɪsɪt/",
    "pos": "형용사",
@@ -15,6 +78,21 @@
    "xa": "6c12bdf7bff4.m4a",
    "ab": "d3934ba145d9.m4a",
    "xab": "3c02a665a07f.m4a"
+  },
+  {
+   "w": "constantly",
+   "ipa": "/ˈkɑːnstəntli/",
+   "pos": "부사",
+   "ko": "끊임없이",
+   "ex": [
+    "Children are constantly exposed to language.",
+    "아이들은 끊임없이 언어에 노출돼요."
+   ],
+   "i": 21,
+   "a": "f76a1e6755ca.m4a",
+   "xa": "4b30a6d35937.m4a",
+   "ab": "a699324805fa.m4a",
+   "xab": "a234b8286ca0.m4a"
   },
   {
    "w": "explicit",
@@ -45,6 +123,67 @@
    "xa": "4a88ab82b721.m4a",
    "ab": "08f52f86c81f.m4a",
    "xab": "1d3d0bc0ab68.m4a"
+  },
+  {
+   "w": "Got you.",
+   "ipa": "/ˈɡɑːtʃə/",
+   "pos": "표현",
+   "ko": "알겠어요, 이해했어요",
+   "ex": [
+    "So I should practise every day? — Got you.",
+    "그러니까 매일 연습하라는 거죠? — 알겠어요."
+   ],
+   "find": "got you",
+   "i": 23,
+   "a": "d1bae071c541.m4a",
+   "xa": "f486caf9791b.m4a",
+   "ab": "cd84a007ff56.m4a",
+   "xab": "3da757f01fa0.m4a"
+  },
+  {
+   "w": "mimic",
+   "ipa": "/ˈmɪmɪk/",
+   "pos": "동사",
+   "ko": "흉내 내다, 모방하다",
+   "ex": [
+    "Try to mimic native speakers.",
+    "원어민을 따라 해 보세요."
+   ],
+   "i": 23,
+   "a": "beb4ad618492.m4a",
+   "xa": "779f48c73749.m4a",
+   "ab": "aae47b34d8d4.m4a",
+   "xab": "da12e8727172.m4a"
+  },
+  {
+   "w": "realistically",
+   "ipa": "/ˌriːəˈlɪstɪkli/",
+   "pos": "부사",
+   "ko": "현실적으로",
+   "ex": [
+    "Realistically, I can only study an hour a day.",
+    "현실적으로 하루에 한 시간만 공부할 수 있어요."
+   ],
+   "i": 23,
+   "a": "f21596a965cf.m4a",
+   "xa": "e3208111e5ce.m4a",
+   "ab": "f1472c50dbdd.m4a",
+   "xab": "4706a23de825.m4a"
+  },
+  {
+   "w": "surrounded by",
+   "ipa": "/səˈraʊndɪd baɪ/",
+   "pos": "표현",
+   "ko": "~에 둘러싸인",
+   "ex": [
+    "Children are surrounded by their first language.",
+    "아이들은 모국어에 둘러싸여 있어요."
+   ],
+   "i": 24,
+   "a": "ef14be3a0ec1.m4a",
+   "xa": "6805254450fe.m4a",
+   "ab": "ac01533ab79f.m4a",
+   "xab": "9e9e63775915.m4a"
   },
   {
    "w": "key finding",
@@ -79,20 +218,79 @@
    "xab": "d2914fa8eef9.m4a"
   },
   {
-   "w": "language app",
-   "ipa": "/ˈlæŋɡwɪdʒ æp/",
-   "pos": "명사",
-   "ko": "언어 학습 앱",
+   "w": "promising",
+   "ipa": "/ˈprɑːmɪsɪŋ/",
+   "pos": "형용사",
+   "ko": "유망한, 전망이 밝은",
    "ex": [
-    "I practise Spanish with a language app every day.",
-    "매일 언어 학습 앱으로 스페인어를 연습해요."
+    "The results are really promising.",
+    "결과가 정말 고무적이에요."
    ],
-   "find": "\\bapps?\\b",
-   "i": 2,
-   "a": "20cb7fbce2e9.m4a",
-   "xa": "e61a4d8413a7.m4a",
-   "ab": "a07e915711c2.m4a",
-   "xab": "ab2b56b3b3c6.m4a"
+   "i": 35,
+   "a": "fedca04a51a0.m4a",
+   "xa": "b3382b7b28f7.m4a",
+   "ab": "deb3e6e9722e.m4a",
+   "xab": "5013bfeb5a09.m4a"
+  },
+  {
+   "w": "combination",
+   "ipa": "/ˌkɑːmbɪˈneɪʃən/",
+   "pos": "명사",
+   "ko": "조합, 결합",
+   "ex": [
+    "A combination of apps and classes works best.",
+    "앱과 수업을 함께하는 게 가장 좋아요."
+   ],
+   "i": 43,
+   "a": "2107e0ad22c5.m4a",
+   "xa": "516abde51dd8.m4a",
+   "ab": "d79c6e771adf.m4a",
+   "xab": "c6a76effa18e.m4a"
+  },
+  {
+   "w": "language exchange",
+   "ipa": "/ˈlæŋɡwɪdʒ ɪksˈtʃeɪndʒ/",
+   "pos": "명사",
+   "ko": "언어 교환",
+   "ex": [
+    "I practise with a language exchange partner.",
+    "언어 교환 상대와 연습해요."
+   ],
+   "i": 45,
+   "a": "d90528010b96.m4a",
+   "xa": "144f18eae10e.m4a",
+   "ab": "4de045f223f2.m4a",
+   "xab": "580a5ebb4de8.m4a"
+  },
+  {
+   "w": "fictional",
+   "ipa": "/ˈfɪkʃənəl/",
+   "pos": "형용사",
+   "ko": "허구의, 가상의",
+   "ex": [
+    "Klingon is a fictional language.",
+    "클링온어는 가상의 언어예요."
+   ],
+   "i": 49,
+   "a": "96b79410a8a3.m4a",
+   "xa": "4ad3b121a167.m4a",
+   "ab": "d1e8794c1600.m4a",
+   "xab": "93884e232cf8.m4a"
+  },
+  {
+   "w": "keep up",
+   "ipa": "/kiːp ʌp/",
+   "pos": "동사구",
+   "ko": "따라가다",
+   "ex": [
+    "It's hard to keep up when they speak fast.",
+    "빨리 말하면 따라가기 힘들어요."
+   ],
+   "i": 61,
+   "a": "d6dfa381df1f.m4a",
+   "xa": "a1a11cb7f5c2.m4a",
+   "ab": "73f498df3310.m4a",
+   "xab": "9b8833b4b5a5.m4a"
   }
  ]
 }

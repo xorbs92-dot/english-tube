@@ -18,6 +18,127 @@
    "xab": "bc47082aad48.m4a"
   },
   {
+   "w": "sweltering",
+   "ipa": "/ˈsweltərɪŋ/",
+   "pos": "형용사",
+   "ko": "무더운, 찌는 듯한",
+   "ex": [
+    "It was a sweltering day.",
+    "찌는 듯이 더운 날이었어요."
+   ],
+   "i": 3,
+   "a": "ebf77c6d5585.m4a",
+   "xa": "ca9840cdea75.m4a",
+   "ab": "20ba2640328e.m4a",
+   "xab": "e7ddd44451f8.m4a"
+  },
+  {
+   "w": "year after year",
+   "ipa": "/jɪr ˈæftər jɪr/",
+   "pos": "숙어",
+   "ko": "해마다",
+   "ex": [
+    "Temperatures go up year after year.",
+    "기온이 해마다 올라가요."
+   ],
+   "i": 4,
+   "a": "ef8aacb2108d.m4a",
+   "xa": "06619bad0409.m4a",
+   "ab": "882da1f7d3f9.m4a",
+   "xab": "1057c63c7e10.m4a"
+  },
+  {
+   "w": "global warming",
+   "ipa": "/ˈɡloʊbəl ˈwɔːrmɪŋ/",
+   "pos": "명사",
+   "ko": "지구 온난화",
+   "ex": [
+    "We need to limit global warming.",
+    "지구 온난화를 막아야 해요."
+   ],
+   "i": 5,
+   "a": "5754d3182515.m4a",
+   "xa": "535ecb4ddb8a.m4a",
+   "ab": "eb0de5bc9eb1.m4a",
+   "xab": "b23a6aa5c44f.m4a"
+  },
+  {
+   "w": "exceed",
+   "ipa": "/ɪkˈsiːd/",
+   "pos": "동사",
+   "ko": "넘다, 초과하다",
+   "ex": [
+    "Temperatures are exceeding that limit.",
+    "기온이 그 한계를 넘고 있어요."
+   ],
+   "find": "exceed(ing)?",
+   "i": 5,
+   "a": "42d0f0c50186.m4a",
+   "xa": "a0c65128f99a.m4a",
+   "ab": "f5073bdfcf1c.m4a",
+   "xab": "995e7c7c7ba1.m4a"
+  },
+  {
+   "w": "catastrophic",
+   "ipa": "/ˌkætəˈstrɑːfɪk/",
+   "pos": "형용사",
+   "ko": "재앙적인, 파멸적인",
+   "ex": [
+    "It could cause catastrophic damage.",
+    "재앙적인 피해를 줄 수 있어요."
+   ],
+   "i": 5,
+   "a": "dc8020bf1b85.m4a",
+   "xa": "5ef9295edbb4.m4a",
+   "ab": "9de1afbb3938.m4a",
+   "xab": "97a74b2f0fcf.m4a"
+  },
+  {
+   "w": "monitor",
+   "ipa": "/ˈmɑːnɪtər/",
+   "pos": "동사",
+   "ko": "관찰하다, 감시하다",
+   "ex": [
+    "Scientists monitor climate change.",
+    "과학자들은 기후 변화를 관찰해요."
+   ],
+   "i": 9,
+   "a": "8995feaa9639.m4a",
+   "xa": "5ad21d40133d.m4a",
+   "ab": "7def4a0e3920.m4a",
+   "xab": "7c0bf28fbc2a.m4a"
+  },
+  {
+   "w": "calculate",
+   "ipa": "/ˈkælkjuleɪt/",
+   "pos": "동사",
+   "ko": "계산하다",
+   "ex": [
+    "How do scientists calculate the effects?",
+    "과학자들은 그 영향을 어떻게 계산할까요?"
+   ],
+   "i": 16,
+   "a": "3e3dd93a63a3.m4a",
+   "xa": "f5472fb3e91b.m4a",
+   "ab": "608f115c6b28.m4a",
+   "xab": "651037403dd9.m4a"
+  },
+  {
+   "w": "in the first place",
+   "ipa": "/ɪn ðə fɜːrst pleɪs/",
+   "pos": "숙어",
+   "ko": "애초에",
+   "ex": [
+    "Why did you agree in the first place?",
+    "애초에 왜 동의했어요?"
+   ],
+   "i": 16,
+   "a": "b9e67c2cc840.m4a",
+   "xa": "f3f3393bfe7e.m4a",
+   "ab": "ea9e6873e071.m4a",
+   "xab": "2d96404e13e4.m4a"
+  },
+  {
    "w": "prediction / projection",
    "ipa": "/prɪˈdɪkʃn/ /prəˈdʒekʃn/",
    "pos": "명사",
@@ -49,6 +170,21 @@
    "xab": "551c9ffd602a.m4a"
   },
   {
+   "w": "greenhouse gas",
+   "ipa": "/ˈɡriːnhaʊs ɡæs/",
+   "pos": "명사",
+   "ko": "온실가스",
+   "ex": [
+    "Cars produce greenhouse gases.",
+    "자동차는 온실가스를 내뿜어요."
+   ],
+   "i": 27,
+   "a": "7269d70e5ef9.m4a",
+   "xa": "a7b132185e22.m4a",
+   "ab": "366527bcecf8.m4a",
+   "xab": "0c19015ef545.m4a"
+  },
+  {
    "w": "the thing about ... is",
    "ipa": "/ðə θɪŋ əˈbaʊt/",
    "pos": "표현",
@@ -65,6 +201,21 @@
    "xab": "8ff5be5d1ce2.m4a"
   },
   {
+   "w": "dual",
+   "ipa": "/ˈduːəl/",
+   "pos": "형용사",
+   "ko": "이중의, 두 가지의",
+   "ex": [
+    "Clouds have a dual effect.",
+    "구름은 두 가지 효과를 가져요."
+   ],
+   "i": 30,
+   "a": "5fe0bd5e9ec5.m4a",
+   "xa": "2aa604bcd29b.m4a",
+   "ab": "6a18e25396d2.m4a",
+   "xab": "5790c15d1540.m4a"
+  },
+  {
    "w": "out of whack",
    "ipa": "/aʊt əv wæk/",
    "pos": "표현",
@@ -79,6 +230,52 @@
    "xa": "99e39449e95e.m4a",
    "ab": "3f6c7c9eaab3.m4a",
    "xab": "2c6e86a2784e.m4a"
+  },
+  {
+   "w": "trap",
+   "ipa": "/træp/",
+   "pos": "동사",
+   "ko": "가두다",
+   "ex": [
+    "Clouds trap heat.",
+    "구름은 열을 가둬요."
+   ],
+   "find": "trapping|trap",
+   "i": 35,
+   "a": "2f1b0024a3d9.m4a",
+   "xa": "61e428f4ef28.m4a",
+   "ab": "126410723591.m4a",
+   "xab": "67f385942a2c.m4a"
+  },
+  {
+   "w": "accurately",
+   "ipa": "/ˈækjərətli/",
+   "pos": "부사",
+   "ko": "정확하게",
+   "ex": [
+    "We need to measure it accurately.",
+    "그걸 정확하게 측정해야 해요."
+   ],
+   "i": 36,
+   "a": "55d67e68bf4e.m4a",
+   "xa": "bc4126358e3f.m4a",
+   "ab": "017bbff2318a.m4a",
+   "xab": "38a8184bdd5a.m4a"
+  },
+  {
+   "w": "adapt",
+   "ipa": "/əˈdæpt/",
+   "pos": "동사",
+   "ko": "적응하다",
+   "ex": [
+    "We need to adapt to a warmer world.",
+    "더 따뜻해지는 세상에 적응해야 해요."
+   ],
+   "i": 42,
+   "a": "a5ed200bdd0c.m4a",
+   "xa": "d3972b4d9e3f.m4a",
+   "ab": "149ac3d5cf81.m4a",
+   "xab": "66a57b1c736f.m4a"
   },
   {
    "w": "pro-",
@@ -111,6 +308,21 @@
    "xa": "804e5a1e9f71.m4a",
    "ab": "e35654a7adf0.m4a",
    "xab": "34567c39dbb0.m4a"
+  },
+  {
+   "w": "beyond doubt",
+   "ipa": "/bɪˈjɑːnd daʊt/",
+   "pos": "숙어",
+   "ko": "의심할 여지 없이",
+   "ex": [
+    "It's proven beyond doubt.",
+    "의심할 여지 없이 증명됐어요."
+   ],
+   "i": 51,
+   "a": "ae325f12ab4e.m4a",
+   "xa": "b6916e526b82.m4a",
+   "ab": "914ab15027d2.m4a",
+   "xab": "8b797021bc87.m4a"
   }
  ]
 }

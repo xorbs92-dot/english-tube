@@ -2,6 +2,22 @@
  "videoId": "9ZdPuQtQyUU",
  "words": [
   {
+   "w": "alcoholic drink",
+   "ipa": "/ˌælkəˈhɔːlɪk drɪŋk/",
+   "pos": "명사",
+   "ko": "술, 알코올음료",
+   "ex": [
+    "I haven't had an alcoholic drink this year.",
+    "올해는 술을 한 잔도 안 마셨어요."
+   ],
+   "find": "alcoholic drinks?",
+   "i": 4,
+   "a": "0df33d6e0359.m4a",
+   "xa": "42723125debf.m4a",
+   "ab": "d1088aa16dd5.m4a",
+   "xab": "f73ed206bb96.m4a"
+  },
+  {
    "w": "drinking culture",
    "ipa": "/ˈdrɪŋkɪŋ ˈkʌltʃə/",
    "pos": "명사",
@@ -16,6 +32,70 @@
    "xa": "b955bdcad062.m4a",
    "ab": "61837682785c.m4a",
    "xab": "28b45386fa1e.m4a"
+  },
+  {
+   "w": "give up",
+   "ipa": "/ɡɪv ʌp/",
+   "pos": "동사구",
+   "ko": "끊다, 포기하다",
+   "ex": [
+    "He gave up smoking last year.",
+    "그는 작년에 담배를 끊었어요."
+   ],
+   "find": "give up|gave up",
+   "i": 11,
+   "a": "a6376ced005e.m4a",
+   "xa": "65d372f922a1.m4a",
+   "ab": "71e94c46b9b4.m4a",
+   "xab": "4307a49ab6d8.m4a"
+  },
+  {
+   "w": "give it away",
+   "ipa": "/ɡɪv ɪt əˈweɪ/",
+   "pos": "숙어",
+   "ko": "(답·비밀을) 말해 버리다",
+   "ex": [
+    "I know the answer, but I won't give it away.",
+    "답은 알지만 말하지 않을게요."
+   ],
+   "find": "give it away",
+   "i": 15,
+   "a": "05f0cb6f3d06.m4a",
+   "xa": "d9f3c5d8a97d.m4a",
+   "ab": "18d6940dc55a.m4a",
+   "xab": "d377831d12a5.m4a"
+  },
+  {
+   "w": "survey",
+   "ipa": "/ˈsɜːrveɪ/",
+   "pos": "명사",
+   "ko": "설문 조사",
+   "ex": [
+    "Surveys suggest young people drink less.",
+    "설문 조사에 따르면 젊은 층이 술을 덜 마셔요."
+   ],
+   "find": "surveys?",
+   "i": 19,
+   "a": "a4b95de13f7b.m4a",
+   "xa": "de619cf06cf7.m4a",
+   "ab": "04d20bcedac3.m4a",
+   "xab": "1ec1056ee1a1.m4a"
+  },
+  {
+   "w": "be more likely to",
+   "ipa": "/bi mɔːr ˈlaɪkli tə/",
+   "pos": "숙어",
+   "ko": "~할 가능성이 더 크다",
+   "ex": [
+    "Young people are more likely to be non-drinkers.",
+    "젊은 층이 술을 안 마실 가능성이 더 커요."
+   ],
+   "find": "more likely to",
+   "i": 19,
+   "a": "dffd9788f248.m4a",
+   "xa": "ea029a65744a.m4a",
+   "ab": "2fa5cec92e80.m4a",
+   "xab": "6459351bc66d.m4a"
   },
   {
    "w": "sober",
@@ -65,6 +145,97 @@
    "xab": "5c89792e9b01.m4a"
   },
   {
+   "w": "weird glances",
+   "ipa": "/wɪrd ˈɡlænsɪz/",
+   "pos": "표현",
+   "ko": "이상하게 쳐다보는 눈길",
+   "ex": [
+    "I got a few weird glances in the bar.",
+    "술집에서 이상한 눈길을 좀 받았어요."
+   ],
+   "i": 25,
+   "a": "c2b56af7f98e.m4a",
+   "xa": "4d250c18a1ef.m4a",
+   "ab": "a0a1eef55267.m4a",
+   "xab": "53ffc3ee16c2.m4a"
+  },
+  {
+   "w": "lockdown",
+   "ipa": "/ˈlɑːkdaʊn/",
+   "pos": "명사",
+   "ko": "봉쇄, 록다운",
+   "ex": [
+    "During lockdown, we stayed at home.",
+    "봉쇄 기간 동안 우리는 집에 있었어요."
+   ],
+   "i": 26,
+   "a": "eb9386f0926c.m4a",
+   "xa": "179c3195e19f.m4a",
+   "ab": "c4d73106745f.m4a",
+   "xab": "cd3b6bf7ca9e.m4a"
+  },
+  {
+   "w": "step away from",
+   "ipa": "/step əˈweɪ frəm/",
+   "pos": "숙어",
+   "ko": "~에서 물러나다, 거리를 두다",
+   "ex": [
+    "I decided to step away from social media.",
+    "SNS에서 거리를 두기로 했어요."
+   ],
+   "find": "step away from",
+   "i": 26,
+   "a": "276ee950d488.m4a",
+   "xa": "f45507abe964.m4a",
+   "ab": "34a254de27dd.m4a",
+   "xab": "014df30b0166.m4a"
+  },
+  {
+   "w": "moving forward",
+   "ipa": "/ˈmuːvɪŋ ˈfɔːrwərd/",
+   "pos": "숙어",
+   "ko": "앞으로는",
+   "ex": [
+    "Moving forward, I'll exercise more.",
+    "앞으로는 운동을 더 할 거예요."
+   ],
+   "i": 27,
+   "a": "5671486ef7f6.m4a",
+   "xa": "be2e6b685568.m4a",
+   "ab": "05271ab9d186.m4a",
+   "xab": "ed5c9e2e14c1.m4a"
+  },
+  {
+   "w": "socialise",
+   "ipa": "/ˈsoʊʃəlaɪz/",
+   "pos": "동사",
+   "ko": "어울리다, 사람들과 교제하다",
+   "ex": [
+    "People couldn't socialise during the pandemic.",
+    "팬데믹 동안 사람들은 어울릴 수 없었어요."
+   ],
+   "i": 35,
+   "a": "a44475fb7913.m4a",
+   "xa": "925cdd420139.m4a",
+   "ab": "7754bf6e55de.m4a",
+   "xab": "315bfafee7d2.m4a"
+  },
+  {
+   "w": "have a good time",
+   "ipa": "/hæv ə ɡʊd taɪm/",
+   "pos": "숙어",
+   "ko": "즐거운 시간을 보내다",
+   "ex": [
+    "Did you have a good time at the party?",
+    "파티에서 즐거웠어요?"
+   ],
+   "i": 40,
+   "a": "44ab3552c77c.m4a",
+   "xa": "49da9a3bab7e.m4a",
+   "ab": "ab5eaa6eca35.m4a",
+   "xab": "94cc29e07781.m4a"
+  },
+  {
    "w": "self-optimisation",
    "ipa": "/self ˌɒptɪmaɪˈzeɪʃn/",
    "pos": "명사",
@@ -94,6 +265,67 @@
    "xa": "1b9ce1a64646.m4a",
    "ab": "bd0b1fdce622.m4a",
    "xab": "5808a4b9a9fa.m4a"
+  },
+  {
+   "w": "sobriety",
+   "ipa": "/səˈbraɪəti/",
+   "pos": "명사",
+   "ko": "금주, 술에 취하지 않음",
+   "ex": [
+    "Sobriety helped him feel healthier.",
+    "술을 끊고 그는 더 건강해졌어요."
+   ],
+   "i": 42,
+   "a": "b05d79a91543.m4a",
+   "xa": "3cfbda149fd1.m4a",
+   "ab": "3fb120317830.m4a",
+   "xab": "c9b857e5af14.m4a"
+  },
+  {
+   "w": "sane",
+   "ipa": "/seɪn/",
+   "pos": "형용사",
+   "ko": "제정신인, 정신이 건강한",
+   "ex": [
+    "Exercise keeps me sane.",
+    "운동은 제 정신 건강을 지켜 줘요."
+   ],
+   "i": 44,
+   "a": "ca69bc5b18dd.m4a",
+   "xa": "302e5026eacd.m4a",
+   "ab": "791718e6e05d.m4a",
+   "xab": "47d7d15f5c08.m4a"
+  },
+  {
+   "w": "pushback",
+   "ipa": "/ˈpʊʃbæk/",
+   "pos": "명사",
+   "ko": "반발, 저항",
+   "ex": [
+    "There's been some pushback against the new rules.",
+    "새 규정에 반발이 좀 있었어요."
+   ],
+   "i": 45,
+   "a": "946e74870e65.m4a",
+   "xa": "7895cdfca606.m4a",
+   "ab": "6a63f673d2db.m4a",
+   "xab": "b57468ea2364.m4a"
+  },
+  {
+   "w": "It's all about balance.",
+   "ipa": "/ɪts ɔːl əˈbaʊt ˈbæləns/",
+   "pos": "표현",
+   "ko": "결국 균형이 중요해",
+   "ex": [
+    "Eat what you like, but it's all about balance.",
+    "좋아하는 걸 먹되, 결국 균형이 중요해."
+   ],
+   "find": "all about balance",
+   "i": 58,
+   "a": "8a32989c2571.m4a",
+   "xa": "12599bf736f3.m4a",
+   "ab": "1b782b3db44f.m4a",
+   "xab": "7ee6ad06065c.m4a"
   }
  ]
 }

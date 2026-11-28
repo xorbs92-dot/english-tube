@@ -2,6 +2,51 @@
  "videoId": "-idY8F7LOSE",
  "words": [
   {
+   "w": "Brussels sprouts",
+   "ipa": "/ˈbrʌsəlz spraʊts/",
+   "pos": "명사",
+   "ko": "방울양배추",
+   "ex": [
+    "Kids often hate Brussels sprouts.",
+    "아이들은 방울양배추를 싫어하는 경우가 많아요."
+   ],
+   "i": 4,
+   "a": "4f733e9bccd8.m4a",
+   "xa": "6a9e1142e45b.m4a",
+   "ab": "74c3658706c6.m4a",
+   "xab": "dc5177087a39.m4a"
+  },
+  {
+   "w": "reconnect",
+   "ipa": "/ˌriːkəˈnekt/",
+   "pos": "동사",
+   "ko": "다시 연결되다, 다시 가까워지다",
+   "ex": [
+    "Dinner is a chance to reconnect.",
+    "저녁 식사는 다시 가까워질 기회예요."
+   ],
+   "i": 13,
+   "a": "b8d694f98760.m4a",
+   "xa": "b2b7c80d06b5.m4a",
+   "ab": "55478fae4017.m4a",
+   "xab": "8f429d616393.m4a"
+  },
+  {
+   "w": "nutritionist",
+   "ipa": "/nuˈtrɪʃənɪst/",
+   "pos": "명사",
+   "ko": "영양사",
+   "ex": [
+    "She's a child nutritionist.",
+    "그녀는 아동 영양사예요."
+   ],
+   "i": 15,
+   "a": "a8a9631f6593.m4a",
+   "xa": "b63f72b1d77a.m4a",
+   "ab": "f1965acfd972.m4a",
+   "xab": "293f84561a84.m4a"
+  },
+  {
    "w": "ups and downs",
    "ipa": "/ʌps ən daʊnz/",
    "pos": "표현",
@@ -15,6 +60,36 @@
    "xa": "fe54ebb79cda.m4a",
    "ab": "af129d16f25f.m4a",
    "xab": "51c1370e67f9.m4a"
+  },
+  {
+   "w": "appetite",
+   "ipa": "/ˈæpɪtaɪt/",
+   "pos": "명사",
+   "ko": "식욕",
+   "ex": [
+    "My son has a big appetite.",
+    "우리 아들은 식욕이 왕성해요."
+   ],
+   "i": 17,
+   "a": "6beaaca2a175.m4a",
+   "xa": "b8b0adf09ab2.m4a",
+   "ab": "97b895f938f4.m4a",
+   "xab": "97812ff8727e.m4a"
+  },
+  {
+   "w": "all of a sudden",
+   "ipa": "/ɔːl əv ə ˈsʌdən/",
+   "pos": "숙어",
+   "ko": "갑자기",
+   "ex": [
+    "All of a sudden, it started to rain.",
+    "갑자기 비가 오기 시작했어요."
+   ],
+   "i": 17,
+   "a": "6a5b47022b04.m4a",
+   "xa": "63f2b3ead492.m4a",
+   "ab": "1d8a5772765e.m4a",
+   "xab": "7ec38869630d.m4a"
   },
   {
    "w": "mood",
@@ -33,6 +108,52 @@
    "xab": "159a21ca3ec7.m4a"
   },
   {
+   "w": "eating habits",
+   "ipa": "/ˈiːtɪŋ ˈhæbɪts/",
+   "pos": "명사",
+   "ko": "식습관",
+   "ex": [
+    "Good eating habits start young.",
+    "좋은 식습관은 어릴 때부터 시작돼요."
+   ],
+   "i": 26,
+   "a": "81e985610e21.m4a",
+   "xa": "cb1076675b3f.m4a",
+   "ab": "b47167356048.m4a",
+   "xab": "6f5b1778590d.m4a"
+  },
+  {
+   "w": "stress-free",
+   "ipa": "/ˌstres ˈfriː/",
+   "pos": "형용사",
+   "ko": "스트레스 없는",
+   "ex": [
+    "Here are some tips for stress-free family meals.",
+    "스트레스 없는 가족 식사를 위한 팁이에요."
+   ],
+   "i": 29,
+   "a": "6b653586d067.m4a",
+   "xa": "942d326d188f.m4a",
+   "ab": "e89227b292ae.m4a",
+   "xab": "5088bcf3bfa9.m4a"
+  },
+  {
+   "w": "pressure",
+   "ipa": "/ˈpreʃə/",
+   "pos": "동사",
+   "ko": "압박하다",
+   "ex": [
+    "Don't pressure your kids to eat everything.",
+    "아이들에게 다 먹으라고 압박하지 마세요."
+   ],
+   "find": "pressur",
+   "i": 31,
+   "a": "801c95f06a5f.m4a",
+   "xa": "f0d3c75c54db.m4a",
+   "ab": "33277d55b73b.m4a",
+   "xab": "35cd2f756f06.m4a"
+  },
+  {
    "w": "battleground",
    "ipa": "/ˈbætlɡraʊnd/",
    "pos": "명사",
@@ -46,6 +167,52 @@
    "xa": "5cf30f10c81b.m4a",
    "ab": "4a17c3993e12.m4a",
    "xab": "47c2616b64be.m4a"
+  },
+  {
+   "w": "trigger",
+   "ipa": "/ˈtrɪɡər/",
+   "pos": "동사",
+   "ko": "유발하다",
+   "ex": [
+    "Food can trigger a lot of tension.",
+    "음식이 많은 갈등을 유발할 수 있어요."
+   ],
+   "i": 38,
+   "a": "38f00464d24c.m4a",
+   "xa": "03d741ab2085.m4a",
+   "ab": "d77f9a68f16a.m4a",
+   "xab": "e8885529e6f5.m4a"
+  },
+  {
+   "w": "tension",
+   "ipa": "/ˈtenʃən/",
+   "pos": "명사",
+   "ko": "긴장, 갈등",
+   "ex": [
+    "There's some tension at dinner time.",
+    "저녁 시간엔 좀 긴장감이 있어요."
+   ],
+   "i": 38,
+   "a": "306c9436564e.m4a",
+   "xa": "25e99b99090b.m4a",
+   "ab": "b46b82a4421a.m4a",
+   "xab": "8c9eb36c6207.m4a"
+  },
+  {
+   "w": "It's up to you.",
+   "ipa": "/ɪts ʌp tə juː/",
+   "pos": "표현",
+   "ko": "네가 결정해, 너한테 달렸어",
+   "ex": [
+    "It's up to kids to decide whether to eat it.",
+    "먹을지 말지는 아이들이 정할 일이에요."
+   ],
+   "find": "up to (you|kids)",
+   "i": 40,
+   "a": "edf82ad557d3.m4a",
+   "xa": "dd810afc3a1d.m4a",
+   "ab": "f96ce10058f7.m4a",
+   "xab": "23eb431e3daa.m4a"
   },
   {
    "w": "a big deal",
@@ -80,6 +247,21 @@
    "xab": "b2bc86abb061.m4a"
   },
   {
+   "w": "struggle",
+   "ipa": "/ˈstrʌɡəl/",
+   "pos": "명사",
+   "ko": "힘든 일, 고생",
+   "ex": [
+    "It was quite a struggle at first.",
+    "처음엔 꽤 힘들었어요."
+   ],
+   "i": 46,
+   "a": "5c30910aeaa5.m4a",
+   "xa": "8e1be1d59ad4.m4a",
+   "ab": "1910461ba709.m4a",
+   "xab": "c4896b98388d.m4a"
+  },
+  {
    "w": "winning formula",
    "ipa": "/ˈwɪnɪŋ ˈfɔːmjələ/",
    "pos": "명사",
@@ -96,20 +278,36 @@
    "xab": "d5f74cb97492.m4a"
   },
   {
-   "w": "pressure",
-   "ipa": "/ˈpreʃə/",
+   "w": "restrict",
+   "ipa": "/rɪˈstrɪkt/",
+   "pos": "동사",
+   "ko": "제한하다",
+   "ex": [
+    "Her allergies restricted what she could eat.",
+    "알레르기 때문에 먹을 수 있는 게 제한됐어요."
+   ],
+   "find": "restrict(ed)?",
+   "i": 50,
+   "a": "09f8d9077b70.m4a",
+   "xa": "55a3a2f06037.m4a",
+   "ab": "6f552268a2d0.m4a",
+   "xab": "3547da29c613.m4a"
+  },
+  {
+   "w": "pressurise",
+   "ipa": "/ˈpreʃəraɪz/",
    "pos": "동사",
    "ko": "압박하다",
    "ex": [
-    "Don't pressure your kids to eat everything.",
-    "아이들에게 다 먹으라고 압박하지 마세요."
+    "Don't pressurise kids to finish their plate.",
+    "아이에게 다 먹으라고 압박하지 마세요."
    ],
-   "find": "pressur",
-   "i": 31,
-   "a": "801c95f06a5f.m4a",
-   "xa": "f0d3c75c54db.m4a",
-   "ab": "33277d55b73b.m4a",
-   "xab": "35cd2f756f06.m4a"
+   "find": "pressuris(e|ing)",
+   "i": 56,
+   "a": "5d8345e3ffba.m4a",
+   "xa": "c0be10f3ddda.m4a",
+   "ab": "6e23137358b1.m4a",
+   "xab": "195ae5167ff1.m4a"
   }
  ]
 }

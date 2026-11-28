@@ -2,6 +2,21 @@
  "videoId": "vxoPApiNZBU",
  "words": [
   {
+   "w": "greeting",
+   "ipa": "/ˈɡriːtɪŋ/",
+   "pos": "명사",
+   "ko": "인사(말)",
+   "ex": [
+    "Start your email with a simple greeting.",
+    "이메일은 간단한 인사로 시작하세요."
+   ],
+   "i": 5,
+   "a": "56ebaa508bb0.m4a",
+   "xa": "14cf566d9b51.m4a",
+   "ab": "ac0220bd2869.m4a",
+   "xab": "c75fb83b356d.m4a"
+  },
+  {
    "w": "put someone on the defensive",
    "ipa": "/ɒn ðə dɪˈfensɪv/",
    "pos": "표현",
@@ -18,6 +33,51 @@
    "xab": "807b0733006d.m4a"
   },
   {
+   "w": "formality",
+   "ipa": "/fɔːrˈmæləti/",
+   "pos": "명사",
+   "ko": "격식",
+   "ex": [
+    "The unnecessary formality annoys her.",
+    "쓸데없는 격식이 그녀를 짜증 나게 해요."
+   ],
+   "i": 6,
+   "a": "6b238582b011.m4a",
+   "xa": "f2c52298089b.m4a",
+   "ab": "d9fc55177b24.m4a",
+   "xab": "71625d6e03ab.m4a"
+  },
+  {
+   "w": "anonymous",
+   "ipa": "/əˈnɑːnɪməs/",
+   "pos": "형용사",
+   "ko": "익명의",
+   "ex": [
+    "We got an anonymous message.",
+    "익명의 메시지를 받았어요."
+   ],
+   "i": 7,
+   "a": "e318c99082e9.m4a",
+   "xa": "b9c2c516d4c1.m4a",
+   "ab": "072545df9ad5.m4a",
+   "xab": "da3a4584e35a.m4a"
+  },
+  {
+   "w": "carefully considered",
+   "ipa": "/ˈkerfəli kənˈsɪdərd/",
+   "pos": "표현",
+   "ko": "신중하게 생각한",
+   "ex": [
+    "I sent a carefully considered email.",
+    "신중하게 생각해서 쓴 이메일을 보냈어요."
+   ],
+   "i": 7,
+   "a": "376286cb3c60.m4a",
+   "xa": "b912c73570a7.m4a",
+   "ab": "eeb3dafd09c5.m4a",
+   "xab": "c9f537a8a89e.m4a"
+  },
+  {
    "w": "uncivil / incivility",
    "ipa": "/ʌnˈsɪvl/ /ˌɪnsəˈvɪləti/",
    "pos": "형용사·명사",
@@ -32,6 +92,67 @@
    "xa": "6bffd1236f22.m4a",
    "ab": "59351a65ccf3.m4a",
    "xab": "66620fcff168.m4a"
+  },
+  {
+   "w": "justify",
+   "ipa": "/ˈdʒʌstɪfaɪ/",
+   "pos": "동사",
+   "ko": "정당화하다, 이유를 대다",
+   "ex": [
+    "Can you justify the cost?",
+    "그 비용이 타당한 이유를 댈 수 있어요?"
+   ],
+   "i": 15,
+   "a": "feeb1bb934c8.m4a",
+   "xa": "14869ccafb1f.m4a",
+   "ab": "5c01a2747e8e.m4a",
+   "xab": "21f64848347a.m4a"
+  },
+  {
+   "w": "accomplish",
+   "ipa": "/əˈkɑːmplɪʃ/",
+   "pos": "동사",
+   "ko": "성취하다, 해내다",
+   "ex": [
+    "List five things you accomplished this week.",
+    "이번 주에 해낸 일 다섯 가지를 적으세요."
+   ],
+   "find": "accomplished",
+   "i": 15,
+   "a": "0ceb37a04773.m4a",
+   "xa": "94f92b77db95.m4a",
+   "ab": "b24c10fc182a.m4a",
+   "xab": "c2a6c765fe93.m4a"
+  },
+  {
+   "w": "resign",
+   "ipa": "/rɪˈzaɪn/",
+   "pos": "동사",
+   "ko": "사직하다",
+   "ex": [
+    "He decided to resign.",
+    "그는 사직하기로 했어요."
+   ],
+   "i": 16,
+   "a": "3e80ce3f1375.m4a",
+   "xa": "7567edbe88c5.m4a",
+   "ab": "d05c806bb5e5.m4a",
+   "xab": "8b4d8ac0c2bd.m4a"
+  },
+  {
+   "w": "fight-or-flight",
+   "ipa": "/ˌfaɪt ɔːr ˈflaɪt/",
+   "pos": "형용사",
+   "ko": "투쟁-도피(반응)의",
+   "ex": [
+    "Stress triggers a fight-or-flight response.",
+    "스트레스는 투쟁-도피 반응을 일으켜요."
+   ],
+   "i": 22,
+   "a": "d0722382299e.m4a",
+   "xa": "bcc6a9ca4fb2.m4a",
+   "ab": "85f997f3de91.m4a",
+   "xab": "eb6195cf856a.m4a"
   },
   {
    "w": "belittle",
@@ -65,6 +186,37 @@
    "xab": "ae97c5715db0.m4a"
   },
   {
+   "w": "hostile",
+   "ipa": "/ˈhɑːstəl/",
+   "pos": "형용사",
+   "ko": "적대적인",
+   "ex": [
+    "The email was hostile in tone.",
+    "그 이메일은 어조가 적대적이었어요."
+   ],
+   "i": 25,
+   "a": "bcf4952106c0.m4a",
+   "xa": "59ea1157a01b.m4a",
+   "ab": "1192dbdbedb5.m4a",
+   "xab": "4e99e41bee35.m4a"
+  },
+  {
+   "w": "withdraw",
+   "ipa": "/wɪðˈdrɔː/",
+   "pos": "동사",
+   "ko": "물러나다, 움츠러들다",
+   "ex": [
+    "Some people withdraw when they're stressed.",
+    "어떤 사람들은 스트레스를 받으면 움츠러들어요."
+   ],
+   "find": "withdraw(ing)?",
+   "i": 26,
+   "a": "b3b208b31c4e.m4a",
+   "xa": "d05204cc0247.m4a",
+   "ab": "a68303e00ad2.m4a",
+   "xab": "4c49f3ee84dd.m4a"
+  },
+  {
    "w": "get something off your plate",
    "ipa": "/ɒf jɔː pleɪt/",
    "pos": "표현",
@@ -79,6 +231,67 @@
    "xa": "0612a0b1da1d.m4a",
    "ab": "1a46e80f6769.m4a",
    "xab": "355887a7b2f1.m4a"
+  },
+  {
+   "w": "inferior",
+   "ipa": "/ɪnˈfɪriər/",
+   "pos": "형용사",
+   "ko": "열등한",
+   "ex": [
+    "He made me feel inferior.",
+    "그는 나를 열등하게 느끼게 했어요."
+   ],
+   "i": 29,
+   "a": "8bcbbdad8dd5.m4a",
+   "xa": "3bf35a7ee70b.m4a",
+   "ab": "baba2826f2ed.m4a",
+   "xab": "c5b61d50ff14.m4a"
+  },
+  {
+   "w": "give someone the credit",
+   "ipa": "/ɡɪv ðə ˈkredɪt/",
+   "pos": "숙어",
+   "ko": "~에게 공을 돌리다",
+   "ex": [
+    "The boss gave someone else the credit for my work.",
+    "상사가 내 일의 공을 다른 사람에게 돌렸어요."
+   ],
+   "find": "give(s)? someone else the credit|the credit",
+   "i": 30,
+   "a": "96d7092f0d9e.m4a",
+   "xa": "9fb3550f38ea.m4a",
+   "ab": "75a56f1b76bb.m4a",
+   "xab": "1894c4ac878f.m4a"
+  },
+  {
+   "w": "workload",
+   "ipa": "/ˈwɜːrkloʊd/",
+   "pos": "명사",
+   "ko": "업무량",
+   "ex": [
+    "My workload is too heavy.",
+    "업무량이 너무 많아요."
+   ],
+   "i": 33,
+   "a": "d4714135f76e.m4a",
+   "xa": "e44d92e51c1a.m4a",
+   "ab": "91f16b554b69.m4a",
+   "xab": "d7223556177d.m4a"
+  },
+  {
+   "w": "deadline",
+   "ipa": "/ˈdedlaɪn/",
+   "pos": "명사",
+   "ko": "마감",
+   "ex": [
+    "We're working to a deadline.",
+    "마감에 맞춰 일하고 있어요."
+   ],
+   "i": 34,
+   "a": "b80556141304.m4a",
+   "xa": "3d5978eb17b5.m4a",
+   "ab": "61bf77f3c674.m4a",
+   "xab": "fe1d7afb546f.m4a"
   },
   {
    "w": "frazzled",

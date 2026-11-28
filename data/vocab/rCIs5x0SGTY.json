@@ -17,6 +17,162 @@
    "xab": "34b89a7eef4a.m4a"
   },
   {
+   "w": "say no",
+   "ipa": "/seɪ nəʊ/",
+   "pos": "표현",
+   "ko": "거절하다",
+   "ex": [
+    "It's hard for me to say no to friends.",
+    "친구들한테 거절하기가 어려워요."
+   ],
+   "find": "say(s|ing)? ('|‘)?no",
+   "i": 5,
+   "a": "39d080029b95.m4a",
+   "xa": "5bb96d0c13b9.m4a",
+   "ab": "5d4c34e47e2c.m4a",
+   "xab": "428d85755046.m4a"
+  },
+  {
+   "w": "refuse",
+   "ipa": "/rɪˈfjuːz/",
+   "pos": "동사",
+   "ko": "거절하다",
+   "ex": [
+    "She refused to accept my idea.",
+    "그녀는 내 생각을 받아들이길 거절했어요."
+   ],
+   "find": "refus(e|ing)",
+   "i": 5,
+   "a": "1fe40ca274bd.m4a",
+   "xa": "c991a9cc25e1.m4a",
+   "ab": "e29722ffa053.m4a",
+   "xab": "8e357d696a4d.m4a"
+  },
+  {
+   "w": "get used to",
+   "ipa": "/ɡet juːst tə/",
+   "pos": "숙어",
+   "ko": "~에 익숙해지다",
+   "ex": [
+    "As you get older, you get used to it.",
+    "나이가 들면 익숙해져요."
+   ],
+   "i": 8,
+   "a": "283a059c24c9.m4a",
+   "xa": "c89e7619bbfa.m4a",
+   "ab": "7335c0cb2ea2.m4a",
+   "xab": "5b2d3c385235.m4a"
+  },
+  {
+   "w": "trend",
+   "ipa": "/trend/",
+   "pos": "명사",
+   "ko": "유행, 추세",
+   "ex": [
+    "It's a new internet trend.",
+    "새로운 인터넷 유행이에요."
+   ],
+   "i": 13,
+   "a": "6462dd6c4c33.m4a",
+   "xa": "bfe47bae68e4.m4a",
+   "ab": "2cfeaa1ea72d.m4a",
+   "xab": "c6b67c90709e.m4a"
+  },
+  {
+   "w": "face rejection",
+   "ipa": "/feɪs rɪˈdʒekʃən/",
+   "pos": "숙어",
+   "ko": "거절을 당하다, 거절에 맞서다",
+   "ex": [
+    "Many famous people faced rejection.",
+    "많은 유명인이 거절을 겪었어요."
+   ],
+   "find": "faced rejection|face rejection",
+   "i": 15,
+   "a": "4f1c3be0f664.m4a",
+   "xa": "c3713bb6f53e.m4a",
+   "ab": "3bea25a708ff.m4a",
+   "xab": "60bef0a47864.m4a"
+  },
+  {
+   "w": "failure",
+   "ipa": "/ˈfeɪljər/",
+   "pos": "명사",
+   "ko": "실패",
+   "ex": [
+    "His first film was not a failure.",
+    "그의 첫 영화는 실패가 아니었어요."
+   ],
+   "i": 16,
+   "a": "be5fcd3a7456.m4a",
+   "xa": "d9b6d29ea565.m4a",
+   "ab": "9cf90760d45b.m4a",
+   "xab": "6e67a66e719d.m4a"
+  },
+  {
+   "w": "stranger",
+   "ipa": "/ˈstreɪndʒər/",
+   "pos": "명사",
+   "ko": "낯선 사람",
+   "ex": [
+    "Don't talk to strangers.",
+    "낯선 사람과 말하지 마."
+   ],
+   "find": "strangers?",
+   "i": 20,
+   "a": "8ca715c17efd.m4a",
+   "xa": "56fdf2ef3c62.m4a",
+   "ab": "d8cea4c04898.m4a",
+   "xab": "7a01479dcc17.m4a"
+  },
+  {
+   "w": "get behind the wheel",
+   "ipa": "/ɡet bɪˈhaɪnd ðə wiːl/",
+   "pos": "숙어",
+   "ko": "운전대를 잡다",
+   "ex": [
+    "Can I get behind the wheel?",
+    "제가 운전해도 돼요?"
+   ],
+   "find": "behind the wheel",
+   "i": 31,
+   "a": "df59927d3905.m4a",
+   "xa": "0576ed387f27.m4a",
+   "ab": "9cac315a212e.m4a",
+   "xab": "852445ef63cc.m4a"
+  },
+  {
+   "w": "face my fears",
+   "ipa": "/feɪs maɪ fɪrz/",
+   "pos": "숙어",
+   "ko": "두려움에 맞서다",
+   "ex": [
+    "I want to face my fears.",
+    "두려움에 맞서고 싶어요."
+   ],
+   "find": "face (my|your) fears",
+   "i": 33,
+   "a": "b1390fed7603.m4a",
+   "xa": "9618a501dfa9.m4a",
+   "ab": "340bf2de10b9.m4a",
+   "xab": "091835a8b5df.m4a"
+  },
+  {
+   "w": "have a nap",
+   "ipa": "/hæv ə næp/",
+   "pos": "숙어",
+   "ko": "낮잠을 자다",
+   "ex": [
+    "I'm going to have a nap.",
+    "낮잠 좀 잘게요."
+   ],
+   "i": 35,
+   "a": "98241ba0c62f.m4a",
+   "xa": "a3ee1250e27d.m4a",
+   "ab": "c755e5422ed6.m4a",
+   "xab": "271846ad809a.m4a"
+  },
+  {
    "w": "spike",
    "ipa": "/spaɪk/",
    "pos": "동사",
@@ -31,6 +187,21 @@
    "xa": "83c68bdfe0ba.m4a",
    "ab": "327f317add02.m4a",
    "xab": "066dc018b319.m4a"
+  },
+  {
+   "w": "adrenaline",
+   "ipa": "/əˈdrenəlɪn/",
+   "pos": "명사",
+   "ko": "아드레날린",
+   "ex": [
+    "I felt my adrenaline spiking.",
+    "아드레날린이 치솟는 게 느껴졌어요."
+   ],
+   "i": 40,
+   "a": "498d195994e4.m4a",
+   "xa": "87ff223cfffa.m4a",
+   "ab": "b9c9a9a39249.m4a",
+   "xab": "322e11ec070d.m4a"
   },
   {
    "w": "socially anxious",
@@ -65,6 +236,22 @@
    "xab": "bb2f663bf352.m4a"
   },
   {
+   "w": "criticism",
+   "ipa": "/ˈkrɪtɪsɪzəm/",
+   "pos": "명사",
+   "ko": "비판",
+   "ex": [
+    "There are some criticisms of the videos.",
+    "그 영상들에 대한 비판도 있어요."
+   ],
+   "find": "criticisms?",
+   "i": 53,
+   "a": "14a789334eca.m4a",
+   "xa": "4e982ec2f08c.m4a",
+   "ab": "6d6ddc1950fe.m4a",
+   "xab": "06c99ddbeacb.m4a"
+  },
+  {
    "w": "perfectionism",
    "ipa": "/pəˈfekʃənɪzəm/",
    "pos": "명사",
@@ -81,20 +268,50 @@
    "xab": "8c310bd50993.m4a"
   },
   {
-   "w": "say no",
-   "ipa": "/seɪ nəʊ/",
-   "pos": "표현",
-   "ko": "거절하다",
+   "w": "appraise",
+   "ipa": "/əˈpreɪz/",
+   "pos": "동사",
+   "ko": "평가하다",
    "ex": [
-    "It's hard for me to say no to friends.",
-    "친구들한테 거절하기가 어려워요."
+    "People worry about how others appraise them.",
+    "사람들은 남들이 자신을 어떻게 평가할지 걱정해요."
    ],
-   "find": "say(s|ing)? ('|‘)?no",
-   "i": 5,
-   "a": "39d080029b95.m4a",
-   "xa": "5bb96d0c13b9.m4a",
-   "ab": "5d4c34e47e2c.m4a",
-   "xab": "428d85755046.m4a"
+   "i": 59,
+   "a": "fcc000094b94.m4a",
+   "xa": "5cbf8b68731d.m4a",
+   "ab": "4cf400c6ddbf.m4a",
+   "xab": "3a80c270191d.m4a"
+  },
+  {
+   "w": "deliberately",
+   "ipa": "/dɪˈlɪbərətli/",
+   "pos": "부사",
+   "ko": "일부러, 의도적으로",
+   "ex": [
+    "He deliberately looked for rejection.",
+    "그는 일부러 거절을 찾아 나섰어요."
+   ],
+   "i": 65,
+   "a": "9033aa1d34fc.m4a",
+   "xa": "791fe8b72008.m4a",
+   "ab": "1e62139ae766.m4a",
+   "xab": "d078336a6db8.m4a"
+  },
+  {
+   "w": "discovery",
+   "ipa": "/dɪˈskʌvəri/",
+   "pos": "명사",
+   "ko": "발견",
+   "ex": [
+    "It can lead to surprising discoveries.",
+    "놀라운 발견으로 이어질 수 있어요."
+   ],
+   "find": "discover(y|ies)",
+   "i": 65,
+   "a": "19ef90274da5.m4a",
+   "xa": "5f3c900ff64d.m4a",
+   "ab": "e6ed70e385b8.m4a",
+   "xab": "afd1abaaa4e1.m4a"
   }
  ]
 }

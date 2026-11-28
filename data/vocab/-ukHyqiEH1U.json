@@ -2,6 +2,145 @@
  "videoId": "-ukHyqiEH1U",
  "words": [
   {
+   "w": "vaccine",
+   "ipa": "/ˈvæksiːn/",
+   "pos": "명사",
+   "ko": "백신",
+   "ex": [
+    "Is there a vaccine for this virus?",
+    "이 바이러스에 백신이 있어요?"
+   ],
+   "find": "vaccines?",
+   "i": 1,
+   "a": "60ab000644fa.m4a",
+   "xa": "812c21be037b.m4a",
+   "ab": "775ba614116d.m4a",
+   "xab": "9dc66e57b917.m4a"
+  },
+  {
+   "w": "injection",
+   "ipa": "/ɪnˈdʒekʃən/",
+   "pos": "명사",
+   "ko": "주사",
+   "ex": [
+    "I had an injection before my trip.",
+    "여행 전에 주사를 맞았어요."
+   ],
+   "find": "injections?",
+   "i": 2,
+   "a": "4c01fb3732c6.m4a",
+   "xa": "e38d2a4af47f.m4a",
+   "ab": "a80e3fdb3f30.m4a",
+   "xab": "cb7241872a61.m4a"
+  },
+  {
+   "w": "disease",
+   "ipa": "/dɪˈziːz/",
+   "pos": "명사",
+   "ko": "질병",
+   "ex": [
+    "Vaccines protect you from diseases.",
+    "백신은 질병으로부터 보호해 줘요."
+   ],
+   "find": "diseases?",
+   "i": 2,
+   "a": "67eefbd97729.m4a",
+   "xa": "af8883be6144.m4a",
+   "ab": "3f083881f346.m4a",
+   "xab": "cfa2f079c24d.m4a"
+  },
+  {
+   "w": "cure",
+   "ipa": "/kjʊr/",
+   "pos": "동사",
+   "ko": "치료하다, 낫게 하다",
+   "ex": [
+    "Could vaccines cure cancer?",
+    "백신이 암을 치료할 수 있을까요?"
+   ],
+   "i": 6,
+   "a": "77bf4ac06ef7.m4a",
+   "xa": "ee5a71efa2c6.m4a",
+   "ab": "7eabfda0e146.m4a",
+   "xab": "c1e2bb18563b.m4a"
+  },
+  {
+   "w": "treatment",
+   "ipa": "/ˈtriːtmənt/",
+   "pos": "명사",
+   "ko": "치료",
+   "ex": [
+    "There are many cancer treatments.",
+    "암 치료법은 많아요."
+   ],
+   "find": "treatments?",
+   "i": 16,
+   "a": "f893a0072f8e.m4a",
+   "xa": "abc232622d7e.m4a",
+   "ab": "5d00e116dbcc.m4a",
+   "xab": "c5f744f73378.m4a"
+  },
+  {
+   "w": "side effects",
+   "ipa": "/saɪd ɪˈfekts/",
+   "pos": "명사",
+   "ko": "부작용",
+   "ex": [
+    "This medicine has a few side effects.",
+    "이 약은 부작용이 좀 있어요."
+   ],
+   "i": 16,
+   "a": "ce1f55bfcfbb.m4a",
+   "xa": "8f4d02944654.m4a",
+   "ab": "dcc3a62efe63.m4a",
+   "xab": "8fc37a583bf1.m4a"
+  },
+  {
+   "w": "immune system",
+   "ipa": "/ɪˈmjuːn ˈsɪstəm/",
+   "pos": "명사",
+   "ko": "면역 체계",
+   "ex": [
+    "Sleep helps your immune system.",
+    "잠은 면역 체계에 도움이 돼요."
+   ],
+   "i": 17,
+   "a": "326ca3afa070.m4a",
+   "xa": "34649527e3f2.m4a",
+   "ab": "616eb4a3656e.m4a",
+   "xab": "8aef8ae9305a.m4a"
+  },
+  {
+   "w": "effective",
+   "ipa": "/ɪˈfektɪv/",
+   "pos": "형용사",
+   "ko": "효과적인",
+   "ex": [
+    "This is a very effective treatment.",
+    "이건 아주 효과적인 치료예요."
+   ],
+   "i": 17,
+   "a": "d9ce1a4fd862.m4a",
+   "xa": "f01805d4889a.m4a",
+   "ab": "f7164289f3b3.m4a",
+   "xab": "b5847e8c73d2.m4a"
+  },
+  {
+   "w": "hopeful",
+   "ipa": "/ˈhoʊpfəl/",
+   "pos": "형용사",
+   "ko": "희망적인, 기대하는",
+   "ex": [
+    "Scientists are hopeful about the new vaccine.",
+    "과학자들은 새 백신에 기대를 걸고 있어요."
+   ],
+   "i": 18,
+   "a": "68ae491dfb7f.m4a",
+   "xa": "85e8dfa672e5.m4a",
+   "ab": "6c5937a20ad7.m4a",
+   "xab": "80872a9223a2.m4a"
+  },
+  {
    "w": "a long time coming",
    "ipa": "/ə lɒŋ taɪm ˈkʌmɪŋ/",
    "pos": "표현",
@@ -49,6 +188,83 @@
    "xab": "5bcfb6d63674.m4a"
   },
   {
+   "w": "space",
+   "ipa": "/speɪs/",
+   "pos": "명사",
+   "ko": "(연구) 분야",
+   "ex": [
+    "She's an expert in the AI space.",
+    "그녀는 AI 분야 전문가예요."
+   ],
+   "find": "\\bspace\\b",
+   "i": 23,
+   "a": "07c34160be4f.m4a",
+   "xa": "2275ca0350d3.m4a",
+   "ab": "dc8cfa327cca.m4a",
+   "xab": "7d8bae51c842.m4a"
+  },
+  {
+   "w": "encouraging",
+   "ipa": "/ɪnˈkɜːrɪdʒɪŋ/",
+   "pos": "형용사",
+   "ko": "고무적인, 희망적인",
+   "ex": [
+    "The results are very encouraging.",
+    "결과가 아주 고무적이에요."
+   ],
+   "i": 23,
+   "a": "9ee4e941ae24.m4a",
+   "xa": "1b0bcacdfe67.m4a",
+   "ab": "9a215fd6f1c8.m4a",
+   "xab": "ca882a4213ba.m4a"
+  },
+  {
+   "w": "significant progress",
+   "ipa": "/sɪɡˈnɪfɪkənt ˈprɑːɡres/",
+   "pos": "명사",
+   "ko": "상당한 진전",
+   "ex": [
+    "We've made significant progress this year.",
+    "올해 상당한 진전을 이뤘어요."
+   ],
+   "i": 29,
+   "a": "318f54e5600d.m4a",
+   "xa": "a3656f8f7a01.m4a",
+   "ab": "61961db03fa4.m4a",
+   "xab": "40bb740305ac.m4a"
+  },
+  {
+   "w": "tumour",
+   "ipa": "/ˈtuːmər/",
+   "pos": "명사",
+   "ko": "종양",
+   "ex": [
+    "The doctors removed the tumour.",
+    "의사들이 종양을 제거했어요."
+   ],
+   "i": 32,
+   "a": "652a414a2e7a.m4a",
+   "xa": "6421d91713ac.m4a",
+   "ab": "efa8b1dfa902.m4a",
+   "xab": "873b526d6300.m4a"
+  },
+  {
+   "w": "recognise",
+   "ipa": "/ˈrekəɡnaɪz/",
+   "pos": "동사",
+   "ko": "알아보다, 인식하다",
+   "ex": [
+    "The immune system recognises the cancer cells.",
+    "면역 체계가 암세포를 알아봐요."
+   ],
+   "find": "recognis(e|ed|ing)",
+   "i": 38,
+   "a": "ea59ebd1c332.m4a",
+   "xa": "a26a00cdf5b6.m4a",
+   "ab": "8338f65311ab.m4a",
+   "xab": "272ed2d29be2.m4a"
+  },
+  {
    "w": "prime",
    "ipa": "/praɪm/",
    "pos": "동사",
@@ -63,6 +279,22 @@
    "xa": "0538a90bda72.m4a",
    "ab": "0c3fdb7f58d8.m4a",
    "xab": "1ce2772fb7ab.m4a"
+  },
+  {
+   "w": "trial",
+   "ipa": "/ˈtraɪəl/",
+   "pos": "명사",
+   "ko": "(임상) 시험",
+   "ex": [
+    "More trials are needed.",
+    "시험이 더 필요해요."
+   ],
+   "find": "trials?",
+   "i": 46,
+   "a": "43c29c84763f.m4a",
+   "xa": "c1ef05733a82.m4a",
+   "ab": "a909ca1efecd.m4a",
+   "xab": "554118517ed2.m4a"
   },
   {
    "w": "promise",
@@ -81,36 +313,19 @@
    "xab": "461f04b7975d.m4a"
   },
   {
-   "w": "vaccine",
-   "ipa": "/ˈvæksiːn/",
-   "pos": "명사",
-   "ko": "백신",
+   "w": "extraordinary",
+   "ipa": "/ɪkˈstrɔːrdəneri/",
+   "pos": "형용사",
+   "ko": "놀라운, 비범한",
    "ex": [
-    "Is there a vaccine for this virus?",
-    "이 바이러스에 백신이 있어요?"
+    "It's an extraordinary technology.",
+    "놀라운 기술이에요."
    ],
-   "find": "vaccines?",
-   "i": 1,
-   "a": "60ab000644fa.m4a",
-   "xa": "812c21be037b.m4a",
-   "ab": "775ba614116d.m4a",
-   "xab": "9dc66e57b917.m4a"
-  },
-  {
-   "w": "space",
-   "ipa": "/speɪs/",
-   "pos": "명사",
-   "ko": "(연구) 분야",
-   "ex": [
-    "She's an expert in the AI space.",
-    "그녀는 AI 분야 전문가예요."
-   ],
-   "find": "\\bspace\\b",
-   "i": 23,
-   "a": "07c34160be4f.m4a",
-   "xa": "2275ca0350d3.m4a",
-   "ab": "dc8cfa327cca.m4a",
-   "xab": "7d8bae51c842.m4a"
+   "i": 51,
+   "a": "5f3f9e8a8e47.m4a",
+   "xa": "9b02ff603a84.m4a",
+   "ab": "02e28fffbb0f.m4a",
+   "xab": "40f6c421c561.m4a"
   }
  ]
 }

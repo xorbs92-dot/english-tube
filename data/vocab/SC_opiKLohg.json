@@ -18,6 +18,68 @@
    "xab": "7d3e2305a0a8.m4a"
   },
   {
+   "w": "controversial",
+   "ipa": "/ˌkɑːntrəˈvɜːrʃəl/",
+   "pos": "형용사",
+   "ko": "논란이 많은",
+   "ex": [
+    "Driverless cars are a controversial technology.",
+    "자율주행차는 논란이 많은 기술이에요."
+   ],
+   "i": 3,
+   "a": "d4156b8b3c2a.m4a",
+   "xa": "61eb2d20fa2b.m4a",
+   "ab": "81e4cfdd9a2c.m4a",
+   "xab": "41f6dbe70dc5.m4a"
+  },
+  {
+   "w": "autonomous",
+   "ipa": "/ɔːˈtɑːnəməs/",
+   "pos": "형용사",
+   "ko": "자율적인",
+   "ex": [
+    "Autonomous cars don't need a driver.",
+    "자율주행차는 운전자가 필요 없어요."
+   ],
+   "i": 3,
+   "a": "cf1771a36247.m4a",
+   "xa": "c47830c33e9d.m4a",
+   "ab": "53a16b146f91.m4a",
+   "xab": "431efe729929.m4a"
+  },
+  {
+   "w": "pedestrian",
+   "ipa": "/pəˈdestriən/",
+   "pos": "명사",
+   "ko": "보행자",
+   "ex": [
+    "Pedestrians should use the crossing.",
+    "보행자는 횡단보도를 이용해야 해요."
+   ],
+   "find": "pedestrians?",
+   "i": 4,
+   "a": "eef2ab0f74de.m4a",
+   "xa": "ad430f4dcc20.m4a",
+   "ab": "c1189899c965.m4a",
+   "xab": "9606c163bc15.m4a"
+  },
+  {
+   "w": "cyclist",
+   "ipa": "/ˈsaɪklɪst/",
+   "pos": "명사",
+   "ko": "자전거 타는 사람",
+   "ex": [
+    "There are more cyclists in the city now.",
+    "요즘 도시에 자전거 타는 사람이 더 많아요."
+   ],
+   "find": "cyclists?",
+   "i": 4,
+   "a": "83fa809fe44f.m4a",
+   "xa": "0c28c50c14fc.m4a",
+   "ab": "bcf576925d1a.m4a",
+   "xab": "f299aab2844c.m4a"
+  },
+  {
    "w": "eye contact",
    "ipa": "/aɪ ˈkɒntækt/",
    "pos": "명사",
@@ -49,6 +111,96 @@
    "xab": "0ca4846aaa77.m4a"
   },
   {
+   "w": "negotiate",
+   "ipa": "/nɪˈɡoʊʃieɪt/",
+   "pos": "동사",
+   "ko": "협상하다, (서로) 조율하다",
+   "ex": [
+    "How do you negotiate with a car with no driver?",
+    "운전자 없는 차와 어떻게 조율하죠?"
+   ],
+   "i": 9,
+   "a": "31dc5b062f95.m4a",
+   "xa": "58612bd9b186.m4a",
+   "ab": "6fcd87403f0f.m4a",
+   "xab": "b666ed6463c8.m4a"
+  },
+  {
+   "w": "cross the road",
+   "ipa": "/krɔːs ðə roʊd/",
+   "pos": "숙어",
+   "ko": "길을 건너다",
+   "ex": [
+    "Look both ways before you cross the road.",
+    "길 건너기 전에 양쪽을 살펴."
+   ],
+   "i": 10,
+   "a": "50c4d3b53500.m4a",
+   "xa": "f4937c0c2d04.m4a",
+   "ab": "ad253faa79bf.m4a",
+   "xab": "e3fbb3d51fb3.m4a"
+  },
+  {
+   "w": "gesture",
+   "ipa": "/ˈdʒestʃər/",
+   "pos": "명사",
+   "ko": "몸짓, 제스처",
+   "ex": [
+    "Waving is a gesture for saying hello.",
+    "손 흔들기는 인사하는 몸짓이에요."
+   ],
+   "i": 14,
+   "a": "07128d770a2c.m4a",
+   "xa": "f7f08bdb9222.m4a",
+   "ab": "633aa70148aa.m4a",
+   "xab": "61eb8bb60f24.m4a"
+  },
+  {
+   "w": "as yet",
+   "ipa": "/æz jet/",
+   "pos": "숙어",
+   "ko": "아직(까지는)",
+   "ex": [
+    "As yet, there are no driverless cars in London.",
+    "아직 런던엔 자율주행차가 없어요."
+   ],
+   "i": 15,
+   "a": "741f6c6a709c.m4a",
+   "xa": "fe2a71cb292a.m4a",
+   "ab": "bf9eda356960.m4a",
+   "xab": "ad264c22d69c.m4a"
+  },
+  {
+   "w": "oncoming",
+   "ipa": "/ˈɑːnkʌmɪŋ/",
+   "pos": "형용사",
+   "ko": "다가오는",
+   "ex": [
+    "Watch out for oncoming traffic.",
+    "다가오는 차량을 조심하세요."
+   ],
+   "i": 29,
+   "a": "2469fd697d24.m4a",
+   "xa": "ebb2f3cae176.m4a",
+   "ab": "c9e441c8a3a9.m4a",
+   "xab": "8267ebcfbc97.m4a"
+  },
+  {
+   "w": "visible",
+   "ipa": "/ˈvɪzəbəl/",
+   "pos": "형용사",
+   "ko": "눈에 보이는",
+   "ex": [
+    "Wear bright clothes to be more visible.",
+    "눈에 더 잘 띄게 밝은 옷을 입으세요."
+   ],
+   "i": 29,
+   "a": "c984d0e4e00a.m4a",
+   "xa": "7fc067429a70.m4a",
+   "ab": "22d455436c04.m4a",
+   "xab": "fe6dcca7cc2e.m4a"
+  },
+  {
    "w": "alert",
    "ipa": "/əˈlɜːt/",
    "pos": "동사",
@@ -62,6 +214,22 @@
    "xa": "bfe9a5ad144a.m4a",
    "ab": "c2ef896fc97b.m4a",
    "xab": "1db98efbdd99.m4a"
+  },
+  {
+   "w": "intention",
+   "ipa": "/ɪnˈtenʃən/",
+   "pos": "명사",
+   "ko": "의도",
+   "ex": [
+    "What are the car's intentions?",
+    "그 차의 의도가 뭐예요?"
+   ],
+   "find": "intentions?",
+   "i": 31,
+   "a": "4cf793fc3641.m4a",
+   "xa": "564fe62dd243.m4a",
+   "ab": "4d39e0b57df8.m4a",
+   "xab": "6d12688b456c.m4a"
   },
   {
    "w": "animation",
@@ -95,6 +263,36 @@
    "xab": "79feeb6758b7.m4a"
   },
   {
+   "w": "suitable",
+   "ipa": "/ˈsuːtəbəl/",
+   "pos": "형용사",
+   "ko": "적합한",
+   "ex": [
+    "This film isn't suitable for children.",
+    "이 영화는 아이들에게 적합하지 않아요."
+   ],
+   "i": 39,
+   "a": "0fd9eb74ad5d.m4a",
+   "xa": "42dceceee02e.m4a",
+   "ab": "87523b5baf83.m4a",
+   "xab": "76ea8b806b70.m4a"
+  },
+  {
+   "w": "traffic lights",
+   "ipa": "/ˈtræfɪk laɪts/",
+   "pos": "명사",
+   "ko": "신호등",
+   "ex": [
+    "Turn left at the traffic lights.",
+    "신호등에서 좌회전하세요."
+   ],
+   "i": 42,
+   "a": "aaa1184f2e75.m4a",
+   "xa": "ac796f92fb3a.m4a",
+   "ab": "3c3b9c9e8367.m4a",
+   "xab": "5b5de1a05299.m4a"
+  },
+  {
    "w": "jaywalking",
    "ipa": "/ˈdʒeɪwɔːkɪŋ/",
    "pos": "명사",
@@ -109,6 +307,21 @@
    "xa": "2267a3b2ebd2.m4a",
    "ab": "7b31c2631c59.m4a",
    "xab": "6e5ce6abe65e.m4a"
+  },
+  {
+   "w": "illegal",
+   "ipa": "/ɪˈliːɡəl/",
+   "pos": "형용사",
+   "ko": "불법의",
+   "ex": [
+    "Jaywalking is illegal in South Korea.",
+    "한국에서는 무단횡단이 불법이에요."
+   ],
+   "i": 48,
+   "a": "44a5712db12b.m4a",
+   "xa": "517457f54c90.m4a",
+   "ab": "f3694f08a9d8.m4a",
+   "xab": "4914803a2f47.m4a"
   }
  ]
 }

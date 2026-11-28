@@ -2,6 +2,115 @@
  "videoId": "npka43vhwNo",
  "words": [
   {
+   "w": "air conditioning",
+   "ipa": "/ˈer kənˌdɪʃənɪŋ/",
+   "pos": "명사",
+   "ko": "에어컨, 냉방",
+   "ex": [
+    "Does your office have air conditioning?",
+    "사무실에 에어컨 있어요?"
+   ],
+   "i": 3,
+   "a": "8cea857c909a.m4a",
+   "xa": "464ed2910ab6.m4a",
+   "ab": "3ac9f7ef4e4f.m4a",
+   "xab": "097f9eb88414.m4a"
+  },
+  {
+   "w": "fan",
+   "ipa": "/fæn/",
+   "pos": "명사",
+   "ko": "선풍기",
+   "ex": [
+    "I bought a big fan for the summer.",
+    "여름용으로 큰 선풍기를 샀어요."
+   ],
+   "find": "fans?",
+   "i": 6,
+   "a": "d8127bd9eb83.m4a",
+   "xa": "cd279ac63e04.m4a",
+   "ab": "72f75a56ab63.m4a",
+   "xab": "8b6dce119bda.m4a"
+  },
+  {
+   "w": "do its job",
+   "ipa": "/duː ɪts dʒɑːb/",
+   "pos": "숙어",
+   "ko": "제 역할을 하다",
+   "ex": [
+    "The fan didn't always do its job.",
+    "선풍기가 늘 제 역할을 한 건 아니었어요."
+   ],
+   "find": "do (its|their) job",
+   "i": 6,
+   "a": "14f4d76866cb.m4a",
+   "xa": "b4812596e139.m4a",
+   "ab": "729775018203.m4a",
+   "xab": "5d3928ec7b74.m4a"
+  },
+  {
+   "w": "cope",
+   "ipa": "/koʊp/",
+   "pos": "동사",
+   "ko": "대처하다",
+   "ex": [
+    "How do you cope with the heat?",
+    "더위에 어떻게 대처해요?"
+   ],
+   "i": 10,
+   "a": "9e3f0d6d20c7.m4a",
+   "xa": "b766db9bc992.m4a",
+   "ab": "c5fb1aee1e87.m4a",
+   "xab": "016e916cd124.m4a"
+  },
+  {
+   "w": "predict",
+   "ipa": "/prɪˈdɪkt/",
+   "pos": "동사",
+   "ko": "예측하다",
+   "ex": [
+    "Experts predict more hot summers.",
+    "전문가들은 더운 여름이 더 많아질 거라고 예측해요."
+   ],
+   "find": "predict(ing)?",
+   "i": 12,
+   "a": "4485b517ade5.m4a",
+   "xa": "32df35a0f473.m4a",
+   "ab": "6327f6976145.m4a",
+   "xab": "47e33bc6ac07.m4a"
+  },
+  {
+   "w": "install",
+   "ipa": "/ɪnˈstɔːl/",
+   "pos": "동사",
+   "ko": "설치하다",
+   "ex": [
+    "We installed a new air conditioner.",
+    "새 에어컨을 설치했어요."
+   ],
+   "find": "install(ed)?",
+   "i": 12,
+   "a": "69664e4a0cb5.m4a",
+   "xa": "d81f373c334b.m4a",
+   "ab": "3af6a78ef4b7.m4a",
+   "xab": "348c081c8e57.m4a"
+  },
+  {
+   "w": "originally",
+   "ipa": "/əˈrɪdʒənəli/",
+   "pos": "부사",
+   "ko": "원래",
+   "ex": [
+    "What was it originally used for?",
+    "원래 무엇에 쓰였을까요?"
+   ],
+   "i": 15,
+   "a": "db3c433b4016.m4a",
+   "xa": "86a3e6c07637.m4a",
+   "ab": "3a0b9104d95f.m4a",
+   "xab": "efa38d893c53.m4a"
+  },
+  {
    "w": "life-saving",
    "ipa": "/ˈlaɪf seɪvɪŋ/",
    "pos": "형용사",
@@ -33,6 +142,52 @@
    "xab": "f9ff9b40c3a6.m4a"
   },
   {
+   "w": "make the point",
+   "ipa": "/meɪk ðə pɔɪnt/",
+   "pos": "숙어",
+   "ko": "주장하다, 요점을 말하다",
+   "ex": [
+    "She makes the point that cities need more trees.",
+    "그녀는 도시에 나무가 더 필요하다고 주장해요."
+   ],
+   "find": "makes the point",
+   "i": 30,
+   "a": "f4d923c6b53c.m4a",
+   "xa": "965beab804a2.m4a",
+   "ab": "8f38cd1ab72d.m4a",
+   "xab": "ff00dff56220.m4a"
+  },
+  {
+   "w": "go-to",
+   "ipa": "/ˈɡoʊ tuː/",
+   "pos": "형용사",
+   "ko": "늘 의지하는, 가장 먼저 찾는",
+   "ex": [
+    "Pasta is my go-to dinner.",
+    "파스타는 내가 늘 해 먹는 저녁이에요."
+   ],
+   "i": 36,
+   "a": "edf7a3cbbf62.m4a",
+   "xa": "18c4d5b286ad.m4a",
+   "ab": "613b58127b1f.m4a",
+   "xab": "0c49fb79361b.m4a"
+  },
+  {
+   "w": "prolonged",
+   "ipa": "/prəˈlɔːŋd/",
+   "pos": "형용사",
+   "ko": "장기간의, 오래 계속되는",
+   "ex": [
+    "Prolonged heat is dangerous.",
+    "오래 계속되는 더위는 위험해요."
+   ],
+   "i": 36,
+   "a": "692b7f1b6cfb.m4a",
+   "xa": "07b237f4d054.m4a",
+   "ab": "8f4c00b9bd23.m4a",
+   "xab": "a0ec0e7c973a.m4a"
+  },
+  {
    "w": "the grid",
    "ipa": "/ðə ɡrɪd/",
    "pos": "명사",
@@ -49,6 +204,36 @@
    "xab": "d1cd0e923cd2.m4a"
   },
   {
+   "w": "emissions",
+   "ipa": "/ɪˈmɪʃənz/",
+   "pos": "명사",
+   "ko": "배출(량)",
+   "ex": [
+    "We need to reduce carbon emissions.",
+    "탄소 배출을 줄여야 해요."
+   ],
+   "i": 39,
+   "a": "845dcd7d88f1.m4a",
+   "xa": "0a55bbff36c3.m4a",
+   "ab": "7a94db876b50.m4a",
+   "xab": "200aeac85054.m4a"
+  },
+  {
+   "w": "detrimental",
+   "ipa": "/ˌdetrɪˈmentəl/",
+   "pos": "형용사",
+   "ko": "해로운",
+   "ex": [
+    "Too much sugar is detrimental to your health.",
+    "설탕을 너무 많이 먹으면 건강에 해로워요."
+   ],
+   "i": 40,
+   "a": "c6c70234f88f.m4a",
+   "xa": "6afe268e57c6.m4a",
+   "ab": "2d169499c4f8.m4a",
+   "xab": "02bc7d344ae1.m4a"
+  },
+  {
    "w": "vicious cycle",
    "ipa": "/ˌvɪʃəs ˈsaɪkl/",
    "pos": "명사",
@@ -63,6 +248,22 @@
    "xa": "c26ff5d28ec8.m4a",
    "ab": "98f03663d808.m4a",
    "xab": "433d86f98170.m4a"
+  },
+  {
+   "w": "power cut",
+   "ipa": "/ˈpaʊər kʌt/",
+   "pos": "명사",
+   "ko": "정전",
+   "ex": [
+    "There was a power cut last night.",
+    "어젯밤 정전이 됐어요."
+   ],
+   "find": "power cuts?",
+   "i": 48,
+   "a": "e28910a5c325.m4a",
+   "xa": "cc2e28eb0047.m4a",
+   "ab": "68ce14c08221.m4a",
+   "xab": "53c4bbd1406a.m4a"
   },
   {
    "w": "passive cooling",
@@ -95,6 +296,36 @@
    "xa": "a3a540856042.m4a",
    "ab": "689402bc7a07.m4a",
    "xab": "183021cd6d73.m4a"
+  },
+  {
+   "w": "sustainable",
+   "ipa": "/səˈsteɪnəbəl/",
+   "pos": "형용사",
+   "ko": "지속 가능한",
+   "ex": [
+    "We need sustainable energy.",
+    "지속 가능한 에너지가 필요해요."
+   ],
+   "i": 65,
+   "a": "9924e050ad6a.m4a",
+   "xa": "3671c6f01fb4.m4a",
+   "ab": "c3b0193aca58.m4a",
+   "xab": "9ea4836780a8.m4a"
+  },
+  {
+   "w": "a wild guess",
+   "ipa": "/ə waɪld ɡes/",
+   "pos": "숙어",
+   "ko": "막연한 추측, 찍기",
+   "ex": [
+    "I don't know. I'll take a wild guess.",
+    "모르겠어요. 그냥 찍어 볼게요."
+   ],
+   "i": 69,
+   "a": "09959892f2f2.m4a",
+   "xa": "20a70227640e.m4a",
+   "ab": "4c324ad36273.m4a",
+   "xab": "37150f72de49.m4a"
   }
  ]
 }

@@ -2,6 +2,115 @@
  "videoId": "CelIpn03m1w",
  "words": [
   {
+   "w": "jewellery",
+   "ipa": "/ˈdʒuːəlri/",
+   "pos": "명사",
+   "ko": "장신구, 보석류",
+   "ex": [
+    "She wears a lot of gold jewellery.",
+    "그녀는 금 장신구를 많이 해요."
+   ],
+   "i": 4,
+   "a": "484a584bdd02.m4a",
+   "xa": "93978900cc34.m4a",
+   "ab": "2c86f76a9574.m4a",
+   "xab": "78da4c552031.m4a"
+  },
+  {
+   "w": "investor",
+   "ipa": "/ɪnˈvestər/",
+   "pos": "명사",
+   "ko": "투자자",
+   "ex": [
+    "Gold is bought by investors and banks.",
+    "금은 투자자와 은행이 사들여요."
+   ],
+   "find": "investors?",
+   "i": 6,
+   "a": "d46db7fe5b1e.m4a",
+   "xa": "82fabefe39ee.m4a",
+   "ab": "96955a60ccce.m4a",
+   "xab": "128d2fe49c7a.m4a"
+  },
+  {
+   "w": "go up and down",
+   "ipa": "/ɡoʊ ʌp ən daʊn/",
+   "pos": "숙어",
+   "ko": "오르락내리락하다",
+   "ex": [
+    "Prices go up and down all the time.",
+    "가격은 늘 오르락내리락해요."
+   ],
+   "find": "gone up and down|go up and down",
+   "i": 7,
+   "a": "f38848c2752d.m4a",
+   "xa": "9799b404168b.m4a",
+   "ab": "9b8ae30b3de6.m4a",
+   "xab": "d7ed0210fb27.m4a"
+  },
+  {
+   "w": "valuable",
+   "ipa": "/ˈvæljuəbəl/",
+   "pos": "형용사",
+   "ko": "가치 있는, 귀중한",
+   "ex": [
+    "Gold is a valuable metal.",
+    "금은 귀중한 금속이에요."
+   ],
+   "i": 8,
+   "a": "6ee10aa57cab.m4a",
+   "xa": "bb8664d855c2.m4a",
+   "ab": "f0de727887cd.m4a",
+   "xab": "dcd55b9deff1.m4a"
+  },
+  {
+   "w": "extract",
+   "ipa": "/ɪkˈstrækt/",
+   "pos": "동사",
+   "ko": "추출하다, 캐내다",
+   "ex": [
+    "Gold is extracted from mines.",
+    "금은 광산에서 캐내요."
+   ],
+   "find": "extracted",
+   "i": 10,
+   "a": "792db4b6544a.m4a",
+   "xa": "e1858ec99efa.m4a",
+   "ab": "549f28f919cd.m4a",
+   "xab": "4bb4a3a2ada4.m4a"
+  },
+  {
+   "w": "dig up",
+   "ipa": "/dɪɡ ʌp/",
+   "pos": "동사구",
+   "ko": "파내다",
+   "ex": [
+    "They dug up some old coins.",
+    "그들은 오래된 동전 몇 개를 파냈어요."
+   ],
+   "find": "dug up|dig up",
+   "i": 10,
+   "a": "db7c85da6f0e.m4a",
+   "xa": "38c4c2a92a64.m4a",
+   "ab": "2b5658d9398f.m4a",
+   "xab": "3cc4673ee387.m4a"
+  },
+  {
+   "w": "trade",
+   "ipa": "/treɪd/",
+   "pos": "동사",
+   "ko": "거래하다, 교환하다",
+   "ex": [
+    "Gold was easier to carry and trade.",
+    "금은 들고 다니고 거래하기 더 쉬웠어요."
+   ],
+   "i": 18,
+   "a": "b5ad6402399f.m4a",
+   "xa": "8d7831ba9ee4.m4a",
+   "ab": "4b8b41ff48dc.m4a",
+   "xab": "e2b2074e1670.m4a"
+  },
+  {
    "w": "asset",
    "ipa": "/ˈæset/",
    "pos": "명사",
@@ -18,6 +127,21 @@
    "xab": "26a3b98a65be.m4a"
   },
   {
+   "w": "crisis",
+   "ipa": "/ˈkraɪsɪs/",
+   "pos": "명사",
+   "ko": "위기",
+   "ex": [
+    "People buy gold in times of crisis.",
+    "사람들은 위기 때 금을 사요."
+   ],
+   "i": 21,
+   "a": "333b55921a3d.m4a",
+   "xa": "b25c65009553.m4a",
+   "ab": "1812fb964495.m4a",
+   "xab": "648b7dea223c.m4a"
+  },
+  {
    "w": "safe haven",
    "ipa": "/seɪf ˈheɪvn/",
    "pos": "명사",
@@ -32,6 +156,21 @@
    "xa": "dbeede69ecd2.m4a",
    "ab": "54fe5be5265a.m4a",
    "xab": "ba264ba10950.m4a"
+  },
+  {
+   "w": "more or less",
+   "ipa": "/mɔːr ɔːr les/",
+   "pos": "숙어",
+   "ko": "거의, 대략",
+   "ex": [
+    "There's more or less a fixed amount.",
+    "양이 거의 정해져 있어요."
+   ],
+   "i": 27,
+   "a": "2cd9864d7eb5.m4a",
+   "xa": "20df6929d817.m4a",
+   "ab": "75f544b1d68c.m4a",
+   "xab": "3ae4fbdb9b99.m4a"
   },
   {
    "w": "out of thin air",
@@ -66,6 +205,67 @@
    "xab": "42bcab49c60a.m4a"
   },
   {
+   "w": "all-time high",
+   "ipa": "/ˌɔːl taɪm ˈhaɪ/",
+   "pos": "명사",
+   "ko": "사상 최고치",
+   "ex": [
+    "Prices hit an all-time high.",
+    "가격이 사상 최고치를 찍었어요."
+   ],
+   "i": 35,
+   "a": "a9411f92acd1.m4a",
+   "xa": "d99bd36337e3.m4a",
+   "ab": "61e1731d5012.m4a",
+   "xab": "7de3ae22dca6.m4a"
+  },
+  {
+   "w": "impose",
+   "ipa": "/ɪmˈpoʊz/",
+   "pos": "동사",
+   "ko": "부과하다",
+   "ex": [
+    "The US imposed tariffs on imports.",
+    "미국이 수입품에 관세를 부과했어요."
+   ],
+   "find": "impos(e|ing|ed)",
+   "i": 38,
+   "a": "f4df556e2468.m4a",
+   "xa": "6a4444b86cee.m4a",
+   "ab": "2c9100a614a1.m4a",
+   "xab": "bc483d743379.m4a"
+  },
+  {
+   "w": "peak",
+   "ipa": "/piːk/",
+   "pos": "명사",
+   "ko": "정점, 최고점",
+   "ex": [
+    "Since that peak, the price has dropped.",
+    "그 정점 이후 가격이 떨어졌어요."
+   ],
+   "i": 39,
+   "a": "d7044755891e.m4a",
+   "xa": "44516debff29.m4a",
+   "ab": "fde61435a420.m4a",
+   "xab": "af72459715d6.m4a"
+  },
+  {
+   "w": "uncertain",
+   "ipa": "/ʌnˈsɜːrtən/",
+   "pos": "형용사",
+   "ko": "불확실한",
+   "ex": [
+    "We live in uncertain times.",
+    "우리는 불확실한 시대에 살아요."
+   ],
+   "i": 42,
+   "a": "0ee5914ad498.m4a",
+   "xa": "ad86c603c3a3.m4a",
+   "ab": "4bfba2bc1733.m4a",
+   "xab": "b183155938b4.m4a"
+  },
+  {
    "w": "ethereal",
    "ipa": "/iˈθɪəriəl/",
    "pos": "형용사",
@@ -79,6 +279,37 @@
    "xa": "f5187b75d30b.m4a",
    "ab": "15a147b68e2a.m4a",
    "xab": "b5be37633980.m4a"
+  },
+  {
+   "w": "dependable",
+   "ipa": "/dɪˈpendəbəl/",
+   "pos": "형용사",
+   "ko": "믿을 수 있는",
+   "ex": [
+    "Gold is something solid and dependable.",
+    "금은 단단하고 믿을 만한 거예요."
+   ],
+   "i": 45,
+   "a": "c88a8f98ff51.m4a",
+   "xa": "23904f6fb631.m4a",
+   "ab": "1de3eb5f971f.m4a",
+   "xab": "dd72f6fd8f4f.m4a"
+  },
+  {
+   "w": "old fashioned",
+   "ipa": "/ˌoʊld ˈfæʃənd/",
+   "pos": "형용사",
+   "ko": "구식의",
+   "ex": [
+    "My dad's ideas are a bit old fashioned.",
+    "아빠 생각은 좀 구식이에요."
+   ],
+   "find": "old[- ]fashioned",
+   "i": 45,
+   "a": "3472acecf934.m4a",
+   "xa": "61c3882bbcaa.m4a",
+   "ab": "5a76637d5f48.m4a",
+   "xab": "dc1bce4c475a.m4a"
   },
   {
    "w": "have a hankering for",

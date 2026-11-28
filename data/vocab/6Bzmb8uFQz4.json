@@ -188,6 +188,22 @@
    "xab": "bd350c95c7be.m4a"
   },
   {
+   "w": "do a good job",
+   "ipa": "/duː ə ɡʊd dʒɑːb/",
+   "pos": "숙어",
+   "ko": "일을 잘하다",
+   "ex": [
+    "You did a good job on the report.",
+    "보고서 잘 썼어요."
+   ],
+   "find": "(do|doing|did) a good job",
+   "i": 36,
+   "a": "c80d9d4fe3d7.m4a",
+   "xa": "96d084bb259d.m4a",
+   "ab": "26549e558682.m4a",
+   "xab": "38cdce2fa0a4.m4a"
+  },
+  {
    "w": "useful",
    "ipa": "/ˈjuːsfəl/",
    "pos": "형용사",
@@ -279,20 +295,6 @@
    "xa": "357bd2d08f15.m4a",
    "ab": "ca56d26cdaeb.m4a",
    "xab": "cae725004060.m4a"
-  },
-  {
-   "w": "do a good job",
-   "ipa": "/duː ə ɡʊd dʒɑːb/",
-   "pos": "숙어",
-   "ko": "일을 잘하다",
-   "ex": [
-    "You did a good job on the report.",
-    "보고서 잘 썼어요."
-   ],
-   "a": "c80d9d4fe3d7.m4a",
-   "xa": "96d084bb259d.m4a",
-   "ab": "26549e558682.m4a",
-   "xab": "38cdce2fa0a4.m4a"
   }
  ]
 }

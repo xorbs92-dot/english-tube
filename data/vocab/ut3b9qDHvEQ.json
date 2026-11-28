@@ -2,6 +2,36 @@
  "videoId": "ut3b9qDHvEQ",
  "words": [
   {
+   "w": "trauma",
+   "ipa": "/ˈtrɔːmə/",
+   "pos": "명사",
+   "ko": "트라우마, 정신적 외상",
+   "ex": [
+    "Some children suffer trauma during war.",
+    "어떤 아이들은 전쟁 중 트라우마를 겪어요."
+   ],
+   "i": 3,
+   "a": "b31bd4c56297.m4a",
+   "xa": "5322350ea71c.m4a",
+   "ab": "d893b9ca3ff7.m4a",
+   "xab": "cbf4653b6fd6.m4a"
+  },
+  {
+   "w": "go into detail",
+   "ipa": "/ɡoʊ ˈɪntuː ˈdiːteɪl/",
+   "pos": "숙어",
+   "ko": "자세히 말하다",
+   "ex": [
+    "I won't go into detail.",
+    "자세히 말하진 않을게요."
+   ],
+   "i": 4,
+   "a": "a4dc34acf03d.m4a",
+   "xa": "76266097b97b.m4a",
+   "ab": "49b29ef87c50.m4a",
+   "xab": "e07f7581541d.m4a"
+  },
+  {
    "w": "conflict zone",
    "ipa": "/ˈkɒnflɪkt zəʊn/",
    "pos": "명사",
@@ -16,6 +46,22 @@
    "xa": "de4ae52a7d55.m4a",
    "ab": "b782f593120b.m4a",
    "xab": "eb87f28badde.m4a"
+  },
+  {
+   "w": "stand for",
+   "ipa": "/stænd fɔːr/",
+   "pos": "동사구",
+   "ko": "~을 나타내다, ~의 약자이다",
+   "ex": [
+    "What does PTSD stand for?",
+    "PTSD는 무엇의 약자예요?"
+   ],
+   "find": "stands? for",
+   "i": 10,
+   "a": "aa27e2edc2e9.m4a",
+   "xa": "1b46a2826960.m4a",
+   "ab": "ffa1f96c476c.m4a",
+   "xab": "24b4c783c9cd.m4a"
   },
   {
    "w": "hypervigilant",
@@ -34,6 +80,52 @@
    "xab": "a71897eb70dd.m4a"
   },
   {
+   "w": "watch out",
+   "ipa": "/wɑːtʃ aʊt/",
+   "pos": "동사구",
+   "ko": "조심하다, 경계하다",
+   "ex": [
+    "Watch out! There's a car coming.",
+    "조심해! 차 온다."
+   ],
+   "find": "watching out|watch out",
+   "i": 14,
+   "a": "27fb0628fa79.m4a",
+   "xa": "e9adb123cee3.m4a",
+   "ab": "c2053bcc8354.m4a",
+   "xab": "6e8d0e574b5f.m4a"
+  },
+  {
+   "w": "prefix",
+   "ipa": "/ˈpriːfɪks/",
+   "pos": "명사",
+   "ko": "접두사",
+   "ex": [
+    "'Hyper' is a prefix.",
+    "'Hyper'는 접두사예요."
+   ],
+   "i": 18,
+   "a": "f5808007b8a1.m4a",
+   "xa": "93d831c6681c.m4a",
+   "ab": "c78f722cb7a6.m4a",
+   "xab": "d2c32052cf89.m4a"
+  },
+  {
+   "w": "anxiety",
+   "ipa": "/æŋˈzaɪəti/",
+   "pos": "명사",
+   "ko": "불안",
+   "ex": [
+    "She suffers from anxiety.",
+    "그녀는 불안증을 앓고 있어요."
+   ],
+   "i": 20,
+   "a": "6be7f80edbc9.m4a",
+   "xa": "7f676875ad4f.m4a",
+   "ab": "459d455eec97.m4a",
+   "xab": "53aa944b9178.m4a"
+  },
+  {
    "w": "be of one mind",
    "ipa": "/əv wʌn maɪnd/",
    "pos": "표현",
@@ -48,6 +140,21 @@
    "xa": "6a55285572a1.m4a",
    "ab": "01bdc5401276.m4a",
    "xab": "e41efbeb05bd.m4a"
+  },
+  {
+   "w": "recovery",
+   "ipa": "/rɪˈkʌvəri/",
+   "pos": "명사",
+   "ko": "회복",
+   "ex": [
+    "Recovery takes time.",
+    "회복에는 시간이 걸려요."
+   ],
+   "i": 23,
+   "a": "5877de492bfa.m4a",
+   "xa": "fbf9d8aec3c8.m4a",
+   "ab": "81c45106b118.m4a",
+   "xab": "8d69dda0ce76.m4a"
   },
   {
    "w": "confront",
@@ -65,6 +172,36 @@
    "xab": "1e5db4e0a621.m4a"
   },
   {
+   "w": "massacre",
+   "ipa": "/ˈmæsəkər/",
+   "pos": "명사",
+   "ko": "대학살",
+   "ex": [
+    "The village suffered a massacre.",
+    "그 마을은 대학살을 겪었어요."
+   ],
+   "i": 27,
+   "a": "39198ed83e2c.m4a",
+   "xa": "834098d87320.m4a",
+   "ab": "12043313a9b0.m4a",
+   "xab": "ac22376d80ff.m4a"
+  },
+  {
+   "w": "terrified",
+   "ipa": "/ˈterɪfaɪd/",
+   "pos": "형용사",
+   "ko": "겁에 질린",
+   "ex": [
+    "The children were terrified.",
+    "아이들은 겁에 질려 있었어요."
+   ],
+   "i": 28,
+   "a": "3ad97c7798b3.m4a",
+   "xa": "6fb755277793.m4a",
+   "ab": "2fac06505b51.m4a",
+   "xab": "53477cb532b7.m4a"
+  },
+  {
    "w": "nightmare",
    "ipa": "/ˈnaɪtmeə/",
    "pos": "명사",
@@ -78,6 +215,22 @@
    "xa": "2f0a0d0e9f31.m4a",
    "ab": "833decc367f5.m4a",
    "xab": "6a943c3ed9a9.m4a"
+  },
+  {
+   "w": "put a child to sleep",
+   "ipa": "/pʊt ə tʃaɪld tə sliːp/",
+   "pos": "숙어",
+   "ko": "아이를 재우다",
+   "ex": [
+    "It's hard to put a child to sleep after a nightmare.",
+    "악몽을 꾼 아이를 재우기는 힘들어요."
+   ],
+   "find": "put a child to sleep",
+   "i": 29,
+   "a": "dff7742fcf60.m4a",
+   "xa": "973cfdd6103b.m4a",
+   "ab": "dbc99a905cfd.m4a",
+   "xab": "03c155fc19d9.m4a"
   },
   {
    "w": "phenomenally",
@@ -109,6 +262,51 @@
    "xa": "5a47795aee94.m4a",
    "ab": "e1e79d44d890.m4a",
    "xab": "7da25e7487a5.m4a"
+  },
+  {
+   "w": "the human spirit",
+   "ipa": "/ðə ˈhjuːmən ˈspɪrɪt/",
+   "pos": "명사",
+   "ko": "인간의 정신력",
+   "ex": [
+    "The human spirit is very strong.",
+    "인간의 정신력은 아주 강해요."
+   ],
+   "i": 37,
+   "a": "c1bf9642350a.m4a",
+   "xa": "e753408b0a7c.m4a",
+   "ab": "050e8cffb2df.m4a",
+   "xab": "6eddae0ba1a7.m4a"
+  },
+  {
+   "w": "observable",
+   "ipa": "/əbˈzɜːrvəbəl/",
+   "pos": "형용사",
+   "ko": "관찰 가능한",
+   "ex": [
+    "It's an observable fact.",
+    "그건 관찰 가능한 사실이에요."
+   ],
+   "i": 39,
+   "a": "848d7d6b0bf4.m4a",
+   "xa": "3ca952d4a197.m4a",
+   "ab": "8aa830f525f5.m4a",
+   "xab": "cab270080005.m4a"
+  },
+  {
+   "w": "despite",
+   "ipa": "/dɪˈspaɪt/",
+   "pos": "전치사",
+   "ko": "~에도 불구하고",
+   "ex": [
+    "Despite the rain, we went out.",
+    "비에도 불구하고 우리는 나갔어요."
+   ],
+   "i": 42,
+   "a": "c2dcc8e4a2a5.m4a",
+   "xa": "153b8fed9512.m4a",
+   "ab": "a9cb61cf952f.m4a",
+   "xab": "332b49e351a3.m4a"
   }
  ]
 }

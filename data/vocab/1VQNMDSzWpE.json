@@ -33,6 +33,97 @@
    "xab": "05ac9f975330.m4a"
   },
   {
+   "w": "unpleasant",
+   "ipa": "/ʌnˈplezənt/",
+   "pos": "형용사",
+   "ko": "불쾌한",
+   "ex": [
+    "An itch is an unpleasant feeling.",
+    "가려움은 불쾌한 느낌이에요."
+   ],
+   "i": 5,
+   "a": "31e2e5971119.m4a",
+   "xa": "ba1f3524c4c4.m4a",
+   "ab": "7ea0b2c04fdb.m4a",
+   "xab": "fa7e325f7f0b.m4a"
+  },
+  {
+   "w": "mosquito",
+   "ipa": "/məˈskiːtoʊ/",
+   "pos": "명사",
+   "ko": "모기",
+   "ex": [
+    "I was bitten by a mosquito.",
+    "모기에 물렸어요."
+   ],
+   "i": 8,
+   "a": "e7391f959e42.m4a",
+   "xa": "00b28f068c00.m4a",
+   "ab": "2d919e1afd61.m4a",
+   "xab": "2dbac93023e6.m4a"
+  },
+  {
+   "w": "get bitten",
+   "ipa": "/ɡet ˈbɪtən/",
+   "pos": "숙어",
+   "ko": "물리다",
+   "ex": [
+    "I always get bitten in summer.",
+    "여름엔 늘 물려요."
+   ],
+   "find": "(get|was) bitten",
+   "i": 8,
+   "a": "3ce78f67bf45.m4a",
+   "xa": "2c0011da80e4.m4a",
+   "ab": "4cc8a57888da.m4a",
+   "xab": "bced27f29865.m4a"
+  },
+  {
+   "w": "beard",
+   "ipa": "/bɪrd/",
+   "pos": "명사",
+   "ko": "턱수염",
+   "ex": [
+    "He's growing a beard.",
+    "그는 턱수염을 기르고 있어요."
+   ],
+   "i": 18,
+   "a": "5c7ea5db6eec.m4a",
+   "xa": "9c2800164215.m4a",
+   "ab": "ed3a4e2e325d.m4a",
+   "xab": "d2167fd80ea2.m4a"
+  },
+  {
+   "w": "hairy",
+   "ipa": "/ˈheri/",
+   "pos": "형용사",
+   "ko": "털이 많은",
+   "ex": [
+    "That sounded a bit hairy.",
+    "털이 많은 소리 같았어요."
+   ],
+   "i": 20,
+   "a": "c80fc8b5abf3.m4a",
+   "xa": "760766dda60e.m4a",
+   "ab": "7177e36b10d2.m4a",
+   "xab": "eaab25ece5f7.m4a"
+  },
+  {
+   "w": "for no particular reason",
+   "ipa": "/fər noʊ pərˈtɪkjələr ˈriːzən/",
+   "pos": "숙어",
+   "ko": "특별한 이유 없이",
+   "ex": [
+    "Sometimes I feel sad for no particular reason.",
+    "가끔 특별한 이유 없이 슬퍼요."
+   ],
+   "i": 22,
+   "a": "d8f3358271b7.m4a",
+   "xa": "f9954f2a29bc.m4a",
+   "ab": "22a8eebf1ae2.m4a",
+   "xab": "7c734ae9cb37.m4a"
+  },
+  {
    "w": "unpack",
    "ipa": "/ʌnˈpæk/",
    "pos": "동사",
@@ -62,6 +153,51 @@
    "xa": "226e8dfd166a.m4a",
    "ab": "85789169681c.m4a",
    "xab": "a1e3bbd60fb5.m4a"
+  },
+  {
+   "w": "belong",
+   "ipa": "/bɪˈlɔːŋ/",
+   "pos": "동사",
+   "ko": "속하다, 제자리에 있다",
+   "ex": [
+    "Anything that does not belong on the skin.",
+    "피부에 있으면 안 되는 모든 것이요."
+   ],
+   "i": 28,
+   "a": "b65d337b1a3c.m4a",
+   "xa": "5c9087fb34da.m4a",
+   "ab": "ce80f6573189.m4a",
+   "xab": "d74869dcca6c.m4a"
+  },
+  {
+   "w": "damage",
+   "ipa": "/ˈdæmɪdʒ/",
+   "pos": "동사",
+   "ko": "손상시키다",
+   "ex": [
+    "The sun can damage your skin.",
+    "햇빛은 피부를 손상시킬 수 있어요."
+   ],
+   "i": 30,
+   "a": "6eef3ad5112b.m4a",
+   "xa": "75c24ce5185b.m4a",
+   "ab": "28c7acd182ed.m4a",
+   "xab": "636313d8b95a.m4a"
+  },
+  {
+   "w": "get rid of",
+   "ipa": "/ɡet rɪd əv/",
+   "pos": "숙어",
+   "ko": "없애다, 제거하다",
+   "ex": [
+    "Scratching helps get rid of parasites.",
+    "긁으면 기생충을 없애는 데 도움이 돼요."
+   ],
+   "i": 33,
+   "a": "a648614f496b.m4a",
+   "xa": "8f06cb0b84ca.m4a",
+   "ab": "886f3b36caaa.m4a",
+   "xab": "79a5edd097fa.m4a"
   },
   {
    "w": "spontaneously",
@@ -94,6 +230,66 @@
    "xa": "76ed5520440f.m4a",
    "ab": "8f169fa7da34.m4a",
    "xab": "453c579b5d2f.m4a"
+  },
+  {
+   "w": "scalp",
+   "ipa": "/skælp/",
+   "pos": "명사",
+   "ko": "두피",
+   "ex": [
+    "My scalp feels itchy.",
+    "두피가 가려워요."
+   ],
+   "i": 51,
+   "a": "95707abf14c7.m4a",
+   "xa": "5ac181eb30c2.m4a",
+   "ab": "e3d779b1fdba.m4a",
+   "xab": "5c5a0654cc49.m4a"
+  },
+  {
+   "w": "spot on",
+   "ipa": "/spɑːt ɑːn/",
+   "pos": "숙어",
+   "ko": "정확히 맞는",
+   "ex": [
+    "Your guess was spot on!",
+    "네 추측이 딱 맞았어!"
+   ],
+   "i": 53,
+   "a": "b1b5a91cda1e.m4a",
+   "xa": "53d1df6ad649.m4a",
+   "ab": "b1957f8fbc45.m4a",
+   "xab": "57352c886699.m4a"
+  },
+  {
+   "w": "concept",
+   "ipa": "/ˈkɑːnsept/",
+   "pos": "명사",
+   "ko": "개념",
+   "ex": [
+    "Can you explain the concept again?",
+    "그 개념을 다시 설명해 줄래요?"
+   ],
+   "i": 61,
+   "a": "a1621fbb6add.m4a",
+   "xa": "d39868b6358f.m4a",
+   "ab": "1451cb82d390.m4a",
+   "xab": "908c39adbefd.m4a"
+  },
+  {
+   "w": "catch a cold",
+   "ipa": "/kætʃ ə koʊld/",
+   "pos": "숙어",
+   "ko": "감기에 걸리다",
+   "ex": [
+    "Wear a coat or you'll catch a cold.",
+    "코트 입어, 안 그러면 감기 걸려."
+   ],
+   "i": 65,
+   "a": "4193a3d5de6c.m4a",
+   "xa": "f1e770445685.m4a",
+   "ab": "3d918e0d92a5.m4a",
+   "xab": "8d07828341e7.m4a"
   }
  ]
 }

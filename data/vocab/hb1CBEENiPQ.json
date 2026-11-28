@@ -2,6 +2,68 @@
  "videoId": "hb1CBEENiPQ",
  "words": [
   {
+   "w": "sales are up",
+   "ipa": "/seɪlz ɑːr ʌp/",
+   "pos": "표현",
+   "ko": "판매가 늘었다",
+   "ex": [
+    "Sales of bicycles are up this year.",
+    "올해 자전거 판매가 늘었어요."
+   ],
+   "find": "sales of bicycles.*are up|sales are up",
+   "i": 3,
+   "a": "681180ec14fb.m4a",
+   "xa": "5b42cc492f30.m4a",
+   "ab": "a7ed66ce4419.m4a",
+   "xab": "c32cece66924.m4a"
+  },
+  {
+   "w": "accessible",
+   "ipa": "/əkˈsesəbəl/",
+   "pos": "형용사",
+   "ko": "이용하기 쉬운, 접근 가능한",
+   "ex": [
+    "Electric bikes make cycling accessible to more people.",
+    "전기 자전거로 더 많은 사람이 자전거를 탈 수 있게 됐어요."
+   ],
+   "i": 5,
+   "a": "44c66102c964.m4a",
+   "xa": "2eeaf0c561ad.m4a",
+   "ab": "c8b83edca6bc.m4a",
+   "xab": "e2c515ed3b50.m4a"
+  },
+  {
+   "w": "citizen",
+   "ipa": "/ˈsɪtɪzən/",
+   "pos": "명사",
+   "ko": "시민",
+   "ex": [
+    "There are 18 million citizens.",
+    "시민이 1,800만 명이에요."
+   ],
+   "find": "citizens?",
+   "i": 10,
+   "a": "3ffed7d9b9f4.m4a",
+   "xa": "c515af89219a.m4a",
+   "ab": "7efb95fd28b9.m4a",
+   "xab": "a9ad42fe34b3.m4a"
+  },
+  {
+   "w": "roughly speaking",
+   "ipa": "/ˈrʌfli ˈspiːkɪŋ/",
+   "pos": "숙어",
+   "ko": "대략 말하자면",
+   "ex": [
+    "Roughly speaking, it takes an hour.",
+    "대략 한 시간쯤 걸려요."
+   ],
+   "i": 11,
+   "a": "cd42d5201cd8.m4a",
+   "xa": "543b7b18caf4.m4a",
+   "ab": "554cff960d23.m4a",
+   "xab": "43994d61e72e.m4a"
+  },
+  {
    "w": "deeply ingrained",
    "ipa": "/ˈdiːpli ɪnˈɡreɪnd/",
    "pos": "표현",
@@ -34,6 +96,36 @@
    "xab": "b1ad2b022e72.m4a"
   },
   {
+   "w": "industrial era",
+   "ipa": "/ɪnˈdʌstriəl ˈɪrə/",
+   "pos": "명사",
+   "ko": "산업 시대",
+   "ex": [
+    "Cycling grew in the industrial era.",
+    "자전거는 산업 시대에 성장했어요."
+   ],
+   "i": 18,
+   "a": "b2ef42cc7e1c.m4a",
+   "xa": "186821369bc7.m4a",
+   "ab": "7d5e492c6e86.m4a",
+   "xab": "b9d8ee1c4565.m4a"
+  },
+  {
+   "w": "manufacturing",
+   "ipa": "/ˌmænjəˈfæktʃərɪŋ/",
+   "pos": "명사",
+   "ko": "제조(업)",
+   "ex": [
+    "Bike manufacturing took off.",
+    "자전거 제조가 급성장했어요."
+   ],
+   "i": 18,
+   "a": "43c891698bc9.m4a",
+   "xa": "510a7f4311b7.m4a",
+   "ab": "000df12a03df.m4a",
+   "xab": "37c91b9c871b.m4a"
+  },
+  {
    "w": "milestone",
    "ipa": "/ˈmaɪlstəʊn/",
    "pos": "명사",
@@ -47,6 +139,52 @@
    "xa": "db5a7766c663.m4a",
    "ab": "ba990e3f2958.m4a",
    "xab": "b59cfb8bf90c.m4a"
+  },
+  {
+   "w": "everyday",
+   "ipa": "/ˈevrideɪ/",
+   "pos": "형용사",
+   "ko": "일상의",
+   "ex": [
+    "The bike became an everyday tool.",
+    "자전거는 일상의 도구가 됐어요."
+   ],
+   "i": 19,
+   "a": "9f15cfd3d8ce.m4a",
+   "xa": "cabbf096d8c6.m4a",
+   "ab": "5454445853d5.m4a",
+   "xab": "bc30cd745634.m4a"
+  },
+  {
+   "w": "firmly established",
+   "ipa": "/ˈfɜːrmli ɪˈstæblɪʃt/",
+   "pos": "표현",
+   "ko": "확고히 자리 잡은",
+   "ex": [
+    "The tradition is firmly established.",
+    "그 전통은 확고히 자리 잡았어요."
+   ],
+   "i": 21,
+   "a": "ded67da79301.m4a",
+   "xa": "da7a52011f81.m4a",
+   "ab": "942f1594a75f.m4a",
+   "xab": "4fd04710ad35.m4a"
+  },
+  {
+   "w": "tourist attraction",
+   "ipa": "/ˈtʊrɪst əˈtrækʃən/",
+   "pos": "명사",
+   "ko": "관광 명소",
+   "ex": [
+    "The tower is a popular tourist attraction.",
+    "그 탑은 인기 있는 관광 명소예요."
+   ],
+   "find": "tourist attractions?",
+   "i": 29,
+   "a": "4e86ed2c7314.m4a",
+   "xa": "1a707d7b8f0f.m4a",
+   "ab": "543f706033fe.m4a",
+   "xab": "2b92f282bd8f.m4a"
   },
   {
    "w": "quality of life",
@@ -79,6 +217,36 @@
    "xab": "4bb8b79dab3c.m4a"
   },
   {
+   "w": "competitive",
+   "ipa": "/kəmˈpetətɪv/",
+   "pos": "형용사",
+   "ko": "경쟁이 치열한",
+   "ex": [
+    "The cities are very competitive.",
+    "그 도시들은 경쟁이 아주 치열해요."
+   ],
+   "i": 32,
+   "a": "29f728b98dce.m4a",
+   "xa": "e39c0866ccdf.m4a",
+   "ab": "139c02890fdc.m4a",
+   "xab": "835bb5b999aa.m4a"
+  },
+  {
+   "w": "reputation",
+   "ipa": "/ˌrepjuˈteɪʃən/",
+   "pos": "명사",
+   "ko": "평판, 명성",
+   "ex": [
+    "Dubai wants a good reputation.",
+    "두바이는 좋은 평판을 원해요."
+   ],
+   "i": 33,
+   "a": "0ee247695681.m4a",
+   "xa": "e6e9a4e8247e.m4a",
+   "ab": "a8a6aac30eb6.m4a",
+   "xab": "2b0a234929e8.m4a"
+  },
+  {
    "w": "copy and paste",
    "ipa": "/ˌkɒpi ən ˈpeɪst/",
    "pos": "명사",
@@ -93,6 +261,37 @@
    "xa": "b65a9a3cf23c.m4a",
    "ab": "eecc5d0c6d78.m4a",
    "xab": "b0819c5fb084.m4a"
+  },
+  {
+   "w": "principle",
+   "ipa": "/ˈprɪnsəpəl/",
+   "pos": "명사",
+   "ko": "원칙",
+   "ex": [
+    "We're looking for the principles.",
+    "우리는 원칙을 찾고 있어요."
+   ],
+   "find": "principles?",
+   "i": 40,
+   "a": "8f3226cdf52d.m4a",
+   "xa": "f98c661a0cca.m4a",
+   "ab": "f37412be11b1.m4a",
+   "xab": "23a29c0b796d.m4a"
+  },
+  {
+   "w": "alternative",
+   "ipa": "/ɔːlˈtɜːrnətɪv/",
+   "pos": "명사",
+   "ko": "대안",
+   "ex": [
+    "Cycling is a green alternative to driving.",
+    "자전거는 운전의 친환경 대안이에요."
+   ],
+   "i": 45,
+   "a": "8b164ccc6f6b.m4a",
+   "xa": "5aee47498d6c.m4a",
+   "ab": "03e094a1915a.m4a",
+   "xab": "358596484980.m4a"
   }
  ]
 }

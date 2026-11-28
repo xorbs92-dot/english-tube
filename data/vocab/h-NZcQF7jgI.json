@@ -2,6 +2,22 @@
  "videoId": "h-NZcQF7jgI",
  "words": [
   {
+   "w": "a wide range of",
+   "ipa": "/ə waɪd reɪndʒ əv/",
+   "pos": "숙어",
+   "ko": "아주 다양한",
+   "ex": [
+    "The shop sells a wide range of books.",
+    "그 가게는 아주 다양한 책을 팔아요."
+   ],
+   "find": "wide range of",
+   "i": 3,
+   "a": "c0be0aa97644.m4a",
+   "xa": "11ec50f77c98.m4a",
+   "ab": "5c16187602ae.m4a",
+   "xab": "7c5897145f4d.m4a"
+  },
+  {
    "w": "generation",
    "ipa": "/ˌdʒenəˈreɪʃn/",
    "pos": "명사",
@@ -15,6 +31,98 @@
    "xa": "915bbb55e628.m4a",
    "ab": "746880a141b5.m4a",
    "xab": "ac91b86a8285.m4a"
+  },
+  {
+   "w": "retired",
+   "ipa": "/rɪˈtaɪərd/",
+   "pos": "형용사",
+   "ko": "은퇴한",
+   "ex": [
+    "My grandfather is retired.",
+    "할아버지는 은퇴하셨어요."
+   ],
+   "i": 6,
+   "a": "4722babb8ece.m4a",
+   "xa": "fa4608dffe86.m4a",
+   "ab": "bc374cc40fc0.m4a",
+   "xab": "5e9fbdff3560.m4a"
+  },
+  {
+   "w": "nursery",
+   "ipa": "/ˈnɜːrsəri/",
+   "pos": "명사",
+   "ko": "어린이집",
+   "ex": [
+    "My daughter goes to nursery three days a week.",
+    "딸은 일주일에 사흘 어린이집에 가요."
+   ],
+   "i": 6,
+   "a": "06354db3b610.m4a",
+   "xa": "cb1326ba2466.m4a",
+   "ab": "a0e0a8fdc51b.m4a",
+   "xab": "2750bc17bc68.m4a"
+  },
+  {
+   "w": "interact",
+   "ipa": "/ˌɪntərˈækt/",
+   "pos": "동사",
+   "ko": "교류하다, 소통하다",
+   "ex": [
+    "Children love interacting with older people.",
+    "아이들은 어르신들과 교류하는 걸 좋아해요."
+   ],
+   "find": "interact(ing|ions?)?",
+   "i": 13,
+   "a": "0381765262c2.m4a",
+   "xa": "5b2795f2fa51.m4a",
+   "ab": "0c94a7eef993.m4a",
+   "xab": "9d704daff2d3.m4a"
+  },
+  {
+   "w": "residents",
+   "ipa": "/ˈrezɪdənts/",
+   "pos": "명사",
+   "ko": "주민, 거주자",
+   "ex": [
+    "The older residents join in the activities.",
+    "나이 든 주민들도 활동에 함께해요."
+   ],
+   "i": 16,
+   "a": "4a4dc32fbd0c.m4a",
+   "xa": "7ce7fba5537a.m4a",
+   "ab": "3c383f6ab469.m4a",
+   "xab": "382afcfc6cb7.m4a"
+  },
+  {
+   "w": "join in",
+   "ipa": "/dʒɔɪn ɪn/",
+   "pos": "동사구",
+   "ko": "참여하다, 함께하다",
+   "ex": [
+    "Come and join in the game!",
+    "와서 게임에 같이 해!"
+   ],
+   "i": 16,
+   "a": "7acf5e6377e4.m4a",
+   "xa": "31f535182dc8.m4a",
+   "ab": "ec7997201e86.m4a",
+   "xab": "a059c309c3d2.m4a"
+  },
+  {
+   "w": "participant",
+   "ipa": "/pɑːrˈtɪsɪpənt/",
+   "pos": "명사",
+   "ko": "참가자",
+   "ex": [
+    "She spoke to some of the participants.",
+    "그녀는 참가자 몇 명과 이야기했어요."
+   ],
+   "find": "participants?",
+   "i": 18,
+   "a": "69dbcd45bba8.m4a",
+   "xa": "56b33c6072fc.m4a",
+   "ab": "6b9770bc14b0.m4a",
+   "xab": "6eaa25cf5f7b.m4a"
   },
   {
    "w": "fill a void",
@@ -31,6 +139,22 @@
    "xa": "c89ce498bd0a.m4a",
    "ab": "b31359e17c29.m4a",
    "xab": "47c95baa2a8c.m4a"
+  },
+  {
+   "w": "get involved",
+   "ipa": "/ɡet ɪnˈvɑːlvd/",
+   "pos": "숙어",
+   "ko": "참여하다, 관여하다",
+   "ex": [
+    "Getting involved helped him feel happier.",
+    "참여하면서 그는 더 행복해졌어요."
+   ],
+   "find": "get(ting)? involved",
+   "i": 19,
+   "a": "0db768349254.m4a",
+   "xa": "f09bfc422992.m4a",
+   "ab": "399e4acb907c.m4a",
+   "xab": "4d7f7179d3d7.m4a"
   },
   {
    "w": "such and such",
@@ -64,6 +188,66 @@
    "xab": "8a63a7f2b13b.m4a"
   },
   {
+   "w": "rumour",
+   "ipa": "/ˈruːmər/",
+   "pos": "명사",
+   "ko": "소문",
+   "ex": [
+    "Don't believe every rumour you hear.",
+    "들리는 소문을 다 믿지는 마."
+   ],
+   "i": 34,
+   "a": "95eb8cb33fd6.m4a",
+   "xa": "563b82c1ded8.m4a",
+   "ab": "a9d943eb9bdd.m4a",
+   "xab": "55070065da47.m4a"
+  },
+  {
+   "w": "wellbeing",
+   "ipa": "/ˌwelˈbiːɪŋ/",
+   "pos": "명사",
+   "ko": "행복, 안녕, 건강",
+   "ex": [
+    "Exercise is good for your wellbeing.",
+    "운동은 몸과 마음의 건강에 좋아요."
+   ],
+   "i": 38,
+   "a": "e0121c0be16c.m4a",
+   "xa": "433063aba3a8.m4a",
+   "ab": "e4bf80dcfbd4.m4a",
+   "xab": "ede0f22c3756.m4a"
+  },
+  {
+   "w": "loneliness",
+   "ipa": "/ˈloʊnlinəs/",
+   "pos": "명사",
+   "ko": "외로움",
+   "ex": [
+    "These projects help reduce loneliness.",
+    "이런 프로젝트는 외로움을 줄이는 데 도움이 돼요."
+   ],
+   "i": 39,
+   "a": "298cc7a3e0b9.m4a",
+   "xa": "3a6fa0e1f3c0.m4a",
+   "ab": "84bb7912dd79.m4a",
+   "xab": "cebf3d95181a.m4a"
+  },
+  {
+   "w": "boost",
+   "ipa": "/buːst/",
+   "pos": "동사",
+   "ko": "높이다, 북돋우다",
+   "ex": [
+    "Music can boost your mood.",
+    "음악은 기분을 북돋울 수 있어요."
+   ],
+   "i": 39,
+   "a": "9438db7b49dc.m4a",
+   "xa": "b7f680ffd73e.m4a",
+   "ab": "e7d18e57c7fa.m4a",
+   "xab": "ff518ae8f00e.m4a"
+  },
+  {
    "w": "break down stereotypes",
    "ipa": "/ˈsteriətaɪps/",
    "pos": "표현",
@@ -93,6 +277,53 @@
    "xa": "f96e223a6687.m4a",
    "ab": "e9bcccb26aee.m4a",
    "xab": "b773e2f3bdc7.m4a"
+  },
+  {
+   "w": "energetic",
+   "ipa": "/ˌenərˈdʒetɪk/",
+   "pos": "형용사",
+   "ko": "활기찬, 에너지가 넘치는",
+   "ex": [
+    "Young children are very energetic.",
+    "어린아이들은 아주 활기차요."
+   ],
+   "i": 42,
+   "a": "e9e3825bd2d3.m4a",
+   "xa": "3e27f0bfd927.m4a",
+   "ab": "4c8b3cafe12d.m4a",
+   "xab": "12a629d170c0.m4a"
+  },
+  {
+   "w": "calm down",
+   "ipa": "/kɑːm daʊn/",
+   "pos": "동사구",
+   "ko": "진정하다",
+   "ex": [
+    "Can we just calm this down a little bit?",
+    "좀 진정할 수 있을까요?"
+   ],
+   "find": "calm (this )?down",
+   "i": 43,
+   "a": "a1cc1b9c7b34.m4a",
+   "xa": "760eb8357daf.m4a",
+   "ab": "c1f5d1536136.m4a",
+   "xab": "b565a4df8e1a.m4a"
+  },
+  {
+   "w": "drag",
+   "ipa": "/dræɡ/",
+   "pos": "동사",
+   "ko": "끌고 가다",
+   "ex": [
+    "They drag us all to the pub.",
+    "그들이 우리 모두를 펍으로 끌고 가요."
+   ],
+   "find": "dragging|drag",
+   "i": 52,
+   "a": "95910889004a.m4a",
+   "xa": "d982ef78020c.m4a",
+   "ab": "d0625c49cf6f.m4a",
+   "xab": "43d64d35a401.m4a"
   }
  ]
 }

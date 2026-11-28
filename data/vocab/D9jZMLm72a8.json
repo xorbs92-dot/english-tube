@@ -18,6 +18,51 @@
    "xab": "b1eb1f55db9d.m4a"
   },
   {
+   "w": "when it comes to",
+   "ipa": "/wen ɪt kʌmz tə/",
+   "pos": "숙어",
+   "ko": "~에 관해서라면",
+   "ex": [
+    "When it comes to cooking, my husband is the best.",
+    "요리에 관해서라면 우리 남편이 최고예요."
+   ],
+   "i": 2,
+   "a": "f5ff6345c15a.m4a",
+   "xa": "59b494381f9f.m4a",
+   "ab": "6e460382a23d.m4a",
+   "xab": "0ddfe76f38c6.m4a"
+  },
+  {
+   "w": "food shopping",
+   "ipa": "/fuːd ˈʃɑːpɪŋ/",
+   "pos": "명사",
+   "ko": "장보기",
+   "ex": [
+    "I do all the food shopping.",
+    "장보기는 제가 다 해요."
+   ],
+   "i": 5,
+   "a": "1771cbdf5bc3.m4a",
+   "xa": "2c8079a52e4c.m4a",
+   "ab": "b5a5712a92b8.m4a",
+   "xab": "4f3ccd799082.m4a"
+  },
+  {
+   "w": "equally",
+   "ipa": "/ˈiːkwəli/",
+   "pos": "부사",
+   "ko": "똑같이, 공평하게",
+   "ex": [
+    "We share the chores equally.",
+    "우리는 집안일을 똑같이 나눠요."
+   ],
+   "i": 6,
+   "a": "99fbff3890da.m4a",
+   "xa": "e97480cebd14.m4a",
+   "ab": "204a07fa389f.m4a",
+   "xab": "8441a72217ff.m4a"
+  },
+  {
    "w": "do your fair share",
    "ipa": "/fɛə ʃeə/",
    "pos": "표현",
@@ -32,6 +77,97 @@
    "xa": "067d21ace59e.m4a",
    "ab": "feadd52961fd.m4a",
    "xab": "49d1d6d32a94.m4a"
+  },
+  {
+   "w": "split",
+   "ipa": "/splɪt/",
+   "pos": "동사",
+   "ko": "나누다",
+   "ex": [
+    "Let's split the bill.",
+    "계산은 나눠서 하자."
+   ],
+   "i": 13,
+   "a": "cd2873bf0223.m4a",
+   "xa": "db77c1b23084.m4a",
+   "ab": "6e371f308340.m4a",
+   "xab": "e09d6f440570.m4a"
+  },
+  {
+   "w": "take out the bins",
+   "ipa": "/teɪk aʊt ðə bɪnz/",
+   "pos": "숙어",
+   "ko": "쓰레기를 내다 버리다",
+   "ex": [
+    "Can you take out the bins tonight?",
+    "오늘 밤 쓰레기 좀 내다 줄래?"
+   ],
+   "find": "taking out the bins|take out the bins",
+   "i": 15,
+   "a": "e4853c40ea51.m4a",
+   "xa": "5f93dbb564bd.m4a",
+   "ab": "3287ac92aa33.m4a",
+   "xab": "a7d1196468fa.m4a"
+  },
+  {
+   "w": "gender equality",
+   "ipa": "/ˈdʒendər iˈkwɑːləti/",
+   "pos": "명사",
+   "ko": "성평등",
+   "ex": [
+    "We need more gender equality at work.",
+    "직장에서 성평등이 더 필요해요."
+   ],
+   "i": 16,
+   "a": "396df53fd05c.m4a",
+   "xa": "bddc0a438b2c.m4a",
+   "ab": "c1fbdb96bcc0.m4a",
+   "xab": "d3c57e6951db.m4a"
+  },
+  {
+   "w": "unpaid",
+   "ipa": "/ʌnˈpeɪd/",
+   "pos": "형용사",
+   "ko": "무급의",
+   "ex": [
+    "Women do more unpaid work.",
+    "여성이 무급 노동을 더 많이 해요."
+   ],
+   "i": 16,
+   "a": "600358037a60.m4a",
+   "xa": "7c505f47ef9c.m4a",
+   "ab": "c380933e26aa.m4a",
+   "xab": "5e8dd75017d1.m4a"
+  },
+  {
+   "w": "domestic",
+   "ipa": "/dəˈmestɪk/",
+   "pos": "형용사",
+   "ko": "가정의, 집안의",
+   "ex": [
+    "Domestic chores take a long time.",
+    "집안일은 시간이 오래 걸려요."
+   ],
+   "i": 16,
+   "a": "afe17232736d.m4a",
+   "xa": "ef5a1123a514.m4a",
+   "ab": "2b16c5b57b3c.m4a",
+   "xab": "5fe63ceadd53.m4a"
+  },
+  {
+   "w": "running water",
+   "ipa": "/ˈrʌnɪŋ ˈwɔːtər/",
+   "pos": "명사",
+   "ko": "수돗물",
+   "ex": [
+    "The village has no running water.",
+    "그 마을엔 수돗물이 없어요."
+   ],
+   "i": 27,
+   "a": "fea0bdbe3ed9.m4a",
+   "xa": "2e57c9ef13ea.m4a",
+   "ab": "5c371dea2afa.m4a",
+   "xab": "4fd4391a4a75.m4a"
   },
   {
    "w": "women's work",
@@ -66,6 +202,52 @@
    "xab": "c5201da9c9f3.m4a"
   },
   {
+   "w": "repetitive",
+   "ipa": "/rɪˈpetətɪv/",
+   "pos": "형용사",
+   "ko": "반복적인",
+   "ex": [
+    "Cleaning is a repetitive task.",
+    "청소는 반복적인 일이에요."
+   ],
+   "i": 34,
+   "a": "1831c6bcc192.m4a",
+   "xa": "c20b645219fe.m4a",
+   "ab": "49c8294d17da.m4a",
+   "xab": "a21ee7fee2f0.m4a"
+  },
+  {
+   "w": "wealthy",
+   "ipa": "/ˈwelθi/",
+   "pos": "형용사",
+   "ko": "부유한",
+   "ex": [
+    "Even in wealthy countries, women do more housework.",
+    "부유한 나라에서도 여성이 집안일을 더 많이 해요."
+   ],
+   "i": 37,
+   "a": "c7b6f475eb3f.m4a",
+   "xa": "130aa683861c.m4a",
+   "ab": "3e755da034b4.m4a",
+   "xab": "a6ae3eda0305.m4a"
+  },
+  {
+   "w": "take the pressure off",
+   "ipa": "/teɪk ðə ˈpreʃər ɔːf/",
+   "pos": "숙어",
+   "ko": "부담을 덜어 주다",
+   "ex": [
+    "Helping with dinner takes the pressure off mum.",
+    "저녁 준비를 도우면 엄마 부담이 줄어요."
+   ],
+   "find": "take (some of )?the pressure off",
+   "i": 39,
+   "a": "56100b9e54f5.m4a",
+   "xa": "4afa27fe5643.m4a",
+   "ab": "8df365e4b68a.m4a",
+   "xab": "59c71c024b0b.m4a"
+  },
+  {
    "w": "take a breather",
    "ipa": "/teɪk ə ˈbriːðə/",
    "pos": "표현",
@@ -96,6 +278,36 @@
    "xa": "1940e2402165.m4a",
    "ab": "34a194dd986d.m4a",
    "xab": "1425c5ca9f96.m4a"
+  },
+  {
+   "w": "nag",
+   "ipa": "/næɡ/",
+   "pos": "동사",
+   "ko": "잔소리하다",
+   "ex": [
+    "My mum always nags me to tidy my room.",
+    "엄마는 늘 방 치우라고 잔소리해요."
+   ],
+   "i": 43,
+   "a": "2225bd2c9bea.m4a",
+   "xa": "a8027f03005f.m4a",
+   "ab": "627f9bc29bd6.m4a",
+   "xab": "5c2da7e40c24.m4a"
+  },
+  {
+   "w": "now and then",
+   "ipa": "/naʊ ən ðen/",
+   "pos": "숙어",
+   "ko": "가끔",
+   "ex": [
+    "I clean the windows now and then.",
+    "가끔 창문을 닦아요."
+   ],
+   "i": 47,
+   "a": "2bfd8315cc69.m4a",
+   "xa": "59e11f16fde4.m4a",
+   "ab": "0677e92711fd.m4a",
+   "xab": "85259d696b94.m4a"
   }
  ]
 }

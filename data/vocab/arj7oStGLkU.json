@@ -2,20 +2,128 @@
  "videoId": "arj7oStGLkU",
  "words": [
   {
-   "w": "procrastinate / procrastination",
-   "ipa": "/prəˈkræstɪneɪt/",
-   "pos": "동사·명사",
-   "ko": "미루다 / 미루는 버릇",
+   "w": "major",
+   "ipa": "/ˈmeɪdʒər/",
+   "pos": "명사",
+   "ko": "전공(자)",
    "ex": [
-    "I always procrastinate when I have homework.",
-    "저는 숙제가 있으면 항상 미뤄요."
+    "I was a government major in college.",
+    "저는 대학에서 정치학 전공이었어요."
    ],
-   "find": "procrastinat",
-   "i": 40,
-   "a": "834691956526.m4a",
-   "xa": "91048394cc2d.m4a",
-   "ab": "f1bd407c5322.m4a",
-   "xab": "7757368761af.m4a"
+   "i": 1,
+   "a": "9424d18a812a.m4a",
+   "xa": "82db372e6f55.m4a",
+   "ab": "997f0c37308d.m4a",
+   "xab": "3defb05e6180.m4a"
+  },
+  {
+   "w": "spread out",
+   "ipa": "/spred aʊt/",
+   "pos": "동사구",
+   "ko": "분산하다, 나눠서 하다",
+   "ex": [
+    "Spread the work out over the week.",
+    "일을 일주일에 걸쳐 나눠서 하세요."
+   ],
+   "find": "spread the work out|spread out",
+   "i": 2,
+   "a": "3f8a35455b7a.m4a",
+   "xa": "847ae71aa0dd.m4a",
+   "ab": "357d95cb6cf8.m4a",
+   "xab": "46668bce82da.m4a"
+  },
+  {
+   "w": "get started",
+   "ipa": "/ɡet ˈstɑːrtɪd/",
+   "pos": "숙어",
+   "ko": "시작하다",
+   "ex": [
+    "Let's get started on the project.",
+    "프로젝트를 시작하자."
+   ],
+   "i": 4,
+   "a": "987e6e449279.m4a",
+   "xa": "41074f612ea7.m4a",
+   "ab": "93bfd24d5239.m4a",
+   "xab": "d4b09c935cf5.m4a"
+  },
+  {
+   "w": "thesis",
+   "ipa": "/ˈθiːsɪs/",
+   "pos": "명사",
+   "ko": "(졸업·학위) 논문",
+   "ex": [
+    "She's writing her master's thesis.",
+    "그녀는 석사 논문을 쓰고 있어요."
+   ],
+   "i": 9,
+   "a": "0bee060b689e.m4a",
+   "xa": "ce9de16eb960.m4a",
+   "ab": "1acad4a737c0.m4a",
+   "xab": "5bb6700256a6.m4a"
+  },
+  {
+   "w": "not an option",
+   "ipa": "/nɑːt ən ˈɑːpʃən/",
+   "pos": "표현",
+   "ko": "선택지가 아닌, 불가능한",
+   "ex": [
+    "Giving up is not an option.",
+    "포기는 선택지가 아니에요."
+   ],
+   "i": 10,
+   "a": "68214bfedb8a.m4a",
+   "xa": "3270832b7050.m4a",
+   "ab": "54558ddd6b53.m4a",
+   "xab": "870a0ebaefc2.m4a"
+  },
+  {
+   "w": "start off",
+   "ipa": "/stɑːrt ɔːf/",
+   "pos": "동사구",
+   "ko": "시작하다",
+   "ex": [
+    "I'd start off light and work harder later.",
+    "처음엔 가볍게 시작하고 나중에 더 열심히 할 생각이었죠."
+   ],
+   "find": "start(ed)? off",
+   "i": 14,
+   "a": "769b90744f61.m4a",
+   "xa": "59b195f7e757.m4a",
+   "ab": "71b5ee832272.m4a",
+   "xab": "93b52d4291cf.m4a"
+  },
+  {
+   "w": "kick it up into high gear",
+   "ipa": "/kɪk ɪt ʌp ˈɪntuː haɪ ɡɪr/",
+   "pos": "숙어",
+   "ko": "속도를 확 올리다, 본격적으로 하다",
+   "ex": [
+    "Near the deadline, I kicked it up into high gear.",
+    "마감이 다가오자 속도를 확 올렸어요."
+   ],
+   "find": "kick it up into high gear",
+   "i": 14,
+   "a": "bfcf01fd2f28.m4a",
+   "xa": "747b34478322.m4a",
+   "ab": "ada557ce262c.m4a",
+   "xab": "914be65116b4.m4a"
+  },
+  {
+   "w": "No big deal.",
+   "ipa": "/noʊ bɪɡ diːl/",
+   "pos": "표현",
+   "ko": "별일 아니야",
+   "ex": [
+    "Walking up the stairs? No big deal.",
+    "계단 올라가기? 별일 아니지."
+   ],
+   "find": "no big deal",
+   "i": 16,
+   "a": "01419ca4d8fd.m4a",
+   "xa": "373ee8edb094.m4a",
+   "ab": "ec498e551fcd.m4a",
+   "xab": "79ee705c744b.m4a"
   },
   {
    "w": "deadline",
@@ -33,19 +141,67 @@
    "xab": "4b1b4e70edad.m4a"
   },
   {
-   "w": "thesis",
-   "ipa": "/ˈθiːsɪs/",
-   "pos": "명사",
-   "ko": "(졸업·학위) 논문",
+   "w": "pull an all-nighter",
+   "ipa": "/pʊl ən ˌɔːl ˈnaɪtər/",
+   "pos": "숙어",
+   "ko": "밤을 새우다",
    "ex": [
-    "She's writing her master's thesis.",
-    "그녀는 석사 논문을 쓰고 있어요."
+    "I pulled an all-nighter before the exam.",
+    "시험 전날 밤을 새웠어요."
    ],
-   "i": 9,
-   "a": "0bee060b689e.m4a",
-   "xa": "ce9de16eb960.m4a",
-   "ab": "1acad4a737c0.m4a",
-   "xab": "5bb6700256a6.m4a"
+   "find": "pull(ing)? (not one but two )?all-nighters?|all-nighters?",
+   "i": 24,
+   "a": "1b25fcfa194c.m4a",
+   "xa": "2c00730602a1.m4a",
+   "ab": "f99dfaa93a62.m4a",
+   "xab": "5d5882964670.m4a"
+  },
+  {
+   "w": "procrastinate / procrastination",
+   "ipa": "/prəˈkræstɪneɪt/",
+   "pos": "동사·명사",
+   "ko": "미루다 / 미루는 버릇",
+   "ex": [
+    "I always procrastinate when I have homework.",
+    "저는 숙제가 있으면 항상 미뤄요."
+   ],
+   "find": "procrastinat",
+   "i": 40,
+   "a": "834691956526.m4a",
+   "xa": "91048394cc2d.m4a",
+   "ab": "f1bd407c5322.m4a",
+   "xab": "7757368761af.m4a"
+  },
+  {
+   "w": "perplex",
+   "ipa": "/pərˈpleks/",
+   "pos": "동사",
+   "ko": "당혹하게 하다, 어리둥절하게 하다",
+   "ex": [
+    "His behaviour perplexed everyone.",
+    "그의 행동에 모두가 어리둥절했어요."
+   ],
+   "find": "perplex(ed)?",
+   "i": 41,
+   "a": "fe269ecc89b1.m4a",
+   "xa": "3dbbfc57b9c3.m4a",
+   "ab": "090ac04d9fa1.m4a",
+   "xab": "1d6f58289200.m4a"
+  },
+  {
+   "w": "hypothesis",
+   "ipa": "/haɪˈpɑːθəsɪs/",
+   "pos": "명사",
+   "ko": "가설",
+   "ex": [
+    "I had a hypothesis about procrastinators.",
+    "저는 미루는 사람들에 대한 가설이 있었어요."
+   ],
+   "i": 42,
+   "a": "2f4f1eb33395.m4a",
+   "xa": "d957caba2a0d.m4a",
+   "ab": "5daa4b11dd33.m4a",
+   "xab": "ef8fe4f45c85.m4a"
   },
   {
    "w": "instant gratification",
@@ -79,19 +235,50 @@
    "xab": "9ebbd17b31c0.m4a"
   },
   {
-   "w": "dormant",
-   "ipa": "/ˈdɔːmənt/",
-   "pos": "형용사",
-   "ko": "잠자는, 휴면 상태의",
+   "w": "take the wheel",
+   "ipa": "/teɪk ðə wiːl/",
+   "pos": "숙어",
+   "ko": "운전대를 잡다, 주도권을 쥐다",
    "ex": [
-    "The volcano has been dormant for 100 years.",
-    "그 화산은 100년간 휴면 상태였어요."
+    "Then the Monkey takes the wheel.",
+    "그러면 원숭이가 운전대를 잡아요."
    ],
-   "i": 90,
-   "a": "9220d769eee7.m4a",
-   "xa": "02af3c9c8b90.m4a",
-   "ab": "603bd0bf0a2c.m4a",
-   "xab": "51c26be61eae.m4a"
+   "find": "takes? the wheel",
+   "i": 55,
+   "a": "e16f5627c84a.m4a",
+   "xa": "69051f4deba0.m4a",
+   "ab": "90986e8b684c.m4a",
+   "xab": "9dc503a169d3.m4a"
+  },
+  {
+   "w": "productive",
+   "ipa": "/prəˈdʌktɪv/",
+   "pos": "형용사",
+   "ko": "생산적인",
+   "ex": [
+    "I had a very productive day.",
+    "아주 생산적인 하루를 보냈어요."
+   ],
+   "i": 55,
+   "a": "af43cbf7612b.m4a",
+   "xa": "6f32e583983d.m4a",
+   "ab": "a2edea9bc97b.m4a",
+   "xab": "88b47249cd57.m4a"
+  },
+  {
+   "w": "the big picture",
+   "ipa": "/ðə bɪɡ ˈpɪktʃər/",
+   "pos": "숙어",
+   "ko": "큰 그림, 전체 상황",
+   "ex": [
+    "Don't forget the big picture.",
+    "큰 그림을 잊지 마세요."
+   ],
+   "i": 74,
+   "a": "000239d546d8.m4a",
+   "xa": "d4a8ad48f81b.m4a",
+   "ab": "d69c3d233c0b.m4a",
+   "xab": "5f97f4d4c719.m4a"
   },
   {
    "w": "long-term",
@@ -108,6 +295,297 @@
    "xa": "12614ab26773.m4a",
    "ab": "83fe90bb891f.m4a",
    "xab": "aed85a24cee9.m4a"
+  },
+  {
+   "w": "take into account",
+   "ipa": "/teɪk ˈɪntuː əˈkaʊnt/",
+   "pos": "숙어",
+   "ko": "고려하다",
+   "ex": [
+    "You need to take the weather into account.",
+    "날씨를 고려해야 해요."
+   ],
+   "find": "into account",
+   "i": 76,
+   "a": "45277601c271.m4a",
+   "xa": "bfba971c90cd.m4a",
+   "ab": "62c0f537e7fc.m4a",
+   "xab": "471f3bc84902.m4a"
+  },
+  {
+   "w": "leisure",
+   "ipa": "/ˈliːʒər/",
+   "pos": "명사",
+   "ko": "여가",
+   "ex": [
+    "I enjoy my leisure time.",
+    "저는 여가 시간을 즐겨요."
+   ],
+   "i": 78,
+   "a": "df4c57c295ca.m4a",
+   "xa": "9540e67df072.m4a",
+   "ab": "a94607badad3.m4a",
+   "xab": "ad432ce191f3.m4a"
+  },
+  {
+   "w": "for the sake of",
+   "ipa": "/fər ðə seɪk əv/",
+   "pos": "숙어",
+   "ko": "~을 위해서",
+   "ex": [
+    "Do it for the sake of your health.",
+    "건강을 위해서 그렇게 하세요."
+   ],
+   "i": 81,
+   "a": "5b93e3cf4576.m4a",
+   "xa": "77023dce09e5.m4a",
+   "ab": "d223f8e3404d.m4a",
+   "xab": "e26162569e0d.m4a"
+  },
+  {
+   "w": "dread",
+   "ipa": "/dred/",
+   "pos": "명사",
+   "ko": "두려움, 공포",
+   "ex": [
+    "I felt a sense of dread before the exam.",
+    "시험 전에 두려움을 느꼈어요."
+   ],
+   "i": 87,
+   "a": "1a46ea35919c.m4a",
+   "xa": "643cfb48bb84.m4a",
+   "ab": "5ff6d55ea4f3.m4a",
+   "xab": "8f11271e655a.m4a"
+  },
+  {
+   "w": "guardian angel",
+   "ipa": "/ˈɡɑːrdiən ˈeɪndʒəl/",
+   "pos": "명사",
+   "ko": "수호천사",
+   "ex": [
+    "She was like my guardian angel.",
+    "그녀는 내 수호천사 같았어요."
+   ],
+   "i": 89,
+   "a": "671d29432cda.m4a",
+   "xa": "2a478bd2d339.m4a",
+   "ab": "6a2e326b97e1.m4a",
+   "xab": "f4f21f10f7b4.m4a"
+  },
+  {
+   "w": "dormant",
+   "ipa": "/ˈdɔːmənt/",
+   "pos": "형용사",
+   "ko": "잠자는, 휴면 상태의",
+   "ex": [
+    "The volcano has been dormant for 100 years.",
+    "그 화산은 100년간 휴면 상태였어요."
+   ],
+   "i": 90,
+   "a": "9220d769eee7.m4a",
+   "xa": "02af3c9c8b90.m4a",
+   "ab": "603bd0bf0a2c.m4a",
+   "xab": "51c26be61eae.m4a"
+  },
+  {
+   "w": "consequence",
+   "ipa": "/ˈkɑːnsəkwens/",
+   "pos": "명사",
+   "ko": "결과",
+   "ex": [
+    "Every action has consequences.",
+    "모든 행동엔 결과가 따라요."
+   ],
+   "i": 90,
+   "a": "5b527e8c54db.m4a",
+   "xa": "35c353731c6b.m4a",
+   "ab": "8fce63fe5da6.m4a",
+   "xab": "83e9185d19aa.m4a"
+  },
+  {
+   "w": "reach out to",
+   "ipa": "/riːtʃ aʊt tə/",
+   "pos": "동사구",
+   "ko": "~에게 연락하다",
+   "ex": [
+    "TED reached out to me six months ago.",
+    "TED가 6개월 전에 저에게 연락했어요."
+   ],
+   "find": "reached out to",
+   "i": 92,
+   "a": "1d03efbd1cc7.m4a",
+   "xa": "92dbe7d1cfe6.m4a",
+   "ab": "f0e9469be0f8.m4a",
+   "xab": "1c4cb8492acb.m4a"
+  },
+  {
+   "w": "lose your mind",
+   "ipa": "/luːz jər maɪnd/",
+   "pos": "숙어",
+   "ko": "제정신이 아니게 되다, 미쳐 날뛰다",
+   "ex": [
+    "The Panic Monster starts losing his mind.",
+    "패닉 몬스터가 미쳐 날뛰기 시작해요."
+   ],
+   "find": "losing his mind|lose (your|my) mind",
+   "i": 104,
+   "a": "ca434d1560be.m4a",
+   "xa": "362094a5a116.m4a",
+   "ab": "34812dc75bfc.m4a",
+   "xab": "1b415909deff.m4a"
+  },
+  {
+   "w": "mayhem",
+   "ipa": "/ˈmeɪhem/",
+   "pos": "명사",
+   "ko": "대혼란",
+   "ex": [
+    "The whole system is in mayhem.",
+    "시스템 전체가 대혼란에 빠져요."
+   ],
+   "i": 104,
+   "a": "15ab35c1cdd3.m4a",
+   "xa": "96355d03d7b1.m4a",
+   "ab": "c4758fd44bf1.m4a",
+   "xab": "a3e94e62526b.m4a"
+  },
+  {
+   "w": "work ethic",
+   "ipa": "/wɜːrk ˈeθɪk/",
+   "pos": "명사",
+   "ko": "직업 윤리, 근면성",
+   "ex": [
+    "She has a strong work ethic.",
+    "그녀는 근면성이 대단해요."
+   ],
+   "i": 107,
+   "a": "2a49570b6ef0.m4a",
+   "xa": "9f2b9b221680.m4a",
+   "ab": "373331b9f711.m4a",
+   "xab": "9ec33b72c12f.m4a"
+  },
+  {
+   "w": "struck me",
+   "ipa": "/strʌk miː/",
+   "pos": "표현",
+   "ko": "~이 인상 깊었다, 눈에 띄었다",
+   "ex": [
+    "What struck me was the contrast.",
+    "제 눈에 띈 건 그 대조였어요."
+   ],
+   "find": "struck me",
+   "i": 116,
+   "a": "1425544f331a.m4a",
+   "xa": "08cc94018331.m4a",
+   "ab": "03e4c5c182cc.m4a",
+   "xab": "2b6c9b0c1740.m4a"
+  },
+  {
+   "w": "frustration",
+   "ipa": "/frʌˈstreɪʃən/",
+   "pos": "명사",
+   "ko": "좌절감, 답답함",
+   "ex": [
+    "They wrote with intense frustration.",
+    "그들은 극심한 좌절감을 담아 썼어요."
+   ],
+   "i": 117,
+   "a": "7ed7edc752cc.m4a",
+   "xa": "fb741dce8550.m4a",
+   "ab": "acb40c698841.m4a",
+   "xab": "36d652455b30.m4a"
+  },
+  {
+   "w": "self-starter",
+   "ipa": "/ˌself ˈstɑːrtər/",
+   "pos": "명사",
+   "ko": "스스로 알아서 하는 사람",
+   "ex": [
+    "We need a self-starter for this job.",
+    "이 일엔 알아서 하는 사람이 필요해요."
+   ],
+   "i": 124,
+   "a": "a90d0401c88b.m4a",
+   "xa": "d1d950dfb687.m4a",
+   "ab": "0502bd1fe452.m4a",
+   "xab": "66d632e108c2.m4a"
+  },
+  {
+   "w": "momentum",
+   "ipa": "/moʊˈmentəm/",
+   "pos": "명사",
+   "ko": "추진력, 탄력",
+   "ex": [
+    "It's hard to get momentum at first.",
+    "처음엔 추진력을 얻기가 어려워요."
+   ],
+   "i": 124,
+   "a": "67f486d52cd5.m4a",
+   "xa": "a52e5b923772.m4a",
+   "ab": "1c501f3c5c04.m4a",
+   "xab": "b663fbd1a73d.m4a"
+  },
+  {
+   "w": "show up",
+   "ipa": "/ʃoʊ ʌp/",
+   "pos": "동사구",
+   "ko": "나타나다",
+   "ex": [
+    "He didn't show up to the meeting.",
+    "그는 회의에 나타나지 않았어요."
+   ],
+   "i": 126,
+   "a": "99e881d9978c.m4a",
+   "xa": "bf8d8655b81a.m4a",
+   "ab": "38c1ebe0c4b4.m4a",
+   "xab": "59d402739deb.m4a"
+  },
+  {
+   "w": "cram",
+   "ipa": "/kræm/",
+   "pos": "동사",
+   "ko": "벼락치기하다",
+   "ex": [
+    "I crammed for the exam all night.",
+    "밤새 시험 벼락치기를 했어요."
+   ],
+   "find": "cramm(ed|ing)",
+   "i": 132,
+   "a": "201c9c06d14f.m4a",
+   "xa": "e5efdf510f83.m4a",
+   "ab": "71d40fd5e415.m4a",
+   "xab": "0084b03721e2.m4a"
+  },
+  {
+   "w": "epiphany",
+   "ipa": "/ɪˈpɪfəni/",
+   "pos": "명사",
+   "ko": "깨달음",
+   "ex": [
+    "I had a sudden epiphany.",
+    "갑자기 깨달음이 왔어요."
+   ],
+   "i": 135,
+   "a": "adb91d732efe.m4a",
+   "xa": "8a2e3799b313.m4a",
+   "ab": "11cf2987b4aa.m4a",
+   "xab": "4deca973919c.m4a"
+  },
+  {
+   "w": "take a long, hard look at",
+   "ipa": "/teɪk ə lɔːŋ hɑːrd lʊk æt/",
+   "pos": "숙어",
+   "ko": "~을 진지하게 되돌아보다",
+   "ex": [
+    "We need to take a long, hard look at our spending.",
+    "우리 지출을 진지하게 되돌아봐야 해요."
+   ],
+   "find": "take a long, hard look",
+   "i": 144,
+   "a": "87e714f6fd7c.m4a",
+   "xa": "4407554b9d64.m4a",
+   "ab": "786480cd48e5.m4a",
+   "xab": "cc7254bfc62b.m4a"
   }
  ]
 }

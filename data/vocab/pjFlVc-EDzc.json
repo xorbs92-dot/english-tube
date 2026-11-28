@@ -2,6 +2,114 @@
  "videoId": "pjFlVc-EDzc",
  "words": [
   {
+   "w": "a good night's sleep",
+   "ipa": "/ə ɡʊd naɪts sliːp/",
+   "pos": "숙어",
+   "ko": "숙면",
+   "ex": [
+    "I need a good night's sleep.",
+    "푹 자고 싶어요."
+   ],
+   "i": 2,
+   "a": "f514b117d3c3.m4a",
+   "xa": "efbd64047dcd.m4a",
+   "ab": "b11d69eaed1c.m4a",
+   "xab": "c113b0ef18a9.m4a"
+  },
+  {
+   "w": "lie there for hours",
+   "ipa": "/laɪ ðer fər ˈaʊərz/",
+   "pos": "표현",
+   "ko": "몇 시간이고 누워 있다",
+   "ex": [
+    "Sometimes I lie there for hours.",
+    "가끔 몇 시간이고 누워만 있어요."
+   ],
+   "find": "lie there for hours",
+   "i": 4,
+   "a": "be82e3f2c598.m4a",
+   "xa": "159cedcf4801.m4a",
+   "ab": "a0ea60fb45ad.m4a",
+   "xab": "b90ae6415048.m4a"
+  },
+  {
+   "w": "be familiar with",
+   "ipa": "/bi fəˈmɪliər wɪð/",
+   "pos": "숙어",
+   "ko": "~에 익숙하다, 잘 알다",
+   "ex": [
+    "Many of us are familiar with that feeling.",
+    "많은 사람이 그 기분을 잘 알 거예요."
+   ],
+   "find": "familiar with",
+   "i": 5,
+   "a": "b973fd17e3c0.m4a",
+   "xa": "55994f9da101.m4a",
+   "ab": "d2270e81188c.m4a",
+   "xab": "3cd5e353652f.m4a"
+  },
+  {
+   "w": "link",
+   "ipa": "/lɪŋk/",
+   "pos": "명사",
+   "ko": "연관성, 관련",
+   "ex": [
+    "There's a link between diet and sleep.",
+    "식단과 수면 사이에는 관련이 있어요."
+   ],
+   "i": 6,
+   "a": "001ca62641d3.m4a",
+   "xa": "c8c4885527da.m4a",
+   "ab": "d04d1c09c89d.m4a",
+   "xab": "f8e2c03040e7.m4a"
+  },
+  {
+   "w": "percentage",
+   "ipa": "/pərˈsentɪdʒ/",
+   "pos": "명사",
+   "ko": "비율, 퍼센트",
+   "ex": [
+    "What percentage of people sleep badly?",
+    "몇 퍼센트의 사람들이 잠을 잘 못 자요?"
+   ],
+   "i": 9,
+   "a": "c32c2c7b3af1.m4a",
+   "xa": "f3c949eddfd7.m4a",
+   "ab": "ece14902363c.m4a",
+   "xab": "67efe8fe0ea3.m4a"
+  },
+  {
+   "w": "diet",
+   "ipa": "/ˈdaɪət/",
+   "pos": "명사",
+   "ko": "식단, 식습관",
+   "ex": [
+    "A healthy diet helps you sleep better.",
+    "건강한 식단은 숙면에 도움이 돼요."
+   ],
+   "i": 17,
+   "a": "a155eb0a2df9.m4a",
+   "xa": "dac67f8ee777.m4a",
+   "ab": "6fed93d7b791.m4a",
+   "xab": "28dc1be2d563.m4a"
+  },
+  {
+   "w": "be associated with",
+   "ipa": "/bi əˈsoʊʃieɪtɪd wɪð/",
+   "pos": "숙어",
+   "ko": "~와 관련이 있다",
+   "ex": [
+    "A healthy diet is associated with better sleep.",
+    "건강한 식단은 더 좋은 수면과 관련이 있어요."
+   ],
+   "find": "associated with",
+   "i": 17,
+   "a": "5f37cca2252d.m4a",
+   "xa": "dd045f058161.m4a",
+   "ab": "fd441ff24447.m4a",
+   "xab": "fbb6ab82cc87.m4a"
+  },
+  {
    "w": "nutrients",
    "ipa": "/ˈnjuːtriənts/",
    "pos": "명사",
@@ -16,6 +124,21 @@
    "xa": "a2a77e8f68ba.m4a",
    "ab": "69eaa13aea24.m4a",
    "xab": "f0793d9dfc97.m4a"
+  },
+  {
+   "w": "whole grains",
+   "ipa": "/hoʊl ɡreɪnz/",
+   "pos": "명사",
+   "ko": "통곡물",
+   "ex": [
+    "Eat more whole grains.",
+    "통곡물을 더 드세요."
+   ],
+   "i": 24,
+   "a": "5244fd343361.m4a",
+   "xa": "55a3096b22ed.m4a",
+   "ab": "abf2bdb03177.m4a",
+   "xab": "ec31c795ba13.m4a"
   },
   {
    "w": "saturated fats",
@@ -50,6 +173,36 @@
    "xab": "86e78c20d9ba.m4a"
   },
   {
+   "w": "fibre",
+   "ipa": "/ˈfaɪbər/",
+   "pos": "명사",
+   "ko": "섬유질",
+   "ex": [
+    "Fruit and vegetables are high in fibre.",
+    "과일과 채소에는 섬유질이 많아요."
+   ],
+   "i": 26,
+   "a": "32cc3ee1c801.m4a",
+   "xa": "bbfdccc8188b.m4a",
+   "ab": "e3213eec8576.m4a",
+   "xab": "38ef9d58768e.m4a"
+  },
+  {
+   "w": "dairy",
+   "ipa": "/ˈderi/",
+   "pos": "명사",
+   "ko": "유제품",
+   "ex": [
+    "I try to eat less meat and dairy.",
+    "고기와 유제품을 덜 먹으려고 해요."
+   ],
+   "i": 28,
+   "a": "f482165231c2.m4a",
+   "xa": "59543a24ead0.m4a",
+   "ab": "479aac3f4f3d.m4a",
+   "xab": "747cb622fa1a.m4a"
+  },
+  {
    "w": "supplements",
    "ipa": "/ˈsʌplɪmənts/",
    "pos": "명사",
@@ -64,6 +217,37 @@
    "xa": "bc046d5b2b9f.m4a",
    "ab": "440609ae54b4.m4a",
    "xab": "afbd80dbd94a.m4a"
+  },
+  {
+   "w": "claim",
+   "ipa": "/kleɪm/",
+   "pos": "동사",
+   "ko": "주장하다",
+   "ex": [
+    "These supplements claim to improve sleep.",
+    "이 보충제들은 수면을 개선한다고 주장해요."
+   ],
+   "i": 37,
+   "a": "88b09a52b1e2.m4a",
+   "xa": "81e71b205b26.m4a",
+   "ab": "340f11d34ce1.m4a",
+   "xab": "36c5737073f0.m4a"
+  },
+  {
+   "w": "focus on",
+   "ipa": "/ˈfoʊkəs ɑːn/",
+   "pos": "동사구",
+   "ko": "~에 집중하다",
+   "ex": [
+    "Focus on your whole diet.",
+    "식단 전체에 집중하세요."
+   ],
+   "find": "focus(ing)? on",
+   "i": 39,
+   "a": "5b571f5078f9.m4a",
+   "xa": "0a140dff361b.m4a",
+   "ab": "80d5eac03900.m4a",
+   "xab": "53943bc7973e.m4a"
   },
   {
    "w": "feed information",
@@ -82,6 +266,21 @@
    "xab": "1c760042d345.m4a"
   },
   {
+   "w": "immediately",
+   "ipa": "/ɪˈmiːdiətli/",
+   "pos": "부사",
+   "ko": "즉시, 바로",
+   "ex": [
+    "It won't help you sleep immediately.",
+    "바로 잠이 오게 해 주지는 않아요."
+   ],
+   "i": 43,
+   "a": "68188a6a018b.m4a",
+   "xa": "9c7cf321657b.m4a",
+   "ab": "3c01c723411c.m4a",
+   "xab": "baddb9ee441f.m4a"
+  },
+  {
    "w": "magic bullet",
    "ipa": "/ˌmædʒɪk ˈbʊlɪt/",
    "pos": "표현",
@@ -96,6 +295,21 @@
    "xa": "5c844bd38430.m4a",
    "ab": "31733a569597.m4a",
    "xab": "992143665d99.m4a"
+  },
+  {
+   "w": "unfortunately",
+   "ipa": "/ʌnˈfɔːrtʃənətli/",
+   "pos": "부사",
+   "ko": "안타깝게도",
+   "ex": [
+    "Unfortunately, there's no magic bullet.",
+    "안타깝게도 만능 해결책은 없어요."
+   ],
+   "i": 44,
+   "a": "7693fd972b53.m4a",
+   "xa": "9d9ba78860de.m4a",
+   "ab": "d1fb34d9deeb.m4a",
+   "xab": "e19fb06312a5.m4a"
   }
  ]
 }

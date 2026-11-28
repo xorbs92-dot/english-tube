@@ -2,6 +2,66 @@
  "videoId": "MSJMJxd1udk",
  "words": [
   {
+   "w": "passion",
+   "ipa": "/ˈpæʃən/",
+   "pos": "명사",
+   "ko": "열정",
+   "ex": [
+    "I love the passion of football fans.",
+    "축구 팬들의 열정이 정말 좋아요."
+   ],
+   "i": 5,
+   "a": "2380d5055674.m4a",
+   "xa": "94d582143d94.m4a",
+   "ab": "adb0f0d86b47.m4a",
+   "xab": "c73fe5e6c569.m4a"
+  },
+  {
+   "w": "athleticism",
+   "ipa": "/æθˈletɪsɪzəm/",
+   "pos": "명사",
+   "ko": "운동 능력",
+   "ex": [
+    "The players' athleticism is amazing.",
+    "선수들의 운동 능력이 놀라워요."
+   ],
+   "i": 5,
+   "a": "45a7f8131d97.m4a",
+   "xa": "dd235c126a62.m4a",
+   "ab": "c633e2e97553.m4a",
+   "xab": "5ed781141774.m4a"
+  },
+  {
+   "w": "for a reason",
+   "ipa": "/fər ə ˈriːzən/",
+   "pos": "숙어",
+   "ko": "그럴 만한 이유가 있어서",
+   "ex": [
+    "They call it 'the beautiful game' for a reason.",
+    "괜히 '아름다운 경기'라고 부르는 게 아니에요."
+   ],
+   "i": 6,
+   "a": "7fdc0280a521.m4a",
+   "xa": "453c9343b546.m4a",
+   "ab": "26566b59fb7a.m4a",
+   "xab": "974969a8f671.m4a"
+  },
+  {
+   "w": "the best of the best",
+   "ipa": "/ðə best əv ðə best/",
+   "pos": "숙어",
+   "ko": "최고 중의 최고",
+   "ex": [
+    "Only the best of the best play in this league.",
+    "이 리그엔 최고 중의 최고만 뛰어요."
+   ],
+   "i": 8,
+   "a": "a4626a65f7a9.m4a",
+   "xa": "7af1fe68f48e.m4a",
+   "ab": "52446e33d492.m4a",
+   "xab": "01b684befb45.m4a"
+  },
+  {
    "w": "something going on",
    "ipa": "/ˈɡəʊɪŋ ɒn/",
    "pos": "표현",
@@ -16,6 +76,69 @@
    "xa": "64c14c2f639e.m4a",
    "ab": "4e52a812ed85.m4a",
    "xab": "4b71a122d700.m4a"
+  },
+  {
+   "w": "make a lot of sense",
+   "ipa": "/meɪk ə lɑːt əv sens/",
+   "pos": "숙어",
+   "ko": "아주 일리가 있다",
+   "ex": [
+    "It made a lot of sense to study the brain.",
+    "뇌를 연구하는 건 아주 일리 있는 일이었어요."
+   ],
+   "find": "made a lot of sense",
+   "i": 11,
+   "a": "7f964b48494c.m4a",
+   "xa": "343246fa3883.m4a",
+   "ab": "a768b47da309.m4a",
+   "xab": "9bf2cbb49759.m4a"
+  },
+  {
+   "w": "high-pressure",
+   "ipa": "/ˌhaɪ ˈpreʃə/",
+   "pos": "형용사",
+   "ko": "압박이 큰",
+   "ex": [
+    "Penalties are high-pressure moments.",
+    "페널티킥은 압박이 큰 순간이에요."
+   ],
+   "find": "high.pressure",
+   "i": 18,
+   "a": "932fcabb3e53.m4a",
+   "xa": "1c3a66f0a5a1.m4a",
+   "ab": "7c0d39dfd006.m4a",
+   "xab": "a1b374a19b10.m4a"
+  },
+  {
+   "w": "peers",
+   "ipa": "/pɪrz/",
+   "pos": "명사",
+   "ko": "동료, 또래",
+   "ex": [
+    "His brain was less active than his peers'.",
+    "그의 뇌는 동료들보다 덜 활발했어요."
+   ],
+   "i": 25,
+   "a": "da3854ca8da3.m4a",
+   "xa": "fc52f7324f82.m4a",
+   "ab": "42a62c8f7775.m4a",
+   "xab": "52d9bddcc916.m4a"
+  },
+  {
+   "w": "rotate",
+   "ipa": "/ˈroʊteɪt/",
+   "pos": "동사",
+   "ko": "회전시키다, 돌리다",
+   "ex": [
+    "Rotate your ankle slowly.",
+    "발목을 천천히 돌리세요."
+   ],
+   "find": "rotat(e|ed)",
+   "i": 25,
+   "a": "79e858c96d09.m4a",
+   "xa": "fba8b6ff037d.m4a",
+   "ab": "374420644477.m4a",
+   "xab": "4a29c087c751.m4a"
   },
   {
    "w": "expertise",
@@ -48,6 +171,21 @@
    "xab": "d3773aa88aa3.m4a"
   },
   {
+   "w": "overwhelm",
+   "ipa": "/ˌoʊvərˈwelm/",
+   "pos": "동사",
+   "ko": "압도하다, 벅차게 하다",
+   "ex": [
+    "Don't overwhelm the students with information.",
+    "학생들을 정보로 압도하지 마세요."
+   ],
+   "i": 36,
+   "a": "bfe7d7a172ea.m4a",
+   "xa": "067a75115e3b.m4a",
+   "ab": "4e97cef8447f.m4a",
+   "xab": "547e8d5f3cbc.m4a"
+  },
+  {
    "w": "driven by",
    "ipa": "/ˈdrɪvn baɪ/",
    "pos": "표현",
@@ -62,6 +200,36 @@
    "xa": "3d19a77d8234.m4a",
    "ab": "9ab18826a701.m4a",
    "xab": "98dc6fab4203.m4a"
+  },
+  {
+   "w": "precision",
+   "ipa": "/prɪˈsɪʒən/",
+   "pos": "명사",
+   "ko": "정확성",
+   "ex": [
+    "Too many emotions can lead to a lack of precision.",
+    "감정이 너무 많으면 정확성이 떨어질 수 있어요."
+   ],
+   "i": 42,
+   "a": "5057e0e67a1f.m4a",
+   "xa": "a2cefbf5b3f4.m4a",
+   "ab": "1f327745f5c7.m4a",
+   "xab": "ba6fade7364f.m4a"
+  },
+  {
+   "w": "stillness",
+   "ipa": "/ˈstɪlnəs/",
+   "pos": "명사",
+   "ko": "고요함, 정지",
+   "ex": [
+    "Free kicks offer rare moments of stillness.",
+    "프리킥은 드문 정적의 순간이에요."
+   ],
+   "i": 43,
+   "a": "272d7d253b76.m4a",
+   "xa": "d85d16c4bb18.m4a",
+   "ab": "9b994ac90b4c.m4a",
+   "xab": "8b9579dc43cc.m4a"
   },
   {
    "w": "all over the place",
@@ -96,20 +264,49 @@
    "xab": "e13925c4e369.m4a"
   },
   {
-   "w": "high-pressure",
-   "ipa": "/ˌhaɪ ˈpreʃə/",
-   "pos": "형용사",
-   "ko": "압박이 큰",
+   "w": "make all the difference",
+   "ipa": "/meɪk ɔːl ðə ˈdɪfrəns/",
+   "pos": "숙어",
+   "ko": "큰 차이를 만들다",
    "ex": [
-    "Penalties are high-pressure moments.",
-    "페널티킥은 압박이 큰 순간이에요."
+    "A good night's sleep makes all the difference.",
+    "잘 자는 것이 큰 차이를 만들어요."
    ],
-   "find": "high.pressure",
-   "i": 18,
-   "a": "932fcabb3e53.m4a",
-   "xa": "1c3a66f0a5a1.m4a",
-   "ab": "7c0d39dfd006.m4a",
-   "xab": "a1b374a19b10.m4a"
+   "i": 47,
+   "a": "348629840ce5.m4a",
+   "xa": "e12f5a10bc79.m4a",
+   "ab": "344a1f1b67bc.m4a",
+   "xab": "e66264070b78.m4a"
+  },
+  {
+   "w": "chaotic",
+   "ipa": "/keɪˈɑːtɪk/",
+   "pos": "형용사",
+   "ko": "혼란스러운",
+   "ex": [
+    "The morning was chaotic.",
+    "아침이 정신없었어요."
+   ],
+   "i": 49,
+   "a": "481f131d5c37.m4a",
+   "xa": "4db850f18a4f.m4a",
+   "ab": "dc96f724609d.m4a",
+   "xab": "dfcc44b28e62.m4a"
+  },
+  {
+   "w": "outcome",
+   "ipa": "/ˈaʊtkʌm/",
+   "pos": "명사",
+   "ko": "결과",
+   "ex": [
+    "Small details can affect the outcome.",
+    "작은 차이가 결과에 영향을 줄 수 있어요."
+   ],
+   "i": 52,
+   "a": "0ebc81bc8e73.m4a",
+   "xa": "89acc277c343.m4a",
+   "ab": "c2be9aaf6c88.m4a",
+   "xab": "371b2192159c.m4a"
   }
  ]
 }

@@ -2,6 +2,126 @@
  "videoId": "xwseWCSXD3Y",
  "words": [
   {
+   "w": "rotten",
+   "ipa": "/ˈrɑːtən/",
+   "pos": "형용사",
+   "ko": "썩은",
+   "ex": [
+    "It smells like rotten eggs.",
+    "썩은 달걀 냄새가 나요."
+   ],
+   "i": 5,
+   "a": "2c08ab22fcfa.m4a",
+   "xa": "1a1569bf4b4f.m4a",
+   "ab": "162d61d3efbf.m4a",
+   "xab": "9626229cd0cc.m4a"
+  },
+  {
+   "w": "sweaty",
+   "ipa": "/ˈsweti/",
+   "pos": "형용사",
+   "ko": "땀에 젖은, 땀 냄새 나는",
+   "ex": [
+    "I hate the smell of sweaty feet.",
+    "땀 찬 발 냄새는 정말 싫어요."
+   ],
+   "i": 5,
+   "a": "bb8ceab80720.m4a",
+   "xa": "9913a330403c.m4a",
+   "ab": "8920126cfce6.m4a",
+   "xab": "768db6cdb464.m4a"
+  },
+  {
+   "w": "pleasant",
+   "ipa": "/ˈplezənt/",
+   "pos": "형용사",
+   "ko": "기분 좋은, 쾌적한",
+   "ex": [
+    "Lavender has a pleasant smell.",
+    "라벤더는 기분 좋은 향이 나요."
+   ],
+   "i": 5,
+   "a": "b03f95723814.m4a",
+   "xa": "f4c837c1727c.m4a",
+   "ab": "c5f98ac545ce.m4a",
+   "xab": "4e3b3eb77bf8.m4a"
+  },
+  {
+   "w": "freshly baked",
+   "ipa": "/ˈfreʃli beɪkt/",
+   "pos": "형용사",
+   "ko": "갓 구운",
+   "ex": [
+    "I love the smell of freshly baked bread.",
+    "갓 구운 빵 냄새가 정말 좋아요."
+   ],
+   "i": 5,
+   "a": "8a2cdeddd0ae.m4a",
+   "xa": "3015e3bc3720.m4a",
+   "ab": "3d249922eb6b.m4a",
+   "xab": "a450ae35503b.m4a"
+  },
+  {
+   "w": "leather",
+   "ipa": "/ˈleðər/",
+   "pos": "명사",
+   "ko": "가죽",
+   "ex": [
+    "I really enjoy the smell of leather.",
+    "가죽 냄새를 정말 좋아해요."
+   ],
+   "i": 7,
+   "a": "d662ce07a436.m4a",
+   "xa": "bb62fa1f6499.m4a",
+   "ab": "37712b77fdde.m4a",
+   "xab": "dde8c32044fe.m4a"
+  },
+  {
+   "w": "sentimental",
+   "ipa": "/ˌsentɪˈmentəl/",
+   "pos": "형용사",
+   "ko": "감상적인, 추억이 담긴",
+   "ex": [
+    "Old books give me a sentimental feeling.",
+    "오래된 책은 감상적인 기분이 들게 해요."
+   ],
+   "i": 20,
+   "a": "289bd7d9d07e.m4a",
+   "xa": "da74ddaa48ba.m4a",
+   "ab": "288ab1cb85ca.m4a",
+   "xab": "2e3677230ff5.m4a"
+  },
+  {
+   "w": "second-hand",
+   "ipa": "/ˌsekənd ˈhænd/",
+   "pos": "형용사",
+   "ko": "중고의",
+   "ex": [
+    "I love second-hand bookshops.",
+    "저는 헌책방을 좋아해요."
+   ],
+   "i": 20,
+   "a": "5df893387243.m4a",
+   "xa": "3437f8c9cc19.m4a",
+   "ab": "07a19444a1eb.m4a",
+   "xab": "86dab2731ee1.m4a"
+  },
+  {
+   "w": "extensively",
+   "ipa": "/ɪkˈstensɪvli/",
+   "pos": "부사",
+   "ko": "폭넓게, 광범위하게",
+   "ex": [
+    "She has researched smell extensively.",
+    "그녀는 냄새를 폭넓게 연구했어요."
+   ],
+   "i": 29,
+   "a": "86232df73ad6.m4a",
+   "xa": "6213b945096f.m4a",
+   "ab": "6b0e11aae047.m4a",
+   "xab": "014b04d97dc4.m4a"
+  },
+  {
    "w": "stinky",
    "ipa": "/ˈstɪŋki/",
    "pos": "형용사",
@@ -47,6 +167,36 @@
    "xab": "5d35ae14bba7.m4a"
   },
   {
+   "w": "perfume",
+   "ipa": "/pərˈfjuːm/",
+   "pos": "명사",
+   "ko": "향수",
+   "ex": [
+    "What perfume are you wearing?",
+    "무슨 향수 뿌렸어요?"
+   ],
+   "i": 34,
+   "a": "183cecd58aa5.m4a",
+   "xa": "5c066f916b66.m4a",
+   "ab": "7baacb909422.m4a",
+   "xab": "a6ec2b9d004e.m4a"
+  },
+  {
+   "w": "objective",
+   "ipa": "/əbˈdʒektɪv/",
+   "pos": "형용사",
+   "ko": "객관적인",
+   "ex": [
+    "Try to be objective about it.",
+    "그 문제는 객관적으로 보려고 해 봐."
+   ],
+   "i": 41,
+   "a": "39224ab4c413.m4a",
+   "xa": "830f5cc4a66b.m4a",
+   "ab": "f7a81199c842.m4a",
+   "xab": "182c83c0b20d.m4a"
+  },
+  {
    "w": "visual / auditory",
    "ipa": "/ˈvɪʒuəl/ /ˈɔːdɪtri/",
    "pos": "형용사",
@@ -61,21 +211,6 @@
    "xa": "90211ff59e8f.m4a",
    "ab": "e259f80018fd.m4a",
    "xab": "15376f02d0a7.m4a"
-  },
-  {
-   "w": "olfactory",
-   "ipa": "/ɒlˈfæktəri/",
-   "pos": "형용사",
-   "ko": "후각의",
-   "ex": [
-    "Dogs have an amazing olfactory sense.",
-    "개는 후각이 엄청나요."
-   ],
-   "i": 50,
-   "a": "53d57100f6ca.m4a",
-   "xa": "22104f07a570.m4a",
-   "ab": "28de4c0748ea.m4a",
-   "xab": "edd350fd221f.m4a"
   },
   {
    "w": "shut something down",
@@ -94,6 +229,53 @@
    "xab": "612a5e40bb09.m4a"
   },
   {
+   "w": "remark on",
+   "ipa": "/rɪˈmɑːrk ɑːn/",
+   "pos": "동사구",
+   "ko": "~에 대해 말하다, 언급하다",
+   "ex": [
+    "Children often remark on smells.",
+    "아이들은 냄새에 대해 자주 말해요."
+   ],
+   "find": "remark on",
+   "i": 45,
+   "a": "819113efc581.m4a",
+   "xa": "69bdd9392199.m4a",
+   "ab": "cfbbb4b48957.m4a",
+   "xab": "ffb3a30be6e0.m4a"
+  },
+  {
+   "w": "olfactory",
+   "ipa": "/ɒlˈfæktəri/",
+   "pos": "형용사",
+   "ko": "후각의",
+   "ex": [
+    "Dogs have an amazing olfactory sense.",
+    "개는 후각이 엄청나요."
+   ],
+   "i": 50,
+   "a": "53d57100f6ca.m4a",
+   "xa": "22104f07a570.m4a",
+   "ab": "28de4c0748ea.m4a",
+   "xab": "edd350fd221f.m4a"
+  },
+  {
+   "w": "raise",
+   "ipa": "/reɪz/",
+   "pos": "동사",
+   "ko": "(아이를) 기르다",
+   "ex": [
+    "It's about how we're raised by our parents.",
+    "부모님이 우리를 어떻게 키웠느냐에 달렸어요."
+   ],
+   "find": "raised",
+   "i": 51,
+   "a": "aaa642f3c14a.m4a",
+   "xa": "5a4ab07d20ac.m4a",
+   "ab": "bc2b86481f37.m4a",
+   "xab": "670a1f9e0d19.m4a"
+  },
+  {
    "w": "musty",
    "ipa": "/ˈmʌsti/",
    "pos": "형용사",
@@ -107,6 +289,36 @@
    "xa": "43c067686466.m4a",
    "ab": "5a34d202b8a8.m4a",
    "xab": "d197ad5add52.m4a"
+  },
+  {
+   "w": "damp",
+   "ipa": "/dæmp/",
+   "pos": "형용사",
+   "ko": "축축한",
+   "ex": [
+    "The basement smells damp.",
+    "지하실에서 눅눅한 냄새가 나요."
+   ],
+   "i": 56,
+   "a": "2e513fb982e9.m4a",
+   "xa": "7bf1c48e8455.m4a",
+   "ab": "41b181ccbddb.m4a",
+   "xab": "dce7841a6a69.m4a"
+  },
+  {
+   "w": "stale",
+   "ipa": "/steɪl/",
+   "pos": "형용사",
+   "ko": "퀴퀴한, 신선하지 않은",
+   "ex": [
+    "The bread has gone stale.",
+    "빵이 딱딱하게 굳었어요."
+   ],
+   "i": 56,
+   "a": "77658b708c67.m4a",
+   "xa": "6f45daa708d6.m4a",
+   "ab": "5b9c112742d6.m4a",
+   "xab": "7b525719a921.m4a"
   }
  ]
 }
