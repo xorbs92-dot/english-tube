@@ -1,0 +1,236 @@
+{
+ "videoId": "rrkrvAUbU9Y",
+ "words": [
+  {
+   "w": "at the outset",
+   "ipa": "/æt ði ˈaʊtset/",
+   "pos": "숙어",
+   "ko": "처음에, 시작할 때",
+   "ex": [
+    "Let me say at the outset that I'm not an expert.",
+    "처음에 말씀드리자면 저는 전문가가 아니에요."
+   ],
+   "i": 0,
+   "a": "f4d0e6625bec.m4a",
+   "xa": "dba2e1f8d6a4.m4a",
+   "ab": "40c65b95aaf6.m4a",
+   "xab": "2a133d9ea2b7.m4a"
+  },
+  {
+   "w": "regret",
+   "ipa": "/rɪˈɡret/",
+   "pos": "동사",
+   "ko": "후회하다",
+   "ex": [
+    "I did something that I regret.",
+    "후회되는 일을 했어요."
+   ],
+   "i": 1,
+   "a": "3e7770867837.m4a",
+   "xa": "2a62de7490d8.m4a",
+   "ab": "12a063720891.m4a",
+   "xab": "1386cb45b905.m4a"
+  },
+  {
+   "w": "feel obliged to",
+   "ipa": "/fiːl əˈblaɪdʒd tə/",
+   "pos": "숙어",
+   "ko": "~해야 할 의무감을 느끼다",
+   "ex": [
+    "I feel obliged to tell you the truth.",
+    "진실을 말해야 할 것 같아요."
+   ],
+   "find": "obliged to",
+   "i": 2,
+   "a": "e817009eb6da.m4a",
+   "xa": "17b8ce569e10.m4a",
+   "ab": "27bc90cabab1.m4a",
+   "xab": "b963622bf841.m4a"
+  },
+  {
+   "w": "to put it mildly",
+   "ipa": "/tə pʊt ɪt ˈmaɪldli/",
+   "pos": "숙어",
+   "ko": "좋게 말해서, 순하게 말하면",
+   "ex": [
+    "The food was not great, to put it mildly.",
+    "좋게 말해서 음식이 별로였어요."
+   ],
+   "i": 6,
+   "a": "5393dfc2c994.m4a",
+   "xa": "bef8f6705373.m4a",
+   "ab": "0f1b475f9c41.m4a",
+   "xab": "9e145f2b89ab.m4a"
+  },
+  {
+   "w": "against my better judgment",
+   "ipa": "/əˈɡenst maɪ ˈbetər ˈdʒʌdʒmənt/",
+   "pos": "숙어",
+   "ko": "아니라는 걸 알면서도",
+   "ex": [
+    "Against my better judgment, I lent him money.",
+    "아니라는 걸 알면서도 그에게 돈을 빌려줬어요."
+   ],
+   "i": 10,
+   "a": "a9545b823abd.m4a",
+   "xa": "2b0896bb9728.m4a",
+   "ab": "db69dde88e55.m4a",
+   "xab": "8a76ea132c63.m4a"
+  },
+  {
+   "w": "dust off",
+   "ipa": "/dʌst ɔːf/",
+   "pos": "동사구",
+   "ko": "(오래 안 쓴 것을) 다시 꺼내 쓰다",
+   "ex": [
+    "I want to dust off my French.",
+    "제 프랑스어 실력을 다시 꺼내 쓰고 싶어요."
+   ],
+   "i": 10,
+   "a": "26af135f85ad.m4a",
+   "xa": "72a9e9397c35.m4a",
+   "ab": "e1db98fba3a5.m4a",
+   "xab": "cb5b7df3f53b.m4a"
+  },
+  {
+   "w": "make a case for",
+   "ipa": "/meɪk ə keɪs fɔːr/",
+   "pos": "숙어",
+   "ko": "~을 지지하는 논거를 펴다",
+   "ex": [
+    "I want to make a case for rethinking how we work.",
+    "우리 일하는 방식을 다시 생각해야 한다는 주장을 펴고 싶어요."
+   ],
+   "find": "case,? for",
+   "i": 13,
+   "a": "761993592569.m4a",
+   "xa": "80eec6a0b9cf.m4a",
+   "ab": "3888a55439f1.m4a",
+   "xab": "78a649d017e3.m4a"
+  },
+  {
+   "w": "functional fixedness",
+   "ipa": "/ˈfʌŋkʃənəl ˈfɪkstnəs/",
+   "pos": "명사",
+   "ko": "기능적 고착(물건을 원래 용도로만 보는 것)",
+   "ex": [
+    "Functional fixedness stops us seeing new uses.",
+    "기능적 고착 때문에 새 용도를 못 봐요."
+   ],
+   "i": 29,
+   "a": "a38083d293a8.m4a",
+   "xa": "8cb630260666.m4a",
+   "ab": "006e30f99522.m4a",
+   "xab": "3af1e652e68d.m4a"
+  },
+  {
+   "w": "incentive",
+   "ipa": "/ɪnˈsentɪv/",
+   "pos": "명사",
+   "ko": "보상, 장려책",
+   "ex": [
+    "Money is a strong incentive.",
+    "돈은 강력한 동기 부여 수단이에요."
+   ],
+   "find": "incentives?",
+   "i": 33,
+   "a": "c1897d0d11b4.m4a",
+   "xa": "dc5f93215778.m4a",
+   "ab": "9c30a2b41e1b.m4a",
+   "xab": "f90fbd447163.m4a"
+  },
+  {
+   "w": "reward",
+   "ipa": "/rɪˈwɔːrd/",
+   "pos": "명사·동사",
+   "ko": "보상(하다)",
+   "ex": [
+    "He offered rewards for the fastest times.",
+    "그는 가장 빠른 사람에게 보상을 제시했어요."
+   ],
+   "find": "rewards?",
+   "i": 36,
+   "a": "0a3559b2cc24.m4a",
+   "xa": "fc4264116bf0.m4a",
+   "ab": "82de1462373c.m4a",
+   "xab": "d897dc4e0cbc.m4a"
+  },
+  {
+   "w": "dull thinking",
+   "ipa": "/dʌl ˈθɪŋkɪŋ/",
+   "pos": "표현",
+   "ko": "생각을 둔하게 만들다",
+   "ex": [
+    "Rewards can dull thinking and block creativity.",
+    "보상은 생각을 둔하게 하고 창의성을 막을 수 있어요."
+   ],
+   "find": "dulls? thinking",
+   "i": 53,
+   "a": "e44f8ba17499.m4a",
+   "xa": "b8581e01ba2c.m4a",
+   "ab": "84bca0b5dbb2.m4a",
+   "xab": "a9b2586cd845.m4a"
+  },
+  {
+   "w": "intrinsic motivation",
+   "ipa": "/ɪnˈtrɪnsɪk ˌmoʊtɪˈveɪʃən/",
+   "pos": "명사",
+   "ko": "내적 동기",
+   "ex": [
+    "Intrinsic motivation lasts longer than money.",
+    "내적 동기가 돈보다 오래가요."
+   ],
+   "find": "intrinsic",
+   "i": 60,
+   "a": "c0031e2d285b.m4a",
+   "xa": "5146e3b1a303.m4a",
+   "ab": "e4a2d9f260aa.m4a",
+   "xab": "4d0f170b378d.m4a"
+  },
+  {
+   "w": "if-then rewards",
+   "ipa": "/ɪf ðen rɪˈwɔːrdz/",
+   "pos": "명사",
+   "ko": "조건부 보상(~하면 ~를 준다)",
+   "ex": [
+    "If-then rewards work for simple tasks.",
+    "조건부 보상은 단순한 일에 효과가 있어요."
+   ],
+   "i": 76,
+   "a": "6dc95cea828f.m4a",
+   "xa": "7d634cb8a3a6.m4a",
+   "ab": "3f3d4482b150.m4a",
+   "xab": "c5f7e9c82503.m4a"
+  },
+  {
+   "w": "autonomy",
+   "ipa": "/ɔːˈtɑːnəmi/",
+   "pos": "명사",
+   "ko": "자율성",
+   "ex": [
+    "People want autonomy at work.",
+    "사람들은 직장에서 자율성을 원해요."
+   ],
+   "i": 140,
+   "a": "d961681140f0.m4a",
+   "xa": "c4e98fa6a026.m4a",
+   "ab": "acbfff8f62a9.m4a",
+   "xab": "05910e788466.m4a"
+  },
+  {
+   "w": "mastery",
+   "ipa": "/ˈmæstəri/",
+   "pos": "명사",
+   "ko": "숙달, 통달",
+   "ex": [
+    "Mastery takes years of practice.",
+    "숙달에는 수년간의 연습이 필요해요."
+   ],
+   "i": 140,
+   "a": "0ea9cc75d859.m4a",
+   "xa": "a00def7dee8e.m4a",
+   "ab": "ca5d953ed309.m4a",
+   "xab": "0c8daf71a7d4.m4a"
+  }
+ ]
+}

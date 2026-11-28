@@ -1,0 +1,233 @@
+{
+ "videoId": "Cq8v437OWyU",
+ "words": [
+  {
+   "w": "I just don't get it.",
+   "ipa": "/aɪ dʒʌst doʊnt ɡet ɪt/",
+   "pos": "표현",
+   "ko": "도무지 이해가 안 돼",
+   "ex": [
+    "Everyone loves this film, but I just don't get it.",
+    "다들 이 영화를 좋아하는데 난 도무지 모르겠어."
+   ],
+   "find": "don't get it",
+   "i": 6,
+   "a": "8d69b607ff1b.m4a",
+   "xa": "01b658e20841.m4a",
+   "ab": "9454bcb48358.m4a",
+   "xab": "87fe8e266995.m4a"
+  },
+  {
+   "w": "open mic night",
+   "ipa": "/ˈoʊpən maɪk naɪt/",
+   "pos": "명사",
+   "ko": "누구나 무대에 서는 공연의 밤",
+   "ex": [
+    "I read my poem at an open mic night.",
+    "오픈 마이크 나이트에서 내 시를 낭송했어요."
+   ],
+   "i": 8,
+   "a": "38200512e304.m4a",
+   "xa": "2a7135b30952.m4a",
+   "ab": "bbc1fe34245e.m4a",
+   "xab": "bd7ff370ff58.m4a"
+  },
+  {
+   "w": "recite",
+   "ipa": "/rɪˈsaɪt/",
+   "pos": "동사",
+   "ko": "낭송하다",
+   "ex": [
+    "She recited a poem from memory.",
+    "그녀는 시를 외워서 낭송했어요."
+   ],
+   "find": "recit(e|es|ing)",
+   "i": 8,
+   "a": "8b6e61b1f705.m4a",
+   "xa": "dc4351a401a1.m4a",
+   "ab": "e02afe4dca73.m4a",
+   "xab": "b575b3536604.m4a"
+  },
+  {
+   "w": "stroke",
+   "ipa": "/stroʊk/",
+   "pos": "명사",
+   "ko": "뇌졸중",
+   "ex": [
+    "My grandfather had a stroke last year.",
+    "할아버지가 작년에 뇌졸중을 겪으셨어요."
+   ],
+   "i": 9,
+   "a": "6924dda4c47e.m4a",
+   "xa": "753770c3d51f.m4a",
+   "ab": "343a6d1f22d4.m4a",
+   "xab": "8a094d8efad9.m4a"
+  },
+  {
+   "w": "dearly",
+   "ipa": "/ˈdɪrli/",
+   "pos": "부사",
+   "ko": "몹시, 진심으로",
+   "ex": [
+    "I love my family dearly.",
+    "저는 가족을 진심으로 사랑해요."
+   ],
+   "i": 10,
+   "a": "a4d1b03e3b0d.m4a",
+   "xa": "2021e9f54720.m4a",
+   "ab": "6b6e96449e86.m4a",
+   "xab": "ce8ac211874c.m4a"
+  },
+  {
+   "w": "touch your soul",
+   "ipa": "/tʌtʃ jər soʊl/",
+   "pos": "숙어",
+   "ko": "영혼을 울리다, 깊이 감동시키다",
+   "ex": [
+    "Her singing really touched my soul.",
+    "그녀의 노래가 정말 마음 깊이 와닿았어요."
+   ],
+   "find": "touch(es)? (your|my) soul",
+   "i": 16,
+   "a": "42906f834b32.m4a",
+   "xa": "cba4e746c796.m4a",
+   "ab": "8c34c4fa2970.m4a",
+   "xab": "0df0f65bba5e.m4a"
+  },
+  {
+   "w": "heal",
+   "ipa": "/hiːl/",
+   "pos": "동사",
+   "ko": "치유하다",
+   "ex": [
+    "Time heals all wounds.",
+    "시간이 모든 상처를 치유해요."
+   ],
+   "i": 18,
+   "a": "d97830d86996.m4a",
+   "xa": "86569a8c8155.m4a",
+   "ab": "0a72839ad69c.m4a",
+   "xab": "ee0dc3493145.m4a"
+  },
+  {
+   "w": "come in handy",
+   "ipa": "/kʌm ɪn ˈhændi/",
+   "pos": "숙어",
+   "ko": "쓸모가 있다",
+   "ex": [
+    "My English degree might come in handy.",
+    "제 영문학 학위가 쓸모 있을지도 몰라요."
+   ],
+   "i": 25,
+   "a": "26c8b5367761.m4a",
+   "xa": "dba9953bd285.m4a",
+   "ab": "8c9255b167a3.m4a",
+   "xab": "62e572f91523.m4a"
+  },
+  {
+   "w": "overcome",
+   "ipa": "/ˌoʊvərˈkʌm/",
+   "pos": "동사",
+   "ko": "극복하다",
+   "ex": [
+    "She overcame her fear of flying.",
+    "그녀는 비행 공포를 극복했어요."
+   ],
+   "i": 28,
+   "a": "f5acaa80e779.m4a",
+   "xa": "67cab0b699d9.m4a",
+   "ab": "491466cd48be.m4a",
+   "xab": "8cb2290fd313.m4a"
+  },
+  {
+   "w": "biodiversity",
+   "ipa": "/ˌbaɪoʊdaɪˈvɜːrsəti/",
+   "pos": "명사",
+   "ko": "생물 다양성",
+   "ex": [
+    "Pollution threatens biodiversity.",
+    "오염은 생물 다양성을 위협해요."
+   ],
+   "i": 34,
+   "a": "bade874a6dd9.m4a",
+   "xa": "0df0184b37ac.m4a",
+   "ab": "4ce32d3a7280.m4a",
+   "xab": "0c4a26ff23f7.m4a"
+  },
+  {
+   "w": "jargon",
+   "ipa": "/ˈdʒɑːrɡən/",
+   "pos": "명사",
+   "ko": "전문 용어",
+   "ex": [
+    "Doctors often use too much jargon.",
+    "의사들은 전문 용어를 너무 많이 쓰곤 해요."
+   ],
+   "i": 37,
+   "a": "b880b9f88eb0.m4a",
+   "xa": "21367cee8f25.m4a",
+   "ab": "e9ad6a7c6265.m4a",
+   "xab": "07b3bad007a7.m4a"
+  },
+  {
+   "w": "impenetrable",
+   "ipa": "/ɪmˈpenɪtrəbəl/",
+   "pos": "형용사",
+   "ko": "이해할 수 없는, 난해한",
+   "ex": [
+    "The instructions were impenetrable.",
+    "설명서가 도무지 이해가 안 됐어요."
+   ],
+   "i": 37,
+   "a": "2fff53659ff8.m4a",
+   "xa": "8295d36d6094.m4a",
+   "ab": "6bd0a82c9c3b.m4a",
+   "xab": "0b0b61a9b006.m4a"
+  },
+  {
+   "w": "a turn-off",
+   "ipa": "/ə ˈtɜːrn ɔːf/",
+   "pos": "명사",
+   "ko": "흥미를 잃게 하는 것",
+   "ex": [
+    "Long, boring meetings are a real turn-off.",
+    "길고 지루한 회의는 정말 의욕을 떨어뜨려요."
+   ],
+   "i": 37,
+   "a": "f1b7c1b605eb.m4a",
+   "xa": "aed14a5667a0.m4a",
+   "ab": "d6316c1828a1.m4a",
+   "xab": "32e2b89b1a20.m4a"
+  },
+  {
+   "w": "goosebumps",
+   "ipa": "/ˈɡuːsbʌmps/",
+   "pos": "명사",
+   "ko": "소름",
+   "ex": [
+    "That song gives me goosebumps.",
+    "그 노래를 들으면 소름이 돋아요."
+   ],
+   "i": 45,
+   "a": "63fdf2375850.m4a",
+   "xa": "42eeaa5fb4db.m4a",
+   "ab": "00bb403b0199.m4a",
+   "xab": "dcceb36b3e57.m4a"
+  },
+  {
+   "w": "put into words",
+   "ipa": "/pʊt ˈɪntuː wɜːrdz/",
+   "pos": "숙어",
+   "ko": "말로 표현하다",
+   "ex": [
+    "I can't put my feelings into words.",
+    "제 감정을 말로 표현할 수가 없어요."
+   ],
+   "i": 46,
+   "a": "ac22c9871343.m4a",
+   "xa": "d51524166ca2.m4a",
+   "ab": "31c58aa2d368.m4a",
+   "xab": "b52bcb10cd09.m4a"
+  }
+ ]
+}

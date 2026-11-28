@@ -1,0 +1,221 @@
+{
+ "videoId": "RcGyVTAoXEU",
+ "words": [
+  {
+   "w": "confession",
+   "ipa": "/kənˈfeʃən/",
+   "pos": "명사",
+   "ko": "고백",
+   "ex": [
+    "I have a confession to make.",
+    "고백할 게 있어요."
+   ],
+   "i": 0,
+   "a": "026bf07fb657.m4a",
+   "xa": "03dde562a377.m4a",
+   "ab": "5ce1102e5039.m4a",
+   "xab": "549ac49c354a.m4a"
+  },
+  {
+   "w": "do more harm than good",
+   "ipa": "/duː mɔːr hɑːrm ðæn ɡʊd/",
+   "pos": "숙어",
+   "ko": "득보다 실이 많다",
+   "ex": [
+    "Too much exercise can do more harm than good.",
+    "운동을 너무 많이 하면 득보다 실이 많을 수 있어요."
+   ],
+   "find": "more harm than good",
+   "i": 9,
+   "a": "97c5f74660d8.m4a",
+   "xa": "397eb70fee9a.m4a",
+   "ab": "421bb6584c4a.m4a",
+   "xab": "8093018136a9.m4a"
+  },
+  {
+   "w": "cardiovascular",
+   "ipa": "/ˌkɑːrdioʊˈvæskjələr/",
+   "pos": "형용사",
+   "ko": "심혈관의",
+   "ex": [
+    "Stress increases the risk of cardiovascular disease.",
+    "스트레스는 심혈관 질환 위험을 높여요."
+   ],
+   "i": 11,
+   "a": "1e1ecec61273.m4a",
+   "xa": "78ac45598bc8.m4a",
+   "ab": "e6159bc7339f.m4a",
+   "xab": "ed374ae032c6.m4a"
+  },
+  {
+   "w": "change your mind",
+   "ipa": "/tʃeɪndʒ jər maɪnd/",
+   "pos": "숙어",
+   "ko": "마음을 바꾸다",
+   "ex": [
+    "I've changed my mind about stress.",
+    "스트레스에 대한 생각을 바꿨어요."
+   ],
+   "find": "changed? (my|your) mind",
+   "i": 13,
+   "a": "8071b2d905a3.m4a",
+   "xa": "09fa2978860a.m4a",
+   "ab": "7103096ceeb2.m4a",
+   "xab": "88eec4a5dc19.m4a"
+  },
+  {
+   "w": "prematurely",
+   "ipa": "/ˌpriːməˈtʃʊrli/",
+   "pos": "부사",
+   "ko": "너무 이르게, 조기에",
+   "ex": [
+    "Many people die prematurely.",
+    "많은 사람이 너무 일찍 세상을 떠나요."
+   ],
+   "i": 24,
+   "a": "2a6a8878c07b.m4a",
+   "xa": "41c0b66ff380.m4a",
+   "ab": "df18bc7becfc.m4a",
+   "xab": "d712b755d2a6.m4a"
+  },
+  {
+   "w": "freak out",
+   "ipa": "/friːk aʊt/",
+   "pos": "동사구",
+   "ko": "기겁하게 하다, 기겁하다",
+   "ex": [
+    "The news really freaked me out.",
+    "그 소식에 정말 기겁했어요."
+   ],
+   "find": "freaked me out|freak out",
+   "i": 27,
+   "a": "4ae576b0c8f8.m4a",
+   "xa": "37f7fafc2204.m4a",
+   "ab": "c5505a4eeecb.m4a",
+   "xab": "30f10ad49aa1.m4a"
+  },
+  {
+   "w": "impromptu",
+   "ipa": "/ɪmˈprɑːmptuː/",
+   "pos": "형용사",
+   "ko": "즉흥적인",
+   "ex": [
+    "I had to give an impromptu speech.",
+    "즉흥 연설을 해야 했어요."
+   ],
+   "i": 34,
+   "a": "60556df1af2c.m4a",
+   "xa": "aeb6b6911a18.m4a",
+   "ab": "f34c0c43faea.m4a",
+   "xab": "b0c79417bfd8.m4a"
+  },
+  {
+   "w": "discouraging",
+   "ipa": "/dɪsˈkɜːrɪdʒɪŋ/",
+   "pos": "형용사",
+   "ko": "낙담시키는",
+   "ex": [
+    "The feedback was discouraging.",
+    "그 피드백은 맥 빠지게 했어요."
+   ],
+   "i": 36,
+   "a": "76618f954674.m4a",
+   "xa": "930658a6460a.m4a",
+   "ab": "0fe52b2629c1.m4a",
+   "xab": "a79aa9a5540c.m4a"
+  },
+  {
+   "w": "demoralized",
+   "ipa": "/dɪˈmɔːrəlaɪzd/",
+   "pos": "형용사",
+   "ko": "사기가 꺾인",
+   "ex": [
+    "The team felt demoralized after the loss.",
+    "패배 후 팀은 사기가 꺾였어요."
+   ],
+   "i": 37,
+   "a": "32bd609cd0bf.m4a",
+   "xa": "bb0ff67f2d81.m4a",
+   "ab": "16683755b256.m4a",
+   "xab": "18c20e5be64e.m4a"
+  },
+  {
+   "w": "break out into a sweat",
+   "ipa": "/breɪk aʊt ˈɪntuː ə swet/",
+   "pos": "숙어",
+   "ko": "땀이 나기 시작하다",
+   "ex": [
+    "I broke out into a sweat before my exam.",
+    "시험 전에 땀이 나기 시작했어요."
+   ],
+   "find": "breaking out into a sweat",
+   "i": 54,
+   "a": "3e5c490d161d.m4a",
+   "xa": "d019cc21df27.m4a",
+   "ab": "6bc7b33d123b.m4a",
+   "xab": "0ab0fe512457.m4a"
+  },
+  {
+   "w": "rise to the challenge",
+   "ipa": "/raɪz tə ðə ˈtʃælɪndʒ/",
+   "pos": "숙어",
+   "ko": "도전에 맞서다, 잘 대처하다",
+   "ex": [
+    "Your body is helping you rise to this challenge.",
+    "몸이 이 도전에 맞서도록 돕고 있는 거예요."
+   ],
+   "find": "rise to (this|the) challenge",
+   "i": 75,
+   "a": "5823e2111ce0.m4a",
+   "xa": "700a8910be8a.m4a",
+   "ab": "38f1f66ff687.m4a",
+   "xab": "b1f1c5221aff.m4a"
+  },
+  {
+   "w": "oxytocin",
+   "ipa": "/ˌɑːksɪˈtoʊsɪn/",
+   "pos": "명사",
+   "ko": "옥시토신(유대 호르몬)",
+   "ex": [
+    "Oxytocin is released when we hug.",
+    "포옹하면 옥시토신이 분비돼요."
+   ],
+   "i": 79,
+   "a": "c5b80649e384.m4a",
+   "xa": "8106ea73c0c3.m4a",
+   "ab": "0294bb0c1b4a.m4a",
+   "xab": "09e27e3a5689.m4a"
+  },
+  {
+   "w": "resilience",
+   "ipa": "/rɪˈzɪliəns/",
+   "pos": "명사",
+   "ko": "회복력",
+   "ex": [
+    "Caring for others builds resilience.",
+    "남을 돌보면 회복력이 길러져요."
+   ],
+   "i": 108,
+   "a": "6ab999e2975d.m4a",
+   "xa": "ac76ffb40f13.m4a",
+   "ab": "9756e95221cf.m4a",
+   "xab": "a77f723f9569.m4a"
+  },
+  {
+   "w": "chase meaning",
+   "ipa": "/tʃeɪs ˈmiːnɪŋ/",
+   "pos": "표현",
+   "ko": "의미를 좇다",
+   "ex": [
+    "It's better to chase meaning than to avoid discomfort.",
+    "불편함을 피하는 것보다 의미를 좇는 게 나아요."
+   ],
+   "find": "chase meaning|chasing meaning",
+   "i": 134,
+   "a": "cb31dc28947b.m4a",
+   "xa": "f607ae0b5fb3.m4a",
+   "ab": "02b8e1e43ccc.m4a",
+   "xab": "e373eae9753e.m4a"
+  }
+ ]
+}

@@ -1,0 +1,234 @@
+{
+ "videoId": "eIho2S0ZahI",
+ "words": [
+  {
+   "w": "instrument",
+   "ipa": "/ˈɪnstrəmənt/",
+   "pos": "명사",
+   "ko": "악기, 도구",
+   "ex": [
+    "The voice is the instrument we all play.",
+    "목소리는 우리 모두가 연주하는 악기예요."
+   ],
+   "i": 0,
+   "a": "bcb9ed54d0c2.m4a",
+   "xa": "0d2a6cb3d3b6.m4a",
+   "ab": "15122429e70f.m4a",
+   "xab": "a43954b5feba.m4a"
+  },
+  {
+   "w": "exhaustive",
+   "ipa": "/ɪɡˈzɔːstɪv/",
+   "pos": "형용사",
+   "ko": "철저한, 빠짐없는",
+   "ex": [
+    "This isn't an exhaustive list.",
+    "이게 빠짐없는 목록은 아니에요."
+   ],
+   "i": 8,
+   "a": "bfc0c28cf201.m4a",
+   "xa": "d7f099054914.m4a",
+   "ab": "141c1e47559c.m4a",
+   "xab": "044d05170dd8.m4a"
+  },
+  {
+   "w": "gossip",
+   "ipa": "/ˈɡɑːsɪp/",
+   "pos": "동사·명사",
+   "ko": "험담하다; 뒷소문",
+   "ex": [
+    "Don't gossip about your colleagues.",
+    "동료들 험담하지 마세요."
+   ],
+   "find": "gossip(ing)?",
+   "i": 9,
+   "a": "a9ce7bd572d1.m4a",
+   "xa": "98f0e7eda05c.m4a",
+   "ab": "e7bafe599ab2.m4a",
+   "xab": "01ee0dfde1db.m4a"
+  },
+  {
+   "w": "judge",
+   "ipa": "/dʒʌdʒ/",
+   "pos": "동사",
+   "ko": "판단하다, 평가하다",
+   "ex": [
+    "It's hard to listen if you're being judged.",
+    "평가받고 있다고 느끼면 듣기가 힘들어요."
+   ],
+   "find": "judg(e|ed|ing)",
+   "i": 12,
+   "a": "719e8768b422.m4a",
+   "xa": "14d064f18456.m4a",
+   "ab": "32dc3e6e2c72.m4a",
+   "xab": "a28d552cfbe8.m4a"
+  },
+  {
+   "w": "dreadful",
+   "ipa": "/ˈdredfəl/",
+   "pos": "형용사",
+   "ko": "끔찍한",
+   "ex": [
+    "The weather is dreadful today.",
+    "오늘 날씨 끔찍하네요."
+   ],
+   "i": 17,
+   "a": "45c046f6c02f.m4a",
+   "xa": "eb648d5f33fe.m4a",
+   "ab": "1239c2ab3432.m4a",
+   "xab": "038310ec2c0d.m4a"
+  },
+  {
+   "w": "complain",
+   "ipa": "/kəmˈpleɪn/",
+   "pos": "동사",
+   "ko": "불평하다",
+   "ex": [
+    "We complain about the weather.",
+    "우리는 날씨에 대해 불평해요."
+   ],
+   "i": 19,
+   "a": "f7c6ed428573.m4a",
+   "xa": "c0753405ce33.m4a",
+   "ab": "7c36a348c554.m4a",
+   "xab": "0a6f29a4c51f.m4a"
+  },
+  {
+   "w": "take responsibility for",
+   "ipa": "/teɪk rɪˌspɑːnsəˈbɪləti fɔːr/",
+   "pos": "숙어",
+   "ko": "~에 책임을 지다",
+   "ex": [
+    "Take responsibility for your actions.",
+    "자기 행동에 책임을 지세요."
+   ],
+   "i": 28,
+   "a": "65408b40ce8d.m4a",
+   "xa": "9c84b49935cf.m4a",
+   "ab": "c53d946fd817.m4a",
+   "xab": "0f1e1f323231.m4a"
+  },
+  {
+   "w": "exaggeration",
+   "ipa": "/ɪɡˌzædʒəˈreɪʃən/",
+   "pos": "명사",
+   "ko": "과장",
+   "ex": [
+    "That's a bit of an exaggeration.",
+    "그건 좀 과장이에요."
+   ],
+   "i": 29,
+   "a": "6f5f41c01484.m4a",
+   "xa": "115f2d2669db.m4a",
+   "ab": "3b5a6048c502.m4a",
+   "xab": "91a5694fe014.m4a"
+  },
+  {
+   "w": "cornerstone",
+   "ipa": "/ˈkɔːrnərstoʊn/",
+   "pos": "명사",
+   "ko": "초석, 기초",
+   "ex": [
+    "Honesty is the cornerstone of trust.",
+    "정직은 신뢰의 초석이에요."
+   ],
+   "find": "cornerstones?",
+   "i": 42,
+   "a": "966a259fae05.m4a",
+   "xa": "6c0a4e521c84.m4a",
+   "ab": "cca84b1c5433.m4a",
+   "xab": "cbe56dc18450.m4a"
+  },
+  {
+   "w": "authenticity",
+   "ipa": "/ˌɔːθenˈtɪsəti/",
+   "pos": "명사",
+   "ko": "진정성, 자기다움",
+   "ex": [
+    "People respond to authenticity.",
+    "사람들은 진정성에 반응해요."
+   ],
+   "i": 50,
+   "a": "18fa74094347.m4a",
+   "xa": "00a9ffb53448.m4a",
+   "ab": "f5b781fd6455.m4a",
+   "xab": "ba8aab1db291.m4a"
+  },
+  {
+   "w": "integrity",
+   "ipa": "/ɪnˈteɡrəti/",
+   "pos": "명사",
+   "ko": "진실성, 언행일치",
+   "ex": [
+    "She's a woman of integrity.",
+    "그녀는 진실한 사람이에요."
+   ],
+   "i": 52,
+   "a": "b04886a967aa.m4a",
+   "xa": "2f725dbcebcb.m4a",
+   "ab": "53f4f4a911b7.m4a",
+   "xab": "85d1ec203d6d.m4a"
+  },
+  {
+   "w": "wish someone well",
+   "ipa": "/wɪʃ wel/",
+   "pos": "숙어",
+   "ko": "~가 잘되길 바라다",
+   "ex": [
+    "I really wish you well.",
+    "진심으로 잘되길 바라요."
+   ],
+   "find": "wish(ing)? (people |somebody )?well",
+   "i": 54,
+   "a": "712a91f1f6fb.m4a",
+   "xa": "f8736b1e1ebc.m4a",
+   "ab": "af8028f210b7.m4a",
+   "xab": "f73718da7a02.m4a"
+  },
+  {
+   "w": "simultaneously",
+   "ipa": "/ˌsaɪməlˈteɪniəsli/",
+   "pos": "부사",
+   "ko": "동시에",
+   "ex": [
+    "I can't do two things simultaneously.",
+    "두 가지를 동시에 할 순 없어요."
+   ],
+   "i": 60,
+   "a": "f9ad148af7a9.m4a",
+   "xa": "c722a0a06eb2.m4a",
+   "ab": "8e4830fc8eed.m4a",
+   "xab": "7ddb3da70142.m4a"
+  },
+  {
+   "w": "toolbox",
+   "ipa": "/ˈtuːlbɑːks/",
+   "pos": "명사",
+   "ko": "도구 상자",
+   "ex": [
+    "The voice is a toolbox few people open.",
+    "목소리는 거의 아무도 열어 보지 않은 도구 상자예요."
+   ],
+   "i": 63,
+   "a": "cd36985e82ce.m4a",
+   "xa": "29ba284d8e1e.m4a",
+   "ab": "8641449546a0.m4a",
+   "xab": "81d0d2f36a8a.m4a"
+  },
+  {
+   "w": "register",
+   "ipa": "/ˈredʒɪstər/",
+   "pos": "명사",
+   "ko": "음역, 목소리 높낮이",
+   "ex": [
+    "Speak from a lower register.",
+    "더 낮은 음역으로 말해 보세요."
+   ],
+   "i": 66,
+   "a": "a289bf90c67f.m4a",
+   "xa": "b2db511a2b66.m4a",
+   "ab": "1586756662c9.m4a",
+   "xab": "a1b2abc69c4a.m4a"
+  }
+ ]
+}

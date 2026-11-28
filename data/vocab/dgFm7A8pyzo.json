@@ -1,0 +1,223 @@
+{
+ "videoId": "dgFm7A8pyzo",
+ "words": [
+  {
+   "w": "count every penny",
+   "ipa": "/kaʊnt ˈevri ˈpeni/",
+   "pos": "숙어",
+   "ko": "한 푼까지 아끼다",
+   "ex": [
+    "When I was a student, I had to count every penny.",
+    "학생 때는 한 푼까지 아껴야 했어요."
+   ],
+   "i": 10,
+   "a": "5ae1e448f6d9.m4a",
+   "xa": "3604ca14bf3a.m4a",
+   "ab": "04316c9a8a42.m4a",
+   "xab": "fbe8f196d445.m4a"
+  },
+  {
+   "w": "debt",
+   "ipa": "/det/",
+   "pos": "명사",
+   "ko": "빚",
+   "ex": [
+    "He's trying to pay off his debt.",
+    "그는 빚을 갚으려고 애쓰고 있어요."
+   ],
+   "find": "debts?",
+   "i": 11,
+   "a": "3bd2dd1925eb.m4a",
+   "xa": "b7ba091eda61.m4a",
+   "ab": "5fd2f6ce3847.m4a",
+   "xab": "069cf906876c.m4a"
+  },
+  {
+   "w": "pay back / pay off",
+   "ipa": "/peɪ bæk peɪ ɔːf/",
+   "pos": "동사구",
+   "ko": "(빚을) 갚다",
+   "ex": [
+    "It took me five years to pay off my loan.",
+    "대출을 다 갚는 데 5년이 걸렸어요."
+   ],
+   "find": "pay (it )?back|pay(ing)? (them )?off",
+   "i": 12,
+   "a": "f5ea7297a75f.m4a",
+   "xa": "57ccd481de2f.m4a",
+   "ab": "b1499c68c91f.m4a",
+   "xab": "a82b5833f6cb.m4a"
+  },
+  {
+   "w": "get out of control",
+   "ipa": "/ɡet aʊt əv kənˈtroʊl/",
+   "pos": "숙어",
+   "ko": "통제할 수 없게 되다",
+   "ex": [
+    "Our spending got out of control.",
+    "우리 지출이 통제할 수 없게 됐어요."
+   ],
+   "find": "gets out of control",
+   "i": 15,
+   "a": "cddb8c515831.m4a",
+   "xa": "be83d5d4ba84.m4a",
+   "ab": "b2b0a15ad3eb.m4a",
+   "xab": "621589087480.m4a"
+  },
+  {
+   "w": "take out a loan",
+   "ipa": "/teɪk aʊt ə loʊn/",
+   "pos": "숙어",
+   "ko": "대출을 받다",
+   "ex": [
+    "We took out a loan to buy a car.",
+    "차를 사려고 대출을 받았어요."
+   ],
+   "find": "take out loans|take out a loan",
+   "i": 18,
+   "a": "4e15592144fd.m4a",
+   "xa": "d01f4c6df528.m4a",
+   "ab": "8dc0438b0e34.m4a",
+   "xab": "c33d4c91b5d8.m4a"
+  },
+  {
+   "w": "clear a debt",
+   "ipa": "/klɪr ə det/",
+   "pos": "숙어",
+   "ko": "빚을 청산하다",
+   "ex": [
+    "I finally cleared all my debts.",
+    "드디어 빚을 다 청산했어요."
+   ],
+   "find": "clear (them all|debt|a debt)",
+   "i": 21,
+   "a": "f59e4d1522f3.m4a",
+   "xa": "3d7ed30526cd.m4a",
+   "ab": "8e608b2b8b73.m4a",
+   "xab": "eb105c2e81d7.m4a"
+  },
+  {
+   "w": "overdraft",
+   "ipa": "/ˈoʊvərdræft/",
+   "pos": "명사",
+   "ko": "마이너스 통장, 당좌 대월",
+   "ex": [
+    "I have a small overdraft.",
+    "마이너스 통장에 조금 빚이 있어요."
+   ],
+   "find": "overdrafts?",
+   "i": 26,
+   "a": "9fd765480ce4.m4a",
+   "xa": "cc490d18ac49.m4a",
+   "ab": "30b487846bc1.m4a",
+   "xab": "01c59f743c7b.m4a"
+  },
+  {
+   "w": "low-income",
+   "ipa": "/ˌloʊ ˈɪnkʌm/",
+   "pos": "형용사",
+   "ko": "저소득의",
+   "ex": [
+    "He grew up in a low-income family.",
+    "그는 저소득 가정에서 자랐어요."
+   ],
+   "i": 33,
+   "a": "a13c7186c1ee.m4a",
+   "xa": "1df86d1c73b2.m4a",
+   "ab": "76e0ae2915c1.m4a",
+   "xab": "0580be41e1a9.m4a"
+  },
+  {
+   "w": "make ends meet",
+   "ipa": "/meɪk endz miːt/",
+   "pos": "숙어",
+   "ko": "근근이 먹고살다, 수입으로 겨우 꾸려 가다",
+   "ex": [
+    "It's hard to make ends meet on one salary.",
+    "월급 하나로 생활을 꾸려 가기는 힘들어요."
+   ],
+   "find": "mak(e|ing) ends meet",
+   "i": 35,
+   "a": "859853b0b7d6.m4a",
+   "xa": "988364f3d22a.m4a",
+   "ab": "43044a6007b5.m4a",
+   "xab": "a4bd0e95a58d.m4a"
+  },
+  {
+   "w": "in arrears",
+   "ipa": "/ɪn əˈrɪrz/",
+   "pos": "숙어",
+   "ko": "(돈이) 밀린, 연체된",
+   "ex": [
+    "We're two months in arrears with the rent.",
+    "집세가 두 달 밀렸어요."
+   ],
+   "i": 37,
+   "a": "985eaba38bf0.m4a",
+   "xa": "05dda982d5c1.m4a",
+   "ab": "a963ad7abcd6.m4a",
+   "xab": "7fe7bd89891a.m4a"
+  },
+  {
+   "w": "on the never-never",
+   "ipa": "/ɑːn ðə ˌnevər ˈnevər/",
+   "pos": "숙어",
+   "ko": "(영국 구어) 할부로",
+   "ex": [
+    "They bought the sofa on the never-never.",
+    "그들은 소파를 할부로 샀어요."
+   ],
+   "find": "never-never",
+   "i": 43,
+   "a": "862520340b24.m4a",
+   "xa": "81bd886ba1a3.m4a",
+   "ab": "1b3485a36ebe.m4a",
+   "xab": "7a55d9e3789b.m4a"
+  },
+  {
+   "w": "moral obligation",
+   "ipa": "/ˈmɔːrəl ˌɑːblɪˈɡeɪʃən/",
+   "pos": "명사",
+   "ko": "도덕적 의무",
+   "ex": [
+    "We have a moral obligation to help.",
+    "우리는 도울 도덕적 의무가 있어요."
+   ],
+   "i": 44,
+   "a": "2b001486df06.m4a",
+   "xa": "49a18054976f.m4a",
+   "ab": "be38d350e398.m4a",
+   "xab": "ccf332f10aa2.m4a"
+  },
+  {
+   "w": "financial strain",
+   "ipa": "/faɪˈnænʃəl streɪn/",
+   "pos": "명사",
+   "ko": "경제적 압박",
+   "ex": [
+    "Losing his job put a financial strain on the family.",
+    "실직으로 가족이 경제적 압박을 받았어요."
+   ],
+   "i": 45,
+   "a": "499311f09e53.m4a",
+   "xa": "2864bdd12738.m4a",
+   "ab": "069f8607faa3.m4a",
+   "xab": "a7adecfb5b83.m4a"
+  },
+  {
+   "w": "disconnected",
+   "ipa": "/ˌdɪskəˈnektɪd/",
+   "pos": "형용사",
+   "ko": "(서비스가) 끊긴",
+   "ex": [
+    "Our internet was disconnected.",
+    "우리 인터넷이 끊겼어요."
+   ],
+   "i": 47,
+   "a": "509a9a8b64bd.m4a",
+   "xa": "1d867e8c1fdd.m4a",
+   "ab": "09d9d0bfe632.m4a",
+   "xab": "6654a5c31a59.m4a"
+  }
+ ]
+}

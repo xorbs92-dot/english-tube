@@ -1,0 +1,186 @@
+{
+ "videoId": "_PIlvBI9rXY",
+ "words": [
+  {
+   "w": "novel",
+   "ipa": "/ˈnɑːvəl/",
+   "pos": "명사",
+   "ko": "소설",
+   "ex": [
+    "It's the longest novel in the world.",
+    "그건 세계에서 가장 긴 소설이에요."
+   ],
+   "i": 12,
+   "a": "a117e2cc176c.m4a",
+   "xa": "4964e52d13bc.m4a",
+   "ab": "7ec13d6cb035.m4a",
+   "xab": "497b08e9026d.m4a"
+  },
+  {
+   "w": "potential",
+   "ipa": "/pəˈtenʃəl/",
+   "pos": "명사",
+   "ko": "잠재력",
+   "ex": [
+    "Every child has great potential.",
+    "모든 아이에겐 큰 잠재력이 있어요."
+   ],
+   "i": 19,
+   "a": "e8469969de2e.m4a",
+   "xa": "7293b20c7cf8.m4a",
+   "ab": "19391d5f9ada.m4a",
+   "xab": "1a4f349386d4.m4a"
+  },
+  {
+   "w": "natural",
+   "ipa": "/ˈnætʃərəl/",
+   "pos": "형용사",
+   "ko": "타고난, 자연스러운",
+   "ex": [
+    "Speaking feels natural, but reading isn't.",
+    "말하기는 자연스럽지만 읽기는 그렇지 않아요."
+   ],
+   "i": 20,
+   "a": "133eb84b6954.m4a",
+   "xa": "7de27674b1aa.m4a",
+   "ab": "61fbb28e36db.m4a",
+   "xab": "14b79465c9da.m4a"
+  },
+  {
+   "w": "vocal cords",
+   "ipa": "/ˈvoʊkəl kɔːrdz/",
+   "pos": "명사",
+   "ko": "성대",
+   "ex": [
+    "Your vocal cords produce sound.",
+    "성대가 소리를 만들어요."
+   ],
+   "i": 26,
+   "a": "5927f2eb5441.m4a",
+   "xa": "0ec27d1a0fda.m4a",
+   "ab": "bff0d39b4d82.m4a",
+   "xab": "a3ccc307be59.m4a"
+  },
+  {
+   "w": "dedicated",
+   "ipa": "/ˈdedɪkeɪtɪd/",
+   "pos": "형용사",
+   "ko": "(특정 목적) 전용의",
+   "ex": [
+    "We don't have a dedicated reading brain.",
+    "우리에겐 읽기 전용 뇌가 없어요."
+   ],
+   "i": 28,
+   "a": "63083d5bd6a6.m4a",
+   "xa": "5a7f98fccc79.m4a",
+   "ab": "b7ed82f71b78.m4a",
+   "xab": "368da089d2ba.m4a"
+  },
+  {
+   "w": "co-opt",
+   "ipa": "/koʊˈɑːpt/",
+   "pos": "동사",
+   "ko": "끌어다 쓰다, 끌어들이다",
+   "ex": [
+    "Reading co-opts other parts of the brain.",
+    "읽기는 뇌의 다른 부위를 끌어다 써요."
+   ],
+   "i": 29,
+   "a": "f23a74728d28.m4a",
+   "xa": "0dcb623be5d8.m4a",
+   "ab": "016751e9668a.m4a",
+   "xab": "97e6aacc6e1f.m4a"
+  },
+  {
+   "w": "alter",
+   "ipa": "/ˈɔːltər/",
+   "pos": "동사",
+   "ko": "바꾸다, 변경하다",
+   "ex": [
+    "Reading alters your brain structure.",
+    "독서는 뇌 구조를 바꿔요."
+   ],
+   "find": "alter(s|ed)?",
+   "i": 32,
+   "a": "3c4401dc3a19.m4a",
+   "xa": "12c1f50e90a5.m4a",
+   "ab": "84a082efc81e.m4a",
+   "xab": "d7382c141bf3.m4a"
+  },
+  {
+   "w": "fundamental",
+   "ipa": "/ˌfʌndəˈmentəl/",
+   "pos": "형용사",
+   "ko": "근본적인",
+   "ex": [
+    "Reading is fundamental to learning.",
+    "독서는 배움의 근본이에요."
+   ],
+   "i": 33,
+   "a": "9feed7261205.m4a",
+   "xa": "1af3d38fef64.m4a",
+   "ab": "514d8ae5070b.m4a",
+   "xab": "c9f8f65d1031.m4a"
+  },
+  {
+   "w": "bilingual",
+   "ipa": "/baɪˈlɪŋɡwəl/",
+   "pos": "형용사",
+   "ko": "두 언어를 쓰는",
+   "ex": [
+    "Her children are bilingual.",
+    "그녀의 아이들은 두 언어를 해요."
+   ],
+   "i": 43,
+   "a": "5e739328fda8.m4a",
+   "xa": "06155127ebd3.m4a",
+   "ab": "86ed8d699154.m4a",
+   "xab": "3e847f34d6e5.m4a"
+  },
+  {
+   "w": "circuit",
+   "ipa": "/ˈsɜːrkɪt/",
+   "pos": "명사",
+   "ko": "회로",
+   "ex": [
+    "The brain's circuit changes as you learn.",
+    "배우면서 뇌의 회로가 바뀌어요."
+   ],
+   "i": 47,
+   "a": "d61301a7f751.m4a",
+   "xa": "c00d8ffa17ad.m4a",
+   "ab": "a9add1b8876b.m4a",
+   "xab": "3bd829fd5425.m4a"
+  },
+  {
+   "w": "inevitably",
+   "ipa": "/ɪˈnevɪtəbli/",
+   "pos": "부사",
+   "ko": "필연적으로, 어쩔 수 없이",
+   "ex": [
+    "Inevitably, things will go wrong sometimes.",
+    "어쩔 수 없이 가끔은 일이 잘못될 거예요."
+   ],
+   "i": 47,
+   "a": "614be3d620de.m4a",
+   "xa": "8c0633f913e3.m4a",
+   "ab": "e6e4ff76de92.m4a",
+   "xab": "20bfa128cc6f.m4a"
+  },
+  {
+   "w": "intricate",
+   "ipa": "/ˈɪntrɪkət/",
+   "pos": "형용사",
+   "ko": "복잡하고 정교한",
+   "ex": [
+    "The carpet has an intricate pattern.",
+    "그 카펫은 정교한 무늬가 있어요."
+   ],
+   "i": 48,
+   "a": "3129a87425f5.m4a",
+   "xa": "28bf8b3dd108.m4a",
+   "ab": "da3260328bae.m4a",
+   "xab": "edccbe474cfa.m4a"
+  }
+ ]
+}
