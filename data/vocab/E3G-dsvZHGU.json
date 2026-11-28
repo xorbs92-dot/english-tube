@@ -17,35 +17,81 @@
    "xab": "383e6882158b.m4a"
   },
   {
-   "w": "make a complaint",
-   "ipa": "/meɪk ə kəmˈpleɪnt/",
-   "pos": "표현",
-   "ko": "항의하다, 민원을 넣다",
+   "w": "review",
+   "ipa": "/rɪˈvjuː/",
+   "pos": "명사",
+   "ko": "후기, 리뷰",
    "ex": [
-    "I'd like to make a complaint.",
-    "항의하고 싶어요."
+    "I always read the reviews before booking.",
+    "예약 전에 항상 후기를 읽어요."
    ],
-   "find": "complaint",
-   "i": 72,
-   "a": "055826131243.m4a",
-   "xa": "8e194b0cf84c.m4a",
-   "ab": "615c96752cab.m4a",
-   "xab": "836e318ffe28.m4a"
+   "find": "reviews?",
+   "i": 7,
+   "a": "165d6116944f.m4a",
+   "xa": "ac34b4d75ce3.m4a",
+   "ab": "24d1863cac53.m4a",
+   "xab": "73889044328e.m4a"
   },
   {
-   "w": "discount",
-   "ipa": "/ˈdɪskaʊnt/",
-   "pos": "명사",
-   "ko": "할인",
+   "w": "book",
+   "ipa": "/bʊk/",
+   "pos": "동사",
+   "ko": "예약하다",
    "ex": [
-    "They gave me a 10% discount.",
-    "10% 할인을 받았어요."
+    "I booked a hotel for our trip.",
+    "여행 갈 호텔을 예약했어요."
    ],
-   "i": 34,
-   "a": "7a998ebff2d1.m4a",
-   "xa": "724d915b64d1.m4a",
-   "ab": "b1253368231d.m4a",
-   "xab": "72f53f9a7180.m4a"
+   "find": "booked",
+   "i": 7,
+   "a": "35cdbcbaecfb.m4a",
+   "xa": "bb4b1ea87cad.m4a",
+   "ab": "84aeaa677966.m4a",
+   "xab": "606a3ad55746.m4a"
+  },
+  {
+   "w": "broken",
+   "ipa": "/ˈbroʊkən/",
+   "pos": "형용사",
+   "ko": "고장 난",
+   "ex": [
+    "The lift is broken.",
+    "엘리베이터가 고장 났어요."
+   ],
+   "i": 10,
+   "a": "3fe4bc3f1640.m4a",
+   "xa": "385875291a86.m4a",
+   "ab": "f44c02c19346.m4a",
+   "xab": "5c9f727227de.m4a"
+  },
+  {
+   "w": "assure",
+   "ipa": "/əˈʃʊr/",
+   "pos": "동사",
+   "ko": "확언하다, 안심시키다",
+   "ex": [
+    "They assured me the room would be clean.",
+    "그들은 방이 깨끗할 거라고 장담했어요."
+   ],
+   "i": 16,
+   "a": "246f86998ca7.m4a",
+   "xa": "54867515ab08.m4a",
+   "ab": "abcc8ad99e2f.m4a",
+   "xab": "1b42e573bacc.m4a"
+  },
+  {
+   "w": "response",
+   "ipa": "/rɪˈspɑːns/",
+   "pos": "명사",
+   "ko": "답변, 응답",
+   "ex": [
+    "Did you get a response to your email?",
+    "이메일 답장 받았어요?"
+   ],
+   "i": 17,
+   "a": "f1ab3c07de68.m4a",
+   "xa": "1bb8d4ce909a.m4a",
+   "ab": "ce09d14e6ed3.m4a",
+   "xab": "f5f62d56541c.m4a"
   },
   {
    "w": "be entitled to",
@@ -64,20 +110,112 @@
    "xab": "9fd2879b74a1.m4a"
   },
   {
-   "w": "review",
-   "ipa": "/rɪˈvjuː/",
-   "pos": "명사",
-   "ko": "후기, 리뷰",
+   "w": "brave",
+   "ipa": "/breɪv/",
+   "pos": "형용사",
+   "ko": "용감한",
    "ex": [
-    "I always read the reviews before booking.",
-    "예약 전에 항상 후기를 읽어요."
+    "I think I'm getting braver with age.",
+    "나이가 들수록 용감해지는 것 같아요."
    ],
-   "find": "reviews?",
-   "i": 7,
-   "a": "165d6116944f.m4a",
-   "xa": "ac34b4d75ce3.m4a",
-   "ab": "24d1863cac53.m4a",
-   "xab": "73889044328e.m4a"
+   "find": "brave(r)?",
+   "i": 29,
+   "a": "b485fbd37125.m4a",
+   "xa": "82a3aa88474b.m4a",
+   "ab": "e95f07badfb8.m4a",
+   "xab": "1d7f77e81952.m4a"
+  },
+  {
+   "w": "courage",
+   "ipa": "/ˈkɜːrɪdʒ/",
+   "pos": "명사",
+   "ko": "용기",
+   "ex": [
+    "I found the courage to call them.",
+    "그들에게 전화할 용기를 냈어요."
+   ],
+   "i": 32,
+   "a": "aa9c8527aa2c.m4a",
+   "xa": "870234815ad2.m4a",
+   "ab": "49f010043dde.m4a",
+   "xab": "fa2a81efcd29.m4a"
+  },
+  {
+   "w": "call up",
+   "ipa": "/kɔːl ʌp/",
+   "pos": "동사구",
+   "ko": "~에 전화하다",
+   "ex": [
+    "I called up customer service.",
+    "고객 서비스에 전화했어요."
+   ],
+   "find": "call(ed)? up",
+   "i": 32,
+   "a": "3298551b370f.m4a",
+   "xa": "79609fcc643d.m4a",
+   "ab": "74e9e7e31b98.m4a",
+   "xab": "6bf7bde6f26b.m4a"
+  },
+  {
+   "w": "discount",
+   "ipa": "/ˈdɪskaʊnt/",
+   "pos": "명사",
+   "ko": "할인",
+   "ex": [
+    "They gave me a 10% discount.",
+    "10% 할인을 받았어요."
+   ],
+   "i": 34,
+   "a": "7a998ebff2d1.m4a",
+   "xa": "724d915b64d1.m4a",
+   "ab": "b1253368231d.m4a",
+   "xab": "72f53f9a7180.m4a"
+  },
+  {
+   "w": "work out well",
+   "ipa": "/wɜːrk aʊt wel/",
+   "pos": "숙어",
+   "ko": "잘 풀리다",
+   "ex": [
+    "I hope everything works out well.",
+    "다 잘 풀리길 바라요."
+   ],
+   "find": "works? out well",
+   "i": 37,
+   "a": "7f871a1f43eb.m4a",
+   "xa": "ca52227b7afd.m4a",
+   "ab": "79cda62aa55d.m4a",
+   "xab": "703d40148524.m4a"
+  },
+  {
+   "w": "accommodation",
+   "ipa": "/əˌkɑːməˈdeɪʃən/",
+   "pos": "명사",
+   "ko": "숙소",
+   "ex": [
+    "We need to book accommodation for the trip.",
+    "여행 숙소를 예약해야 해요."
+   ],
+   "i": 37,
+   "a": "89dc0ec2f8bb.m4a",
+   "xa": "6d0ed7b0d21b.m4a",
+   "ab": "0650a72c3480.m4a",
+   "xab": "8e7f4af6ef70.m4a"
+  },
+  {
+   "w": "respectful",
+   "ipa": "/rɪˈspektfəl/",
+   "pos": "형용사",
+   "ko": "예의 바른, 존중하는",
+   "ex": [
+    "Be respectful and polite.",
+    "예의 바르고 공손하게 대하세요."
+   ],
+   "i": 51,
+   "a": "aa9562e3731b.m4a",
+   "xa": "ee6d199f0a58.m4a",
+   "ab": "16c4c1466ba9.m4a",
+   "xab": "e051b1bb4ffe.m4a"
   },
   {
    "w": "embarrassing",
@@ -93,6 +231,98 @@
    "xa": "6063d60f77ac.m4a",
    "ab": "9f3a7bf00bbb.m4a",
    "xab": "2915e4d33537.m4a"
+  },
+  {
+   "w": "issue",
+   "ipa": "/ˈɪʃuː/",
+   "pos": "명사",
+   "ko": "문제, 쟁점",
+   "ex": [
+    "This is not a big issue.",
+    "이건 큰 문제가 아니에요."
+   ],
+   "i": 55,
+   "a": "f1f9424c32c4.m4a",
+   "xa": "723fad491b53.m4a",
+   "ab": "44ca3d711bc0.m4a",
+   "xab": "52d841029bfe.m4a"
+  },
+  {
+   "w": "waiter / waitress",
+   "ipa": "/ˈweɪtər ˈweɪtrəs/",
+   "pos": "명사",
+   "ko": "웨이터 / 웨이트리스",
+   "ex": [
+    "He used to be a waiter.",
+    "그는 예전에 웨이터였어요."
+   ],
+   "find": "waiters?|waitress",
+   "i": 58,
+   "a": "f3aa524dc6cc.m4a",
+   "xa": "4eaf957c6590.m4a",
+   "ab": "815142c0c78f.m4a",
+   "xab": "3bbc9cf5ef52.m4a"
+  },
+  {
+   "w": "behave",
+   "ipa": "/bɪˈheɪv/",
+   "pos": "동사",
+   "ko": "행동하다, 처신하다",
+   "ex": [
+    "He had a clear idea about how waiters should behave.",
+    "그는 웨이터가 어떻게 행동해야 하는지 확고한 생각이 있었어요."
+   ],
+   "i": 58,
+   "a": "786a6b347218.m4a",
+   "xa": "b35fea6adc36.m4a",
+   "ab": "18c22d5a6291.m4a",
+   "xab": "92ce0174e86c.m4a"
+  },
+  {
+   "w": "fix",
+   "ipa": "/fɪks/",
+   "pos": "동사",
+   "ko": "고치다, 해결하다",
+   "ex": [
+    "I'll try to fix the problem.",
+    "문제를 해결해 볼게요."
+   ],
+   "i": 66,
+   "a": "821b103222b3.m4a",
+   "xa": "9dbdb46a5efd.m4a",
+   "ab": "5fe77c0bc47d.m4a",
+   "xab": "f9e091df12f2.m4a"
+  },
+  {
+   "w": "rude",
+   "ipa": "/ruːd/",
+   "pos": "형용사",
+   "ko": "무례한",
+   "ex": [
+    "Don't be rude to the waiter.",
+    "웨이터한테 무례하게 굴지 마."
+   ],
+   "i": 68,
+   "a": "fe682a16cf2c.m4a",
+   "xa": "00488079b450.m4a",
+   "ab": "2d61724db6ae.m4a",
+   "xab": "fe3898dd8916.m4a"
+  },
+  {
+   "w": "make a complaint",
+   "ipa": "/meɪk ə kəmˈpleɪnt/",
+   "pos": "표현",
+   "ko": "항의하다, 민원을 넣다",
+   "ex": [
+    "I'd like to make a complaint.",
+    "항의하고 싶어요."
+   ],
+   "find": "complaint",
+   "i": 72,
+   "a": "055826131243.m4a",
+   "xa": "8e194b0cf84c.m4a",
+   "ab": "615c96752cab.m4a",
+   "xab": "836e318ffe28.m4a"
   }
  ]
 }

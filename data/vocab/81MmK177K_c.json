@@ -33,35 +33,98 @@
    "xab": "434b3df89628.m4a"
   },
   {
-   "w": "half past",
-   "ipa": "/hɑːf pɑːst/",
+   "w": "What's the time?",
+   "ipa": "/wʌts ðə taɪm/",
    "pos": "표현",
-   "ko": "~시 반 (half past two = 2:30)",
+   "ko": "지금 몇 시예요?",
    "ex": [
-    "The train leaves at half past six.",
-    "기차는 6시 반에 떠나요."
+    "Excuse me, what's the time?",
+    "실례지만 지금 몇 시예요?"
    ],
-   "i": 31,
-   "a": "3bcab476eba3.m4a",
-   "xa": "f8c24cb2f672.m4a",
-   "ab": "0043dcbb4457.m4a",
-   "xab": "9caa4fa17674.m4a"
+   "find": "what's the time",
+   "i": 8,
+   "a": "2d0b01e0d546.m4a",
+   "xa": "fd5cd5c07e7a.m4a",
+   "ab": "29182d6b8003.m4a",
+   "xab": "72e4b29e1ee3.m4a"
   },
   {
-   "w": "quarter past / quarter to",
-   "ipa": "/ˈkwɔːtə pɑːst/ /tuː/",
-   "pos": "표현",
-   "ko": "~시 15분 / ~시 15분 전",
+   "w": "worksheet",
+   "ipa": "/ˈwɜːrkʃiːt/",
+   "pos": "명사",
+   "ko": "학습지, 워크시트",
    "ex": [
-    "It's quarter to nine, hurry up!",
-    "9시 15분 전이에요, 서둘러요!"
+    "Download the free worksheet.",
+    "무료 학습지를 내려받으세요."
    ],
-   "find": "quarter (past|to)",
-   "i": 27,
-   "a": "a967ac286aec.m4a",
-   "xa": "88cb556cb0f7.m4a",
-   "ab": "33fee4ba95b7.m4a",
-   "xab": "2f6322861efa.m4a"
+   "i": 14,
+   "a": "a06b455e0f7f.m4a",
+   "xa": "0cdc8df83f75.m4a",
+   "ab": "14e8d9a84093.m4a",
+   "xab": "e208715172da.m4a"
+  },
+  {
+   "w": "Time for ...!",
+   "ipa": "/taɪm fɔːr/",
+   "pos": "표현",
+   "ko": "~할 시간이야!",
+   "ex": [
+    "It's seven o'clock. Time for dinner!",
+    "7시야. 저녁 먹을 시간이야!"
+   ],
+   "find": "time for",
+   "i": 18,
+   "a": "f1bb9fd8fdeb.m4a",
+   "xa": "b725ac282122.m4a",
+   "ab": "6a4ac94447ec.m4a",
+   "xab": "8f71547a82fa.m4a"
+  },
+  {
+   "w": "Can I have some?",
+   "ipa": "/kæn aɪ hæv sʌm/",
+   "pos": "표현",
+   "ko": "나도 좀 먹어도 돼?",
+   "ex": [
+    "That looks good. Can I have some?",
+    "맛있어 보인다. 나도 좀 먹어도 돼?"
+   ],
+   "find": "can I have some",
+   "i": 19,
+   "a": "1d3b4ac45ebb.m4a",
+   "xa": "63b1d4d253ec.m4a",
+   "ab": "cc27ca914009.m4a",
+   "xab": "8ed58933c2aa.m4a"
+  },
+  {
+   "w": "half",
+   "ipa": "/hæf/",
+   "pos": "명사",
+   "ko": "반, 절반",
+   "ex": [
+    "You can have half of my sandwich.",
+    "내 샌드위치 반 먹어도 돼."
+   ],
+   "i": 20,
+   "a": "fa27f90596fd.m4a",
+   "xa": "3869045f5b15.m4a",
+   "ab": "9cca0c5312e2.m4a",
+   "xab": "3b010a1f5d8b.m4a"
+  },
+  {
+   "w": "I'd like some too.",
+   "ipa": "/aɪd laɪk sʌm tuː/",
+   "pos": "표현",
+   "ko": "저도 좀 주세요",
+   "ex": [
+    "Coffee? — Yes, I'd like some too.",
+    "커피요? — 네, 저도 좀 주세요."
+   ],
+   "find": "I'd like some",
+   "i": 22,
+   "a": "3f123765188c.m4a",
+   "xa": "62d9e4949af3.m4a",
+   "ab": "ab80cd2087b5.m4a",
+   "xab": "60d3df9a2f0b.m4a"
   },
   {
    "w": "five past / ten to",
@@ -80,6 +143,69 @@
    "xab": "57ddb95b6028.m4a"
   },
   {
+   "w": "quarter past / quarter to",
+   "ipa": "/ˈkwɔːtə pɑːst/ /tuː/",
+   "pos": "표현",
+   "ko": "~시 15분 / ~시 15분 전",
+   "ex": [
+    "It's quarter to nine, hurry up!",
+    "9시 15분 전이에요, 서둘러요!"
+   ],
+   "find": "quarter (past|to)",
+   "i": 27,
+   "a": "a967ac286aec.m4a",
+   "xa": "88cb556cb0f7.m4a",
+   "ab": "33fee4ba95b7.m4a",
+   "xab": "2f6322861efa.m4a"
+  },
+  {
+   "w": "half past",
+   "ipa": "/hɑːf pɑːst/",
+   "pos": "표현",
+   "ko": "~시 반 (half past two = 2:30)",
+   "ex": [
+    "The train leaves at half past six.",
+    "기차는 6시 반에 떠나요."
+   ],
+   "i": 31,
+   "a": "3bcab476eba3.m4a",
+   "xa": "f8c24cb2f672.m4a",
+   "ab": "0043dcbb4457.m4a",
+   "xab": "9caa4fa17674.m4a"
+  },
+  {
+   "w": "I'm not sure.",
+   "ipa": "/aɪm nɑːt ʃʊr/",
+   "pos": "표현",
+   "ko": "잘 모르겠어요",
+   "ex": [
+    "What time is it? — I'm not sure.",
+    "몇 시예요? — 잘 모르겠어요."
+   ],
+   "find": "I'm not sure",
+   "i": 38,
+   "a": "66e330eb7afd.m4a",
+   "xa": "4e9580cd321c.m4a",
+   "ab": "71bc851a331f.m4a",
+   "xab": "9e46d4bcda8c.m4a"
+  },
+  {
+   "w": "brush your teeth",
+   "ipa": "/brʌʃ jər tiːθ/",
+   "pos": "숙어",
+   "ko": "이를 닦다",
+   "ex": [
+    "Brush your teeth before bed.",
+    "자기 전에 이 닦아."
+   ],
+   "find": "brush(es)? (his|your|my) teeth",
+   "i": 50,
+   "a": "bc574cc1d50d.m4a",
+   "xa": "d7aa8e48c5e0.m4a",
+   "ab": "c35a673b2fb2.m4a",
+   "xab": "ae1336383a36.m4a"
+  },
+  {
    "w": "get up",
    "ipa": "/ɡet ʌp/",
    "pos": "동사구",
@@ -93,6 +219,21 @@
    "xa": "69aed6c20c0e.m4a",
    "ab": "f283cbfbedf7.m4a",
    "xab": "b968446b48e9.m4a"
+  },
+  {
+   "w": "have lunch",
+   "ipa": "/hæv lʌntʃ/",
+   "pos": "표현",
+   "ko": "점심을 먹다",
+   "ex": [
+    "I have lunch at one o'clock.",
+    "저는 1시에 점심을 먹어요."
+   ],
+   "i": 63,
+   "a": "902974f530a9.m4a",
+   "xa": "00827561bdef.m4a",
+   "ab": "dbb68106e78e.m4a",
+   "xab": "7952db9b905a.m4a"
   },
   {
    "w": "go to bed",

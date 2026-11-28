@@ -2,6 +2,21 @@
  "videoId": "ChYnYM0txRk",
  "words": [
   {
+   "w": "delicious",
+   "ipa": "/dɪˈlɪʃəs/",
+   "pos": "형용사",
+   "ko": "아주 맛있는",
+   "ex": [
+    "My housemate made me a delicious meal.",
+    "룸메이트가 맛있는 식사를 만들어 줬어요."
+   ],
+   "i": 6,
+   "a": "fdf93109e7cb.m4a",
+   "xa": "321ab5fb6bcb.m4a",
+   "ab": "bccf72975678.m4a",
+   "xab": "20551f32918d.m4a"
+  },
+  {
    "w": "spicy",
    "ipa": "/ˈspaɪsi/",
    "pos": "형용사",
@@ -33,6 +48,52 @@
    "xab": "4c00da44bac3.m4a"
   },
   {
+   "w": "painful",
+   "ipa": "/ˈpeɪnfəl/",
+   "pos": "형용사",
+   "ko": "아픈, 고통스러운",
+   "ex": [
+    "Very spicy food can be painful.",
+    "아주 매운 음식은 아플 수 있어요."
+   ],
+   "i": 9,
+   "a": "8e9b027b650b.m4a",
+   "xa": "69e75532a635.m4a",
+   "ab": "d7c97066d8c0.m4a",
+   "xab": "82b341d05f2d.m4a"
+  },
+  {
+   "w": "flavour",
+   "ipa": "/ˈfleɪvə/",
+   "pos": "명사",
+   "ko": "맛, 풍미",
+   "ex": [
+    "Spicy food has a lot of flavour.",
+    "매운 음식은 풍미가 강해요."
+   ],
+   "i": 14,
+   "a": "45f01e414820.m4a",
+   "xa": "63ad24c1ffcd.m4a",
+   "ab": "91f68cb55491.m4a",
+   "xab": "92de6ec8eacb.m4a"
+  },
+  {
+   "w": "make you feel alive",
+   "ipa": "/meɪk juː fiːl əˈlaɪv/",
+   "pos": "표현",
+   "ko": "살아 있다는 느낌을 주다",
+   "ex": [
+    "Spicy food really makes you feel alive.",
+    "매운 음식은 정말 살아 있는 느낌을 줘요."
+   ],
+   "find": "feel alive",
+   "i": 18,
+   "a": "bc6dfd7c6172.m4a",
+   "xa": "37e65519552d.m4a",
+   "ab": "16456b618792.m4a",
+   "xab": "8d59f9a2907e.m4a"
+  },
+  {
    "w": "have a kick",
    "ipa": "/hæv ə kɪk/",
    "pos": "표현",
@@ -49,20 +110,19 @@
    "xab": "55c90e34b2f8.m4a"
   },
   {
-   "w": "My mouth is on fire!",
-   "ipa": "/maɪ maʊθ ɪz ɒn ˈfaɪə/",
-   "pos": "표현",
-   "ko": "입에 불이 났어요! (너무 매워요)",
+   "w": "jerk chicken",
+   "ipa": "/dʒɜːrk ˈtʃɪkɪn/",
+   "pos": "명사",
+   "ko": "저크 치킨(자메이카식 양념 닭)",
    "ex": [
-    "Water, please! My mouth is on fire!",
-    "물 좀 주세요! 입에 불나요!"
+    "She made jerk chicken on the barbecue.",
+    "그녀가 바비큐에 저크 치킨을 구웠어요."
    ],
-   "find": "on fire",
-   "i": 25,
-   "a": "196bb1df8293.m4a",
-   "xa": "8b613805d58f.m4a",
-   "ab": "4a0750f2a004.m4a",
-   "xab": "74c0eb014ca9.m4a"
+   "i": 19,
+   "a": "cc376834ed9e.m4a",
+   "xa": "77c8f1ce6992.m4a",
+   "ab": "0a8ec93e82ea.m4a",
+   "xab": "92507395ad5f.m4a"
   },
   {
    "w": "cool down",
@@ -81,6 +141,52 @@
    "xab": "49ab38502d51.m4a"
   },
   {
+   "w": "temperature",
+   "ipa": "/ˈtemprətʃər/",
+   "pos": "명사",
+   "ko": "온도",
+   "ex": [
+    "'Hot' doesn't always mean temperature.",
+    "'Hot'이 늘 온도를 뜻하는 건 아니에요."
+   ],
+   "i": 24,
+   "a": "356f3120236e.m4a",
+   "xa": "e8723a74dadf.m4a",
+   "ab": "d58ef315d455.m4a",
+   "xab": "acdf6fdfcf36.m4a"
+  },
+  {
+   "w": "My mouth is on fire!",
+   "ipa": "/maɪ maʊθ ɪz ɒn ˈfaɪə/",
+   "pos": "표현",
+   "ko": "입에 불이 났어요! (너무 매워요)",
+   "ex": [
+    "Water, please! My mouth is on fire!",
+    "물 좀 주세요! 입에 불나요!"
+   ],
+   "find": "on fire",
+   "i": 25,
+   "a": "196bb1df8293.m4a",
+   "xa": "8b613805d58f.m4a",
+   "ab": "4a0750f2a004.m4a",
+   "xab": "74c0eb014ca9.m4a"
+  },
+  {
+   "w": "learn to love",
+   "ipa": "/lɜːrn tə lʌv/",
+   "pos": "표현",
+   "ko": "점점 좋아하게 되다",
+   "ex": [
+    "I learned to love coffee at university.",
+    "대학에서 커피를 좋아하게 됐어요."
+   ],
+   "i": 27,
+   "a": "c85ac729a5e6.m4a",
+   "xa": "48ec2d890baf.m4a",
+   "ab": "ab27f5f0da9b.m4a",
+   "xab": "3ed40ea9f0d6.m4a"
+  },
+  {
    "w": "mild",
    "ipa": "/maɪld/",
    "pos": "형용사",
@@ -96,19 +202,96 @@
    "xab": "002b12279bd8.m4a"
   },
   {
-   "w": "flavour",
-   "ipa": "/ˈfleɪvə/",
+   "w": "peppers",
+   "ipa": "/ˈpepərz/",
    "pos": "명사",
-   "ko": "맛, 풍미",
+   "ko": "고추, 피망",
    "ex": [
-    "Spicy food has a lot of flavour.",
-    "매운 음식은 풍미가 강해요."
+    "Some peppers are very mild.",
+    "어떤 고추는 아주 순해요."
    ],
-   "i": 14,
-   "a": "45f01e414820.m4a",
-   "xa": "63ad24c1ffcd.m4a",
-   "ab": "91f68cb55491.m4a",
-   "xab": "92de6ec8eacb.m4a"
+   "i": 31,
+   "a": "154ce2450656.m4a",
+   "xa": "04d7bb0b233f.m4a",
+   "ab": "c5f5a85e8e0e.m4a",
+   "xab": "cde82965f6e7.m4a"
+  },
+  {
+   "w": "attack",
+   "ipa": "/əˈtæk/",
+   "pos": "동사",
+   "ko": "공격하다",
+   "ex": [
+    "It felt like someone had attacked my tongue.",
+    "누가 내 혀를 공격한 것 같았어요."
+   ],
+   "find": "attack(ed)?",
+   "i": 39,
+   "a": "c3601bbe25dc.m4a",
+   "xa": "01dcc2b3cf9f.m4a",
+   "ab": "659053c444c5.m4a",
+   "xab": "cac58640b814.m4a"
+  },
+  {
+   "w": "tongue",
+   "ipa": "/tʌŋ/",
+   "pos": "명사",
+   "ko": "혀",
+   "ex": [
+    "I burned my tongue on the hot soup.",
+    "뜨거운 수프에 혀를 데었어요."
+   ],
+   "i": 39,
+   "a": "a6a057729d8a.m4a",
+   "xa": "e94367854569.m4a",
+   "ab": "5ef1887a42c9.m4a",
+   "xab": "8b940ec896c3.m4a"
+  },
+  {
+   "w": "level",
+   "ipa": "/ˈlevəl/",
+   "pos": "명사",
+   "ko": "단계, 수준",
+   "ex": [
+    "There were three levels of spice.",
+    "매운맛이 세 단계 있었어요."
+   ],
+   "find": "levels?",
+   "i": 52,
+   "a": "3994976b0176.m4a",
+   "xa": "05f85de5ab74.m4a",
+   "ab": "f67519cee979.m4a",
+   "xab": "8f64a202cb50.m4a"
+  },
+  {
+   "w": "hot sauce",
+   "ipa": "/hɑːt sɔːs/",
+   "pos": "명사",
+   "ko": "핫소스",
+   "ex": [
+    "Add some hot sauce if you like.",
+    "원하면 핫소스를 넣으세요."
+   ],
+   "i": 52,
+   "a": "7f287ba052b9.m4a",
+   "xa": "65ec26f966ce.m4a",
+   "ab": "dcbddbade288.m4a",
+   "xab": "e1d1631d3f6a.m4a"
+  },
+  {
+   "w": "uncomfortable",
+   "ipa": "/ʌnˈkʌmftəbəl/",
+   "pos": "형용사",
+   "ko": "불편한",
+   "ex": [
+    "Spicy food can be uncomfortable.",
+    "매운 음식은 불편할 수 있어요."
+   ],
+   "i": 60,
+   "a": "354c9f3a305c.m4a",
+   "xa": "b78129ab2a70.m4a",
+   "ab": "fc5d09a07f8a.m4a",
+   "xab": "f6fda34975a3.m4a"
   }
  ]
 }

@@ -33,6 +33,22 @@
    "xab": "61cf5dc43aeb.m4a"
   },
   {
+   "w": "ticket",
+   "ipa": "/ˈtɪkɪt/",
+   "pos": "명사",
+   "ko": "표, 티켓",
+   "ex": [
+    "I have tickets for a concert.",
+    "콘서트 표가 있어요."
+   ],
+   "find": "tickets?",
+   "i": 3,
+   "a": "5d05794de2c4.m4a",
+   "xa": "9c806a28f6fd.m4a",
+   "ab": "3c55821cf87a.m4a",
+   "xab": "981b0b43306e.m4a"
+  },
+  {
    "w": "tired / sleepy",
    "ipa": "/ˈtaɪəd/ /ˈsliːpi/",
    "pos": "형용사",
@@ -47,6 +63,37 @@
    "xa": "16c33c09ac66.m4a",
    "ab": "663792b88c31.m4a",
    "xab": "4882efed9c1d.m4a"
+  },
+  {
+   "w": "because",
+   "ipa": "/bɪˈkɒz/",
+   "pos": "접속사",
+   "ko": "왜냐하면, ~ 때문에",
+   "ex": [
+    "I'm sad because it's raining.",
+    "비가 와서 슬퍼요."
+   ],
+   "i": 7,
+   "a": "750bf12a94af.m4a",
+   "xa": "3d24db88cb6d.m4a",
+   "ab": "982a8819ac14.m4a",
+   "xab": "17f688d132a6.m4a"
+  },
+  {
+   "w": "go jogging",
+   "ipa": "/ɡoʊ ˈdʒɑːɡɪŋ/",
+   "pos": "표현",
+   "ko": "조깅하러 가다",
+   "ex": [
+    "I went jogging this morning.",
+    "오늘 아침 조깅했어요."
+   ],
+   "find": "went jogging",
+   "i": 7,
+   "a": "8730e60d9aca.m4a",
+   "xa": "e0c6b5897ac0.m4a",
+   "ab": "ce98ca1f8ff2.m4a",
+   "xab": "34cce603a275.m4a"
   },
   {
    "w": "scared",
@@ -64,6 +111,52 @@
    "xab": "bbb20dfba521.m4a"
   },
   {
+   "w": "ghost",
+   "ipa": "/ɡoʊst/",
+   "pos": "명사",
+   "ko": "유령",
+   "ex": [
+    "There's a ghost outside!",
+    "밖에 유령이 있어!"
+   ],
+   "i": 13,
+   "a": "8e54ded1b484.m4a",
+   "xa": "a241292b4f4e.m4a",
+   "ab": "a43a201cbb83.m4a",
+   "xab": "c8e9c45488a5.m4a"
+  },
+  {
+   "w": "I couldn't sleep.",
+   "ipa": "/aɪ ˈkʊdənt sliːp/",
+   "pos": "표현",
+   "ko": "잠을 못 잤어요",
+   "ex": [
+    "I couldn't sleep last night.",
+    "어젯밤 잠을 못 잤어요."
+   ],
+   "find": "couldn't sleep",
+   "i": 20,
+   "a": "36ba3f5492c9.m4a",
+   "xa": "21dc45f7b7aa.m4a",
+   "ab": "b850cea63ab2.m4a",
+   "xab": "ca328e585832.m4a"
+  },
+  {
+   "w": "happy",
+   "ipa": "/ˈhæpi/",
+   "pos": "형용사",
+   "ko": "행복한, 기쁜",
+   "ex": [
+    "I feel happy today.",
+    "오늘 기분이 좋아요."
+   ],
+   "i": 46,
+   "a": "0e3cfad2ceaa.m4a",
+   "xa": "ff09012bb328.m4a",
+   "ab": "2183c3092070.m4a",
+   "xab": "51865a02fada.m4a"
+  },
+  {
    "w": "thirsty / hungry",
    "ipa": "/ˈθɜːsti/ /ˈhʌŋɡri/",
    "pos": "형용사",
@@ -78,6 +171,69 @@
    "xa": "eb93e1f59403.m4a",
    "ab": "050dc0e6b87f.m4a",
    "xab": "29471ef0bf14.m4a"
+  },
+  {
+   "w": "Here you are.",
+   "ipa": "/hɪr juː ɑːr/",
+   "pos": "표현",
+   "ko": "여기 있어요",
+   "ex": [
+    "Can I have some water? — Sure! Here you are.",
+    "물 좀 줄래? — 그럼! 여기 있어."
+   ],
+   "find": "here you are",
+   "i": 50,
+   "a": "b83350e95b30.m4a",
+   "xa": "a0e2aa391461.m4a",
+   "ab": "58284aff1b38.m4a",
+   "xab": "a6e29b06ce9e.m4a"
+  },
+  {
+   "w": "Sure!",
+   "ipa": "/ʃʊr/",
+   "pos": "표현",
+   "ko": "물론이지!, 그럼!",
+   "ex": [
+    "Can I borrow your pen? — Sure!",
+    "펜 좀 빌려도 돼? — 그럼!"
+   ],
+   "find": "sure",
+   "i": 50,
+   "a": "1d1942eea07b.m4a",
+   "xa": "d3ae0779919e.m4a",
+   "ab": "6c6bd0c4f715.m4a",
+   "xab": "f82440785194.m4a"
+  },
+  {
+   "w": "sad",
+   "ipa": "/sæd/",
+   "pos": "형용사",
+   "ko": "슬픈",
+   "ex": [
+    "She's sad because her dog is sick.",
+    "그녀는 강아지가 아파서 슬퍼요."
+   ],
+   "i": 57,
+   "a": "4c59b214a8cc.m4a",
+   "xa": "28db3ea5adc6.m4a",
+   "ab": "fedb0f889484.m4a",
+   "xab": "029808695291.m4a"
+  },
+  {
+   "w": "That's mine!",
+   "ipa": "/ðæts maɪn/",
+   "pos": "표현",
+   "ko": "그거 내 거야!",
+   "ex": [
+    "Hey! That's mine!",
+    "야! 그거 내 거야!"
+   ],
+   "find": "that's mine",
+   "i": 58,
+   "a": "d07e1d8c5726.m4a",
+   "xa": "6b93c8f25d73.m4a",
+   "ab": "6d06f20af03c.m4a",
+   "xab": "d678e42d1d9a.m4a"
   },
   {
    "w": "angry",
@@ -109,21 +265,6 @@
    "xa": "11f98461cac4.m4a",
    "ab": "c244daa50aab.m4a",
    "xab": "cbeb402df343.m4a"
-  },
-  {
-   "w": "because",
-   "ipa": "/bɪˈkɒz/",
-   "pos": "접속사",
-   "ko": "왜냐하면, ~ 때문에",
-   "ex": [
-    "I'm sad because it's raining.",
-    "비가 와서 슬퍼요."
-   ],
-   "i": 7,
-   "a": "750bf12a94af.m4a",
-   "xa": "3d24db88cb6d.m4a",
-   "ab": "982a8819ac14.m4a",
-   "xab": "17f688d132a6.m4a"
   }
  ]
 }

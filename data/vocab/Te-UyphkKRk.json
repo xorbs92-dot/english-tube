@@ -17,6 +17,21 @@
    "xab": "aa48a808650b.m4a"
   },
   {
+   "w": "empty",
+   "ipa": "/ˈempti/",
+   "pos": "형용사",
+   "ko": "텅 빈",
+   "ex": [
+    "The room is a bit empty.",
+    "방이 좀 텅 비었네요."
+   ],
+   "i": 10,
+   "a": "8d1b1cb59fca.m4a",
+   "xa": "afc299dd05ff.m4a",
+   "ab": "27710d56d7d5.m4a",
+   "xab": "b1e1cb559409.m4a"
+  },
+  {
    "w": "furniture",
    "ipa": "/ˈfɜːnɪtʃə/",
    "pos": "명사",
@@ -30,6 +45,22 @@
    "xa": "b8b692a92d1d.m4a",
    "ab": "1a581adbf172.m4a",
    "xab": "1bcef5de25ed.m4a"
+  },
+  {
+   "w": "You're right.",
+   "ipa": "/jʊr raɪt/",
+   "pos": "표현",
+   "ko": "네 말이 맞아",
+   "ex": [
+    "You need a sofa. — Yes, you're right.",
+    "소파가 필요하겠다. — 응, 네 말이 맞아."
+   ],
+   "find": "you're right",
+   "i": 12,
+   "a": "fff605185fd0.m4a",
+   "xa": "2d2de8bc633e.m4a",
+   "ab": "92b09849f677.m4a",
+   "xab": "cd04c0249383.m4a"
   },
   {
    "w": "bookshelf",
@@ -62,19 +93,50 @@
    "xab": "cc73a50dfd8f.m4a"
   },
   {
-   "w": "wardrobe",
-   "ipa": "/ˈwɔːdrəʊb/",
-   "pos": "명사",
-   "ko": "옷장",
+   "w": "I agree.",
+   "ipa": "/aɪ əˈɡriː/",
+   "pos": "표현",
+   "ko": "동의해요",
    "ex": [
-    "My wardrobe is too small for all my clothes.",
-    "제 옷장은 옷을 다 넣기엔 너무 작아요."
+    "That looks much better! — I agree.",
+    "훨씬 나아 보인다! — 동의해."
    ],
-   "i": 36,
-   "a": "73da3c31fceb.m4a",
-   "xa": "4c6ab7ebe3e7.m4a",
-   "ab": "445b465d3d77.m4a",
-   "xab": "284a7520c7d3.m4a"
+   "find": "I agree",
+   "i": 24,
+   "a": "083cb246e7f9.m4a",
+   "xa": "abb058bb40c8.m4a",
+   "ab": "7fedee5f49cc.m4a",
+   "xab": "604bbf6f2883.m4a"
+  },
+  {
+   "w": "bedroom",
+   "ipa": "/ˈbedruːm/",
+   "pos": "명사",
+   "ko": "침실",
+   "ex": [
+    "This is the bedroom.",
+    "여기는 침실이에요."
+   ],
+   "i": 28,
+   "a": "4cc3ad2e9ea3.m4a",
+   "xa": "cb6524e36edc.m4a",
+   "ab": "da279f3fc521.m4a",
+   "xab": "20d4ce656291.m4a"
+  },
+  {
+   "w": "lamp",
+   "ipa": "/læmp/",
+   "pos": "명사",
+   "ko": "램프, 스탠드",
+   "ex": [
+    "You need a lamp next to your bed.",
+    "침대 옆에 스탠드가 필요해."
+   ],
+   "i": 32,
+   "a": "e1b0ac9d42e5.m4a",
+   "xa": "b85f7f327c18.m4a",
+   "ab": "3272d60efe15.m4a",
+   "xab": "dbefb44b1453.m4a"
   },
   {
    "w": "bedside table",
@@ -90,6 +152,52 @@
    "xa": "8767ca1cd2ac.m4a",
    "ab": "32a0ca6fb04b.m4a",
    "xab": "2594e3ff0c17.m4a"
+  },
+  {
+   "w": "wardrobe",
+   "ipa": "/ˈwɔːdrəʊb/",
+   "pos": "명사",
+   "ko": "옷장",
+   "ex": [
+    "My wardrobe is too small for all my clothes.",
+    "제 옷장은 옷을 다 넣기엔 너무 작아요."
+   ],
+   "i": 36,
+   "a": "73da3c31fceb.m4a",
+   "xa": "4c6ab7ebe3e7.m4a",
+   "ab": "445b465d3d77.m4a",
+   "xab": "284a7520c7d3.m4a"
+  },
+  {
+   "w": "dining room",
+   "ipa": "/ˈdaɪnɪŋ ruːm/",
+   "pos": "명사",
+   "ko": "식당(방), 다이닝룸",
+   "ex": [
+    "We eat in the dining room.",
+    "우리는 다이닝룸에서 식사해요."
+   ],
+   "i": 40,
+   "a": "99693585e319.m4a",
+   "xa": "711a3f706aee.m4a",
+   "ab": "c138d9ee8c9f.m4a",
+   "xab": "0955af9a321a.m4a"
+  },
+  {
+   "w": "chair",
+   "ipa": "/tʃer/",
+   "pos": "명사",
+   "ko": "의자",
+   "ex": [
+    "You need four chairs.",
+    "의자 네 개가 필요해."
+   ],
+   "find": "chairs?",
+   "i": 44,
+   "a": "43a8d1e7ed09.m4a",
+   "xa": "531667258667.m4a",
+   "ab": "891531749b6b.m4a",
+   "xab": "2b3c7551b299.m4a"
   },
   {
    "w": "drawers",
@@ -108,6 +216,36 @@
    "xab": "eb3734b60e34.m4a"
   },
   {
+   "w": "kitchen",
+   "ipa": "/ˈkɪtʃɪn/",
+   "pos": "명사",
+   "ko": "부엌",
+   "ex": [
+    "This is the kitchen.",
+    "여기는 부엌이에요."
+   ],
+   "i": 49,
+   "a": "49f3cd5b23f8.m4a",
+   "xa": "9d438f95b1d9.m4a",
+   "ab": "d0180fb09d52.m4a",
+   "xab": "7ee74aa35a0f.m4a"
+  },
+  {
+   "w": "fridge",
+   "ipa": "/frɪdʒ/",
+   "pos": "명사",
+   "ko": "냉장고",
+   "ex": [
+    "The milk is in the fridge.",
+    "우유는 냉장고에 있어요."
+   ],
+   "i": 51,
+   "a": "5f22ffdcc26c.m4a",
+   "xa": "815cc70f16d9.m4a",
+   "ab": "f56b8b25bb06.m4a",
+   "xab": "739d7d188a15.m4a"
+  },
+  {
    "w": "cupboard",
    "ipa": "/ˈkʌbəd/",
    "pos": "명사",
@@ -121,6 +259,21 @@
    "xa": "87ea1d2396c0.m4a",
    "ab": "c6747af28563.m4a",
    "xab": "4b61515b716b.m4a"
+  },
+  {
+   "w": "oven",
+   "ipa": "/ˈʌvən/",
+   "pos": "명사",
+   "ko": "오븐",
+   "ex": [
+    "Put the cake in the oven.",
+    "케이크를 오븐에 넣어."
+   ],
+   "i": 55,
+   "a": "7263b5cc9ffb.m4a",
+   "xa": "d4a75e105d4c.m4a",
+   "ab": "30b939096eb6.m4a",
+   "xab": "1cedafd0b1df.m4a"
   },
   {
    "w": "microwave",

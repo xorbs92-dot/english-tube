@@ -34,6 +34,38 @@
    "xab": "792f4c8b6eae.m4a"
   },
   {
+   "w": "go hiking",
+   "ipa": "/ɡoʊ ˈhaɪkɪŋ/",
+   "pos": "표현",
+   "ko": "하이킹하러 가다",
+   "ex": [
+    "I went hiking at the weekend.",
+    "주말에 하이킹하러 갔어요."
+   ],
+   "find": "(went|go) hiking",
+   "i": 8,
+   "a": "f429abe3dafb.m4a",
+   "xa": "6763db80d04a.m4a",
+   "ab": "408c20167844.m4a",
+   "xab": "65e1ef275403.m4a"
+  },
+  {
+   "w": "What else did you do?",
+   "ipa": "/wʌt els dɪd juː duː/",
+   "pos": "표현",
+   "ko": "또 뭐 했어요?",
+   "ex": [
+    "I went to the beach. — What else did you do?",
+    "해변에 갔어요. — 또 뭐 했어요?"
+   ],
+   "find": "what else did you do",
+   "i": 11,
+   "a": "0f7c292acb93.m4a",
+   "xa": "4aeda3b17a5f.m4a",
+   "ab": "c60bb5f51432.m4a",
+   "xab": "d0361bd4d370.m4a"
+  },
+  {
    "w": "ate",
    "ipa": "/et/",
    "pos": "동사",
@@ -65,20 +97,67 @@
    "xab": "ba9c1a4eb518.m4a"
   },
   {
-   "w": "made",
-   "ipa": "/meɪd/",
-   "pos": "동사",
-   "ko": "만들었다 (make의 과거)",
+   "w": "horror film",
+   "ipa": "/ˈhɔːrər fɪlm/",
+   "pos": "명사",
+   "ko": "공포 영화",
    "ex": [
-    "She made a chocolate cake.",
-    "그녀는 초콜릿 케이크를 만들었어요."
+    "I watched a horror film at home.",
+    "집에서 공포 영화를 봤어요."
    ],
-   "find": "\\bmade\\b",
-   "i": 33,
-   "a": "c2108d8decc9.m4a",
-   "xa": "27dc4f69a19a.m4a",
-   "ab": "7972095188a9.m4a",
-   "xab": "0168089a2f4d.m4a"
+   "i": 17,
+   "a": "b2a0f39b03c7.m4a",
+   "xa": "3e310bc57003.m4a",
+   "ab": "3429678013b7.m4a",
+   "xab": "76ef780ecddc.m4a"
+  },
+  {
+   "w": "How was your weekend?",
+   "ipa": "/haʊ wɒz jɔː ˌwiːkˈend/",
+   "pos": "표현",
+   "ko": "주말 어땠어요?",
+   "ex": [
+    "How was your weekend? — It was great!",
+    "주말 어땠어요? — 정말 좋았어요!"
+   ],
+   "find": "how was your weekend",
+   "i": 18,
+   "a": "936eafe498c7.m4a",
+   "xa": "a5b19739a6c6.m4a",
+   "ab": "dedc36f3e232.m4a",
+   "xab": "b2bd13add1f3.m4a"
+  },
+  {
+   "w": "It was great.",
+   "ipa": "/ɪt wəz ɡreɪt/",
+   "pos": "표현",
+   "ko": "아주 좋았어요",
+   "ex": [
+    "How was your trip? — It was great, thanks.",
+    "여행 어땠어요? — 아주 좋았어요, 고마워요."
+   ],
+   "find": "it was great",
+   "i": 19,
+   "a": "b8cf176896b3.m4a",
+   "xa": "66108008019d.m4a",
+   "ab": "011c1c15f3e1.m4a",
+   "xab": "05ab7abb77fa.m4a"
+  },
+  {
+   "w": "have an ice cream",
+   "ipa": "/hæv ən ˈaɪs kriːm/",
+   "pos": "표현",
+   "ko": "아이스크림을 먹다",
+   "ex": [
+    "I had an ice cream at the beach.",
+    "해변에서 아이스크림을 먹었어요."
+   ],
+   "find": "had an ice cream",
+   "i": 25,
+   "a": "9ebd9004733c.m4a",
+   "xa": "a7bc24210c7b.m4a",
+   "ab": "46836e201f68.m4a",
+   "xab": "c1f891892c92.m4a"
   },
   {
    "w": "flavour",
@@ -96,20 +175,97 @@
    "xab": "566ff825e4f4.m4a"
   },
   {
-   "w": "How was your weekend?",
-   "ipa": "/haʊ wɒz jɔː ˌwiːkˈend/",
-   "pos": "표현",
-   "ko": "주말 어땠어요?",
+   "w": "made",
+   "ipa": "/meɪd/",
+   "pos": "동사",
+   "ko": "만들었다 (make의 과거)",
    "ex": [
-    "How was your weekend? — It was great!",
-    "주말 어땠어요? — 정말 좋았어요!"
+    "She made a chocolate cake.",
+    "그녀는 초콜릿 케이크를 만들었어요."
    ],
-   "find": "how was your weekend",
-   "i": 18,
-   "a": "936eafe498c7.m4a",
-   "xa": "a5b19739a6c6.m4a",
-   "ab": "dedc36f3e232.m4a",
-   "xab": "b2bd13add1f3.m4a"
+   "find": "\\bmade\\b",
+   "i": 33,
+   "a": "c2108d8decc9.m4a",
+   "xa": "27dc4f69a19a.m4a",
+   "ab": "7972095188a9.m4a",
+   "xab": "0168089a2f4d.m4a"
+  },
+  {
+   "w": "What kind of ...?",
+   "ipa": "/wʌt kaɪnd əv/",
+   "pos": "표현",
+   "ko": "어떤 종류의 ~?",
+   "ex": [
+    "What kind of cake did you make?",
+    "어떤 케이크 만들었어요?"
+   ],
+   "find": "what kind of",
+   "i": 34,
+   "a": "f7d8075e9b6b.m4a",
+   "xa": "e12ad09c2c86.m4a",
+   "ab": "6ce407d4927a.m4a",
+   "xab": "8f1b0bdfe1db.m4a"
+  },
+  {
+   "w": "delicious",
+   "ipa": "/dɪˈlɪʃəs/",
+   "pos": "형용사",
+   "ko": "아주 맛있는",
+   "ex": [
+    "This soup is delicious!",
+    "이 수프 정말 맛있다!"
+   ],
+   "i": 36,
+   "a": "fdf93109e7cb.m4a",
+   "xa": "c925bafa810b.m4a",
+   "ab": "bccf72975678.m4a",
+   "xab": "40ea59ba0fde.m4a"
+  },
+  {
+   "w": "play frisbee",
+   "ipa": "/pleɪ ˈfrɪzbi/",
+   "pos": "표현",
+   "ko": "프리스비를 하다",
+   "ex": [
+    "We played frisbee in the park.",
+    "우리는 공원에서 프리스비를 했어요."
+   ],
+   "find": "played frisbee",
+   "i": 40,
+   "a": "b8cdf9fab1e6.m4a",
+   "xa": "9b0aab9d9f3b.m4a",
+   "ab": "2d793665dfe8.m4a",
+   "xab": "9b30478def17.m4a"
+  },
+  {
+   "w": "swimming pool",
+   "ipa": "/ˈswɪmɪŋ puːl/",
+   "pos": "명사",
+   "ko": "수영장",
+   "ex": [
+    "I went swimming at the swimming pool.",
+    "수영장에서 수영했어요."
+   ],
+   "i": 46,
+   "a": "615d24b5112e.m4a",
+   "xa": "24b02e311ff0.m4a",
+   "ab": "65ee77f6630a.m4a",
+   "xab": "7af11844a3c7.m4a"
+  },
+  {
+   "w": "detective story",
+   "ipa": "/dɪˈtektɪv ˈstɔːri/",
+   "pos": "명사",
+   "ko": "탐정 소설",
+   "ex": [
+    "I read a detective story.",
+    "탐정 소설을 읽었어요."
+   ],
+   "i": 50,
+   "a": "b7dd6b5efb44.m4a",
+   "xa": "b1a65d387c4a.m4a",
+   "ab": "e07bf3fb043d.m4a",
+   "xab": "3d188a1e4a45.m4a"
   }
  ]
 }

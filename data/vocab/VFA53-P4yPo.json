@@ -33,6 +33,52 @@
    "xab": "a539f8a74eb1.m4a"
   },
   {
+   "w": "go well",
+   "ipa": "/ɡoʊ wel/",
+   "pos": "숙어",
+   "ko": "잘되다",
+   "ex": [
+    "I hope the interview goes well.",
+    "면접이 잘되길 바라요."
+   ],
+   "find": "go well",
+   "i": 10,
+   "a": "07dc900b1a03.m4a",
+   "xa": "0d9123ad57aa.m4a",
+   "ab": "f81f86e12922.m4a",
+   "xab": "80a9c2dab027.m4a"
+  },
+  {
+   "w": "natural",
+   "ipa": "/ˈnætʃərəl/",
+   "pos": "형용사",
+   "ko": "자연스러운, 당연한",
+   "ex": [
+    "It's natural to feel nervous.",
+    "긴장하는 건 당연해요."
+   ],
+   "i": 11,
+   "a": "133eb84b6954.m4a",
+   "xa": "f67f4b375af5.m4a",
+   "ab": "61fbb28e36db.m4a",
+   "xab": "9f7f196f3614.m4a"
+  },
+  {
+   "w": "care",
+   "ipa": "/ker/",
+   "pos": "동사",
+   "ko": "신경 쓰다, 상관하다",
+   "ex": [
+    "If you're not worried, it means you don't care.",
+    "걱정이 안 된다면 신경을 안 쓴다는 뜻이에요."
+   ],
+   "i": 11,
+   "a": "0167df39e83f.m4a",
+   "xa": "5ebef5e9dc69.m4a",
+   "ab": "83ab874aac0b.m4a",
+   "xab": "2d3b3cbb57db.m4a"
+  },
+  {
    "w": "confident",
    "ipa": "/ˈkɒnfɪdənt/",
    "pos": "형용사",
@@ -46,6 +92,54 @@
    "xa": "e0c90b7f6dc6.m4a",
    "ab": "2f5e819ea60c.m4a",
    "xab": "6b1193eb78c5.m4a"
+  },
+  {
+   "w": "find the balance",
+   "ipa": "/faɪnd ðə ˈbæləns/",
+   "pos": "숙어",
+   "ko": "균형을 찾다",
+   "ex": [
+    "It's hard to find the balance between work and life.",
+    "일과 삶의 균형을 찾기는 어려워요."
+   ],
+   "find": "find that balance|find the balance",
+   "i": 14,
+   "a": "456559015d7d.m4a",
+   "xa": "f769f72fa534.m4a",
+   "ab": "c31fd7b2c4ee.m4a",
+   "xab": "dd74db40bbb5.m4a"
+  },
+  {
+   "w": "prepare",
+   "ipa": "/prɪˈpeə/",
+   "pos": "동사",
+   "ko": "준비하다",
+   "ex": [
+    "I prepared answers to common questions.",
+    "자주 나오는 질문에 대한 답을 준비했어요."
+   ],
+   "find": "prepar",
+   "i": 18,
+   "a": "ac3d670f5d0b.m4a",
+   "xa": "6bf5be84885e.m4a",
+   "ab": "cffa41843fa7.m4a",
+   "xab": "0da00c60702c.m4a"
+  },
+  {
+   "w": "be prepared",
+   "ipa": "/bi prɪˈperd/",
+   "pos": "숙어",
+   "ko": "준비가 되어 있다",
+   "ex": [
+    "Always be prepared for difficult questions.",
+    "어려운 질문에는 늘 대비해 두세요."
+   ],
+   "find": "be prepared",
+   "i": 18,
+   "a": "90146954a55d.m4a",
+   "xa": "de7ca58a472e.m4a",
+   "ab": "f3faa0837bbf.m4a",
+   "xab": "d7c326972b67.m4a"
   },
   {
    "w": "skills",
@@ -80,20 +174,140 @@
    "xab": "3713e170d55d.m4a"
   },
   {
-   "w": "prepare",
-   "ipa": "/prɪˈpeə/",
-   "pos": "동사",
-   "ko": "준비하다",
+   "w": "experience",
+   "ipa": "/ɪkˈspɪriəns/",
+   "pos": "명사",
+   "ko": "경험, 경력",
    "ex": [
-    "I prepared answers to common questions.",
-    "자주 나오는 질문에 대한 답을 준비했어요."
+    "Do you have any experience in sales?",
+    "영업 경력이 있나요?"
    ],
-   "find": "prepar",
-   "i": 18,
-   "a": "ac3d670f5d0b.m4a",
-   "xa": "6bf5be84885e.m4a",
-   "ab": "cffa41843fa7.m4a",
-   "xab": "0da00c60702c.m4a"
+   "i": 22,
+   "a": "0b2dcd08396b.m4a",
+   "xa": "e04665fb382d.m4a",
+   "ab": "6b32cbc19e3c.m4a",
+   "xab": "8984c366cb1a.m4a"
+  },
+  {
+   "w": "CV",
+   "ipa": "/ˌsiː ˈviː/",
+   "pos": "명사",
+   "ko": "이력서",
+   "ex": [
+    "Please send us your CV.",
+    "이력서를 보내 주세요."
+   ],
+   "i": 26,
+   "a": "0a7f0d776f5f.m4a",
+   "xa": "2562355cc0c9.m4a",
+   "ab": "d3355956cf39.m4a",
+   "xab": "039fbba6cc74.m4a"
+  },
+  {
+   "w": "cover letter",
+   "ipa": "/ˈkʌvər ˈletər/",
+   "pos": "명사",
+   "ko": "자기소개서",
+   "ex": [
+    "I spent hours on my cover letter.",
+    "자기소개서에 몇 시간을 썼어요."
+   ],
+   "i": 26,
+   "a": "85feb1d5844c.m4a",
+   "xa": "a4f9d897a9ff.m4a",
+   "ab": "cff55f2a2423.m4a",
+   "xab": "ac96c3ff84f9.m4a"
+  },
+  {
+   "w": "get to know",
+   "ipa": "/ɡet tə noʊ/",
+   "pos": "숙어",
+   "ko": "알아 가다",
+   "ex": [
+    "I'd like to get to know you better.",
+    "당신을 더 알아 가고 싶어요."
+   ],
+   "i": 27,
+   "a": "b10ce7b93cc4.m4a",
+   "xa": "fd8da7d4bc19.m4a",
+   "ab": "837599376208.m4a",
+   "xab": "251cf22825ca.m4a"
+  },
+  {
+   "w": "on top of that",
+   "ipa": "/ɑːn tɑːp əv ðæt/",
+   "pos": "숙어",
+   "ko": "게다가",
+   "ex": [
+    "It was cold, and on top of that, it started to rain.",
+    "추웠는데 게다가 비까지 오기 시작했어요."
+   ],
+   "i": 33,
+   "a": "d0983df984e6.m4a",
+   "xa": "6f6bf27f437f.m4a",
+   "ab": "81829907ca54.m4a",
+   "xab": "e10a89008044.m4a"
+  },
+  {
+   "w": "research",
+   "ipa": "/rɪˈsɜːrtʃ/",
+   "pos": "동사",
+   "ko": "조사하다",
+   "ex": [
+    "Research the company before your interview.",
+    "면접 전에 회사를 조사하세요."
+   ],
+   "i": 33,
+   "a": "b3975d0b1eae.m4a",
+   "xa": "fbe328e0c6a7.m4a",
+   "ab": "71c73eae341f.m4a",
+   "xab": "7f419fc3fe15.m4a"
+  },
+  {
+   "w": "strengths and weaknesses",
+   "ipa": "/streŋkθs ən ˈwiːknəsɪz/",
+   "pos": "명사",
+   "ko": "강점과 약점",
+   "ex": [
+    "What are your strengths and weaknesses?",
+    "당신의 강점과 약점은 뭔가요?"
+   ],
+   "find": "strengths?|weakness(es)?",
+   "i": 39,
+   "a": "9c10a7782740.m4a",
+   "xa": "3322a5b5a80c.m4a",
+   "ab": "099c1b177438.m4a",
+   "xab": "1e9903c30ec2.m4a"
+  },
+  {
+   "w": "tricky",
+   "ipa": "/ˈtrɪki/",
+   "pos": "형용사",
+   "ko": "까다로운",
+   "ex": [
+    "That's a tricky question.",
+    "그거 까다로운 질문이네요."
+   ],
+   "i": 46,
+   "a": "a1c41e01b2cb.m4a",
+   "xa": "12ab94f8f075.m4a",
+   "ab": "d91de48623af.m4a",
+   "xab": "1d884e526c43.m4a"
+  },
+  {
+   "w": "pretend",
+   "ipa": "/prɪˈtend/",
+   "pos": "동사",
+   "ko": "~인 척하다",
+   "ex": [
+    "Don't pretend that you're perfect.",
+    "완벽한 척하지 마세요."
+   ],
+   "i": 48,
+   "a": "c2313f07e371.m4a",
+   "xa": "2edfa70d9807.m4a",
+   "ab": "16c9a23ac019.m4a",
+   "xab": "7d9b436c7a50.m4a"
   }
  ]
 }

@@ -18,6 +18,54 @@
    "xab": "12684b70c47d.m4a"
   },
   {
+   "w": "Hello.",
+   "ipa": "/həˈloʊ/",
+   "pos": "감탄사",
+   "ko": "안녕하세요",
+   "ex": [
+    "Hello, I'm Anna. Nice to meet you.",
+    "안녕하세요, 저는 애나예요. 만나서 반가워요."
+   ],
+   "find": "hello",
+   "i": 1,
+   "a": "8f292b7e8526.m4a",
+   "xa": "dd35d8d5b402.m4a",
+   "ab": "8e9bb7572dcf.m4a",
+   "xab": "5fdb690287b5.m4a"
+  },
+  {
+   "w": "I'm ...",
+   "ipa": "/aɪm/",
+   "pos": "표현",
+   "ko": "저는 ~예요(이름 소개)",
+   "ex": [
+    "Hi, I'm Tom.",
+    "안녕하세요, 저는 톰이에요."
+   ],
+   "find": "I'm (Tim|Sian|Buli|Georgie)",
+   "i": 2,
+   "a": "cd1e941599e9.m4a",
+   "xa": "25832beb02e5.m4a",
+   "ab": "f098ed0482b6.m4a",
+   "xab": "7e6b70f96c25.m4a"
+  },
+  {
+   "w": "My name's ...",
+   "ipa": "/maɪ neɪmz/",
+   "pos": "표현",
+   "ko": "제 이름은 ~예요",
+   "ex": [
+    "My name's Sarah.",
+    "제 이름은 세라예요."
+   ],
+   "find": "my name's",
+   "i": 6,
+   "a": "e482cba76400.m4a",
+   "xa": "def89d8b76f5.m4a",
+   "ab": "0f6d2ee66745.m4a",
+   "xab": "54be7b35d0dc.m4a"
+  },
+  {
    "w": "nice to meet you",
    "ipa": "/naɪs tə miːt juː/",
    "pos": "표현",
@@ -48,6 +96,22 @@
    "xab": "e8c520094040.m4a"
   },
   {
+   "w": "Great to meet you too.",
+   "ipa": "/ɡreɪt tə miːt juː tuː/",
+   "pos": "표현",
+   "ko": "저도 만나서 반가워요",
+   "ex": [
+    "Nice to meet you. — Great to meet you too.",
+    "만나서 반가워요. — 저도요."
+   ],
+   "find": "(great|lovely|nice) to meet you,? too",
+   "i": 8,
+   "a": "a9894d5d6f4c.m4a",
+   "xa": "b22d809c7d3c.m4a",
+   "ab": "4f3b54e61b81.m4a",
+   "xab": "44a9b08642cb.m4a"
+  },
+  {
    "w": "How's it going?",
    "ipa": "/haʊz ɪt ˈɡəʊɪŋ/",
    "pos": "표현",
@@ -62,6 +126,22 @@
    "xa": "992b6ccf6cdd.m4a",
    "ab": "b2b845f48132.m4a",
    "xab": "9eaac1dec8f6.m4a"
+  },
+  {
+   "w": "Hey.",
+   "ipa": "/heɪ/",
+   "pos": "감탄사",
+   "ko": "안녕, 야(가벼운 인사)",
+   "ex": [
+    "Hey, how are you?",
+    "안녕, 잘 지내?"
+   ],
+   "find": "hey",
+   "i": 11,
+   "a": "6caa54df3653.m4a",
+   "xa": "0e4dba622519.m4a",
+   "ab": "a0d81011a0f9.m4a",
+   "xab": "b8ec8b2688bf.m4a"
   },
   {
    "w": "Hiya",
@@ -95,6 +175,38 @@
    "xab": "a786dc38d82a.m4a"
   },
   {
+   "w": "That's right.",
+   "ipa": "/ðæts raɪt/",
+   "pos": "표현",
+   "ko": "맞아요",
+   "ex": [
+    "Is your name Tim? — That's right.",
+    "이름이 팀이에요? — 맞아요."
+   ],
+   "find": "that's right",
+   "i": 41,
+   "a": "dc71de39d268.m4a",
+   "xa": "a74e8513ec03.m4a",
+   "ab": "07859a68785d.m4a",
+   "xab": "e9f85cec9006.m4a"
+  },
+  {
+   "w": "Bye!",
+   "ipa": "/baɪ/",
+   "pos": "감탄사",
+   "ko": "안녕(헤어질 때)",
+   "ex": [
+    "Bye! See you tomorrow.",
+    "안녕! 내일 봐."
+   ],
+   "find": "bye",
+   "i": 48,
+   "a": "2c34aaa2de77.m4a",
+   "xa": "a060df15bd33.m4a",
+   "ab": "fa6d1d71ed38.m4a",
+   "xab": "fbf387da5e53.m4a"
+  },
+  {
    "w": "Goodbye",
    "ipa": "/ɡʊdˈbaɪ/",
    "pos": "감탄사",
@@ -108,6 +220,21 @@
    "xa": "f998fdda4a58.m4a",
    "ab": "6d0c4c91dacf.m4a",
    "xab": "b1bb295ad1e9.m4a"
+  },
+  {
+   "w": "subscribe",
+   "ipa": "/səbˈskraɪb/",
+   "pos": "동사",
+   "ko": "구독하다",
+   "ex": [
+    "Subscribe to our channel for more videos.",
+    "영상을 더 보려면 채널을 구독하세요."
+   ],
+   "i": 54,
+   "a": "1db2ecaeebab.m4a",
+   "xa": "c7542dce223b.m4a",
+   "ab": "3ddfd47e5fcf.m4a",
+   "xab": "775622153684.m4a"
   }
  ]
 }

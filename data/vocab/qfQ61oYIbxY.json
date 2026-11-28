@@ -33,20 +33,35 @@
    "xab": "e1a764815735.m4a"
   },
   {
-   "w": "in a good mood",
-   "ipa": "/ɪn ə ɡʊd muːd/",
-   "pos": "표현",
-   "ko": "기분이 좋은",
+   "w": "in a minute",
+   "ipa": "/ɪn ə ˈmɪnɪt/",
+   "pos": "숙어",
+   "ko": "곧, 잠시 후에",
    "ex": [
-    "You're in a good mood today!",
-    "오늘 기분 좋아 보이네요!"
+    "I'll tell you in a minute.",
+    "잠시 후에 말해 줄게."
    ],
-   "find": "good mood|better mood",
-   "i": 39,
-   "a": "b4e9992eaf3f.m4a",
-   "xa": "146da90de32a.m4a",
-   "ab": "1c6ecd05b05a.m4a",
-   "xab": "2ba56d3f1927.m4a"
+   "i": 6,
+   "a": "eaf3f5ae79cd.m4a",
+   "xa": "6934d2fb4f47.m4a",
+   "ab": "3170e30b56e4.m4a",
+   "xab": "edd37616b604.m4a"
+  },
+  {
+   "w": "hide",
+   "ipa": "/haɪd/",
+   "pos": "동사",
+   "ko": "숨기다",
+   "ex": [
+    "You hid it very well.",
+    "아주 잘 숨겼네요."
+   ],
+   "find": "hid(e|ing)?",
+   "i": 16,
+   "a": "227965bdd359.m4a",
+   "xa": "0ed164fa074c.m4a",
+   "ab": "714569c31535.m4a",
+   "xab": "6d2821be5433.m4a"
   },
   {
    "w": "cheerful",
@@ -62,6 +77,82 @@
    "xa": "6bfd9529fcfb.m4a",
    "ab": "15960293206e.m4a",
    "xab": "69802df8c572.m4a"
+  },
+  {
+   "w": "so far",
+   "ipa": "/soʊ fɑːr/",
+   "pos": "숙어",
+   "ko": "지금까지",
+   "ex": [
+    "I've felt cheerful all day so far.",
+    "지금까지 하루 종일 기분이 좋아요."
+   ],
+   "i": 18,
+   "a": "33774f52798e.m4a",
+   "xa": "27e8da964c23.m4a",
+   "ab": "d8061a2d219f.m4a",
+   "xab": "b44d03f01911.m4a"
+  },
+  {
+   "w": "mostly",
+   "ipa": "/ˈmoʊstli/",
+   "pos": "부사",
+   "ko": "대체로, 주로",
+   "ex": [
+    "Mostly, I'm in a good mood.",
+    "대체로 저는 기분이 좋아요."
+   ],
+   "i": 22,
+   "a": "4e3b01daa744.m4a",
+   "xa": "a9a60582cacf.m4a",
+   "ab": "ea36566724dc.m4a",
+   "xab": "c35202a656cb.m4a"
+  },
+  {
+   "w": "irritable",
+   "ipa": "/ˈɪrɪtəbl/",
+   "pos": "형용사",
+   "ko": "짜증을 잘 내는, 예민한",
+   "ex": [
+    "I get irritable when I'm tired.",
+    "피곤하면 예민해져요."
+   ],
+   "i": 24,
+   "a": "ac5438d68e04.m4a",
+   "xa": "a768779a1eb7.m4a",
+   "ab": "04ad66b21739.m4a",
+   "xab": "54e55a28c468.m4a"
+  },
+  {
+   "w": "annoy",
+   "ipa": "/əˈnɔɪ/",
+   "pos": "동사",
+   "ko": "짜증 나게 하다",
+   "ex": [
+    "Small things annoy me when I'm tired.",
+    "피곤하면 사소한 게 짜증 나요."
+   ],
+   "i": 25,
+   "a": "86f0da9ec7f4.m4a",
+   "xa": "6d82e5fe23c6.m4a",
+   "ab": "1b2c5e6f72c9.m4a",
+   "xab": "118d327b5678.m4a"
+  },
+  {
+   "w": "be stuck inside",
+   "ipa": "/bi stʌk ɪnˈsaɪd/",
+   "pos": "표현",
+   "ko": "실내에 갇혀 있다",
+   "ex": [
+    "I hate being stuck inside on a sunny day.",
+    "화창한 날 실내에 갇혀 있는 게 싫어요."
+   ],
+   "find": "stuck inside",
+   "i": 29,
+   "a": "dd08aafaf1f7.m4a",
+   "xa": "73a4c065f7db.m4a",
+   "ab": "90dcad9fe607.m4a",
+   "xab": "996303d0e26b.m4a"
   },
   {
    "w": "cheer up",
@@ -80,19 +171,126 @@
    "xab": "0e5cf984a622.m4a"
   },
   {
-   "w": "irritable",
-   "ipa": "/ˈɪrɪtəbl/",
-   "pos": "형용사",
-   "ko": "짜증을 잘 내는, 예민한",
+   "w": "lift your mood",
+   "ipa": "/lɪft jər muːd/",
+   "pos": "숙어",
+   "ko": "기분을 북돋우다",
    "ex": [
-    "I get irritable when I'm tired.",
-    "피곤하면 예민해져요."
+    "Exercise can lift your mood.",
+    "운동은 기분을 좋게 해 줄 수 있어요."
    ],
-   "i": 24,
-   "a": "ac5438d68e04.m4a",
-   "xa": "a768779a1eb7.m4a",
-   "ab": "04ad66b21739.m4a",
-   "xab": "54e55a28c468.m4a"
+   "find": "lift (your )?mood",
+   "i": 36,
+   "a": "9e7532e5a081.m4a",
+   "xa": "c3382187b173.m4a",
+   "ab": "5a87a29d636a.m4a",
+   "xab": "fe4eb47c2168.m4a"
+  },
+  {
+   "w": "in a good mood",
+   "ipa": "/ɪn ə ɡʊd muːd/",
+   "pos": "표현",
+   "ko": "기분이 좋은",
+   "ex": [
+    "You're in a good mood today!",
+    "오늘 기분 좋아 보이네요!"
+   ],
+   "find": "good mood|better mood",
+   "i": 39,
+   "a": "b4e9992eaf3f.m4a",
+   "xa": "146da90de32a.m4a",
+   "ab": "1c6ecd05b05a.m4a",
+   "xab": "2ba56d3f1927.m4a"
+  },
+  {
+   "w": "upbeat",
+   "ipa": "/ˈʌpbiːt/",
+   "pos": "형용사",
+   "ko": "경쾌한, 신나는",
+   "ex": [
+    "I put on some upbeat music.",
+    "신나는 음악을 틀어요."
+   ],
+   "i": 41,
+   "a": "f4445ddd11af.m4a",
+   "xa": "06d27011ea8a.m4a",
+   "ab": "d73a9262f100.m4a",
+   "xab": "b64d4d01f3f8.m4a"
+  },
+  {
+   "w": "entertaining",
+   "ipa": "/ˌentərˈteɪnɪŋ/",
+   "pos": "형용사",
+   "ko": "재미있는",
+   "ex": [
+    "The show was very entertaining.",
+    "그 쇼는 아주 재미있었어요."
+   ],
+   "i": 52,
+   "a": "3f50f7213570.m4a",
+   "xa": "4dc01ec423c0.m4a",
+   "ab": "c003030fb07d.m4a",
+   "xab": "c0d78ae1ef9a.m4a"
+  },
+  {
+   "w": "negative energy",
+   "ipa": "/ˈneɡətɪv ˈenərdʒi/",
+   "pos": "명사",
+   "ko": "부정적인 기운",
+   "ex": [
+    "I try to avoid negative energy.",
+    "부정적인 기운은 피하려고 해요."
+   ],
+   "i": 54,
+   "a": "4f53630681b3.m4a",
+   "xa": "b11ac67f763e.m4a",
+   "ab": "1b6545303603.m4a",
+   "xab": "c2d420379e17.m4a"
+  },
+  {
+   "w": "apparently",
+   "ipa": "/əˈpærəntli/",
+   "pos": "부사",
+   "ko": "듣자 하니, 보아하니",
+   "ex": [
+    "Apparently, I'm good at hiding it.",
+    "보아하니 제가 그걸 잘 숨기나 봐요."
+   ],
+   "i": 57,
+   "a": "41d2c2f3e811.m4a",
+   "xa": "b7bd59e91c72.m4a",
+   "ab": "8528f8a053f7.m4a",
+   "xab": "80a9e55e370e.m4a"
+  },
+  {
+   "w": "on the other hand",
+   "ipa": "/ɑːn ði ˈʌðər hænd/",
+   "pos": "숙어",
+   "ko": "반면에",
+   "ex": [
+    "On the other hand, it's good to share how you feel.",
+    "반면에 기분을 털어놓는 것도 좋아요."
+   ],
+   "i": 58,
+   "a": "8cb75252ff84.m4a",
+   "xa": "2bc91005f880.m4a",
+   "ab": "7cbf5c86a050.m4a",
+   "xab": "adfefcf7a729.m4a"
+  },
+  {
+   "w": "even though",
+   "ipa": "/ˈiːvən ðoʊ/",
+   "pos": "접속사",
+   "ko": "비록 ~이지만",
+   "ex": [
+    "Even though I'm smiling, I'm tired.",
+    "웃고 있지만 저는 피곤해요."
+   ],
+   "i": 61,
+   "a": "68658b725a41.m4a",
+   "xa": "63e6103c2a80.m4a",
+   "ab": "3411b4cb4603.m4a",
+   "xab": "0f27b6e68f0f.m4a"
   }
  ]
 }

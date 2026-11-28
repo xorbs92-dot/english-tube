@@ -2,6 +2,21 @@
  "videoId": "wUF33157hYI",
  "words": [
   {
+   "w": "pasta",
+   "ipa": "/ˈpɑːstə/",
+   "pos": "명사",
+   "ko": "파스타",
+   "ex": [
+    "I like pasta with tomato sauce.",
+    "저는 토마토소스 파스타를 좋아해요."
+   ],
+   "i": 3,
+   "a": "d8f014aa82b6.m4a",
+   "xa": "40db60483b18.m4a",
+   "ab": "88913945cdfc.m4a",
+   "xab": "c1123325a2ee.m4a"
+  },
+  {
    "w": "What food do you like?",
    "ipa": "/wɒt fuːd də juː laɪk/",
    "pos": "표현",
@@ -16,6 +31,37 @@
    "xa": "1f0b7df25f2c.m4a",
    "ab": "d96749e90f72.m4a",
    "xab": "05e672cfd74f.m4a"
+  },
+  {
+   "w": "What fruit do you like?",
+   "ipa": "/wʌt fruːt duː juː laɪk/",
+   "pos": "표현",
+   "ko": "어떤 과일 좋아해요?",
+   "ex": [
+    "What fruit do you like? — I like apples.",
+    "어떤 과일 좋아해요? — 사과 좋아해요."
+   ],
+   "find": "what fruit do you like",
+   "i": 10,
+   "a": "5ec262aa6673.m4a",
+   "xa": "b3d25b8a13a0.m4a",
+   "ab": "5485bea11e63.m4a",
+   "xab": "3867126a9867.m4a"
+  },
+  {
+   "w": "grapes",
+   "ipa": "/ɡreɪps/",
+   "pos": "명사",
+   "ko": "포도",
+   "ex": [
+    "Can I have some grapes?",
+    "포도 좀 먹어도 돼요?"
+   ],
+   "i": 13,
+   "a": "4c988083eecc.m4a",
+   "xa": "3c0db223fd72.m4a",
+   "ab": "69c83332be2a.m4a",
+   "xab": "fa04ee9ea8b1.m4a"
   },
   {
    "w": "I don't like ...",
@@ -34,35 +80,19 @@
    "xab": "59bec3209577.m4a"
   },
   {
-   "w": "like doing",
-   "ipa": "/laɪk ˈduːɪŋ/",
-   "pos": "표현",
-   "ko": "~하는 것을 좋아하다 (like + -ing)",
-   "ex": [
-    "I like reading on the train.",
-    "저는 기차에서 책 읽는 걸 좋아해요."
-   ],
-   "find": "like \\w+ing",
-   "i": 37,
-   "a": "c00cd3abdaef.m4a",
-   "xa": "7d4090d41c69.m4a",
-   "ab": "f0f01551a389.m4a",
-   "xab": "0cdb0da6c9e6.m4a"
-  },
-  {
-   "w": "grapes",
-   "ipa": "/ɡreɪps/",
+   "w": "rice",
+   "ipa": "/raɪs/",
    "pos": "명사",
-   "ko": "포도",
+   "ko": "밥, 쌀",
    "ex": [
-    "Can I have some grapes?",
-    "포도 좀 먹어도 돼요?"
+    "I eat rice every day.",
+    "저는 매일 밥을 먹어요."
    ],
-   "i": 13,
-   "a": "4c988083eecc.m4a",
-   "xa": "3c0db223fd72.m4a",
-   "ab": "69c83332be2a.m4a",
-   "xab": "fa04ee9ea8b1.m4a"
+   "i": 23,
+   "a": "f879a6478820.m4a",
+   "xa": "3fcd47a59678.m4a",
+   "ab": "7776061ad234.m4a",
+   "xab": "d2be92bb50f9.m4a"
   },
   {
    "w": "nuts",
@@ -80,6 +110,83 @@
    "xab": "b5ffe6271cbc.m4a"
   },
   {
+   "w": "steak",
+   "ipa": "/steɪk/",
+   "pos": "명사",
+   "ko": "스테이크",
+   "ex": [
+    "He doesn't like steak.",
+    "그는 스테이크를 안 좋아해요."
+   ],
+   "i": 27,
+   "a": "306a0c6378c6.m4a",
+   "xa": "25e78396520c.m4a",
+   "ab": "7e0960ae59aa.m4a",
+   "xab": "4e35762a0371.m4a"
+  },
+  {
+   "w": "jelly",
+   "ipa": "/ˈdʒeli/",
+   "pos": "명사",
+   "ko": "(영국) 젤리 디저트",
+   "ex": [
+    "Kids love jelly and ice cream.",
+    "아이들은 젤리와 아이스크림을 좋아해요."
+   ],
+   "i": 29,
+   "a": "7578b779065c.m4a",
+   "xa": "40ebe8412abd.m4a",
+   "ab": "d41dd6704093.m4a",
+   "xab": "0a645bda4bc7.m4a"
+  },
+  {
+   "w": "like doing",
+   "ipa": "/laɪk ˈduːɪŋ/",
+   "pos": "표현",
+   "ko": "~하는 것을 좋아하다 (like + -ing)",
+   "ex": [
+    "I like reading on the train.",
+    "저는 기차에서 책 읽는 걸 좋아해요."
+   ],
+   "find": "like \\w+ing",
+   "i": 37,
+   "a": "c00cd3abdaef.m4a",
+   "xa": "7d4090d41c69.m4a",
+   "ab": "f0f01551a389.m4a",
+   "xab": "0cdb0da6c9e6.m4a"
+  },
+  {
+   "w": "What do you like doing?",
+   "ipa": "/wʌt duː juː laɪk ˈduːɪŋ/",
+   "pos": "표현",
+   "ko": "뭐 하는 거 좋아해요?",
+   "ex": [
+    "What do you like doing at the weekend?",
+    "주말에 뭐 하는 거 좋아해요?"
+   ],
+   "find": "what do you like doing",
+   "i": 37,
+   "a": "e78d0006e431.m4a",
+   "xa": "5645a895116e.m4a",
+   "ab": "0a58966384b1.m4a",
+   "xab": "5d4378707efd.m4a"
+  },
+  {
+   "w": "dancing",
+   "ipa": "/ˈdænsɪŋ/",
+   "pos": "명사",
+   "ko": "춤추기",
+   "ex": [
+    "I like dancing.",
+    "저는 춤추는 걸 좋아해요."
+   ],
+   "i": 38,
+   "a": "cc8b8e112ae1.m4a",
+   "xa": "c2840fa72e64.m4a",
+   "ab": "234c8a95f853.m4a",
+   "xab": "fa896aaaf499.m4a"
+  },
+  {
    "w": "hiking",
    "ipa": "/ˈhaɪkɪŋ/",
    "pos": "명사",
@@ -93,6 +200,21 @@
    "xa": "57610cf9d546.m4a",
    "ab": "5bf296dce6f9.m4a",
    "xab": "0af9d22cbc52.m4a"
+  },
+  {
+   "w": "swimming in the sea",
+   "ipa": "/ˈswɪmɪŋ ɪn ðə siː/",
+   "pos": "표현",
+   "ko": "바다 수영",
+   "ex": [
+    "She likes swimming in the sea.",
+    "그녀는 바다 수영을 좋아해요."
+   ],
+   "i": 44,
+   "a": "259a4eb41743.m4a",
+   "xa": "550cf8ab062f.m4a",
+   "ab": "281d8a5c18ba.m4a",
+   "xab": "5f52cd82ab41.m4a"
   },
   {
    "w": "She likes / He likes",
@@ -109,6 +231,38 @@
    "xa": "550cf8ab062f.m4a",
    "ab": "53b4e0327acb.m4a",
    "xab": "5f52cd82ab41.m4a"
+  },
+  {
+   "w": "Correct!",
+   "ipa": "/kəˈrekt/",
+   "pos": "형용사",
+   "ko": "정답!, 맞아요",
+   "ex": [
+    "Is it Paris? — Correct!",
+    "파리예요? — 정답!"
+   ],
+   "find": "correct",
+   "i": 58,
+   "a": "c8da9e79a5bd.m4a",
+   "xa": "f589747bcc1d.m4a",
+   "ab": "f809c18ed947.m4a",
+   "xab": "2ca61f67b114.m4a"
+  },
+  {
+   "w": "Let us know",
+   "ipa": "/let ʌs noʊ/",
+   "pos": "표현",
+   "ko": "알려 주세요",
+   "ex": [
+    "Let us know in the comments.",
+    "댓글로 알려 주세요."
+   ],
+   "find": "let us know",
+   "i": 71,
+   "a": "6dc8e7a4c76e.m4a",
+   "xa": "7c5b46f94f45.m4a",
+   "ab": "e4c7532cd53c.m4a",
+   "xab": "7f3f90088b7f.m4a"
   }
  ]
 }

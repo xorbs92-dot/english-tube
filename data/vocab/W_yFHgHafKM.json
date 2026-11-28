@@ -2,6 +2,53 @@
  "videoId": "W_yFHgHafKM",
  "words": [
   {
+   "w": "cousin",
+   "ipa": "/ˈkʌzn/",
+   "pos": "명사",
+   "ko": "사촌",
+   "ex": [
+    "My cousin lives in Canada.",
+    "사촌이 캐나다에 살아요."
+   ],
+   "find": "cousins?",
+   "i": 11,
+   "a": "cbe272c61a5e.m4a",
+   "xa": "758588bf2b1e.m4a",
+   "ab": "e52f07eee10a.m4a",
+   "xab": "bf554db8d857.m4a"
+  },
+  {
+   "w": "aunt / uncle",
+   "ipa": "/ænt ˈʌŋkəl/",
+   "pos": "명사",
+   "ko": "이모·고모 / 삼촌·외삼촌",
+   "ex": [
+    "I've got one aunt and two uncles.",
+    "이모 한 명, 삼촌 두 명이 있어요."
+   ],
+   "find": "aunts?|uncles?",
+   "i": 11,
+   "a": "9e9f772b005a.m4a",
+   "xa": "9fafb8d3c592.m4a",
+   "ab": "523b50e3bc97.m4a",
+   "xab": "bdd5542fcd10.m4a"
+  },
+  {
+   "w": "fairly regularly",
+   "ipa": "/ˈferli ˈreɡjələrli/",
+   "pos": "표현",
+   "ko": "꽤 자주",
+   "ex": [
+    "I see my cousins fairly regularly.",
+    "사촌들을 꽤 자주 봐요."
+   ],
+   "i": 21,
+   "a": "5bbdc3d9d13f.m4a",
+   "xa": "41ef663353fc.m4a",
+   "ab": "69b4356d4940.m4a",
+   "xab": "e7c14bf3514c.m4a"
+  },
+  {
    "w": "extended family",
    "ipa": "/ɪkˈstendɪd ˈfæməli/",
    "pos": "명사",
@@ -17,20 +64,35 @@
    "xab": "d990ee1225d4.m4a"
   },
   {
-   "w": "cousin",
-   "ipa": "/ˈkʌzn/",
+   "w": "funeral",
+   "ipa": "/ˈfjuːnərəl/",
    "pos": "명사",
-   "ko": "사촌",
+   "ko": "장례식",
    "ex": [
-    "My cousin lives in Canada.",
-    "사촌이 캐나다에 살아요."
+    "We only meet at weddings and funerals.",
+    "우리는 결혼식이나 장례식에서만 만나요."
    ],
-   "find": "cousins?",
-   "i": 11,
-   "a": "cbe272c61a5e.m4a",
-   "xa": "758588bf2b1e.m4a",
-   "ab": "e52f07eee10a.m4a",
-   "xab": "bf554db8d857.m4a"
+   "find": "funerals?",
+   "i": 26,
+   "a": "95e9ac4027ca.m4a",
+   "xa": "263fe94456ac.m4a",
+   "ab": "1f85de6049ae.m4a",
+   "xab": "db33804e2397.m4a"
+  },
+  {
+   "w": "sadly",
+   "ipa": "/ˈsædli/",
+   "pos": "부사",
+   "ko": "안타깝게도",
+   "ex": [
+    "Sadly, my grandparents have died.",
+    "안타깝게도 조부모님은 돌아가셨어요."
+   ],
+   "i": 26,
+   "a": "96c3d8e5a451.m4a",
+   "xa": "24190a63c698.m4a",
+   "ab": "d6a874efe3c0.m4a",
+   "xab": "11ac12398b10.m4a"
   },
   {
    "w": "be close to / with",
@@ -49,6 +111,36 @@
    "xab": "a2220ffa103e.m4a"
   },
   {
+   "w": "caring",
+   "ipa": "/ˈkerɪŋ/",
+   "pos": "형용사",
+   "ko": "자상한, 배려하는",
+   "ex": [
+    "My grandma was very loving and caring.",
+    "할머니는 아주 다정하고 자상하셨어요."
+   ],
+   "i": 35,
+   "a": "816bc1e80f32.m4a",
+   "xa": "4f8554d550d2.m4a",
+   "ab": "06c1d9578d9f.m4a",
+   "xab": "eba316584b8f.m4a"
+  },
+  {
+   "w": "alive",
+   "ipa": "/əˈlaɪv/",
+   "pos": "형용사",
+   "ko": "살아 있는",
+   "ex": [
+    "Two of my grandparents were still alive then.",
+    "그때는 조부모님 두 분이 아직 살아 계셨어요."
+   ],
+   "i": 38,
+   "a": "553294385f36.m4a",
+   "xa": "12fc38269f1b.m4a",
+   "ab": "f9a9b51e38f2.m4a",
+   "xab": "04c1789d95fb.m4a"
+  },
+  {
    "w": "family tree",
    "ipa": "/ˈfæməli triː/",
    "pos": "명사",
@@ -64,6 +156,37 @@
    "xab": "ef062d9b85c6.m4a"
   },
   {
+   "w": "diagram",
+   "ipa": "/ˈdaɪəɡræm/",
+   "pos": "명사",
+   "ko": "도표, 그림",
+   "ex": [
+    "A family tree is a diagram of your family history.",
+    "가계도는 가족 역사를 나타낸 도표예요."
+   ],
+   "i": 43,
+   "a": "cd9e437eca3d.m4a",
+   "xa": "26acfedd2e0f.m4a",
+   "ab": "76de7cb17e8a.m4a",
+   "xab": "73b8b0287cf4.m4a"
+  },
+  {
+   "w": "research",
+   "ipa": "/rɪˈsɜːrtʃ/",
+   "pos": "동사",
+   "ko": "조사하다",
+   "ex": [
+    "Have you researched your family tree?",
+    "가계도를 조사해 본 적 있어요?"
+   ],
+   "find": "research(ed)?",
+   "i": 44,
+   "a": "b3975d0b1eae.m4a",
+   "xa": "942bef331d36.m4a",
+   "ab": "71c73eae341f.m4a",
+   "xab": "179c7013d428.m4a"
+  },
+  {
    "w": "ancestors",
    "ipa": "/ˈænsestəz/",
    "pos": "명사",
@@ -77,6 +200,37 @@
    "xa": "e41627524c2d.m4a",
    "ab": "fc888635b9f5.m4a",
    "xab": "429cefb6a636.m4a"
+  },
+  {
+   "w": "all over the world",
+   "ipa": "/ɔːl ˈoʊvər ðə wɜːrld/",
+   "pos": "숙어",
+   "ko": "전 세계에",
+   "ex": [
+    "My ancestors are from all over the world.",
+    "제 조상들은 전 세계 여러 곳 출신이에요."
+   ],
+   "i": 47,
+   "a": "23f21ff074bc.m4a",
+   "xa": "9ebbfc10fc37.m4a",
+   "ab": "1f1848b15452.m4a",
+   "xab": "07391b3a5293.m4a"
+  },
+  {
+   "w": "great-grandmother",
+   "ipa": "/ˌɡreɪt ˈɡrænmʌðə/",
+   "pos": "명사",
+   "ko": "증조할머니",
+   "ex": [
+    "My great-grandmother was born in 1920.",
+    "증조할머니는 1920년에 태어나셨어요."
+   ],
+   "find": "great.grand",
+   "i": 49,
+   "a": "73f7dce37631.m4a",
+   "xa": "7374d8da4154.m4a",
+   "ab": "cee5a3bdccb3.m4a",
+   "xab": "f64eea658c78.m4a"
   },
   {
    "w": "look up",
@@ -95,20 +249,49 @@
    "xab": "86394c0b8de9.m4a"
   },
   {
-   "w": "great-grandmother",
-   "ipa": "/ˌɡreɪt ˈɡrænmʌðə/",
+   "w": "records",
+   "ipa": "/ˈrekərdz/",
    "pos": "명사",
-   "ko": "증조할머니",
+   "ko": "기록",
    "ex": [
-    "My great-grandmother was born in 1920.",
-    "증조할머니는 1920년에 태어나셨어요."
+    "You can look it up in government records.",
+    "정부 기록에서 찾아볼 수 있어요."
    ],
-   "find": "great.grand",
-   "i": 49,
-   "a": "73f7dce37631.m4a",
-   "xa": "7374d8da4154.m4a",
-   "ab": "cee5a3bdccb3.m4a",
-   "xab": "f64eea658c78.m4a"
+   "i": 53,
+   "a": "bec985d10657.m4a",
+   "xa": "511a4a9c36bf.m4a",
+   "ab": "845813264619.m4a",
+   "xab": "97c5036f383e.m4a"
+  },
+  {
+   "w": "connection",
+   "ipa": "/kəˈnekʃən/",
+   "pos": "명사",
+   "ko": "연관, 관계",
+   "ex": [
+    "My family has a connection to royalty.",
+    "우리 가족은 왕족과 관련이 있대요."
+   ],
+   "i": 55,
+   "a": "94be161fde3b.m4a",
+   "xa": "a9d341e14ee2.m4a",
+   "ab": "4653387978b2.m4a",
+   "xab": "d6a7a3eefe6d.m4a"
+  },
+  {
+   "w": "relatives",
+   "ipa": "/ˈrelətɪvz/",
+   "pos": "명사",
+   "ko": "친척",
+   "ex": [
+    "We visit our relatives at Christmas.",
+    "크리스마스에 친척들을 방문해요."
+   ],
+   "i": 61,
+   "a": "f4b7adebbfff.m4a",
+   "xa": "aec69da96866.m4a",
+   "ab": "97d0a8792545.m4a",
+   "xab": "c16c386adbcc.m4a"
   }
  ]
 }

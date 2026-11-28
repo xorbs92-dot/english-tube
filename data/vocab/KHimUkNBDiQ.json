@@ -18,19 +18,202 @@
    "xab": "25dc2ff9fbc4.m4a"
   },
   {
-   "w": "sightseeing",
-   "ipa": "/ˈsaɪtsiːɪŋ/",
-   "pos": "명사",
-   "ko": "관광",
+   "w": "famous",
+   "ipa": "/ˈfeɪməs/",
+   "pos": "형용사",
+   "ko": "유명한",
    "ex": [
-    "We spent the day sightseeing in Rome.",
-    "우리는 로마에서 하루 종일 관광했어요."
+    "Paris is famous for the Eiffel Tower.",
+    "파리는 에펠탑으로 유명해요."
    ],
-   "i": 62,
-   "a": "1e9a7989f49f.m4a",
-   "xa": "942bbc4f3b31.m4a",
-   "ab": "2e787afe5452.m4a",
-   "xab": "e34395f2eebe.m4a"
+   "i": 3,
+   "a": "bdbc78362c72.m4a",
+   "xa": "208d0b91dec5.m4a",
+   "ab": "8af6b117d788.m4a",
+   "xab": "27e42bd939e6.m4a"
+  },
+  {
+   "w": "It's funny you should ask",
+   "ipa": "/ɪts ˈfʌni juː ʃʊd æsk/",
+   "pos": "표현",
+   "ko": "마침 그 얘기를 하다니 신기하네요",
+   "ex": [
+    "It's funny you should ask, because I went there yesterday.",
+    "마침 그걸 묻다니, 어제 거기 갔었거든요."
+   ],
+   "find": "funny you should ask",
+   "i": 4,
+   "a": "6a18d2cc30cd.m4a",
+   "xa": "0a95758d4681.m4a",
+   "ab": "e51d4698a011.m4a",
+   "xab": "2dfd2a58fe68.m4a"
+  },
+  {
+   "w": "concert hall",
+   "ipa": "/ˈkɑːnsərt hɔːl/",
+   "pos": "명사",
+   "ko": "공연장, 콘서트홀",
+   "ex": [
+    "The concert hall is in the city centre.",
+    "콘서트홀은 시내 중심에 있어요."
+   ],
+   "i": 5,
+   "a": "e9590908c73b.m4a",
+   "xa": "44a9923f6beb.m4a",
+   "ab": "a611b80a8e6f.m4a",
+   "xab": "ad2e33f09102.m4a"
+  },
+  {
+   "w": "perform",
+   "ipa": "/pərˈfɔːrm/",
+   "pos": "동사",
+   "ko": "공연하다",
+   "ex": [
+    "Our choir performed there last year.",
+    "우리 합창단이 작년에 거기서 공연했어요."
+   ],
+   "find": "perform(ed)?",
+   "i": 16,
+   "a": "da03d3314f56.m4a",
+   "xa": "e4b4af721e1d.m4a",
+   "ab": "7b5cfd210495.m4a",
+   "xab": "81211ba285c2.m4a"
+  },
+  {
+   "w": "choir",
+   "ipa": "/ˈkwaɪər/",
+   "pos": "명사",
+   "ko": "합창단",
+   "ex": [
+    "I sing in a choir.",
+    "저는 합창단에서 노래해요."
+   ],
+   "i": 16,
+   "a": "2be3dd27f2cd.m4a",
+   "xa": "ca2ed7f5d100.m4a",
+   "ab": "9a8f18ed57d8.m4a",
+   "xab": "f69e26dcc373.m4a"
+  },
+  {
+   "w": "right by",
+   "ipa": "/raɪt baɪ/",
+   "pos": "표현",
+   "ko": "바로 옆에",
+   "ex": [
+    "The hotel is right by the station.",
+    "호텔은 역 바로 옆에 있어요."
+   ],
+   "i": 26,
+   "a": "cd56b129fb15.m4a",
+   "xa": "57c8188b568f.m4a",
+   "ab": "e1060a3f04a2.m4a",
+   "xab": "13e72f1690ff.m4a"
+  },
+  {
+   "w": "spooky",
+   "ipa": "/ˈspuːki/",
+   "pos": "형용사",
+   "ko": "으스스한",
+   "ex": [
+    "The old castle feels a bit spooky.",
+    "그 오래된 성은 좀 으스스해요."
+   ],
+   "i": 39,
+   "a": "acdbf19953e3.m4a",
+   "xa": "37c9f0180b95.m4a",
+   "ab": "f10b52cddf45.m4a",
+   "xab": "c2fb4083f957.m4a"
+  },
+  {
+   "w": "capital",
+   "ipa": "/ˈkæpɪtəl/",
+   "pos": "명사",
+   "ko": "수도",
+   "ex": [
+    "Edinburgh is the capital of Scotland.",
+    "에든버러는 스코틀랜드의 수도예요."
+   ],
+   "i": 45,
+   "a": "8b58ed445daa.m4a",
+   "xa": "60855030c128.m4a",
+   "ab": "edc4e4604253.m4a",
+   "xab": "3bc5da1acb11.m4a"
+  },
+  {
+   "w": "castle",
+   "ipa": "/ˈkæsəl/",
+   "pos": "명사",
+   "ko": "성",
+   "ex": [
+    "We visited Edinburgh Castle.",
+    "우리는 에든버러성에 갔어요."
+   ],
+   "i": 47,
+   "a": "b3d9208b43c0.m4a",
+   "xa": "d0ba8ce4d52e.m4a",
+   "ab": "a6f88aa34b5e.m4a",
+   "xab": "72b3235b7de2.m4a"
+  },
+  {
+   "w": "tourist",
+   "ipa": "/ˈtʊərɪst/",
+   "pos": "명사",
+   "ko": "관광객",
+   "ex": [
+    "The museum is full of tourists in summer.",
+    "여름엔 박물관이 관광객으로 가득해요."
+   ],
+   "find": "tourists?",
+   "i": 49,
+   "a": "e59b963e9401.m4a",
+   "xa": "16fee3861e75.m4a",
+   "ab": "17d27400a66b.m4a",
+   "xab": "c653ad423672.m4a"
+  },
+  {
+   "w": "unreal",
+   "ipa": "/ʌnˈrɪl/",
+   "pos": "형용사",
+   "ko": "비현실적인, 믿기지 않는",
+   "ex": [
+    "The view was so beautiful it looked unreal.",
+    "경치가 너무 아름다워서 비현실적으로 보였어요."
+   ],
+   "i": 50,
+   "a": "09ed488f0459.m4a",
+   "xa": "ea91ee6b0d3b.m4a",
+   "ab": "695a4651be81.m4a",
+   "xab": "dab8f1c94d97.m4a"
+  },
+  {
+   "w": "magical",
+   "ipa": "/ˈmædʒɪkəl/",
+   "pos": "형용사",
+   "ko": "마법 같은, 황홀한",
+   "ex": [
+    "The city looks magical at night.",
+    "그 도시는 밤에 마법 같아 보여요."
+   ],
+   "i": 52,
+   "a": "468fce7089a0.m4a",
+   "xa": "ce930edbaba5.m4a",
+   "ab": "92b6fae6c01c.m4a",
+   "xab": "7eee3757c865.m4a"
+  },
+  {
+   "w": "dramatic",
+   "ipa": "/drəˈmætɪk/",
+   "pos": "형용사",
+   "ko": "극적인, 인상적인",
+   "ex": [
+    "The mountains are very dramatic.",
+    "산들이 아주 인상적이에요."
+   ],
+   "i": 56,
+   "a": "508d1cd2b6e6.m4a",
+   "xa": "16156827aebc.m4a",
+   "ab": "adfdc1e76f96.m4a",
+   "xab": "b855519f54e7.m4a"
   },
   {
    "w": "guided tour",
@@ -48,6 +231,51 @@
    "xab": "0dc9fce97220.m4a"
   },
   {
+   "w": "graveyard",
+   "ipa": "/ˈɡreɪvjɑːrd/",
+   "pos": "명사",
+   "ko": "묘지",
+   "ex": [
+    "They took us to an old graveyard.",
+    "그들은 우리를 오래된 묘지에 데려갔어요."
+   ],
+   "i": 59,
+   "a": "b8a119b48a42.m4a",
+   "xa": "bc2b8972f69b.m4a",
+   "ab": "06fa0ba2dd9c.m4a",
+   "xab": "754fa5d75dd5.m4a"
+  },
+  {
+   "w": "sightseeing",
+   "ipa": "/ˈsaɪtsiːɪŋ/",
+   "pos": "명사",
+   "ko": "관광",
+   "ex": [
+    "We spent the day sightseeing in Rome.",
+    "우리는 로마에서 하루 종일 관광했어요."
+   ],
+   "i": 62,
+   "a": "1e9a7989f49f.m4a",
+   "xa": "942bbc4f3b31.m4a",
+   "ab": "2e787afe5452.m4a",
+   "xab": "e34395f2eebe.m4a"
+  },
+  {
+   "w": "at some point",
+   "ipa": "/æt sʌm pɔɪnt/",
+   "pos": "숙어",
+   "ko": "언젠가, 어느 시점에",
+   "ex": [
+    "I'll visit Paris at some point.",
+    "언젠가 파리에 갈 거예요."
+   ],
+   "i": 67,
+   "a": "28bd2beb5cd3.m4a",
+   "xa": "9556f1157767.m4a",
+   "ab": "2cdf93db56aa.m4a",
+   "xab": "d0215ff6df99.m4a"
+  },
+  {
    "w": "recommend",
    "ipa": "/ˌrekəˈmend/",
    "pos": "동사",
@@ -63,35 +291,19 @@
    "xab": "647c8ce142bc.m4a"
   },
   {
-   "w": "famous",
-   "ipa": "/ˈfeɪməs/",
-   "pos": "형용사",
-   "ko": "유명한",
+   "w": "beforehand",
+   "ipa": "/bɪˈfɔːrhænd/",
+   "pos": "부사",
+   "ko": "미리, 사전에",
    "ex": [
-    "Paris is famous for the Eiffel Tower.",
-    "파리는 에펠탑으로 유명해요."
+    "Book your tickets beforehand.",
+    "표는 미리 예매하세요."
    ],
-   "i": 3,
-   "a": "bdbc78362c72.m4a",
-   "xa": "208d0b91dec5.m4a",
-   "ab": "8af6b117d788.m4a",
-   "xab": "27e42bd939e6.m4a"
-  },
-  {
-   "w": "tourist",
-   "ipa": "/ˈtʊərɪst/",
-   "pos": "명사",
-   "ko": "관광객",
-   "ex": [
-    "The museum is full of tourists in summer.",
-    "여름엔 박물관이 관광객으로 가득해요."
-   ],
-   "find": "tourists?",
-   "i": 49,
-   "a": "e59b963e9401.m4a",
-   "xa": "16fee3861e75.m4a",
-   "ab": "17d27400a66b.m4a",
-   "xab": "c653ad423672.m4a"
+   "i": 81,
+   "a": "5878fc279647.m4a",
+   "xa": "a7d6abc4ae7d.m4a",
+   "ab": "52d978bf88f8.m4a",
+   "xab": "91b21afad6ed.m4a"
   }
  ]
 }

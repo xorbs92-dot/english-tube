@@ -2,20 +2,36 @@
  "videoId": "on_1sS6Ii8M",
  "words": [
   {
-   "w": "there is / there are",
-   "ipa": "/ðeər ɪz/ /ðeər ɑː/",
+   "w": "How about you?",
+   "ipa": "/haʊ əˈbaʊt juː/",
    "pos": "표현",
-   "ko": "~이 있다 (단수 / 복수)",
+   "ko": "당신은요?",
    "ex": [
-    "There's a café and there are two parks near my house.",
-    "우리 집 근처에 카페가 하나 있고 공원이 두 개 있어요."
+    "I'm fine, thanks. How about you?",
+    "저는 잘 지내요. 당신은요?"
    ],
-   "find": "there's|there are",
-   "i": 10,
-   "a": "126dbdfb1fb7.m4a",
-   "xa": "c2d56075e18d.m4a",
-   "ab": "e7722c950104.m4a",
-   "xab": "e235a4383c15.m4a"
+   "find": "how about you",
+   "i": 5,
+   "a": "5f44d7640618.m4a",
+   "xa": "16c1380784a1.m4a",
+   "ab": "944edfc812ca.m4a",
+   "xab": "500f81b12511.m4a"
+  },
+  {
+   "w": "I'm very well, thank you.",
+   "ipa": "/aɪm ˈveri wel/",
+   "pos": "표현",
+   "ko": "아주 잘 지내요, 고마워요",
+   "ex": [
+    "How are you? — I'm very well, thank you.",
+    "잘 지내요? — 아주 잘 지내요, 고마워요."
+   ],
+   "find": "very well, thank you",
+   "i": 6,
+   "a": "37181f436308.m4a",
+   "xa": "f9938741771f.m4a",
+   "ab": "76da9a50ab38.m4a",
+   "xab": "412561836bef.m4a"
   },
   {
    "w": "Is there ...?",
@@ -34,20 +50,35 @@
    "xab": "0ff3c0051877.m4a"
   },
   {
-   "w": "No, there isn't.",
-   "ipa": "/nəʊ ðeər ˈɪznt/",
+   "w": "there is / there are",
+   "ipa": "/ðeər ɪz/ /ðeər ɑː/",
    "pos": "표현",
-   "ko": "아니요, 없어요.",
+   "ko": "~이 있다 (단수 / 복수)",
    "ex": [
-    "Is there a cinema? — No, there isn't.",
-    "영화관 있어요? — 아니요, 없어요."
+    "There's a café and there are two parks near my house.",
+    "우리 집 근처에 카페가 하나 있고 공원이 두 개 있어요."
    ],
-   "find": "there isn't",
-   "i": 17,
-   "a": "27b3c07bb441.m4a",
-   "xa": "7ab7d6f659d1.m4a",
-   "ab": "ba8f1ba3be28.m4a",
-   "xab": "4fba354ae129.m4a"
+   "find": "there's|there are",
+   "i": 10,
+   "a": "126dbdfb1fb7.m4a",
+   "xa": "c2d56075e18d.m4a",
+   "ab": "e7722c950104.m4a",
+   "xab": "e235a4383c15.m4a"
+  },
+  {
+   "w": "stadium",
+   "ipa": "/ˈsteɪdiəm/",
+   "pos": "명사",
+   "ko": "경기장",
+   "ex": [
+    "The football stadium is near the station.",
+    "축구 경기장은 역 근처에 있어요."
+   ],
+   "i": 10,
+   "a": "c668bc45ebde.m4a",
+   "xa": "2022c213db28.m4a",
+   "ab": "1c9c0e8fe721.m4a",
+   "xab": "707c0b40ebd1.m4a"
   },
   {
    "w": "What else is there?",
@@ -64,6 +95,21 @@
    "xa": "9a2738e5a591.m4a",
    "ab": "48474e8af0d1.m4a",
    "xab": "527c9c10c9a4.m4a"
+  },
+  {
+   "w": "actually",
+   "ipa": "/ˈæktʃuəli/",
+   "pos": "부사",
+   "ko": "사실은, 아니 실은",
+   "ex": [
+    "Actually, there are three cinemas.",
+    "아니 실은, 영화관이 세 개 있어요."
+   ],
+   "i": 13,
+   "a": "1c0d3edcc667.m4a",
+   "xa": "6da23b7285cd.m4a",
+   "ab": "1972f62e0a6c.m4a",
+   "xab": "e48252c365b9.m4a"
   },
   {
    "w": "lots of",
@@ -95,6 +141,100 @@
    "xa": "036baafabfee.m4a",
    "ab": "6d0855f7d092.m4a",
    "xab": "8b352a4f1e39.m4a"
+  },
+  {
+   "w": "gym",
+   "ipa": "/dʒɪm/",
+   "pos": "명사",
+   "ko": "헬스장, 체육관",
+   "ex": [
+    "I go to the gym after work.",
+    "저는 퇴근 후 헬스장에 가요."
+   ],
+   "find": "gyms?",
+   "i": 15,
+   "a": "96edbac5efaa.m4a",
+   "xa": "4c6b84fa49e0.m4a",
+   "ab": "0fd12a53ca5b.m4a",
+   "xab": "721ffaf752dd.m4a"
+  },
+  {
+   "w": "No, there isn't.",
+   "ipa": "/nəʊ ðeər ˈɪznt/",
+   "pos": "표현",
+   "ko": "아니요, 없어요.",
+   "ex": [
+    "Is there a cinema? — No, there isn't.",
+    "영화관 있어요? — 아니요, 없어요."
+   ],
+   "find": "there isn't",
+   "i": 17,
+   "a": "27b3c07bb441.m4a",
+   "xa": "7ab7d6f659d1.m4a",
+   "ab": "ba8f1ba3be28.m4a",
+   "xab": "4fba354ae129.m4a"
+  },
+  {
+   "w": "market",
+   "ipa": "/ˈmɑːrkɪt/",
+   "pos": "명사",
+   "ko": "시장",
+   "ex": [
+    "There's a market every Saturday.",
+    "토요일마다 시장이 열려요."
+   ],
+   "i": 20,
+   "a": "5d7bc8b1bb1a.m4a",
+   "xa": "adefb1a59a75.m4a",
+   "ab": "a2e22bd780dc.m4a",
+   "xab": "4f7628e7eb36.m4a"
+  },
+  {
+   "w": "museum",
+   "ipa": "/mjuˈziːəm/",
+   "pos": "명사",
+   "ko": "박물관",
+   "ex": [
+    "Let's visit the museum.",
+    "박물관에 가 보자."
+   ],
+   "find": "museums?",
+   "i": 38,
+   "a": "883cd806a418.m4a",
+   "xa": "aab877a23c89.m4a",
+   "ab": "3bffa7e5d8c0.m4a",
+   "xab": "ffc92b1335d5.m4a"
+  },
+  {
+   "w": "library",
+   "ipa": "/ˈlaɪbreri/",
+   "pos": "명사",
+   "ko": "도서관",
+   "ex": [
+    "I study at the library.",
+    "저는 도서관에서 공부해요."
+   ],
+   "find": "librar(y|ies)",
+   "i": 50,
+   "a": "ae9680780e0a.m4a",
+   "xa": "7af4113d3937.m4a",
+   "ab": "09e5cdb0e49c.m4a",
+   "xab": "7bb220c55a78.m4a"
+  },
+  {
+   "w": "improve",
+   "ipa": "/ɪmˈpruːv/",
+   "pos": "동사",
+   "ko": "향상시키다",
+   "ex": [
+    "You can improve your English every day.",
+    "매일 영어 실력을 향상시킬 수 있어요."
+   ],
+   "i": 51,
+   "a": "660bb89bb359.m4a",
+   "xa": "eed5df28dbc6.m4a",
+   "ab": "d33e8543b571.m4a",
+   "xab": "f4777d57278c.m4a"
   },
   {
    "w": "cathedral",

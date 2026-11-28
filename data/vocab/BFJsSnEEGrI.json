@@ -2,6 +2,67 @@
  "videoId": "BFJsSnEEGrI",
  "words": [
   {
+   "w": "Oh well!",
+   "ipa": "/oʊ wel/",
+   "pos": "감탄사",
+   "ko": "뭐 어쩔 수 없지!",
+   "ex": [
+    "My coffee's gone cold, but oh well!",
+    "커피가 식었지만 뭐 어쩔 수 없지!"
+   ],
+   "find": "oh well",
+   "i": 5,
+   "a": "79afcab5a7ce.m4a",
+   "xa": "40eda34caa93.m4a",
+   "ab": "8160aee6cbf3.m4a",
+   "xab": "459f89ac0e23.m4a"
+  },
+  {
+   "w": "alert",
+   "ipa": "/əˈlɜːt/",
+   "pos": "형용사",
+   "ko": "정신이 맑은, 기민한",
+   "ex": [
+    "Coffee helps me stay alert.",
+    "커피는 정신을 맑게 해 줘요."
+   ],
+   "i": 18,
+   "a": "007ab393b084.m4a",
+   "xa": "8e236d0e44c8.m4a",
+   "ab": "c2ef896fc97b.m4a",
+   "xab": "9293afdfaf31.m4a"
+  },
+  {
+   "w": "regain",
+   "ipa": "/rɪˈɡeɪn/",
+   "pos": "동사",
+   "ko": "되찾다",
+   "ex": [
+    "I need a coffee to regain some energy.",
+    "기운을 되찾으려면 커피가 필요해요."
+   ],
+   "i": 18,
+   "a": "e7b81fd2b2bd.m4a",
+   "xa": "d7f28d16f002.m4a",
+   "ab": "970e255b1409.m4a",
+   "xab": "7704dc16d19a.m4a"
+  },
+  {
+   "w": "alertness",
+   "ipa": "/əˈlɜːrtnəs/",
+   "pos": "명사",
+   "ko": "정신이 또렷함, 각성",
+   "ex": [
+    "Coffee improves alertness.",
+    "커피는 정신을 또렷하게 해 줘요."
+   ],
+   "i": 18,
+   "a": "936f032a9754.m4a",
+   "xa": "a321366061cc.m4a",
+   "ab": "064e241db787.m4a",
+   "xab": "eb96aacfb556.m4a"
+  },
+  {
    "w": "How do you take your coffee?",
    "ipa": "/haʊ də juː teɪk jɔː ˈkɒfi/",
    "pos": "표현",
@@ -16,6 +77,21 @@
    "xa": "6d0d19979aaf.m4a",
    "ab": "89f92842b804.m4a",
    "xab": "9e2a923c9f47.m4a"
+  },
+  {
+   "w": "make each other coffee",
+   "ipa": "/meɪk iːtʃ ˈʌðər ˈkɑːfi/",
+   "pos": "표현",
+   "ko": "서로 커피를 타 주다",
+   "ex": [
+    "At work we make each other coffee.",
+    "회사에서 우리는 서로 커피를 타 줘요."
+   ],
+   "i": 20,
+   "a": "2d3979c1769a.m4a",
+   "xa": "63ee3253ef6c.m4a",
+   "ab": "21ef8f6da432.m4a",
+   "xab": "62afa372ffa8.m4a"
   },
   {
    "w": "black / white coffee",
@@ -34,6 +110,67 @@
    "xab": "ddcd1efb94f8.m4a"
   },
   {
+   "w": "honey",
+   "ipa": "/ˈhʌni/",
+   "pos": "명사",
+   "ko": "꿀",
+   "ex": [
+    "I put some honey in my tea.",
+    "차에 꿀을 좀 넣어요."
+   ],
+   "i": 26,
+   "a": "089245811253.m4a",
+   "xa": "d4e92b3cc644.m4a",
+   "ab": "d538dd7389c8.m4a",
+   "xab": "b04d32cc1951.m4a"
+  },
+  {
+   "w": "I've never heard of that.",
+   "ipa": "/aɪv ˈnevər hɜːrd əv ðæt/",
+   "pos": "표현",
+   "ko": "그런 건 처음 들어 봐요",
+   "ex": [
+    "Honey in coffee? I've never heard of that.",
+    "커피에 꿀을? 그런 건 처음 들어 봐요."
+   ],
+   "find": "never heard of",
+   "i": 29,
+   "a": "cd4f6063ecd2.m4a",
+   "xa": "660daf0ab92b.m4a",
+   "ab": "a80beb72c92c.m4a",
+   "xab": "c94cd8e5422a.m4a"
+  },
+  {
+   "w": "first thing in the morning",
+   "ipa": "/fɜːrst θɪŋ ɪn ðə ˈmɔːrnɪŋ/",
+   "pos": "숙어",
+   "ko": "아침에 일어나자마자",
+   "ex": [
+    "I check my phone first thing in the morning.",
+    "아침에 일어나자마자 휴대폰을 확인해요."
+   ],
+   "i": 41,
+   "a": "a41fac7c14ef.m4a",
+   "xa": "b63d4c3e8c44.m4a",
+   "ab": "741f53a338e9.m4a",
+   "xab": "74590fc05d4e.m4a"
+  },
+  {
+   "w": "powerful",
+   "ipa": "/ˈpaʊərfəl/",
+   "pos": "형용사",
+   "ko": "강력한",
+   "ex": [
+    "This coffee is too powerful for me.",
+    "이 커피는 저한테 너무 독해요."
+   ],
+   "i": 45,
+   "a": "414da80c2c70.m4a",
+   "xa": "9c561f1d5202.m4a",
+   "ab": "f19b74230cbc.m4a",
+   "xab": "0a83441ab4c1.m4a"
+  },
+  {
    "w": "caffeine",
    "ipa": "/ˈkæfiːn/",
    "pos": "명사",
@@ -49,19 +186,51 @@
    "xab": "78ff3d281669.m4a"
   },
   {
-   "w": "decaf",
-   "ipa": "/ˈdiːkæf/",
-   "pos": "명사",
-   "ko": "디카페인 커피",
+   "w": "have an effect on",
+   "ipa": "/hæv ən ɪˈfekt ɑːn/",
+   "pos": "숙어",
+   "ko": "~에 영향을 미치다",
    "ex": [
-    "Can I have a decaf latte?",
-    "디카페인 라테 주실래요?"
+    "Caffeine doesn't have a big effect on me.",
+    "카페인은 저한테 큰 영향이 없어요."
    ],
-   "i": 65,
-   "a": "3d02def8af9a.m4a",
-   "xa": "7e03a091b6a4.m4a",
-   "ab": "a39ed7b622a3.m4a",
-   "xab": "43623dbebae9.m4a"
+   "find": "(a big )?effect on",
+   "i": 51,
+   "a": "f77c8dd9fa21.m4a",
+   "xa": "b5d4a57f1101.m4a",
+   "ab": "bc6a6b6a343d.m4a",
+   "xab": "0096f9865a6d.m4a"
+  },
+  {
+   "w": "have trouble sleeping",
+   "ipa": "/hæv ˈtrʌbəl ˈsliːpɪŋ/",
+   "pos": "숙어",
+   "ko": "잠을 잘 못 자다",
+   "ex": [
+    "I have trouble sleeping when it's hot.",
+    "더우면 잠을 잘 못 자요."
+   ],
+   "find": "trouble sleeping",
+   "i": 52,
+   "a": "05a27f6a6927.m4a",
+   "xa": "494ede675331.m4a",
+   "ab": "0f720de637ad.m4a",
+   "xab": "0ee9202c121a.m4a"
+  },
+  {
+   "w": "espresso",
+   "ipa": "/eˈspresoʊ/",
+   "pos": "명사",
+   "ko": "에스프레소",
+   "ex": [
+    "I sometimes have an espresso after dinner.",
+    "가끔 저녁 먹고 에스프레소를 마셔요."
+   ],
+   "i": 54,
+   "a": "1803747eed61.m4a",
+   "xa": "6ec393648a61.m4a",
+   "ab": "4cc58701b5f2.m4a",
+   "xab": "de774720b3af.m4a"
   },
   {
    "w": "cut down on",
@@ -79,19 +248,64 @@
    "xab": "b8296bd480ab.m4a"
   },
   {
-   "w": "alert",
-   "ipa": "/əˈlɜːt/",
-   "pos": "형용사",
-   "ko": "정신이 맑은, 기민한",
+   "w": "decaf",
+   "ipa": "/ˈdiːkæf/",
+   "pos": "명사",
+   "ko": "디카페인 커피",
    "ex": [
-    "Coffee helps me stay alert.",
-    "커피는 정신을 맑게 해 줘요."
+    "Can I have a decaf latte?",
+    "디카페인 라테 주실래요?"
    ],
-   "i": 18,
-   "a": "007ab393b084.m4a",
-   "xa": "8e236d0e44c8.m4a",
-   "ab": "c2ef896fc97b.m4a",
-   "xab": "9293afdfaf31.m4a"
+   "i": 65,
+   "a": "3d02def8af9a.m4a",
+   "xa": "7e03a091b6a4.m4a",
+   "ab": "a39ed7b622a3.m4a",
+   "xab": "43623dbebae9.m4a"
+  },
+  {
+   "w": "for a while",
+   "ipa": "/fər ə waɪl/",
+   "pos": "숙어",
+   "ko": "한동안",
+   "ex": [
+    "For a while, I only drank decaf.",
+    "한동안은 디카페인만 마셨어요."
+   ],
+   "i": 65,
+   "a": "64d851d5f580.m4a",
+   "xa": "cfef87c4567c.m4a",
+   "ab": "95be4df7af9d.m4a",
+   "xab": "2b67676781e6.m4a"
+  },
+  {
+   "w": "shorten",
+   "ipa": "/ˈʃɔːrtən/",
+   "pos": "동사",
+   "ko": "줄이다, 줄여 말하다",
+   "ex": [
+    "We usually shorten it to 'decaf'.",
+    "보통 'decaf'라고 줄여 말해요."
+   ],
+   "i": 75,
+   "a": "c4bb44542b54.m4a",
+   "xa": "cd2b08ca18b9.m4a",
+   "ab": "276fb4ae5d75.m4a",
+   "xab": "21cc7cd3e23e.m4a"
+  },
+  {
+   "w": "cut back on",
+   "ipa": "/kʌt bæk ɑːn/",
+   "pos": "동사구",
+   "ko": "~을 줄이다",
+   "ex": [
+    "I'm trying to cut back on sugar.",
+    "설탕을 줄이려고 해요."
+   ],
+   "i": 77,
+   "a": "21103da976fa.m4a",
+   "xa": "f55013213769.m4a",
+   "ab": "e62cee9bc94b.m4a",
+   "xab": "85de29af836b.m4a"
   }
  ]
 }

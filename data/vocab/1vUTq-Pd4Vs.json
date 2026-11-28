@@ -34,21 +34,6 @@
    "xab": "946007801fe7.m4a"
   },
   {
-   "w": "can't",
-   "ipa": "/kɑːnt/",
-   "pos": "조동사",
-   "ko": "~할 수 없다 (영국식 발음 '칸트')",
-   "ex": [
-    "I can't drive, so I take the bus.",
-    "저는 운전을 못 해서 버스를 타요."
-   ],
-   "i": 7,
-   "a": "38b460df9865.m4a",
-   "xa": "2ef7531acf14.m4a",
-   "ab": "088dba887004.m4a",
-   "xab": "1b2f541c2dc2.m4a"
-  },
-  {
    "w": "play the trumpet",
    "ipa": "/pleɪ ðə ˈtrʌmpɪt/",
    "pos": "표현",
@@ -65,6 +50,51 @@
    "xab": "a799614dc90d.m4a"
   },
   {
+   "w": "can't",
+   "ipa": "/kɑːnt/",
+   "pos": "조동사",
+   "ko": "~할 수 없다 (영국식 발음 '칸트')",
+   "ex": [
+    "I can't drive, so I take the bus.",
+    "저는 운전을 못 해서 버스를 타요."
+   ],
+   "i": 7,
+   "a": "38b460df9865.m4a",
+   "xa": "2ef7531acf14.m4a",
+   "ab": "088dba887004.m4a",
+   "xab": "1b2f541c2dc2.m4a"
+  },
+  {
+   "w": "sing",
+   "ipa": "/sɪŋ/",
+   "pos": "동사",
+   "ko": "노래하다",
+   "ex": [
+    "I can sing, but I can't dance.",
+    "저는 노래는 할 수 있지만 춤은 못 춰요."
+   ],
+   "i": 8,
+   "a": "9f2b2be17dce.m4a",
+   "xa": "bcc9398e06a5.m4a",
+   "ab": "fa6a33870d51.m4a",
+   "xab": "082648099b49.m4a"
+  },
+  {
+   "w": "cook",
+   "ipa": "/kʊk/",
+   "pos": "동사",
+   "ko": "요리하다",
+   "ex": [
+    "I can cook pasta.",
+    "저는 파스타를 만들 수 있어요."
+   ],
+   "i": 10,
+   "a": "bcff921d8021.m4a",
+   "xa": "d60a43794d03.m4a",
+   "ab": "06cdef3dde02.m4a",
+   "xab": "f8b7c14c61de.m4a"
+  },
+  {
    "w": "rock-climb",
    "ipa": "/ˈrɒk klaɪm/",
    "pos": "동사",
@@ -79,6 +109,36 @@
    "xa": "f76fa32e22de.m4a",
    "ab": "cb089e223ffd.m4a",
    "xab": "5e5e5f8ba0b9.m4a"
+  },
+  {
+   "w": "snowboard",
+   "ipa": "/ˈsnoʊbɔːrd/",
+   "pos": "동사",
+   "ko": "스노보드를 타다",
+   "ex": [
+    "She can snowboard very well.",
+    "그녀는 스노보드를 아주 잘 타요."
+   ],
+   "i": 16,
+   "a": "1159152232c1.m4a",
+   "xa": "6070773894c5.m4a",
+   "ab": "caa2e354603d.m4a",
+   "xab": "c041cbb7eef2.m4a"
+  },
+  {
+   "w": "drive",
+   "ipa": "/draɪv/",
+   "pos": "동사",
+   "ko": "운전하다",
+   "ex": [
+    "Can you drive?",
+    "운전할 수 있어요?"
+   ],
+   "i": 17,
+   "a": "0828966a958f.m4a",
+   "xa": "207f7947971f.m4a",
+   "ab": "6c54fcc13f0f.m4a",
+   "xab": "4b4ceacb3cbd.m4a"
   },
   {
    "w": "juggle",
@@ -110,6 +170,70 @@
    "xa": "c7eec165196d.m4a",
    "ab": "55452c3aa167.m4a",
    "xab": "04e14125d2b2.m4a"
+  },
+  {
+   "w": "Do you know?",
+   "ipa": "/duː juː noʊ/",
+   "pos": "표현",
+   "ko": "알아요?",
+   "ex": [
+    "What can Buli do? Do you know?",
+    "불리는 뭘 할 수 있어요? 알아요?"
+   ],
+   "find": "do you know",
+   "i": 47,
+   "a": "07c152f59930.m4a",
+   "xa": "27609eacc366.m4a",
+   "ab": "10b16bbe93c1.m4a",
+   "xab": "3af34e65bb78.m4a"
+  },
+  {
+   "w": "Great!",
+   "ipa": "/ɡreɪt/",
+   "pos": "형용사",
+   "ko": "좋아요!, 훌륭해요!",
+   "ex": [
+    "You passed the test? Great!",
+    "시험 통과했어? 잘됐다!"
+   ],
+   "find": "great",
+   "i": 49,
+   "a": "afd116445029.m4a",
+   "xa": "7311574a775e.m4a",
+   "ab": "c557e8831b9a.m4a",
+   "xab": "be9b09679444.m4a"
+  },
+  {
+   "w": "Good!",
+   "ipa": "/ɡʊd/",
+   "pos": "형용사",
+   "ko": "좋아요!, 잘했어요!",
+   "ex": [
+    "He can't rock-climb. — Good!",
+    "그는 암벽 등반을 못 해요. — 잘했어요!"
+   ],
+   "find": "good!",
+   "i": 52,
+   "a": "6a8d29f41b1c.m4a",
+   "xa": "b09bd78487c5.m4a",
+   "ab": "92e1aa12ff8a.m4a",
+   "xab": "602330d43b93.m4a"
+  },
+  {
+   "w": "What can't you do?",
+   "ipa": "/wʌt kænt juː duː/",
+   "pos": "표현",
+   "ko": "뭘 못 해요?",
+   "ex": [
+    "What can you do? And what can't you do?",
+    "뭘 할 수 있어요? 그리고 뭘 못 해요?"
+   ],
+   "find": "what can't (you|she|he) do",
+   "i": 57,
+   "a": "26725aaee607.m4a",
+   "xa": "489820ec610b.m4a",
+   "ab": "b0f457410b70.m4a",
+   "xab": "a9c7d1332dd5.m4a"
   }
  ]
 }

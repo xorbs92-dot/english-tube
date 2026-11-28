@@ -2,6 +2,22 @@
  "videoId": "0W6PymVdXVw",
  "words": [
   {
+   "w": "trip",
+   "ipa": "/trɪp/",
+   "pos": "명사",
+   "ko": "여행",
+   "ex": [
+    "Have you got any trips coming up?",
+    "곧 갈 여행 있어요?"
+   ],
+   "find": "trips?",
+   "i": 3,
+   "a": "e874cdff7f30.m4a",
+   "xa": "0873ad7db2c4.m4a",
+   "ab": "fe4b7a232539.m4a",
+   "xab": "1dbe0ab9253d.m4a"
+  },
+  {
    "w": "check in",
    "ipa": "/tʃek ɪn/",
    "pos": "동사구",
@@ -18,35 +34,34 @@
    "xab": "9b998c962a86.m4a"
   },
   {
-   "w": "boarding pass",
-   "ipa": "/ˈbɔːdɪŋ pɑːs/",
-   "pos": "명사",
-   "ko": "탑승권",
+   "w": "officially",
+   "ipa": "/əˈfɪʃəli/",
+   "pos": "부사",
+   "ko": "공식적으로",
    "ex": [
-    "Please show your boarding pass.",
-    "탑승권을 보여 주세요."
+    "You need to officially tell the airline.",
+    "항공사에 공식적으로 알려야 해요."
    ],
-   "i": 17,
-   "a": "5adca995ac40.m4a",
-   "xa": "f99b795352d7.m4a",
-   "ab": "f56fdbedc9e3.m4a",
-   "xab": "a17684e15b12.m4a"
+   "i": 12,
+   "a": "44bb237aefc1.m4a",
+   "xa": "a10065f72ea4.m4a",
+   "ab": "db772cc9cbdf.m4a",
+   "xab": "c456f9c0a97b.m4a"
   },
   {
-   "w": "go through security",
-   "ipa": "/ɡəʊ θruː sɪˈkjʊərəti/",
-   "pos": "표현",
-   "ko": "보안 검색대를 통과하다",
+   "w": "airline",
+   "ipa": "/ˈerlaɪn/",
+   "pos": "명사",
+   "ko": "항공사",
    "ex": [
-    "It took 30 minutes to go through security.",
-    "보안 검색대 통과하는 데 30분 걸렸어요."
+    "Which airline are you flying with?",
+    "어느 항공사 타요?"
    ],
-   "find": "through security",
-   "i": 22,
-   "a": "2792d5018c55.m4a",
-   "xa": "23a156d0dbd9.m4a",
-   "ab": "0da22244e0f1.m4a",
-   "xab": "e0f2fafff58a.m4a"
+   "i": 12,
+   "a": "2ba15a99e975.m4a",
+   "xa": "aeb374878969.m4a",
+   "ab": "73591a2c0be9.m4a",
+   "xab": "12ba5e4de288.m4a"
   },
   {
    "w": "boarding gate",
@@ -65,20 +80,141 @@
    "xab": "7d4c4a2a86a3.m4a"
   },
   {
-   "w": "catch a flight",
-   "ipa": "/kætʃ ə flaɪt/",
-   "pos": "표현",
-   "ko": "비행기를 타다 (제시간에)",
+   "w": "boarding pass",
+   "ipa": "/ˈbɔːdɪŋ pɑːs/",
+   "pos": "명사",
+   "ko": "탑승권",
    "ex": [
-    "I have to catch a flight at six.",
-    "6시 비행기를 타야 해요."
+    "Please show your boarding pass.",
+    "탑승권을 보여 주세요."
    ],
-   "find": "catch",
-   "i": 63,
-   "a": "cf01bce87e2d.m4a",
-   "xa": "252242305931.m4a",
-   "ab": "565d3271ae97.m4a",
-   "xab": "f57905440b2a.m4a"
+   "i": 17,
+   "a": "5adca995ac40.m4a",
+   "xa": "f99b795352d7.m4a",
+   "ab": "f56fdbedc9e3.m4a",
+   "xab": "a17684e15b12.m4a"
+  },
+  {
+   "w": "board",
+   "ipa": "/bɔːrd/",
+   "pos": "동사",
+   "ko": "(비행기·배에) 탑승하다",
+   "ex": [
+    "Passengers can now board the plane.",
+    "승객 여러분은 이제 탑승하실 수 있습니다."
+   ],
+   "i": 17,
+   "a": "4a114f2641fb.m4a",
+   "xa": "9c7b558e7dd5.m4a",
+   "ab": "4018d56fcd72.m4a",
+   "xab": "922f07a0eb5f.m4a"
+  },
+  {
+   "w": "get on the plane",
+   "ipa": "/ɡet ɑːn ðə pleɪn/",
+   "pos": "숙어",
+   "ko": "비행기에 타다",
+   "ex": [
+    "You need a boarding pass to get on the plane.",
+    "비행기를 타려면 탑승권이 필요해요."
+   ],
+   "i": 19,
+   "a": "511410e647df.m4a",
+   "xa": "fc6da770499a.m4a",
+   "ab": "c023228adb95.m4a",
+   "xab": "001b1e903c2d.m4a"
+  },
+  {
+   "w": "go through security",
+   "ipa": "/ɡəʊ θruː sɪˈkjʊərəti/",
+   "pos": "표현",
+   "ko": "보안 검색대를 통과하다",
+   "ex": [
+    "It took 30 minutes to go through security.",
+    "보안 검색대 통과하는 데 30분 걸렸어요."
+   ],
+   "find": "through security",
+   "i": 22,
+   "a": "2792d5018c55.m4a",
+   "xa": "23a156d0dbd9.m4a",
+   "ab": "0da22244e0f1.m4a",
+   "xab": "e0f2fafff58a.m4a"
+  },
+  {
+   "w": "I know what you mean.",
+   "ipa": "/aɪ noʊ wʌt juː miːn/",
+   "pos": "표현",
+   "ko": "무슨 말인지 알아요",
+   "ex": [
+    "Airports make me nervous. — I know what you mean.",
+    "공항에 가면 긴장돼요. — 무슨 말인지 알아요."
+   ],
+   "find": "I know what you mean",
+   "i": 25,
+   "a": "a79fa560e226.m4a",
+   "xa": "42a302ca9de9.m4a",
+   "ab": "7c8d7fd24de8.m4a",
+   "xab": "12c414b6e8d7.m4a"
+  },
+  {
+   "w": "guilty",
+   "ipa": "/ˈɡɪlti/",
+   "pos": "형용사",
+   "ko": "죄책감이 드는",
+   "ex": [
+    "I feel guilty when I eat too much cake.",
+    "케이크를 너무 많이 먹으면 죄책감이 들어요."
+   ],
+   "i": 26,
+   "a": "b80e24199b97.m4a",
+   "xa": "7bb371db1db3.m4a",
+   "ab": "2a96e3318b04.m4a",
+   "xab": "4af0321813c5.m4a"
+  },
+  {
+   "w": "stressful",
+   "ipa": "/ˈstresfl/",
+   "pos": "형용사",
+   "ko": "스트레스가 많은",
+   "ex": [
+    "Airports can be very stressful.",
+    "공항은 아주 스트레스받을 수 있어요."
+   ],
+   "i": 32,
+   "a": "ba2338a23abc.m4a",
+   "xa": "8dcde49c5fcf.m4a",
+   "ab": "e99391b3faf3.m4a",
+   "xab": "627bc9ffa88e.m4a"
+  },
+  {
+   "w": "the exact opposite",
+   "ipa": "/ði ɪɡˈzækt ˈɑːpəzɪt/",
+   "pos": "표현",
+   "ko": "정반대",
+   "ex": [
+    "My sister is the exact opposite of me.",
+    "우리 언니는 저와 정반대예요."
+   ],
+   "i": 33,
+   "a": "c8ff7c261342.m4a",
+   "xa": "6a91b9df2c80.m4a",
+   "ab": "0fd0145d9ae6.m4a",
+   "xab": "13ada7a4c737.m4a"
+  },
+  {
+   "w": "responsibility",
+   "ipa": "/rɪˌspɑːnsəˈbɪləti/",
+   "pos": "명사",
+   "ko": "책임",
+   "ex": [
+    "It's my responsibility to get to the airport.",
+    "공항까지 가는 건 제 책임이에요."
+   ],
+   "i": 36,
+   "a": "4da01c492c0c.m4a",
+   "xa": "a625977b9b48.m4a",
+   "ab": "015c343b29ae.m4a",
+   "xab": "ef80346ea3c3.m4a"
   },
   {
    "w": "miss a flight",
@@ -97,19 +233,81 @@
    "xab": "d9e62bd8fcfa.m4a"
   },
   {
-   "w": "stressful",
-   "ipa": "/ˈstresfl/",
-   "pos": "형용사",
-   "ko": "스트레스가 많은",
+   "w": "on time",
+   "ipa": "/ɑːn taɪm/",
+   "pos": "숙어",
+   "ko": "제시간에",
    "ex": [
-    "Airports can be very stressful.",
-    "공항은 아주 스트레스받을 수 있어요."
+    "I couldn't get to the airport on time.",
+    "공항에 제시간에 못 갔어요."
    ],
-   "i": 32,
-   "a": "ba2338a23abc.m4a",
-   "xa": "8dcde49c5fcf.m4a",
-   "ab": "e99391b3faf3.m4a",
-   "xab": "627bc9ffa88e.m4a"
+   "i": 40,
+   "a": "4491892ed28a.m4a",
+   "xa": "17789dcdb535.m4a",
+   "ab": "2c6beaae5ae8.m4a",
+   "xab": "2a09cfce5192.m4a"
+  },
+  {
+   "w": "thankfully",
+   "ipa": "/ˈθæŋkfəli/",
+   "pos": "부사",
+   "ko": "다행히도",
+   "ex": [
+    "Thankfully, nobody was hurt.",
+    "다행히 아무도 다치지 않았어요."
+   ],
+   "i": 45,
+   "a": "e044355297fe.m4a",
+   "xa": "e943d078a086.m4a",
+   "ab": "e18b730be035.m4a",
+   "xab": "ba7ed1418e8e.m4a"
+  },
+  {
+   "w": "read out",
+   "ipa": "/riːd aʊt/",
+   "pos": "동사구",
+   "ko": "소리 내어 읽다, 호명하다",
+   "ex": [
+    "They read out my name on the loudspeaker.",
+    "확성기로 제 이름을 불렀어요."
+   ],
+   "find": "read out",
+   "i": 52,
+   "a": "54fb4af9ddf3.m4a",
+   "xa": "07f2e438ddfa.m4a",
+   "ab": "42fd8552c085.m4a",
+   "xab": "307d1c15801e.m4a"
+  },
+  {
+   "w": "loudspeaker",
+   "ipa": "/ˈlaʊdspiːkər/",
+   "pos": "명사",
+   "ko": "확성기, 스피커",
+   "ex": [
+    "I heard my name on the loudspeaker.",
+    "확성기로 내 이름이 들렸어요."
+   ],
+   "i": 52,
+   "a": "e4de465e5ca1.m4a",
+   "xa": "6f417fdae6b9.m4a",
+   "ab": "6a9a2e77b040.m4a",
+   "xab": "238aa01fe56a.m4a"
+  },
+  {
+   "w": "catch a flight",
+   "ipa": "/kætʃ ə flaɪt/",
+   "pos": "표현",
+   "ko": "비행기를 타다 (제시간에)",
+   "ex": [
+    "I have to catch a flight at six.",
+    "6시 비행기를 타야 해요."
+   ],
+   "find": "catch",
+   "i": 63,
+   "a": "cf01bce87e2d.m4a",
+   "xa": "252242305931.m4a",
+   "ab": "565d3271ae97.m4a",
+   "xab": "f57905440b2a.m4a"
   }
  ]
 }

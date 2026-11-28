@@ -18,6 +18,37 @@
    "xab": "32cc739939a6.m4a"
   },
   {
+   "w": "train station",
+   "ipa": "/treɪn ˈsteɪʃən/",
+   "pos": "명사",
+   "ko": "기차역",
+   "ex": [
+    "Where is the train station?",
+    "기차역이 어디예요?"
+   ],
+   "i": 1,
+   "a": "6a5e58337fe7.m4a",
+   "xa": "963d4da653fb.m4a",
+   "ab": "c6a65aa2fcdb.m4a",
+   "xab": "df818c896e54.m4a"
+  },
+  {
+   "w": "I'm in ...",
+   "ipa": "/aɪm ɪn/",
+   "pos": "표현",
+   "ko": "저 지금 ~에 있어요",
+   "ex": [
+    "Where are you? — I'm in Oxford.",
+    "어디예요? — 저 지금 옥스퍼드에 있어요."
+   ],
+   "find": "I'm in",
+   "i": 5,
+   "a": "4a4a862f30ca.m4a",
+   "xa": "45ee2c8d3a39.m4a",
+   "ab": "b306e0905e2f.m4a",
+   "xab": "c3b493391bf7.m4a"
+  },
+  {
    "w": "lost",
    "ipa": "/lɒst/",
    "pos": "형용사",
@@ -48,6 +79,21 @@
    "xab": "cfed3706e1fe.m4a"
   },
   {
+   "w": "go past",
+   "ipa": "/ɡəʊ pɑːst/",
+   "pos": "동사구",
+   "ko": "~을 지나가다",
+   "ex": [
+    "Go past the church and turn left.",
+    "교회를 지나서 왼쪽으로 도세요."
+   ],
+   "i": 11,
+   "a": "702e3e9b48a1.m4a",
+   "xa": "9d9404376224.m4a",
+   "ab": "48656c55e4e2.m4a",
+   "xab": "f4f4ae548c47.m4a"
+  },
+  {
    "w": "turn left / turn right",
    "ipa": "/tɜːn left/ /tɜːn raɪt/",
    "pos": "표현",
@@ -62,21 +108,6 @@
    "xa": "6687f3655d68.m4a",
    "ab": "7678ef81b50d.m4a",
    "xab": "7461adacb21f.m4a"
-  },
-  {
-   "w": "go past",
-   "ipa": "/ɡəʊ pɑːst/",
-   "pos": "동사구",
-   "ko": "~을 지나가다",
-   "ex": [
-    "Go past the church and turn left.",
-    "교회를 지나서 왼쪽으로 도세요."
-   ],
-   "i": 11,
-   "a": "702e3e9b48a1.m4a",
-   "xa": "9d9404376224.m4a",
-   "ab": "48656c55e4e2.m4a",
-   "xab": "f4f4ae548c47.m4a"
   },
   {
    "w": "next to",
@@ -94,19 +125,35 @@
    "xab": "0aba6236ff3d.m4a"
   },
   {
-   "w": "opposite",
-   "ipa": "/ˈɒpəzɪt/",
-   "pos": "전치사",
-   "ko": "~ 맞은편에",
+   "w": "pub",
+   "ipa": "/pʌb/",
+   "pos": "명사",
+   "ko": "(영국) 술집, 펍",
    "ex": [
-    "The café is opposite the library.",
-    "카페는 도서관 맞은편에 있어요."
+    "Let's meet at the pub.",
+    "펍에서 만나자."
    ],
-   "i": 33,
-   "a": "02d40a1f2eea.m4a",
-   "xa": "3bf8c97be14b.m4a",
-   "ab": "50c2671c0237.m4a",
-   "xab": "9e5484d4f6e7.m4a"
+   "i": 16,
+   "a": "9df25657e932.m4a",
+   "xa": "0c9f2134255d.m4a",
+   "ab": "410caf5f9477.m4a",
+   "xab": "3a7bb9a54444.m4a"
+  },
+  {
+   "w": "Thank you.",
+   "ipa": "/ˈθæŋk juː/",
+   "pos": "표현",
+   "ko": "감사합니다",
+   "ex": [
+    "Thank you for your help!",
+    "도와줘서 고마워요!"
+   ],
+   "find": "thank you",
+   "i": 18,
+   "a": "4bf9ca2c0951.m4a",
+   "xa": "30b5d55ff461.m4a",
+   "ab": "0e719dca2a67.m4a",
+   "xab": "aba0b6718e49.m4a"
   },
   {
    "w": "You're welcome.",
@@ -123,6 +170,83 @@
    "xa": "211a421a8f27.m4a",
    "ab": "c4f67aa54ab8.m4a",
    "xab": "23dd85c33b77.m4a"
+  },
+  {
+   "w": "supermarket",
+   "ipa": "/ˈsuːpərmɑːrkɪt/",
+   "pos": "명사",
+   "ko": "슈퍼마켓",
+   "ex": [
+    "Is there a supermarket near here?",
+    "이 근처에 슈퍼마켓 있어요?"
+   ],
+   "i": 23,
+   "a": "52337c7ab2bb.m4a",
+   "xa": "2bb301ae4384.m4a",
+   "ab": "1dbcb45330e1.m4a",
+   "xab": "9ef5305daee3.m4a"
+  },
+  {
+   "w": "opposite",
+   "ipa": "/ˈɒpəzɪt/",
+   "pos": "전치사",
+   "ko": "~ 맞은편에",
+   "ex": [
+    "The café is opposite the library.",
+    "카페는 도서관 맞은편에 있어요."
+   ],
+   "i": 33,
+   "a": "02d40a1f2eea.m4a",
+   "xa": "3bf8c97be14b.m4a",
+   "ab": "50c2671c0237.m4a",
+   "xab": "9e5484d4f6e7.m4a"
+  },
+  {
+   "w": "hospital",
+   "ipa": "/ˈhɑːspɪtəl/",
+   "pos": "명사",
+   "ko": "병원",
+   "ex": [
+    "The hospital is opposite the hotel.",
+    "병원은 호텔 맞은편에 있어요."
+   ],
+   "i": 43,
+   "a": "0868eeb62b38.m4a",
+   "xa": "f821a13ea380.m4a",
+   "ab": "51208b3930a4.m4a",
+   "xab": "513e845aed2c.m4a"
+  },
+  {
+   "w": "Can you tell me?",
+   "ipa": "/kæn juː tel miː/",
+   "pos": "표현",
+   "ko": "알려 줄 수 있어요?",
+   "ex": [
+    "Where is the bank? Can you tell me?",
+    "은행이 어디예요? 알려 줄 수 있어요?"
+   ],
+   "find": "can you tell me",
+   "i": 54,
+   "a": "0912209daddc.m4a",
+   "xa": "c1a98cc53456.m4a",
+   "ab": "b88f340217f9.m4a",
+   "xab": "256bb2fbb833.m4a"
+  },
+  {
+   "w": "All right.",
+   "ipa": "/ɔːl raɪt/",
+   "pos": "표현",
+   "ko": "좋아요, 알겠어요",
+   "ex": [
+    "All right, let's go.",
+    "좋아요, 가요."
+   ],
+   "find": "all right",
+   "i": 56,
+   "a": "3a887cd3a387.m4a",
+   "xa": "f7733adef4a3.m4a",
+   "ab": "21411ab1a46e.m4a",
+   "xab": "6c6d3be5a31e.m4a"
   }
  ]
 }

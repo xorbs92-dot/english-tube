@@ -18,6 +18,21 @@
    "xab": "03d1b7356b7a.m4a"
   },
   {
+   "w": "busy",
+   "ipa": "/ˈbɪzi/",
+   "pos": "형용사",
+   "ko": "바쁜",
+   "ex": [
+    "She's very busy. She's always doing something.",
+    "그녀는 아주 바빠요. 늘 뭔가를 하고 있어요."
+   ],
+   "i": 7,
+   "a": "f6e220008b14.m4a",
+   "xa": "573bc2c3ceb3.m4a",
+   "ab": "e47939fa48ce.m4a",
+   "xab": "82c315ec6088.m4a"
+  },
+  {
    "w": "hardworking",
    "ipa": "/ˌhɑːdˈwɜːkɪŋ/",
    "pos": "형용사",
@@ -31,6 +46,21 @@
    "xa": "d144be03e3f5.m4a",
    "ab": "c335679c47c9.m4a",
    "xab": "305b80b35f21.m4a"
+  },
+  {
+   "w": "all the time",
+   "ipa": "/ɔːl ðə taɪm/",
+   "pos": "숙어",
+   "ko": "항상, 늘",
+   "ex": [
+    "I work all the time.",
+    "저는 늘 일해요."
+   ],
+   "i": 10,
+   "a": "5b3a711956a5.m4a",
+   "xa": "2fa3fda9b091.m4a",
+   "ab": "3e784bb1e4f3.m4a",
+   "xab": "d02fc38f6548.m4a"
   },
   {
    "w": "talkative",
@@ -78,6 +108,37 @@
    "xab": "b9ede4841ea8.m4a"
   },
   {
+   "w": "make someone laugh",
+   "ipa": "/meɪk ˈsʌmwʌn læf/",
+   "pos": "숙어",
+   "ko": "~를 웃게 하다",
+   "ex": [
+    "He always makes me laugh.",
+    "그는 늘 나를 웃게 해요."
+   ],
+   "find": "makes? (us|me) (all )?laugh",
+   "i": 25,
+   "a": "5b4e7876a160.m4a",
+   "xa": "80bcad9c383d.m4a",
+   "ab": "3cbce935b681.m4a",
+   "xab": "b3f4bccc66d4.m4a"
+  },
+  {
+   "w": "friendly",
+   "ipa": "/ˈfrendli/",
+   "pos": "형용사",
+   "ko": "친절한, 다정한",
+   "ex": [
+    "Everyone here is very friendly.",
+    "여기 사람들은 다 아주 친절해요."
+   ],
+   "i": 27,
+   "a": "4f0fabf2de0a.m4a",
+   "xa": "836d9703787e.m4a",
+   "ab": "8242e4310de2.m4a",
+   "xab": "b7075903a75b.m4a"
+  },
+  {
    "w": "grumpy",
    "ipa": "/ˈɡrʌmpi/",
    "pos": "형용사",
@@ -91,6 +152,21 @@
    "xa": "c029ba4f9f51.m4a",
    "ab": "93610b6039e9.m4a",
    "xab": "1ddebca220f7.m4a"
+  },
+  {
+   "w": "annoyed",
+   "ipa": "/əˈnɔɪd/",
+   "pos": "형용사",
+   "ko": "짜증 난",
+   "ex": [
+    "He's usually annoyed about something.",
+    "그는 보통 뭔가에 짜증이 나 있어요."
+   ],
+   "i": 38,
+   "a": "f6225c342af0.m4a",
+   "xa": "73bb773d161f.m4a",
+   "ab": "62c90be034e3.m4a",
+   "xab": "0c408a923d17.m4a"
   },
   {
    "w": "brave",
@@ -108,6 +184,36 @@
    "xab": "25b1a0a1e463.m4a"
   },
   {
+   "w": "extreme sports",
+   "ipa": "/ɪkˈstriːm spɔːrts/",
+   "pos": "명사",
+   "ko": "익스트림 스포츠",
+   "ex": [
+    "I like extreme sports like skydiving.",
+    "저는 스카이다이빙 같은 익스트림 스포츠를 좋아해요."
+   ],
+   "i": 40,
+   "a": "d0a98ed61a30.m4a",
+   "xa": "5b7ea211d38a.m4a",
+   "ab": "952ad121233a.m4a",
+   "xab": "27001eef2d04.m4a"
+  },
+  {
+   "w": "the opposite of",
+   "ipa": "/ði ˈɑːpəzɪt əv/",
+   "pos": "표현",
+   "ko": "~의 반대",
+   "ex": [
+    "Quiet is the opposite of talkative.",
+    "조용한 건 수다스러운 것의 반대예요."
+   ],
+   "i": 47,
+   "a": "b8b4e2e8e64a.m4a",
+   "xa": "e5e021a2dac3.m4a",
+   "ab": "528b56458a26.m4a",
+   "xab": "876aea4cffa3.m4a"
+  },
+  {
    "w": "lazy / quiet",
    "ipa": "/ˈleɪzi/ /ˈkwaɪət/",
    "pos": "형용사",
@@ -122,6 +228,36 @@
    "xa": "42c258421b09.m4a",
    "ab": "fbfbacd630fc.m4a",
    "xab": "acb617013d42.m4a"
+  },
+  {
+   "w": "sofa",
+   "ipa": "/ˈsoʊfə/",
+   "pos": "명사",
+   "ko": "소파",
+   "ex": [
+    "He sits on the sofa and watches TV.",
+    "그는 소파에 앉아 TV를 봐요."
+   ],
+   "i": 57,
+   "a": "1da79de9707e.m4a",
+   "xa": "a5faf9db7410.m4a",
+   "ab": "ad9385ca83e5.m4a",
+   "xab": "bb1bdfe9577f.m4a"
+  },
+  {
+   "w": "a bit",
+   "ipa": "/ə bɪt/",
+   "pos": "표현",
+   "ko": "조금, 약간",
+   "ex": [
+    "I'm a bit lazy.",
+    "저는 좀 게을러요."
+   ],
+   "i": 85,
+   "a": "04edd47123ce.m4a",
+   "xa": "d37fe252a7eb.m4a",
+   "ab": "f8f161191857.m4a",
+   "xab": "36a78df9e77a.m4a"
   }
  ]
 }

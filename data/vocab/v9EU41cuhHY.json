@@ -2,6 +2,38 @@
  "videoId": "v9EU41cuhHY",
  "words": [
   {
+   "w": "Who's in your family?",
+   "ipa": "/huːz ɪn jər ˈfæməli/",
+   "pos": "표현",
+   "ko": "가족이 어떻게 돼요?",
+   "ex": [
+    "Who's in your family? — My mum, dad and sister.",
+    "가족이 어떻게 돼요? — 엄마, 아빠, 언니요."
+   ],
+   "find": "who('s| is) in your family",
+   "i": 1,
+   "a": "a9c659c02fa1.m4a",
+   "xa": "a6769d424b14.m4a",
+   "ab": "ea1f8ad9a76d.m4a",
+   "xab": "c9ef6dd250ae.m4a"
+  },
+  {
+   "w": "What are you looking at?",
+   "ipa": "/wʌt ɑːr juː ˈlʊkɪŋ æt/",
+   "pos": "표현",
+   "ko": "뭘 보고 있어요?",
+   "ex": [
+    "What are you looking at? — My old photos.",
+    "뭘 보고 있어요? — 옛날 사진이요."
+   ],
+   "find": "what are you looking at",
+   "i": 4,
+   "a": "7ec3e6954ee7.m4a",
+   "xa": "55e66fbba8fd.m4a",
+   "ab": "0cf060156fd7.m4a",
+   "xab": "01d45c29d76a.m4a"
+  },
+  {
    "w": "family tree",
    "ipa": "/ˈfæməli triː/",
    "pos": "명사",
@@ -49,20 +81,67 @@
    "xab": "4e65043c603f.m4a"
   },
   {
-   "w": "aunt / uncle",
-   "ipa": "/ɑːnt/ /ˈʌŋkl/",
+   "w": "parents",
+   "ipa": "/ˈperənts/",
    "pos": "명사",
-   "ko": "이모·고모 / 삼촌",
+   "ko": "부모님",
    "ex": [
-    "My aunt lives in Australia.",
-    "이모는 호주에 살아요."
+    "My parents live in Busan.",
+    "부모님은 부산에 사세요."
    ],
-   "find": "aunt",
-   "i": 18,
-   "a": "9e9f772b005a.m4a",
-   "xa": "b449dcc8a1f8.m4a",
-   "ab": "523b50e3bc97.m4a",
-   "xab": "d80b643b7bf1.m4a"
+   "i": 12,
+   "a": "4a9dadce364b.m4a",
+   "xa": "face4c7842d1.m4a",
+   "ab": "47a6b0cd3f99.m4a",
+   "xab": "51b614e8b6ba.m4a"
+  },
+  {
+   "w": "mum / dad",
+   "ipa": "/mʌm dæd/",
+   "pos": "명사",
+   "ko": "엄마 / 아빠",
+   "ex": [
+    "This is my mum, and this is my dad.",
+    "이분은 우리 엄마, 이분은 우리 아빠예요."
+   ],
+   "find": "my mum|my dad",
+   "i": 13,
+   "a": "e75177760614.m4a",
+   "xa": "bb539183f37f.m4a",
+   "ab": "b3b1055173e5.m4a",
+   "xab": "e07f44195a09.m4a"
+  },
+  {
+   "w": "Do you have any brothers or sisters?",
+   "ipa": "/ˈbrʌðəz ɔː ˈsɪstəz/",
+   "pos": "표현",
+   "ko": "형제자매가 있어요?",
+   "ex": [
+    "Do you have any brothers or sisters? — One sister.",
+    "형제자매 있어요? — 여동생 한 명이요."
+   ],
+   "find": "brothers or sisters",
+   "i": 14,
+   "a": "3aef0ccd52fd.m4a",
+   "xa": "62b5b16ac541.m4a",
+   "ab": "ad892b5c780d.m4a",
+   "xab": "23db1096697b.m4a"
+  },
+  {
+   "w": "younger brother",
+   "ipa": "/ˈjʌŋɡər ˈbrʌðər/",
+   "pos": "명사",
+   "ko": "남동생",
+   "ex": [
+    "I have two younger brothers.",
+    "저는 남동생이 둘 있어요."
+   ],
+   "find": "younger brothers?",
+   "i": 15,
+   "a": "1293a886878e.m4a",
+   "xa": "e09c6f566487.m4a",
+   "ab": "fa3512daaa31.m4a",
+   "xab": "f6da006dd87d.m4a"
   },
   {
    "w": "niece / nephew",
@@ -81,6 +160,22 @@
    "xab": "784e17da39de.m4a"
   },
   {
+   "w": "aunt / uncle",
+   "ipa": "/ɑːnt/ /ˈʌŋkl/",
+   "pos": "명사",
+   "ko": "이모·고모 / 삼촌",
+   "ex": [
+    "My aunt lives in Australia.",
+    "이모는 호주에 살아요."
+   ],
+   "find": "aunt",
+   "i": 18,
+   "a": "9e9f772b005a.m4a",
+   "xa": "b449dcc8a1f8.m4a",
+   "ab": "523b50e3bc97.m4a",
+   "xab": "d80b643b7bf1.m4a"
+  },
+  {
    "w": "grandparents",
    "ipa": "/ˈɡrænpeərənts/",
    "pos": "명사",
@@ -96,6 +191,37 @@
    "xab": "da7fa9335653.m4a"
   },
   {
+   "w": "grandma / grandpa",
+   "ipa": "/ˈɡrænmɑː ˈɡrænpɑː/",
+   "pos": "명사",
+   "ko": "할머니 / 할아버지",
+   "ex": [
+    "I visit my grandma and grandpa every Sunday.",
+    "일요일마다 할머니 할아버지 댁에 가요."
+   ],
+   "find": "grandma|grandpa",
+   "i": 22,
+   "a": "93d0128dbd8e.m4a",
+   "xa": "591617b7f912.m4a",
+   "ab": "06ca10451ec7.m4a",
+   "xab": "2c15ddeb04e4.m4a"
+  },
+  {
+   "w": "older sister",
+   "ipa": "/ˈoʊldər ˈsɪstər/",
+   "pos": "명사",
+   "ko": "누나, 언니",
+   "ex": [
+    "My older sister is a teacher.",
+    "우리 언니는 선생님이에요."
+   ],
+   "i": 25,
+   "a": "c7e427a39c15.m4a",
+   "xa": "4e4b2edde1d1.m4a",
+   "ab": "8227f12d2d70.m4a",
+   "xab": "1c668bbeff4b.m4a"
+  },
+  {
    "w": "only child",
    "ipa": "/ˈəʊnli tʃaɪld/",
    "pos": "명사",
@@ -109,22 +235,6 @@
    "xa": "380a1b402382.m4a",
    "ab": "80f337cdcdcc.m4a",
    "xab": "362e36005970.m4a"
-  },
-  {
-   "w": "Do you have any brothers or sisters?",
-   "ipa": "/ˈbrʌðəz ɔː ˈsɪstəz/",
-   "pos": "표현",
-   "ko": "형제자매가 있어요?",
-   "ex": [
-    "Do you have any brothers or sisters? — One sister.",
-    "형제자매 있어요? — 여동생 한 명이요."
-   ],
-   "find": "brothers or sisters",
-   "i": 14,
-   "a": "3aef0ccd52fd.m4a",
-   "xa": "62b5b16ac541.m4a",
-   "ab": "ad892b5c780d.m4a",
-   "xab": "23db1096697b.m4a"
   }
  ]
 }

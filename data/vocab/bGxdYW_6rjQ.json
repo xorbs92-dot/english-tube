@@ -17,6 +17,37 @@
    "xab": "575ddc310499.m4a"
   },
   {
+   "w": "huge",
+   "ipa": "/hjuːdʒ/",
+   "pos": "형용사",
+   "ko": "거대한",
+   "ex": [
+    "London is a huge city.",
+    "런던은 거대한 도시예요."
+   ],
+   "i": 8,
+   "a": "3c3305e0fac3.m4a",
+   "xa": "0ad81bfe8ea7.m4a",
+   "ab": "9f14056dd415.m4a",
+   "xab": "7ca62eb96dcc.m4a"
+  },
+  {
+   "w": "Speaking of",
+   "ipa": "/ˈspiːkɪŋ əv/",
+   "pos": "표현",
+   "ko": "~ 얘기가 나왔으니 말인데",
+   "ex": [
+    "Speaking of food, are you hungry?",
+    "음식 얘기가 나왔으니 말인데, 배고파?"
+   ],
+   "find": "speaking of",
+   "i": 10,
+   "a": "f0579847b94c.m4a",
+   "xa": "fa29511375ca.m4a",
+   "ab": "b66e568259a8.m4a",
+   "xab": "5a57bf43ff0c.m4a"
+  },
+  {
    "w": "convenient",
    "ipa": "/kənˈviːniənt/",
    "pos": "형용사",
@@ -47,6 +78,52 @@
    "xab": "5b70f0af8ea8.m4a"
   },
   {
+   "w": "play",
+   "ipa": "/pleɪ/",
+   "pos": "명사",
+   "ko": "연극",
+   "ex": [
+    "We saw a play at the theatre.",
+    "극장에서 연극을 봤어요."
+   ],
+   "find": "plays",
+   "i": 19,
+   "a": "6f3dd6468440.m4a",
+   "xa": "115c504c3683.m4a",
+   "ab": "6bf436610fe4.m4a",
+   "xab": "3072dba769ea.m4a"
+  },
+  {
+   "w": "music scene",
+   "ipa": "/ˈmjuːzɪk siːn/",
+   "pos": "명사",
+   "ko": "음악계, 음악 문화",
+   "ex": [
+    "The city has a great music scene.",
+    "그 도시는 음악 문화가 훌륭해요."
+   ],
+   "i": 20,
+   "a": "b3d6e81f7dca.m4a",
+   "xa": "b79f13cd179e.m4a",
+   "ab": "65ee905c7de3.m4a",
+   "xab": "2ea8e5f59aa7.m4a"
+  },
+  {
+   "w": "live music",
+   "ipa": "/laɪv ˈmjuːzɪk/",
+   "pos": "명사",
+   "ko": "라이브 음악",
+   "ex": [
+    "Let's go and listen to some live music.",
+    "라이브 음악 들으러 가자."
+   ],
+   "i": 20,
+   "a": "78d602926865.m4a",
+   "xa": "4ce8a42f1c54.m4a",
+   "ab": "f6a5c61cd47d.m4a",
+   "xab": "7ec26e4c0b28.m4a"
+  },
+  {
    "w": "spontaneous",
    "ipa": "/spɒnˈteɪniəs/",
    "pos": "형용사",
@@ -60,6 +137,22 @@
    "xa": "b3711bb5a03e.m4a",
    "ab": "59cf41581872.m4a",
    "xab": "4e5cd585a0e3.m4a"
+  },
+  {
+   "w": "exhibition",
+   "ipa": "/ˌeksɪˈbɪʃən/",
+   "pos": "명사",
+   "ko": "전시회",
+   "ex": [
+    "There's a new art exhibition.",
+    "새 미술 전시회가 있어요."
+   ],
+   "find": "exhibitions?",
+   "i": 22,
+   "a": "e6a7658c3a48.m4a",
+   "xa": "7722f67ae58c.m4a",
+   "ab": "dc4b91b2f79e.m4a",
+   "xab": "f6bdcb4b5e96.m4a"
   },
   {
    "w": "capital city",
@@ -94,6 +187,66 @@
    "xab": "53dc256f6d66.m4a"
   },
   {
+   "w": "frustrating",
+   "ipa": "/ˈfrʌstreɪtɪŋ/",
+   "pos": "형용사",
+   "ko": "답답한, 짜증스러운",
+   "ex": [
+    "It's frustrating when the bus is late.",
+    "버스가 늦으면 답답해요."
+   ],
+   "i": 37,
+   "a": "747c24a83923.m4a",
+   "xa": "7e67519118bc.m4a",
+   "ab": "9c0e75363af7.m4a",
+   "xab": "e2abfbaa2bbf.m4a"
+  },
+  {
+   "w": "apart from",
+   "ipa": "/əˈpɑːrt frəm/",
+   "pos": "표현",
+   "ko": "~ 외에",
+   "ex": [
+    "Have you lived anywhere apart from London?",
+    "런던 말고 다른 데 살아 봤어요?"
+   ],
+   "i": 39,
+   "a": "cfc0b87467ee.m4a",
+   "xa": "dc8a87450e2d.m4a",
+   "ab": "ffffdedb0b09.m4a",
+   "xab": "caaa1605091d.m4a"
+  },
+  {
+   "w": "contained",
+   "ipa": "/kənˈteɪnd/",
+   "pos": "형용사",
+   "ko": "둘러싸인, 갇힌",
+   "ex": [
+    "The city is contained by nature.",
+    "그 도시는 자연에 둘러싸여 있어요."
+   ],
+   "i": 41,
+   "a": "5bd7f35a6b09.m4a",
+   "xa": "ef867b1174bc.m4a",
+   "ab": "af050d49d7c5.m4a",
+   "xab": "63ebb8cfaaf8.m4a"
+  },
+  {
+   "w": "master's degree",
+   "ipa": "/ˈmæstərz dɪˈɡriː/",
+   "pos": "명사",
+   "ko": "석사 학위",
+   "ex": [
+    "I did my master's degree in Edinburgh.",
+    "에든버러에서 석사를 했어요."
+   ],
+   "i": 50,
+   "a": "36c25120ffbf.m4a",
+   "xa": "1e487470beec.m4a",
+   "ab": "a52ad4bd4eb5.m4a",
+   "xab": "e04d4d7149bd.m4a"
+  },
+  {
    "w": "I'd like to ...",
    "ipa": "/aɪd laɪk tə/",
    "pos": "표현",
@@ -108,6 +261,51 @@
    "xa": "3a642c018979.m4a",
    "ab": "f89f5a8c81da.m4a",
    "xab": "5848e5185adf.m4a"
+  },
+  {
+   "w": "desperate to",
+   "ipa": "/ˈdespərət tə/",
+   "pos": "숙어",
+   "ko": "몹시 ~하고 싶은",
+   "ex": [
+    "I'm desperate to go to Latin America.",
+    "남미에 너무 가 보고 싶어요."
+   ],
+   "i": 59,
+   "a": "a550fe839789.m4a",
+   "xa": "603bc1a741dd.m4a",
+   "ab": "0c57b1ce8162.m4a",
+   "xab": "b1c013ac1d65.m4a"
+  },
+  {
+   "w": "carnival",
+   "ipa": "/ˈkɑːrnɪvəl/",
+   "pos": "명사",
+   "ko": "카니발, 축제",
+   "ex": [
+    "I want to see the carnival in Rio.",
+    "리우 카니발을 보고 싶어요."
+   ],
+   "i": 60,
+   "a": "eacd9b681b19.m4a",
+   "xa": "0151fa93ea77.m4a",
+   "ab": "a7adcb6b227c.m4a",
+   "xab": "bbafce1e7ca4.m4a"
+  },
+  {
+   "w": "check out",
+   "ipa": "/tʃek aʊt/",
+   "pos": "동사구",
+   "ko": "확인해 보다, 구경하다",
+   "ex": [
+    "Check out our new series.",
+    "우리 새 시리즈를 확인해 보세요."
+   ],
+   "i": 68,
+   "a": "0f8ce350114f.m4a",
+   "xa": "b691cb03e2fe.m4a",
+   "ab": "6c623a3642a1.m4a",
+   "xab": "539167117697.m4a"
   }
  ]
 }

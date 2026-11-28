@@ -18,36 +18,52 @@
    "xab": "db9e99cda163.m4a"
   },
   {
-   "w": "stressful / stressed",
-   "ipa": "/ˈstresfl/ /strest/",
-   "pos": "형용사",
-   "ko": "스트레스 주는 / 스트레스받은",
+   "w": "pick beans",
+   "ipa": "/pɪk biːnz/",
+   "pos": "표현",
+   "ko": "콩을 따다",
    "ex": [
-    "My job is stressful, so I often feel stressed.",
-    "일이 스트레스가 많아서 자주 스트레스를 받아요."
+    "I found a job picking beans in Canada.",
+    "캐나다에서 콩 따는 일을 구했어요."
    ],
-   "find": "stressful",
-   "i": 36,
-   "a": "f2742655e83d.m4a",
-   "xa": "352ba06c2809.m4a",
-   "ab": "1aede076d329.m4a",
-   "xab": "76961b2baa7f.m4a"
+   "find": "picking beans",
+   "i": 11,
+   "a": "9dbb2f2b5b54.m4a",
+   "xa": "7f8eb65fb6a5.m4a",
+   "ab": "5df44cadbd3f.m4a",
+   "xab": "fd8e9ef37a3f.m4a"
   },
   {
-   "w": "exhausting / exhausted",
-   "ipa": "/ɪɡˈzɔːstɪŋ/ /ɪɡˈzɔːstɪd/",
-   "pos": "형용사",
-   "ko": "진을 빼는 / 기진맥진한",
+   "w": "get paid",
+   "ipa": "/ɡet peɪd/",
+   "pos": "숙어",
+   "ko": "돈을 받다, 급여를 받다",
    "ex": [
-    "The hike was exhausting. I'm exhausted!",
-    "하이킹이 너무 힘들었어요. 녹초예요!"
+    "You get paid by the amount you pick.",
+    "딴 양만큼 돈을 받아요."
    ],
-   "find": "exhausting",
-   "i": 27,
-   "a": "e5f21cc86a3b.m4a",
-   "xa": "2d4d328e896b.m4a",
-   "ab": "acaa041a8e5b.m4a",
-   "xab": "288cffdaf2f9.m4a"
+   "find": "got paid|get paid",
+   "i": 14,
+   "a": "db24f8df9af7.m4a",
+   "xa": "ed78a3782ee6.m4a",
+   "ab": "ad5bae1ee1aa.m4a",
+   "xab": "cf9f8384dce3.m4a"
+  },
+  {
+   "w": "weigh",
+   "ipa": "/weɪ/",
+   "pos": "동사",
+   "ko": "무게를 재다",
+   "ex": [
+    "They weighed my beans.",
+    "그들이 내 콩의 무게를 쟀어요."
+   ],
+   "find": "weigh(ed)?",
+   "i": 17,
+   "a": "a99d658ee28b.m4a",
+   "xa": "cdf261e9a3d7.m4a",
+   "ab": "63a1a5253e5f.m4a",
+   "xab": "50b9c6e3f133.m4a"
   },
   {
    "w": "annoying / annoyed",
@@ -66,6 +82,129 @@
    "xab": "41683b1442e6.m4a"
   },
   {
+   "w": "at the time",
+   "ipa": "/æt ðə taɪm/",
+   "pos": "숙어",
+   "ko": "그 당시에는",
+   "ex": [
+    "At the time, it was very annoying.",
+    "그때는 정말 짜증 났어요."
+   ],
+   "i": 26,
+   "a": "3e1b972ccd16.m4a",
+   "xa": "0f65fdbebdc2.m4a",
+   "ab": "d5db07cbf1a5.m4a",
+   "xab": "6b093dcd42b3.m4a"
+  },
+  {
+   "w": "exhausting / exhausted",
+   "ipa": "/ɪɡˈzɔːstɪŋ/ /ɪɡˈzɔːstɪd/",
+   "pos": "형용사",
+   "ko": "진을 빼는 / 기진맥진한",
+   "ex": [
+    "The hike was exhausting. I'm exhausted!",
+    "하이킹이 너무 힘들었어요. 녹초예요!"
+   ],
+   "find": "exhausting",
+   "i": 27,
+   "a": "e5f21cc86a3b.m4a",
+   "xa": "2d4d328e896b.m4a",
+   "ab": "acaa041a8e5b.m4a",
+   "xab": "288cffdaf2f9.m4a"
+  },
+  {
+   "w": "temporary",
+   "ipa": "/ˈtempəreri/",
+   "pos": "형용사",
+   "ko": "임시의",
+   "ex": [
+    "It was just a temporary job.",
+    "그냥 임시직이었어요."
+   ],
+   "i": 30,
+   "a": "243c09948cba.m4a",
+   "xa": "bca946fa2bf5.m4a",
+   "ab": "b9ec7c1db58a.m4a",
+   "xab": "d4d1c75eacfd.m4a"
+  },
+  {
+   "w": "customer service",
+   "ipa": "/ˈkʌstəmər ˈsɜːrvɪs/",
+   "pos": "명사",
+   "ko": "고객 서비스",
+   "ex": [
+    "I worked in customer service.",
+    "저는 고객 서비스 일을 했어요."
+   ],
+   "i": 31,
+   "a": "1f156cfc16d5.m4a",
+   "xa": "2d7564b947bc.m4a",
+   "ab": "37e898d1eec7.m4a",
+   "xab": "5e2548093c07.m4a"
+  },
+  {
+   "w": "It wasn't my fault.",
+   "ipa": "/ɪt ˈwʌzənt maɪ fɔːlt/",
+   "pos": "표현",
+   "ko": "내 잘못이 아니었어",
+   "ex": [
+    "The delivery was late, but it wasn't my fault.",
+    "배송이 늦었지만 내 잘못은 아니었어."
+   ],
+   "find": "(my|wasn't my) fault",
+   "i": 35,
+   "a": "a4ba31d5681f.m4a",
+   "xa": "e85a39bf9583.m4a",
+   "ab": "3f64f2812a10.m4a",
+   "xab": "8a5da3aac3a7.m4a"
+  },
+  {
+   "w": "stressful / stressed",
+   "ipa": "/ˈstresfl/ /strest/",
+   "pos": "형용사",
+   "ko": "스트레스 주는 / 스트레스받은",
+   "ex": [
+    "My job is stressful, so I often feel stressed.",
+    "일이 스트레스가 많아서 자주 스트레스를 받아요."
+   ],
+   "find": "stressful",
+   "i": 36,
+   "a": "f2742655e83d.m4a",
+   "xa": "352ba06c2809.m4a",
+   "ab": "1aede076d329.m4a",
+   "xab": "76961b2baa7f.m4a"
+  },
+  {
+   "w": "warehouse",
+   "ipa": "/ˈwerhaʊs/",
+   "pos": "명사",
+   "ko": "창고",
+   "ex": [
+    "The company changed its warehouse.",
+    "회사가 창고를 바꿨어요."
+   ],
+   "i": 36,
+   "a": "9c49bcdf283c.m4a",
+   "xa": "0a57a6ea7399.m4a",
+   "ab": "8df99a6250e6.m4a",
+   "xab": "260b5cac278b.m4a"
+  },
+  {
+   "w": "a big mess",
+   "ipa": "/ə bɪɡ mes/",
+   "pos": "표현",
+   "ko": "엉망진창",
+   "ex": [
+    "It was all a big mess.",
+    "다 엉망진창이었어요."
+   ],
+   "i": 36,
+   "a": "a14d3fa722d6.m4a",
+   "xa": "d599b4075d41.m4a",
+   "ab": "e95c82a781b9.m4a",
+   "xab": "c6cf8129bd46.m4a"
+  },
+  {
    "w": "take something personally",
    "ipa": "/teɪk ˈpɜːsənəli/",
    "pos": "표현",
@@ -82,6 +221,37 @@
    "xab": "5045741a0f28.m4a"
   },
   {
+   "w": "anxious",
+   "ipa": "/ˈæŋkʃəs/",
+   "pos": "형용사",
+   "ko": "불안한, 걱정하는",
+   "ex": [
+    "It made me feel very anxious.",
+    "그 일 때문에 아주 불안했어요."
+   ],
+   "i": 39,
+   "a": "650aa19ea615.m4a",
+   "xa": "a9a3b7dd0d0c.m4a",
+   "ab": "c013d594ac47.m4a",
+   "xab": "8e3721aa49b5.m4a"
+  },
+  {
+   "w": "have nothing to do with",
+   "ipa": "/hæv ˈnʌθɪŋ tə duː wɪð/",
+   "pos": "숙어",
+   "ko": "~와 아무 관련이 없다",
+   "ex": [
+    "I had nothing to do with the problem.",
+    "나는 그 문제와 아무 관련이 없었어요."
+   ],
+   "find": "nothing to do with",
+   "i": 40,
+   "a": "eb780f54c322.m4a",
+   "xa": "ce5c11e6cb63.m4a",
+   "ab": "0d77aee5ab43.m4a",
+   "xab": "506b9a5fd621.m4a"
+  },
+  {
    "w": "take something to heart",
    "ipa": "/teɪk tə hɑːt/",
    "pos": "표현",
@@ -96,6 +266,68 @@
    "xa": "d208c5c3f824.m4a",
    "ab": "cc3a960b82a4.m4a",
    "xab": "57cfd1d4f6c5.m4a"
+  },
+  {
+   "w": "do your best",
+   "ipa": "/duː jər best/",
+   "pos": "숙어",
+   "ko": "최선을 다하다",
+   "ex": [
+    "You can only do your best.",
+    "최선을 다할 수밖에 없어요."
+   ],
+   "find": "do (your|my) best",
+   "i": 43,
+   "a": "7d63f2957591.m4a",
+   "xa": "8dc3695e3794.m4a",
+   "ab": "28c983310c5c.m4a",
+   "xab": "87e1866d7dc7.m4a"
+  },
+  {
+   "w": "at the end of the day",
+   "ipa": "/æt ði end əv ðə deɪ/",
+   "pos": "숙어",
+   "ko": "결국, 하루가 끝나면",
+   "ex": [
+    "At the end of the day, it's just a job.",
+    "결국 그냥 일일 뿐이에요."
+   ],
+   "i": 44,
+   "a": "cfea0ec0a2cc.m4a",
+   "xa": "2ba4656158c6.m4a",
+   "ab": "194d0c1c5a7c.m4a",
+   "xab": "ce697612a64b.m4a"
+  },
+  {
+   "w": "Tomorrow is a new day.",
+   "ipa": "/təˈmɑːroʊ ɪz ə nuː deɪ/",
+   "pos": "표현",
+   "ko": "내일은 새로운 날이야",
+   "ex": [
+    "Don't worry. Tomorrow is a new day.",
+    "걱정 마. 내일은 새로운 날이야."
+   ],
+   "find": "tomorrow is a new day",
+   "i": 44,
+   "a": "10fdf511cd01.m4a",
+   "xa": "c86bded22c8f.m4a",
+   "ab": "f4cc312614aa.m4a",
+   "xab": "56136ad3522a.m4a"
+  },
+  {
+   "w": "positive attitude",
+   "ipa": "/ˈpɑːzətɪv ˈætɪtuːd/",
+   "pos": "명사",
+   "ko": "긍정적인 태도",
+   "ex": [
+    "She always has a positive attitude.",
+    "그녀는 늘 긍정적인 태도를 가지고 있어요."
+   ],
+   "i": 45,
+   "a": "9ab5b322a709.m4a",
+   "xa": "5780fe40ac8a.m4a",
+   "ab": "f38cf47e6129.m4a",
+   "xab": "5f467cc4125a.m4a"
   }
  ]
 }

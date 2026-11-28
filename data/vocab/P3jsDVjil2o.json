@@ -34,6 +34,66 @@
    "xab": "060a9b80f558.m4a"
   },
   {
+   "w": "silly",
+   "ipa": "/ˈsɪli/",
+   "pos": "형용사",
+   "ko": "바보 같은, 어리석은",
+   "ex": [
+    "Sorry, that's a silly question.",
+    "미안, 바보 같은 질문이네."
+   ],
+   "i": 13,
+   "a": "90b6e0493aff.m4a",
+   "xa": "6266f571dde9.m4a",
+   "ab": "ba059f1c5f23.m4a",
+   "xab": "41224c16315a.m4a"
+  },
+  {
+   "w": "sugary",
+   "ipa": "/ˈʃʊɡəri/",
+   "pos": "형용사",
+   "ko": "설탕이 많이 든, 달달한",
+   "ex": [
+    "I try not to eat sugary snacks.",
+    "달달한 간식은 안 먹으려고 해요."
+   ],
+   "i": 16,
+   "a": "2ef6c104f25b.m4a",
+   "xa": "1aa5f7ab64dc.m4a",
+   "ab": "85a620061f51.m4a",
+   "xab": "533e5cff7d45.m4a"
+  },
+  {
+   "w": "order",
+   "ipa": "/ˈɔːrdər/",
+   "pos": "동사",
+   "ko": "주문하다",
+   "ex": [
+    "I always order a dessert.",
+    "저는 늘 디저트를 주문해요."
+   ],
+   "i": 17,
+   "a": "2d2dc262b9ff.m4a",
+   "xa": "1b01f7f64157.m4a",
+   "ab": "9d2b4cba5a94.m4a",
+   "xab": "ff25e08d2aae.m4a"
+  },
+  {
+   "w": "starter",
+   "ipa": "/ˈstɑːrtər/",
+   "pos": "명사",
+   "ko": "(영국) 전채 요리",
+   "ex": [
+    "I'd prefer a dessert to a starter.",
+    "전채보다 디저트가 좋아요."
+   ],
+   "i": 18,
+   "a": "c03aec36aa4b.m4a",
+   "xa": "69e8d48370f9.m4a",
+   "ab": "5727f9ffdaff.m4a",
+   "xab": "7880897de331.m4a"
+  },
+  {
    "w": "apple crumble",
    "ipa": "/ˈæpl ˈkrʌmbl/",
    "pos": "명사",
@@ -48,6 +108,21 @@
    "xa": "0e437fcdabf8.m4a",
    "ab": "e894df8738ea.m4a",
    "xab": "8951b61f3aad.m4a"
+  },
+  {
+   "w": "homemade",
+   "ipa": "/ˌhoʊmˈmeɪd/",
+   "pos": "형용사",
+   "ko": "집에서 만든",
+   "ex": [
+    "I love homemade bread.",
+    "집에서 만든 빵을 정말 좋아해요."
+   ],
+   "i": 24,
+   "a": "7704fa675345.m4a",
+   "xa": "4de35462da3a.m4a",
+   "ab": "eba1503325e8.m4a",
+   "xab": "f71215e7724f.m4a"
   },
   {
    "w": "sharp / sour",
@@ -66,19 +141,19 @@
    "xab": "9388489ee81c.m4a"
   },
   {
-   "w": "filling",
-   "ipa": "/ˈfɪlɪŋ/",
-   "pos": "형용사",
-   "ko": "배부르게 하는, 든든한",
+   "w": "combination",
+   "ipa": "/ˌkɑːmbɪˈneɪʃən/",
+   "pos": "명사",
+   "ko": "조합",
    "ex": [
-    "Rice is very filling.",
-    "밥은 아주 든든해요."
+    "Sweet and sour is a nice combination.",
+    "새콤달콤은 좋은 조합이에요."
    ],
-   "i": 34,
-   "a": "428b0786169a.m4a",
-   "xa": "6c29e390715e.m4a",
-   "ab": "5b7e81d117f9.m4a",
-   "xab": "a0375622be30.m4a"
+   "i": 31,
+   "a": "2107e0ad22c5.m4a",
+   "xa": "09bffb5fbd28.m4a",
+   "ab": "d79c6e771adf.m4a",
+   "xab": "6d0f8139b2f2.m4a"
   },
   {
    "w": "chocolate person",
@@ -95,6 +170,145 @@
    "xa": "3f0d3d242c98.m4a",
    "ab": "5bc7f89c2b01.m4a",
    "xab": "062c1a4d239b.m4a"
+  },
+  {
+   "w": "filling",
+   "ipa": "/ˈfɪlɪŋ/",
+   "pos": "형용사",
+   "ko": "배부르게 하는, 든든한",
+   "ex": [
+    "Rice is very filling.",
+    "밥은 아주 든든해요."
+   ],
+   "i": 34,
+   "a": "428b0786169a.m4a",
+   "xa": "6c29e390715e.m4a",
+   "ab": "5b7e81d117f9.m4a",
+   "xab": "a0375622be30.m4a"
+  },
+  {
+   "w": "flavour",
+   "ipa": "/ˈfleɪvər/",
+   "pos": "명사",
+   "ko": "맛",
+   "ex": [
+    "What's your favourite ice cream flavour?",
+    "제일 좋아하는 아이스크림 맛이 뭐예요?"
+   ],
+   "find": "flavours?",
+   "i": 37,
+   "a": "45f01e414820.m4a",
+   "xa": "74360a2840ee.m4a",
+   "ab": "91f68cb55491.m4a",
+   "xab": "566ff825e4f4.m4a"
+  },
+  {
+   "w": "You can't beat it.",
+   "ipa": "/juː kænt biːt ɪt/",
+   "pos": "표현",
+   "ko": "그게 최고야",
+   "ex": [
+    "Ice cream on a hot day – you can't beat it.",
+    "더운 날 아이스크림, 그게 최고지."
+   ],
+   "find": "can't beat it",
+   "i": 39,
+   "a": "4ed95e7b167c.m4a",
+   "xa": "8526382711ec.m4a",
+   "ab": "6118237549fb.m4a",
+   "xab": "654061f397e3.m4a"
+  },
+  {
+   "w": "treat",
+   "ipa": "/triːt/",
+   "pos": "명사",
+   "ko": "특별한 즐거움, 대접",
+   "ex": [
+    "I keep chocolate as a treat.",
+    "초콜릿은 특별한 날 먹는 간식으로 남겨 둬요."
+   ],
+   "i": 42,
+   "a": "e5d28c093cad.m4a",
+   "xa": "7e968ca92c2b.m4a",
+   "ab": "95504aec1999.m4a",
+   "xab": "52dab09ca6c8.m4a"
+  },
+  {
+   "w": "craving",
+   "ipa": "/ˈkreɪvɪŋ/",
+   "pos": "명사",
+   "ko": "갈망, 몹시 먹고 싶은 마음",
+   "ex": [
+    "I get sugar cravings after meals.",
+    "밥 먹고 나면 단 게 당겨요."
+   ],
+   "find": "cravings?",
+   "i": 47,
+   "a": "6e51a81f446a.m4a",
+   "xa": "de02616b0afa.m4a",
+   "ab": "91d8bb996b99.m4a",
+   "xab": "0d134cef4f50.m4a"
+  },
+  {
+   "w": "crispy",
+   "ipa": "/ˈkrɪspi/",
+   "pos": "형용사",
+   "ko": "바삭한",
+   "ex": [
+    "I like crispy chips.",
+    "바삭한 감자튀김이 좋아요."
+   ],
+   "i": 50,
+   "a": "96770d40e93a.m4a",
+   "xa": "af878742819a.m4a",
+   "ab": "fa6437a39fd7.m4a",
+   "xab": "ffcc54eea914.m4a"
+  },
+  {
+   "w": "savoury",
+   "ipa": "/ˈseɪvəri/",
+   "pos": "형용사",
+   "ko": "짭짤한, 감칠맛 나는",
+   "ex": [
+    "I prefer savoury snacks to sweet ones.",
+    "저는 단 간식보다 짭짤한 간식이 좋아요."
+   ],
+   "i": 50,
+   "a": "2ec288e1ddb0.m4a",
+   "xa": "6f757776ab90.m4a",
+   "ab": "431d5fce3b1a.m4a",
+   "xab": "67cb782f4b54.m4a"
+  },
+  {
+   "w": "rich",
+   "ipa": "/rɪtʃ/",
+   "pos": "형용사",
+   "ko": "(음식이) 진한, 기름진",
+   "ex": [
+    "This chocolate cake is very rich.",
+    "이 초콜릿 케이크는 아주 진해요."
+   ],
+   "i": 53,
+   "a": "04ed74c8d76b.m4a",
+   "xa": "13ad86a7f942.m4a",
+   "ab": "b208a92b35e0.m4a",
+   "xab": "1f51a866bbf8.m4a"
+  },
+  {
+   "w": "deep-fried",
+   "ipa": "/ˌdiːp ˈfraɪd/",
+   "pos": "형용사",
+   "ko": "기름에 튀긴",
+   "ex": [
+    "I tried deep-fried ice cream.",
+    "튀긴 아이스크림을 먹어 봤어요."
+   ],
+   "find": "deep[- ]fr(ied|y)",
+   "i": 57,
+   "a": "15d7da6ec5b1.m4a",
+   "xa": "6d8e77fe6475.m4a",
+   "ab": "78b278bc91bd.m4a",
+   "xab": "b6072695b048.m4a"
   }
  ]
 }

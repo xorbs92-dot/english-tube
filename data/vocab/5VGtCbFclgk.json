@@ -18,6 +18,22 @@
    "xab": "b45d7a9dfcba.m4a"
   },
   {
+   "w": "Let's find out!",
+   "ipa": "/lets faɪnd aʊt/",
+   "pos": "표현",
+   "ko": "알아보자!",
+   "ex": [
+    "Who is the fastest? Let's find out!",
+    "누가 제일 빠를까? 알아보자!"
+   ],
+   "find": "let's find out",
+   "i": 9,
+   "a": "b4cd886080fa.m4a",
+   "xa": "9000031b8fe8.m4a",
+   "ab": "4f889f4567d9.m4a",
+   "xab": "0269635b8f59.m4a"
+  },
+  {
    "w": "taller than",
    "ipa": "/ˈtɔːlə ðæn/",
    "pos": "비교급",
@@ -32,6 +48,36 @@
    "xa": "f185b04f5431.m4a",
    "ab": "bd5c5b5324af.m4a",
    "xab": "60bb7aaff6cc.m4a"
+  },
+  {
+   "w": "shorter than",
+   "ipa": "/ˈʃɔːrtər ðæn/",
+   "pos": "표현",
+   "ko": "~보다 키가 작은",
+   "ex": [
+    "I'm shorter than my brother.",
+    "저는 남동생보다 키가 작아요."
+   ],
+   "i": 12,
+   "a": "c9c0893cd871.m4a",
+   "xa": "ea02e70796e0.m4a",
+   "ab": "f215463785f0.m4a",
+   "xab": "fb835c25a41e.m4a"
+  },
+  {
+   "w": "the strongest",
+   "ipa": "/ðə ˈstrɔːŋɡɪst/",
+   "pos": "표현",
+   "ko": "가장 힘센",
+   "ex": [
+    "Buli is the strongest.",
+    "불리가 가장 힘이 세요."
+   ],
+   "i": 17,
+   "a": "0a3e3266bec0.m4a",
+   "xa": "4b514800e653.m4a",
+   "ab": "fe05d4a03f8d.m4a",
+   "xab": "fc5f0e014f9e.m4a"
   },
   {
    "w": "stronger / weaker",
@@ -66,6 +112,161 @@
    "xab": "fc3315461ada.m4a"
   },
   {
+   "w": "On your marks, get set, go!",
+   "ipa": "/ɒn jɔː mɑːks ɡet set ɡəʊ/",
+   "pos": "표현",
+   "ko": "제자리에, 준비, 출발!",
+   "ex": [
+    "On your marks, get set, go! Run!",
+    "제자리에, 준비, 출발! 달려!"
+   ],
+   "find": "on your marks",
+   "i": 25,
+   "a": "61a28f499c8a.m4a",
+   "xa": "bca618cb09f6.m4a",
+   "ab": "9581acbbaf97.m4a",
+   "xab": "d84dc17126b8.m4a"
+  },
+  {
+   "w": "Time's up!",
+   "ipa": "/taɪmz ʌp/",
+   "pos": "표현",
+   "ko": "시간 다 됐어!",
+   "ex": [
+    "OK, time's up! Pens down.",
+    "자, 시간 다 됐어요! 펜 내려놓으세요."
+   ],
+   "find": "time's up",
+   "i": 26,
+   "a": "6ecbf93a3f22.m4a",
+   "xa": "efe37df6b3f0.m4a",
+   "ab": "0cd018478d4e.m4a",
+   "xab": "1373b35ad202.m4a"
+  },
+  {
+   "w": "judge",
+   "ipa": "/dʒʌdʒ/",
+   "pos": "명사",
+   "ko": "심사위원, 심판",
+   "ex": [
+    "We need a judge for the competition.",
+    "대회 심사위원이 필요해요."
+   ],
+   "i": 27,
+   "a": "719e8768b422.m4a",
+   "xa": "0d723e1c0b56.m4a",
+   "ab": "32dc3e6e2c72.m4a",
+   "xab": "6d87869cba39.m4a"
+  },
+  {
+   "w": "Whose ... is this?",
+   "ipa": "/huːz/",
+   "pos": "표현",
+   "ko": "이건 누구의 ~예요?",
+   "ex": [
+    "Whose phone is this? — It's mine.",
+    "이거 누구 휴대폰이에요? — 제 거예요."
+   ],
+   "find": "whose",
+   "i": 30,
+   "a": "c74591cfe2af.m4a",
+   "xa": "05783bd05048.m4a",
+   "ab": "e50bccceeef5.m4a",
+   "xab": "bc220a04018d.m4a"
+  },
+  {
+   "w": "It's mine.",
+   "ipa": "/ɪts maɪn/",
+   "pos": "표현",
+   "ko": "제 거예요",
+   "ex": [
+    "Whose bag is this? — It's mine.",
+    "이거 누구 가방이에요? — 제 거예요."
+   ],
+   "find": "it's mine",
+   "i": 31,
+   "a": "ded11c92bb59.m4a",
+   "xa": "c27368ca8eb6.m4a",
+   "ab": "35752adbc502.m4a",
+   "xab": "6319d4a22768.m4a"
+  },
+  {
+   "w": "not bad",
+   "ipa": "/nɑːt bæd/",
+   "pos": "표현",
+   "ko": "나쁘지 않은, 괜찮은",
+   "ex": [
+    "This cake is not bad.",
+    "이 케이크 나쁘지 않네."
+   ],
+   "i": 32,
+   "a": "39a1d48c951f.m4a",
+   "xa": "9870d2ea2c4d.m4a",
+   "ab": "f964a061aa8d.m4a",
+   "xab": "329b063f0e42.m4a"
+  },
+  {
+   "w": "amazing",
+   "ipa": "/əˈmeɪzɪŋ/",
+   "pos": "형용사",
+   "ko": "놀라운, 굉장한",
+   "ex": [
+    "This cake is amazing!",
+    "이 케이크 끝내준다!"
+   ],
+   "i": 43,
+   "a": "12c52c32fdce.m4a",
+   "xa": "e1c66ed88895.m4a",
+   "ab": "ca80702da710.m4a",
+   "xab": "61c7aa7dc4aa.m4a"
+  },
+  {
+   "w": "Congratulations!",
+   "ipa": "/kənˌɡrætʃəˈleɪʃənz/",
+   "pos": "명사",
+   "ko": "축하해요!",
+   "ex": [
+    "Congratulations on your new job!",
+    "취업 축하해요!"
+   ],
+   "find": "congratulations",
+   "i": 46,
+   "a": "f4fb3de6676c.m4a",
+   "xa": "2709fa17aac6.m4a",
+   "ab": "77f39f5a47a1.m4a",
+   "xab": "870984763fd5.m4a"
+  },
+  {
+   "w": "competition",
+   "ipa": "/ˌkɑːmpəˈtɪʃən/",
+   "pos": "명사",
+   "ko": "대회, 시합",
+   "ex": [
+    "Let's have a different competition.",
+    "다른 시합을 해 보자."
+   ],
+   "i": 52,
+   "a": "dc30604f3ad5.m4a",
+   "xa": "af54c1b512db.m4a",
+   "ab": "3a039c8d9aac.m4a",
+   "xab": "564b917bda25.m4a"
+  },
+  {
+   "w": "dancer",
+   "ipa": "/ˈdænsər/",
+   "pos": "명사",
+   "ko": "춤추는 사람, 댄서",
+   "ex": [
+    "Who is the best dancer?",
+    "누가 춤을 제일 잘 춰요?"
+   ],
+   "i": 53,
+   "a": "0d7a87ce85e9.m4a",
+   "xa": "2e706e32255c.m4a",
+   "ab": "51b939eb69dc.m4a",
+   "xab": "e3f5d2324e16.m4a"
+  },
+  {
    "w": "worse / the worst",
    "ipa": "/wɜːs/ /ðə wɜːst/",
    "pos": "비교·최상급",
@@ -96,38 +297,6 @@
    "xa": "e50a8ba845a9.m4a",
    "ab": "e562f373b21a.m4a",
    "xab": "5a4ef7fbc137.m4a"
-  },
-  {
-   "w": "Whose ... is this?",
-   "ipa": "/huːz/",
-   "pos": "표현",
-   "ko": "이건 누구의 ~예요?",
-   "ex": [
-    "Whose phone is this? — It's mine.",
-    "이거 누구 휴대폰이에요? — 제 거예요."
-   ],
-   "find": "whose",
-   "i": 30,
-   "a": "c74591cfe2af.m4a",
-   "xa": "05783bd05048.m4a",
-   "ab": "e50bccceeef5.m4a",
-   "xab": "bc220a04018d.m4a"
-  },
-  {
-   "w": "On your marks, get set, go!",
-   "ipa": "/ɒn jɔː mɑːks ɡet set ɡəʊ/",
-   "pos": "표현",
-   "ko": "제자리에, 준비, 출발!",
-   "ex": [
-    "On your marks, get set, go! Run!",
-    "제자리에, 준비, 출발! 달려!"
-   ],
-   "find": "on your marks",
-   "i": 25,
-   "a": "61a28f499c8a.m4a",
-   "xa": "bca618cb09f6.m4a",
-   "ab": "9581acbbaf97.m4a",
-   "xab": "d84dc17126b8.m4a"
   }
  ]
 }

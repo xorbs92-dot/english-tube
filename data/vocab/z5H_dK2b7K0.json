@@ -2,6 +2,97 @@
  "videoId": "z5H_dK2b7K0",
  "words": [
   {
+   "w": "coming up",
+   "ipa": "/ˈkʌmɪŋ ʌp/",
+   "pos": "표현",
+   "ko": "다가오는, 곧 있을",
+   "ex": [
+    "I've got a wedding coming up next month.",
+    "다음 달에 결혼식이 있어요."
+   ],
+   "i": 4,
+   "a": "2c8120c5b1f3.m4a",
+   "xa": "354cd0e7ba62.m4a",
+   "ab": "9f29893e59b6.m4a",
+   "xab": "997bdfae6e18.m4a"
+  },
+  {
+   "w": "social event",
+   "ipa": "/ˈsoʊʃəl ɪˈvent/",
+   "pos": "명사",
+   "ko": "사교 행사, 모임",
+   "ex": [
+    "I enjoy social events and meeting people.",
+    "저는 모임과 사람 만나는 걸 좋아해요."
+   ],
+   "find": "social events?",
+   "i": 11,
+   "a": "93fbfbe7ce2a.m4a",
+   "xa": "8b2b85f3fd7f.m4a",
+   "ab": "c7114e1340ce.m4a",
+   "xab": "27c64c1f3dc2.m4a"
+  },
+  {
+   "w": "for ages",
+   "ipa": "/fər ˈeɪdʒɪz/",
+   "pos": "숙어",
+   "ko": "오랫동안",
+   "ex": [
+    "I haven't been to a wedding for ages.",
+    "결혼식에 간 지 한참 됐어요."
+   ],
+   "i": 19,
+   "a": "9300ff17447c.m4a",
+   "xa": "4a79ee054fa3.m4a",
+   "ab": "27880c3b6dd9.m4a",
+   "xab": "695cff97d482.m4a"
+  },
+  {
+   "w": "samey",
+   "ipa": "/ˈseɪmi/",
+   "pos": "형용사",
+   "ko": "(구어) 다 비슷비슷한, 단조로운",
+   "ex": [
+    "His songs all sound a bit samey.",
+    "그의 노래는 다 좀 비슷비슷하게 들려요."
+   ],
+   "i": 21,
+   "a": "77e849b317cc.m4a",
+   "xa": "e308da8958ba.m4a",
+   "ab": "6e93534f8606.m4a",
+   "xab": "a1fb4bb98f17.m4a"
+  },
+  {
+   "w": "again and again",
+   "ipa": "/əˈɡen ən əˈɡen/",
+   "pos": "숙어",
+   "ko": "몇 번이고, 되풀이해서",
+   "ex": [
+    "He watched the video again and again.",
+    "그는 그 영상을 몇 번이고 봤어요."
+   ],
+   "i": 21,
+   "a": "8c77e2a10ad2.m4a",
+   "xa": "d446a2b69713.m4a",
+   "ab": "de658adcdeb9.m4a",
+   "xab": "a0930ffc7d7d.m4a"
+  },
+  {
+   "w": "exhausting",
+   "ipa": "/ɪɡˈzɔːstɪŋ/",
+   "pos": "형용사",
+   "ko": "진을 빼는, 몹시 피곤하게 하는",
+   "ex": [
+    "Moving house is exhausting.",
+    "이사는 정말 진이 빠져요."
+   ],
+   "i": 24,
+   "a": "44902967dbbd.m4a",
+   "xa": "2739a1e1adc4.m4a",
+   "ab": "af4e57c599e6.m4a",
+   "xab": "70c78580615b.m4a"
+  },
+  {
    "w": "bride / groom",
    "ipa": "/braɪd/ /ɡruːm/",
    "pos": "명사",
@@ -48,19 +139,19 @@
    "xab": "5093a2342772.m4a"
   },
   {
-   "w": "best man",
-   "ipa": "/best mæn/",
+   "w": "hidden costs",
+   "ipa": "/ˈhɪdən kɔːsts/",
    "pos": "명사",
-   "ko": "신랑 들러리 대표",
+   "ko": "숨은 비용",
    "ex": [
-    "His brother was the best man.",
-    "그의 형이 신랑 들러리 대표였어요."
+    "Watch out for hidden costs when you book.",
+    "예약할 때 숨은 비용을 조심하세요."
    ],
-   "i": 39,
-   "a": "676210274c51.m4a",
-   "xa": "53cde2bcffe0.m4a",
-   "ab": "115cc3eb0a35.m4a",
-   "xab": "e172ce599da6.m4a"
+   "i": 29,
+   "a": "7bd7f19ecf92.m4a",
+   "xa": "6c86635b72f4.m4a",
+   "ab": "bae18873f60a.m4a",
+   "xab": "3e17b31d8ff9.m4a"
   },
   {
    "w": "hen party / stag party",
@@ -77,6 +168,82 @@
    "xa": "26008af1e421.m4a",
    "ab": "15b51af621e2.m4a",
    "xab": "3e24557b0817.m4a"
+  },
+  {
+   "w": "outfit",
+   "ipa": "/ˈaʊtfɪt/",
+   "pos": "명사",
+   "ko": "옷차림, (한 벌의) 옷",
+   "ex": [
+    "I bought a new outfit for the party.",
+    "파티에 입을 옷을 새로 샀어요."
+   ],
+   "i": 31,
+   "a": "32dd0c3055f8.m4a",
+   "xa": "384935e29a36.m4a",
+   "ab": "7e1f588438fa.m4a",
+   "xab": "2bcd6cd0dd59.m4a"
+  },
+  {
+   "w": "best man",
+   "ipa": "/best mæn/",
+   "pos": "명사",
+   "ko": "신랑 들러리 대표",
+   "ex": [
+    "His brother was the best man.",
+    "그의 형이 신랑 들러리 대표였어요."
+   ],
+   "i": 39,
+   "a": "676210274c51.m4a",
+   "xa": "53cde2bcffe0.m4a",
+   "ab": "115cc3eb0a35.m4a",
+   "xab": "e172ce599da6.m4a"
+  },
+  {
+   "w": "make a speech",
+   "ipa": "/meɪk ə spiːtʃ/",
+   "pos": "숙어",
+   "ko": "연설하다",
+   "ex": [
+    "The best man has to make a speech.",
+    "신랑 들러리는 연설을 해야 해요."
+   ],
+   "i": 39,
+   "a": "9ad5def00a9b.m4a",
+   "xa": "0db4b1cfef77.m4a",
+   "ab": "0f88044d581a.m4a",
+   "xab": "b5ed398c4b23.m4a"
+  },
+  {
+   "w": "appealing",
+   "ipa": "/əˈpiːlɪŋ/",
+   "pos": "형용사",
+   "ko": "매력적인, 끌리는",
+   "ex": [
+    "The idea of a holiday is very appealing.",
+    "휴가라는 생각만으로도 아주 끌려요."
+   ],
+   "i": 40,
+   "a": "1ab5b1b65f0d.m4a",
+   "xa": "1e35139f3575.m4a",
+   "ab": "7ed94f8906cc.m4a",
+   "xab": "660ac11f7938.m4a"
+  },
+  {
+   "w": "go down well",
+   "ipa": "/ɡoʊ daʊn wel/",
+   "pos": "숙어",
+   "ko": "좋은 반응을 얻다",
+   "ex": [
+    "His joke went down well with the crowd.",
+    "그의 농담은 사람들에게 반응이 좋았어요."
+   ],
+   "find": "go(es)? down (quite )?well|went down (quite )?well",
+   "i": 47,
+   "a": "721b3712af1c.m4a",
+   "xa": "c9429ecf69f2.m4a",
+   "ab": "1e40268b6114.m4a",
+   "xab": "7f9235823a90.m4a"
   },
   {
    "w": "traditional",
@@ -108,6 +275,52 @@
    "xa": "1ee39adde5d1.m4a",
    "ab": "3f79885c4b0c.m4a",
    "xab": "d963cae2d7e6.m4a"
+  },
+  {
+   "w": "registry office",
+   "ipa": "/ˈredʒɪstri ˈɔːfɪs/",
+   "pos": "명사",
+   "ko": "(영국) 혼인 신고소, 등기소",
+   "ex": [
+    "They got married at a registry office.",
+    "그들은 등기소에서 결혼했어요."
+   ],
+   "i": 52,
+   "a": "0a7dab383d45.m4a",
+   "xa": "c95768973e5a.m4a",
+   "ab": "677705b6c4c9.m4a",
+   "xab": "4a35260fd486.m4a"
+  },
+  {
+   "w": "dress up",
+   "ipa": "/dres ʌp/",
+   "pos": "동사구",
+   "ko": "차려입다, 분장하다",
+   "ex": [
+    "Everyone dressed up in costumes.",
+    "모두 의상을 차려입었어요."
+   ],
+   "find": "dress(ed)? up",
+   "i": 54,
+   "a": "904fed7da18a.m4a",
+   "xa": "93184ff1a8ba.m4a",
+   "ab": "d422085f6990.m4a",
+   "xab": "a6ee485f3ff1.m4a"
+  },
+  {
+   "w": "priority",
+   "ipa": "/praɪˈɔːrəti/",
+   "pos": "명사",
+   "ko": "우선순위, 가장 중요한 것",
+   "ex": [
+    "My family is my priority.",
+    "제게는 가족이 가장 중요해요."
+   ],
+   "i": 61,
+   "a": "25a34e9ae843.m4a",
+   "xa": "466e44c8c545.m4a",
+   "ab": "7351563222cf.m4a",
+   "xab": "31521f55bacf.m4a"
   }
  ]
 }

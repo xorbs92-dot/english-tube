@@ -50,6 +50,85 @@
    "xab": "5aa27203e603.m4a"
   },
   {
+   "w": "eat breakfast",
+   "ipa": "/iːt ˈbrekfəst/",
+   "pos": "표현",
+   "ko": "아침을 먹다",
+   "ex": [
+    "I'm eating breakfast.",
+    "아침 먹고 있어요."
+   ],
+   "find": "eating breakfast",
+   "i": 9,
+   "a": "953c734c1daa.m4a",
+   "xa": "60910be520b8.m4a",
+   "ab": "62d67e8de69b.m4a",
+   "xab": "a6db8f4dbb95.m4a"
+  },
+  {
+   "w": "go to work",
+   "ipa": "/ɡoʊ tə wɜːrk/",
+   "pos": "표현",
+   "ko": "출근하다",
+   "ex": [
+    "I'm going to work now.",
+    "지금 출근하는 중이에요."
+   ],
+   "find": "going to work",
+   "i": 13,
+   "a": "d148d0a26049.m4a",
+   "xa": "4f2ea18e9043.m4a",
+   "ab": "f3e47d4dc993.m4a",
+   "xab": "71230b21023c.m4a"
+  },
+  {
+   "w": "cook",
+   "ipa": "/kʊk/",
+   "pos": "동사",
+   "ko": "요리하다",
+   "ex": [
+    "My dad is cooking dinner.",
+    "아빠가 저녁을 요리하고 있어요."
+   ],
+   "find": "cooking",
+   "i": 15,
+   "a": "bcff921d8021.m4a",
+   "xa": "17ce253e0329.m4a",
+   "ab": "06cdef3dde02.m4a",
+   "xab": "9e5efd981c6f.m4a"
+  },
+  {
+   "w": "now",
+   "ipa": "/naʊ/",
+   "pos": "부사",
+   "ko": "지금",
+   "ex": [
+    "What are you doing now?",
+    "지금 뭐 하고 있어요?"
+   ],
+   "i": 16,
+   "a": "c454a89c5985.m4a",
+   "xa": "61bbba851f3c.m4a",
+   "ab": "474b3fc56ff7.m4a",
+   "xab": "bd53d8276990.m4a"
+  },
+  {
+   "w": "read a book",
+   "ipa": "/riːd ə bʊk/",
+   "pos": "표현",
+   "ko": "책을 읽다",
+   "ex": [
+    "I'm reading a book in the garden.",
+    "정원에서 책을 읽고 있어요."
+   ],
+   "find": "reading a book",
+   "i": 17,
+   "a": "1ca2ed571abc.m4a",
+   "xa": "abe1f2a7ba6f.m4a",
+   "ab": "b7c2435664d9.m4a",
+   "xab": "afe5f3c581d6.m4a"
+  },
+  {
    "w": "snowboard",
    "ipa": "/ˈsnəʊbɔːd/",
    "pos": "동사",
@@ -81,6 +160,38 @@
    "xab": "0b7e90dfd008.m4a"
   },
   {
+   "w": "He's / She's",
+   "ipa": "/hiːz/ /ʃiːz/",
+   "pos": "축약",
+   "ko": "He is / She is (그는 / 그녀는 ~이다)",
+   "ex": [
+    "She's sleeping, so be quiet.",
+    "그녀가 자고 있으니 조용히 해요."
+   ],
+   "find": "he's|she's",
+   "i": 33,
+   "a": "dcb170fc2adf.m4a",
+   "xa": "7edf0d1c3dd2.m4a",
+   "ab": "0eb09bbff988.m4a",
+   "xab": "57d9f631fbc5.m4a"
+  },
+  {
+   "w": "watch TV",
+   "ipa": "/wɑːtʃ ˌtiː ˈviː/",
+   "pos": "표현",
+   "ko": "TV를 보다",
+   "ex": [
+    "He's watching TV in the living room.",
+    "그는 거실에서 TV를 보고 있어요."
+   ],
+   "find": "watching TV",
+   "i": 33,
+   "a": "de1a9003d028.m4a",
+   "xa": "fb821cfb1a01.m4a",
+   "ab": "05d2dd3d69cf.m4a",
+   "xab": "9dcf9b2f2635.m4a"
+  },
+  {
    "w": "play video games",
    "ipa": "/pleɪ ˈvɪdiəʊ ɡeɪmz/",
    "pos": "표현",
@@ -97,20 +208,52 @@
    "xab": "3e4f8986edb3.m4a"
   },
   {
-   "w": "He's / She's",
-   "ipa": "/hiːz/ /ʃiːz/",
-   "pos": "축약",
-   "ko": "He is / She is (그는 / 그녀는 ~이다)",
+   "w": "sleep",
+   "ipa": "/sliːp/",
+   "pos": "동사",
+   "ko": "자다",
    "ex": [
-    "She's sleeping, so be quiet.",
-    "그녀가 자고 있으니 조용히 해요."
+    "Shh, the baby is sleeping.",
+    "쉿, 아기가 자고 있어요."
    ],
-   "find": "he's|she's",
-   "i": 33,
-   "a": "dcb170fc2adf.m4a",
-   "xa": "7edf0d1c3dd2.m4a",
-   "ab": "0eb09bbff988.m4a",
-   "xab": "57d9f631fbc5.m4a"
+   "find": "sleeping",
+   "i": 37,
+   "a": "1984a26a7ba3.m4a",
+   "xa": "7e3fbb97c078.m4a",
+   "ab": "8a14abbde18b.m4a",
+   "xab": "c46a426751ed.m4a"
+  },
+  {
+   "w": "listen to music",
+   "ipa": "/ˈlɪsən tə ˈmjuːzɪk/",
+   "pos": "표현",
+   "ko": "음악을 듣다",
+   "ex": [
+    "She's listening to music on the train.",
+    "그녀는 기차에서 음악을 듣고 있어요."
+   ],
+   "find": "listening to music",
+   "i": 39,
+   "a": "19fc2580673b.m4a",
+   "xa": "6b995eddb1ca.m4a",
+   "ab": "1f832bfb8135.m4a",
+   "xab": "eccc13fb9ea2.m4a"
+  },
+  {
+   "w": "Well done!",
+   "ipa": "/wel dʌn/",
+   "pos": "표현",
+   "ko": "잘했어요!",
+   "ex": [
+    "You got all the answers right. Well done!",
+    "답을 다 맞혔네요. 잘했어요!"
+   ],
+   "find": "well done",
+   "i": 44,
+   "a": "7c594873597d.m4a",
+   "xa": "5dae123fd8d3.m4a",
+   "ab": "98a110d2ae99.m4a",
+   "xab": "d1b441e34c12.m4a"
   }
  ]
 }

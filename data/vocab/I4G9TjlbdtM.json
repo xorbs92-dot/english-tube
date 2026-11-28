@@ -2,68 +2,6 @@
  "videoId": "I4G9TjlbdtM",
  "words": [
   {
-   "w": "trailer",
-   "ipa": "/ˈtreɪlə/",
-   "pos": "명사",
-   "ko": "(영화) 예고편",
-   "ex": [
-    "The trailer looks really exciting.",
-    "예고편이 정말 재밌어 보여요."
-   ],
-   "find": "trailers?",
-   "i": 53,
-   "a": "d7717c4e74e6.m4a",
-   "xa": "08c4479a4ed4.m4a",
-   "ab": "41fec69c2f5e.m4a",
-   "xab": "0863e256c513.m4a"
-  },
-  {
-   "w": "popcorn",
-   "ipa": "/ˈpɒpkɔːn/",
-   "pos": "명사",
-   "ko": "팝콘",
-   "ex": [
-    "Do you like sweet or salty popcorn?",
-    "단 팝콘이 좋아요, 짠 팝콘이 좋아요?"
-   ],
-   "i": 52,
-   "a": "e4e7ab623528.m4a",
-   "xa": "fc13e981e0da.m4a",
-   "ab": "cc1cb8d6e04f.m4a",
-   "xab": "d049822b60e2.m4a"
-  },
-  {
-   "w": "spectacular",
-   "ipa": "/spekˈtækjələ/",
-   "pos": "형용사",
-   "ko": "장관인, 볼 만한",
-   "ex": [
-    "The fireworks were spectacular.",
-    "불꽃놀이가 정말 장관이었어요."
-   ],
-   "i": 16,
-   "a": "687e817ed807.m4a",
-   "xa": "26792120f0e2.m4a",
-   "ab": "c23a19efc4a7.m4a",
-   "xab": "756993fbe45e.m4a"
-  },
-  {
-   "w": "distraction",
-   "ipa": "/dɪˈstrækʃn/",
-   "pos": "명사",
-   "ko": "주의를 빼앗는 것, 방해",
-   "ex": [
-    "My phone is a big distraction when I study.",
-    "공부할 때 휴대폰이 큰 방해가 돼요."
-   ],
-   "find": "distractions?",
-   "i": 55,
-   "a": "bfe5e80a86e1.m4a",
-   "xa": "fb4fb89b136c.m4a",
-   "ab": "64badb653cf1.m4a",
-   "xab": "48f09a042a17.m4a"
-  },
-  {
    "w": "film / movie",
    "ipa": "/fɪlm/ /ˈmuːvi/",
    "pos": "명사",
@@ -93,6 +31,311 @@
    "xa": "7155877650b8.m4a",
    "ab": "e6d73a14bfbc.m4a",
    "xab": "6d20377dfa7c.m4a"
+  },
+  {
+   "w": "cinema",
+   "ipa": "/ˈsɪnəmə/",
+   "pos": "명사",
+   "ko": "영화관",
+   "ex": [
+    "Let's go to the cinema tonight.",
+    "오늘 밤 영화관 가자."
+   ],
+   "i": 5,
+   "a": "432ed0bcb131.m4a",
+   "xa": "dcfa897da549.m4a",
+   "ab": "7ce7511ee07f.m4a",
+   "xab": "3ce167d69bdc.m4a"
+  },
+  {
+   "w": "spectacular",
+   "ipa": "/spekˈtækjələ/",
+   "pos": "형용사",
+   "ko": "장관인, 볼 만한",
+   "ex": [
+    "The fireworks were spectacular.",
+    "불꽃놀이가 정말 장관이었어요."
+   ],
+   "i": 16,
+   "a": "687e817ed807.m4a",
+   "xa": "26792120f0e2.m4a",
+   "ab": "c23a19efc4a7.m4a",
+   "xab": "756993fbe45e.m4a"
+  },
+  {
+   "w": "action film",
+   "ipa": "/ˈækʃən fɪlm/",
+   "pos": "명사",
+   "ko": "액션 영화",
+   "ex": [
+    "I watched a new action film.",
+    "새 액션 영화를 봤어요."
+   ],
+   "i": 16,
+   "a": "943ea9c02278.m4a",
+   "xa": "5cb4f70c5f3b.m4a",
+   "ab": "9a2f956060eb.m4a",
+   "xab": "dbf3b0ba4819.m4a"
+  },
+  {
+   "w": "a big fan of",
+   "ipa": "/ə bɪɡ fæn əv/",
+   "pos": "숙어",
+   "ko": "~를 아주 좋아하는 사람",
+   "ex": [
+    "I'm not a big fan of horror films.",
+    "저는 공포 영화를 별로 안 좋아해요."
+   ],
+   "i": 17,
+   "a": "5a3a02f9f4c6.m4a",
+   "xa": "997ea4bca810.m4a",
+   "ab": "982fa35fbf55.m4a",
+   "xab": "c4149e87fd9f.m4a"
+  },
+  {
+   "w": "big screen",
+   "ipa": "/bɪɡ skriːn/",
+   "pos": "명사",
+   "ko": "큰 화면, 영화관 스크린",
+   "ex": [
+    "Some films are better on the big screen.",
+    "어떤 영화는 큰 화면으로 봐야 더 좋아요."
+   ],
+   "i": 18,
+   "a": "307cba5aa768.m4a",
+   "xa": "1bdb8bf82c01.m4a",
+   "ab": "2c1bdd611815.m4a",
+   "xab": "7f4fde451d59.m4a"
+  },
+  {
+   "w": "tend to",
+   "ipa": "/tend tə/",
+   "pos": "숙어",
+   "ko": "~하는 경향이 있다",
+   "ex": [
+    "I tend to watch films at home.",
+    "저는 주로 집에서 영화를 봐요."
+   ],
+   "i": 32,
+   "a": "8deb847b7065.m4a",
+   "xa": "4ccd8c381d7d.m4a",
+   "ab": "9765b387a32b.m4a",
+   "xab": "91bb1beb3005.m4a"
+  },
+  {
+   "w": "catch up",
+   "ipa": "/kætʃ ʌp/",
+   "pos": "동사구",
+   "ko": "(못 본 사이의) 근황을 나누다",
+   "ex": [
+    "Let's meet for coffee and catch up.",
+    "커피 마시면서 근황 얘기하자."
+   ],
+   "i": 33,
+   "a": "75a0a1d45577.m4a",
+   "xa": "871e52f4cc4b.m4a",
+   "ab": "c4760eefca91.m4a",
+   "xab": "127abace71b6.m4a"
+  },
+  {
+   "w": "That makes sense.",
+   "ipa": "/ðæt meɪks sens/",
+   "pos": "표현",
+   "ko": "말 되네, 이해가 돼",
+   "ex": [
+    "I was tired, so I went home early. — That makes sense.",
+    "피곤해서 일찍 집에 갔어. — 그럴 만하네."
+   ],
+   "find": "makes sense",
+   "i": 35,
+   "a": "73d8c9be29af.m4a",
+   "xa": "2147bbbe4d27.m4a",
+   "ab": "92f9db433742.m4a",
+   "xab": "e2f4ea33bdcd.m4a"
+  },
+  {
+   "w": "get out of the house",
+   "ipa": "/ɡet aʊt əv ðə haʊs/",
+   "pos": "표현",
+   "ko": "집 밖으로 나가다",
+   "ex": [
+    "It's nice to get out of the house.",
+    "집 밖으로 나가니 좋네요."
+   ],
+   "i": 37,
+   "a": "b85414da6aae.m4a",
+   "xa": "90daf549dba4.m4a",
+   "ab": "0f59c17771b5.m4a",
+   "xab": "0aa645c826f6.m4a"
+  },
+  {
+   "w": "upright",
+   "ipa": "/ˈʌpraɪt/",
+   "pos": "부사",
+   "ko": "똑바로 (앉아)",
+   "ex": [
+    "Sit upright in your chair.",
+    "의자에 똑바로 앉으세요."
+   ],
+   "i": 41,
+   "a": "bf3eef7b1175.m4a",
+   "xa": "cf4faa1bfae7.m4a",
+   "ab": "c11ea6f80af2.m4a",
+   "xab": "25d140caf0a8.m4a"
+  },
+  {
+   "w": "telly",
+   "ipa": "/ˈteli/",
+   "pos": "명사",
+   "ko": "(영국 구어) 텔레비전",
+   "ex": [
+    "What's on the telly tonight?",
+    "오늘 밤 TV에서 뭐 해?"
+   ],
+   "i": 47,
+   "a": "88b573d80c55.m4a",
+   "xa": "a2fc043fa0c8.m4a",
+   "ab": "100f4daec1af.m4a",
+   "xab": "f3a29965013e.m4a"
+  },
+  {
+   "w": "special occasion",
+   "ipa": "/ˈspeʃəl əˈkeɪʒən/",
+   "pos": "명사",
+   "ko": "특별한 날",
+   "ex": [
+    "We only eat out on special occasions.",
+    "우리는 특별한 날에만 외식해요."
+   ],
+   "find": "special occasions?",
+   "i": 49,
+   "a": "48cdd94fc665.m4a",
+   "xa": "efca3d055a96.m4a",
+   "ab": "a1e3b568e2a6.m4a",
+   "xab": "ade7e21e2525.m4a"
+  },
+  {
+   "w": "popcorn",
+   "ipa": "/ˈpɒpkɔːn/",
+   "pos": "명사",
+   "ko": "팝콘",
+   "ex": [
+    "Do you like sweet or salty popcorn?",
+    "단 팝콘이 좋아요, 짠 팝콘이 좋아요?"
+   ],
+   "i": 52,
+   "a": "e4e7ab623528.m4a",
+   "xa": "fc13e981e0da.m4a",
+   "ab": "cc1cb8d6e04f.m4a",
+   "xab": "d049822b60e2.m4a"
+  },
+  {
+   "w": "trailer",
+   "ipa": "/ˈtreɪlə/",
+   "pos": "명사",
+   "ko": "(영화) 예고편",
+   "ex": [
+    "The trailer looks really exciting.",
+    "예고편이 정말 재밌어 보여요."
+   ],
+   "find": "trailers?",
+   "i": 53,
+   "a": "d7717c4e74e6.m4a",
+   "xa": "08c4479a4ed4.m4a",
+   "ab": "41fec69c2f5e.m4a",
+   "xab": "0863e256c513.m4a"
+  },
+  {
+   "w": "distraction",
+   "ipa": "/dɪˈstrækʃn/",
+   "pos": "명사",
+   "ko": "주의를 빼앗는 것, 방해",
+   "ex": [
+    "My phone is a big distraction when I study.",
+    "공부할 때 휴대폰이 큰 방해가 돼요."
+   ],
+   "find": "distractions?",
+   "i": 55,
+   "a": "bfe5e80a86e1.m4a",
+   "xa": "fb4fb89b136c.m4a",
+   "ab": "64badb653cf1.m4a",
+   "xab": "48f09a042a17.m4a"
+  },
+  {
+   "w": "follow the rules",
+   "ipa": "/ˈfɑːloʊ ðə ruːlz/",
+   "pos": "숙어",
+   "ko": "규칙을 지키다",
+   "ex": [
+    "Please follow the rules.",
+    "규칙을 지켜 주세요."
+   ],
+   "i": 60,
+   "a": "5d61c33e06f3.m4a",
+   "xa": "1fe364ce1f56.m4a",
+   "ab": "03fd80a017b6.m4a",
+   "xab": "985b76b152ac.m4a"
+  },
+  {
+   "w": "whisper",
+   "ipa": "/ˈwɪspər/",
+   "pos": "동사",
+   "ko": "속삭이다",
+   "ex": [
+    "It's OK to whisper in the cinema.",
+    "영화관에서 속삭이는 건 괜찮아요."
+   ],
+   "i": 64,
+   "a": "5189457ae480.m4a",
+   "xa": "45bb4a5b3121.m4a",
+   "ab": "3a6451ec617c.m4a",
+   "xab": "0cbae26998e5.m4a"
+  },
+  {
+   "w": "every now and again",
+   "ipa": "/ˈevri naʊ ən əˈɡen/",
+   "pos": "숙어",
+   "ko": "가끔, 이따금",
+   "ex": [
+    "I eat chocolate every now and again.",
+    "저는 가끔 초콜릿을 먹어요."
+   ],
+   "i": 66,
+   "a": "430fb861b54c.m4a",
+   "xa": "230f234b8995.m4a",
+   "ab": "7de8a95436c5.m4a",
+   "xab": "584aa5769c5d.m4a"
+  },
+  {
+   "w": "I can't stand",
+   "ipa": "/aɪ kænt stænd/",
+   "pos": "표현",
+   "ko": "~을 참을 수 없다, 정말 싫다",
+   "ex": [
+    "I can't stand people talking in films.",
+    "영화 볼 때 떠드는 사람은 정말 못 참아요."
+   ],
+   "find": "can't stand",
+   "i": 67,
+   "a": "8883bdc1f517.m4a",
+   "xa": "a5036a8ec351.m4a",
+   "ab": "f4f7ea501e59.m4a",
+   "xab": "15506fb9d469.m4a"
+  },
+  {
+   "w": "romcom",
+   "ipa": "/ˈrɑːmkɑːm/",
+   "pos": "명사",
+   "ko": "로맨틱 코미디",
+   "ex": [
+    "I like watching romcoms at home.",
+    "저는 집에서 로맨틱 코미디 보는 걸 좋아해요."
+   ],
+   "i": 76,
+   "a": "e8a184c8640f.m4a",
+   "xa": "0fb0cdebd2de.m4a",
+   "ab": "abcd61bed0a5.m4a",
+   "xab": "7c996c80b3f9.m4a"
   }
  ]
 }

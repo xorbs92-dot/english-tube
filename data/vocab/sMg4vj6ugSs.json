@@ -18,6 +18,38 @@
    "xab": "2d980a4f3dc5.m4a"
   },
   {
+   "w": "Where are you?",
+   "ipa": "/wer ɑːr juː/",
+   "pos": "표현",
+   "ko": "어디예요?",
+   "ex": [
+    "Hello! Where are you?",
+    "여보세요! 어디예요?"
+   ],
+   "find": "where are you",
+   "i": 3,
+   "a": "45f44b0f8a6e.m4a",
+   "xa": "9843fd0c4184.m4a",
+   "ab": "56fc2e939720.m4a",
+   "xab": "322da48425fb.m4a"
+  },
+  {
+   "w": "take photos",
+   "ipa": "/teɪk ˈfəʊtəʊz/",
+   "pos": "표현",
+   "ko": "사진을 찍다",
+   "ex": [
+    "I'm taking some photos of the city.",
+    "도시 사진을 좀 찍고 있어요."
+   ],
+   "find": "taking some photos",
+   "i": 6,
+   "a": "411f0d8ede4d.m4a",
+   "xa": "efa3e518dbf7.m4a",
+   "ab": "4aca18fb47a0.m4a",
+   "xab": "4b6c969cacfb.m4a"
+  },
+  {
    "w": "hot and sunny",
    "ipa": "/hɒt ənd ˈsʌni/",
    "pos": "표현",
@@ -31,6 +63,37 @@
    "xa": "8f08ddf7af3b.m4a",
    "ab": "52d777f7ed3e.m4a",
    "xab": "77eb7305f638.m4a"
+  },
+  {
+   "w": "sunny",
+   "ipa": "/ˈsʌni/",
+   "pos": "형용사",
+   "ko": "화창한",
+   "ex": [
+    "It's a sunny day. Let's go to the beach!",
+    "화창한 날이네. 해변 가자!"
+   ],
+   "i": 8,
+   "a": "453218315e5c.m4a",
+   "xa": "8cbf69082f98.m4a",
+   "ab": "21c80da3ab25.m4a",
+   "xab": "fd1eee481d77.m4a"
+  },
+  {
+   "w": "work",
+   "ipa": "/wɜːrk/",
+   "pos": "동사",
+   "ko": "일하다",
+   "ex": [
+    "I'm working in London this week.",
+    "이번 주엔 런던에서 일하고 있어요."
+   ],
+   "find": "working",
+   "i": 12,
+   "a": "17ca8f0e158c.m4a",
+   "xa": "3c0bc9ad5024.m4a",
+   "ab": "f7a7b33d8a86.m4a",
+   "xab": "05915968db34.m4a"
   },
   {
    "w": "It's raining.",
@@ -49,6 +112,22 @@
    "xab": "3be4bb53c908.m4a"
   },
   {
+   "w": "ski",
+   "ipa": "/skiː/",
+   "pos": "동사",
+   "ko": "스키를 타다",
+   "ex": [
+    "We go skiing every winter.",
+    "우리는 매년 겨울 스키를 타러 가요."
+   ],
+   "find": "skiing",
+   "i": 19,
+   "a": "82fff1eb2208.m4a",
+   "xa": "150766293102.m4a",
+   "ab": "7bd503c96eba.m4a",
+   "xab": "5c191f109a64.m4a"
+  },
+  {
    "w": "It's snowing.",
    "ipa": "/ɪts ˈsnəʊɪŋ/",
    "pos": "표현",
@@ -63,6 +142,22 @@
    "xa": "aa3e476565f6.m4a",
    "ab": "2571a6c8bcbe.m4a",
    "xab": "b097febc1ca9.m4a"
+  },
+  {
+   "w": "shop",
+   "ipa": "/ʃɑːp/",
+   "pos": "동사",
+   "ko": "쇼핑하다",
+   "ex": [
+    "I'm shopping for a new coat.",
+    "새 코트를 사려고 쇼핑 중이에요."
+   ],
+   "find": "shopping",
+   "i": 28,
+   "a": "1d78eb2ed6e8.m4a",
+   "xa": "304a9567ed51.m4a",
+   "ab": "08460cc58b72.m4a",
+   "xab": "0eb018151041.m4a"
   },
   {
    "w": "windy",
@@ -80,6 +175,21 @@
    "xab": "b679be175110.m4a"
   },
   {
+   "w": "cold",
+   "ipa": "/koʊld/",
+   "pos": "형용사",
+   "ko": "추운",
+   "ex": [
+    "It's windy and cold today.",
+    "오늘은 바람이 불고 추워요."
+   ],
+   "i": 30,
+   "a": "9878c90dede7.m4a",
+   "xa": "837ac1ef6032.m4a",
+   "ab": "b6e76a8ecc7a.m4a",
+   "xab": "42d7b353ac99.m4a"
+  },
+  {
    "w": "cloudy",
    "ipa": "/ˈklaʊdi/",
    "pos": "형용사",
@@ -95,20 +205,36 @@
    "xab": "66a509710e9d.m4a"
   },
   {
-   "w": "take photos",
-   "ipa": "/teɪk ˈfəʊtəʊz/",
+   "w": "in this picture",
+   "ipa": "/ɪn ðɪs ˈpɪktʃər/",
    "pos": "표현",
-   "ko": "사진을 찍다",
+   "ko": "이 사진에서",
    "ex": [
-    "I'm taking some photos of the city.",
-    "도시 사진을 좀 찍고 있어요."
+    "How's the weather in this picture?",
+    "이 사진 속 날씨는 어때요?"
    ],
-   "find": "taking some photos",
-   "i": 6,
-   "a": "411f0d8ede4d.m4a",
-   "xa": "efa3e518dbf7.m4a",
-   "ab": "4aca18fb47a0.m4a",
-   "xab": "4b6c969cacfb.m4a"
+   "find": "in this picture",
+   "i": 52,
+   "a": "4e286f900312.m4a",
+   "xa": "a4e713dc9eb9.m4a",
+   "ab": "3c5836c95de7.m4a",
+   "xab": "37f7fea6e2e6.m4a"
+  },
+  {
+   "w": "See you!",
+   "ipa": "/siː juː/",
+   "pos": "표현",
+   "ko": "또 봐!",
+   "ex": [
+    "See you! Have a good day.",
+    "또 봐! 좋은 하루 보내."
+   ],
+   "find": "see you",
+   "i": 64,
+   "a": "2f22a792a0e0.m4a",
+   "xa": "55cecf23135b.m4a",
+   "ab": "69fc707c78e3.m4a",
+   "xab": "fd454b299fb3.m4a"
   }
  ]
 }

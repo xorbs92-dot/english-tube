@@ -18,6 +18,69 @@
    "xab": "6d1d25c78243.m4a"
   },
   {
+   "w": "I'm from ...",
+   "ipa": "/aɪm frʌm/",
+   "pos": "표현",
+   "ko": "저는 ~ 출신이에요",
+   "ex": [
+    "I'm from Seoul.",
+    "저는 서울 출신이에요."
+   ],
+   "find": "I'm from",
+   "i": 2,
+   "a": "5668c219686a.m4a",
+   "xa": "fdc757b6ae01.m4a",
+   "ab": "cbd4dfb881a6.m4a",
+   "xab": "b3506c71a388.m4a"
+  },
+  {
+   "w": "hometown",
+   "ipa": "/ˈhoʊmtaʊn/",
+   "pos": "명사",
+   "ko": "고향",
+   "ex": [
+    "My hometown is very small.",
+    "제 고향은 아주 작아요."
+   ],
+   "find": "hometowns?",
+   "i": 11,
+   "a": "5d49ff7b99df.m4a",
+   "xa": "13c088bc39ae.m4a",
+   "ab": "0f9873813426.m4a",
+   "xab": "3f2c4480dd87.m4a"
+  },
+  {
+   "w": "Okay so far?",
+   "ipa": "/oʊˈkeɪ soʊ fɑːr/",
+   "pos": "표현",
+   "ko": "여기까지 괜찮아요?",
+   "ex": [
+    "Okay so far? Let's move on.",
+    "여기까지 괜찮아요? 계속할게요."
+   ],
+   "find": "so far",
+   "i": 18,
+   "a": "756be24873fd.m4a",
+   "xa": "8f4d50fcd071.m4a",
+   "ab": "96d4409fcd8b.m4a",
+   "xab": "3f3506b9dcfa.m4a"
+  },
+  {
+   "w": "everybody",
+   "ipa": "/ˈevribɑːdi/",
+   "pos": "대명사",
+   "ko": "모든 사람, 모두",
+   "ex": [
+    "Where does everybody live?",
+    "모두 어디 살아요?"
+   ],
+   "i": 21,
+   "a": "c012d16e7298.m4a",
+   "xa": "21e58083cfe1.m4a",
+   "ab": "7696d9adef85.m4a",
+   "xab": "5ad0e8f3f0a2.m4a"
+  },
+  {
    "w": "live in",
    "ipa": "/lɪv ɪn/",
    "pos": "동사구",
@@ -48,21 +111,6 @@
    "xab": "485a5f6c2053.m4a"
   },
   {
-   "w": "flat",
-   "ipa": "/flæt/",
-   "pos": "명사",
-   "ko": "아파트 (영국식, 미국은 apartment)",
-   "ex": [
-    "My flat is on the third floor.",
-    "제 아파트는 3층에 있어요."
-   ],
-   "i": 29,
-   "a": "4d7d195ee1b9.m4a",
-   "xa": "36a6db195d0b.m4a",
-   "ab": "6c28bc18e231.m4a",
-   "xab": "d02a8828986a.m4a"
-  },
-  {
    "w": "housemate",
    "ipa": "/ˈhaʊsmeɪt/",
    "pos": "명사",
@@ -77,6 +125,52 @@
    "xa": "6d590dcab185.m4a",
    "ab": "088bb5f07ed5.m4a",
    "xab": "2b1cf14249bd.m4a"
+  },
+  {
+   "w": "Who do you live with?",
+   "ipa": "/huː də juː lɪv wɪð/",
+   "pos": "표현",
+   "ko": "누구랑 같이 살아요?",
+   "ex": [
+    "Who do you live with? — With my parents.",
+    "누구랑 같이 살아요? — 부모님이랑요."
+   ],
+   "find": "who do you live with",
+   "i": 26,
+   "a": "3a9367933fbb.m4a",
+   "xa": "fa4305315be2.m4a",
+   "ab": "c00162253997.m4a",
+   "xab": "03cf69db246f.m4a"
+  },
+  {
+   "w": "family",
+   "ipa": "/ˈfæməli/",
+   "pos": "명사",
+   "ko": "가족",
+   "ex": [
+    "I live with my family.",
+    "저는 가족과 함께 살아요."
+   ],
+   "i": 27,
+   "a": "65d63816c250.m4a",
+   "xa": "95690262d87f.m4a",
+   "ab": "452e15d30e70.m4a",
+   "xab": "02d9245fe57e.m4a"
+  },
+  {
+   "w": "flat",
+   "ipa": "/flæt/",
+   "pos": "명사",
+   "ko": "아파트 (영국식, 미국은 apartment)",
+   "ex": [
+    "My flat is on the third floor.",
+    "제 아파트는 3층에 있어요."
+   ],
+   "i": 29,
+   "a": "4d7d195ee1b9.m4a",
+   "xa": "36a6db195d0b.m4a",
+   "ab": "6c28bc18e231.m4a",
+   "xab": "d02a8828986a.m4a"
   },
   {
    "w": "live on my own",
@@ -95,20 +189,51 @@
    "xab": "51294e4348d9.m4a"
   },
   {
-   "w": "Who do you live with?",
-   "ipa": "/huː də juː lɪv wɪð/",
-   "pos": "표현",
-   "ko": "누구랑 같이 살아요?",
+   "w": "flatmate",
+   "ipa": "/ˈflætmeɪt/",
+   "pos": "명사",
+   "ko": "(영국) 같은 집에 사는 사람, 룸메이트",
    "ex": [
-    "Who do you live with? — With my parents.",
-    "누구랑 같이 살아요? — 부모님이랑요."
+    "My flatmate cooks dinner every night.",
+    "제 룸메이트는 매일 밤 저녁을 해요."
    ],
-   "find": "who do you live with",
-   "i": 26,
-   "a": "3a9367933fbb.m4a",
-   "xa": "fa4305315be2.m4a",
-   "ab": "c00162253997.m4a",
-   "xab": "03cf69db246f.m4a"
+   "find": "flatmates?",
+   "i": 35,
+   "a": "bcaaae55809c.m4a",
+   "xa": "cc0fcf38196d.m4a",
+   "ab": "12614021b268.m4a",
+   "xab": "fc286653810e.m4a"
+  },
+  {
+   "w": "Write your answer in the comments.",
+   "ipa": "/raɪt jər ˈænsər ɪn ðə ˈkɑːments/",
+   "pos": "표현",
+   "ko": "댓글에 답을 써 주세요",
+   "ex": [
+    "What's your favourite food? Write your answer in the comments.",
+    "제일 좋아하는 음식은 뭐예요? 댓글에 답을 써 주세요."
+   ],
+   "find": "in the comments",
+   "i": 48,
+   "a": "beb60c5d14dc.m4a",
+   "xa": "11fbcd6d4e58.m4a",
+   "ab": "b564091bf8f5.m4a",
+   "xab": "38d494b37c49.m4a"
+  },
+  {
+   "w": "furniture",
+   "ipa": "/ˈfɜːrnɪtʃər/",
+   "pos": "명사",
+   "ko": "가구",
+   "ex": [
+    "We need some new furniture.",
+    "새 가구가 좀 필요해요."
+   ],
+   "i": 49,
+   "a": "6d528593b1ef.m4a",
+   "xa": "b8b692a92d1d.m4a",
+   "ab": "1a581adbf172.m4a",
+   "xab": "1bcef5de25ed.m4a"
   }
  ]
 }

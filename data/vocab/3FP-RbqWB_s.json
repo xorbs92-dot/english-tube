@@ -32,6 +32,52 @@
    "xab": "6e3f6d431e5e.m4a"
   },
   {
+   "w": "crisps",
+   "ipa": "/krɪsps/",
+   "pos": "명사",
+   "ko": "(영국) 감자칩",
+   "ex": [
+    "I ate a packet of crisps.",
+    "감자칩 한 봉지를 먹었어요."
+   ],
+   "i": 11,
+   "a": "ba1a857523a9.m4a",
+   "xa": "3582ed8884cd.m4a",
+   "ab": "8060f4c09973.m4a",
+   "xab": "3bc99ec3c776.m4a"
+  },
+  {
+   "w": "packet",
+   "ipa": "/ˈpækɪt/",
+   "pos": "명사",
+   "ko": "(작은) 봉지, 포장",
+   "ex": [
+    "The crisp packet is rubbish.",
+    "감자칩 봉지는 쓰레기예요."
+   ],
+   "i": 11,
+   "a": "ebe469fff08f.m4a",
+   "xa": "24d05ff9093e.m4a",
+   "ab": "d6c27154c8ab.m4a",
+   "xab": "a89150fb448b.m4a"
+  },
+  {
+   "w": "deal with",
+   "ipa": "/diːl wɪð/",
+   "pos": "동사구",
+   "ko": "처리하다, 다루다",
+   "ex": [
+    "Are you good at dealing with waste?",
+    "쓰레기 처리를 잘하는 편이에요?"
+   ],
+   "find": "deal(ing)? with",
+   "i": 12,
+   "a": "8875b0d6acfc.m4a",
+   "xa": "223288419f00.m4a",
+   "ab": "8084bbb6b981.m4a",
+   "xab": "a561c6a66dce.m4a"
+  },
+  {
    "w": "recycle",
    "ipa": "/ˌriːˈsaɪkl/",
    "pos": "동사",
@@ -45,6 +91,97 @@
    "xa": "e8a0e0e83d46.m4a",
    "ab": "37eb66c5d586.m4a",
    "xab": "6d527648f141.m4a"
+  },
+  {
+   "w": "bin",
+   "ipa": "/bɪn/",
+   "pos": "명사",
+   "ko": "쓰레기통",
+   "ex": [
+    "We have a separate bin for glass.",
+    "유리 전용 쓰레기통이 따로 있어요."
+   ],
+   "i": 17,
+   "a": "98dd9e82919b.m4a",
+   "xa": "561834144cd0.m4a",
+   "ab": "993667648cd4.m4a",
+   "xab": "17b3739ebc67.m4a"
+  },
+  {
+   "w": "individual",
+   "ipa": "/ˌɪndɪˈvɪdʒuəl/",
+   "pos": "형용사",
+   "ko": "개별의, 낱개의",
+   "ex": [
+    "I buy individual apples, not bags.",
+    "봉지 말고 사과를 낱개로 사요."
+   ],
+   "i": 27,
+   "a": "21cdfcf77889.m4a",
+   "xa": "773399c75ba2.m4a",
+   "ab": "6545aab222c9.m4a",
+   "xab": "9060743de1f9.m4a"
+  },
+  {
+   "w": "courgette",
+   "ipa": "/kʊrˈʒet/",
+   "pos": "명사",
+   "ko": "(영국) 애호박",
+   "ex": [
+    "You don't need a courgette wrapped in plastic.",
+    "비닐로 싼 애호박은 필요 없어요."
+   ],
+   "i": 27,
+   "a": "c2b996714cc4.m4a",
+   "xa": "52aaa0061c5f.m4a",
+   "ab": "9e99f2e16ca7.m4a",
+   "xab": "f82bb54ae7fa.m4a"
+  },
+  {
+   "w": "rely on",
+   "ipa": "/rɪˈlaɪ ɒn/",
+   "pos": "동사구",
+   "ko": "~에 의존하다",
+   "ex": [
+    "We rely on our phones too much.",
+    "우리는 휴대폰에 너무 의존해요."
+   ],
+   "find": "rely on",
+   "i": 29,
+   "a": "c4c8c688b7e2.m4a",
+   "xa": "86b116201c60.m4a",
+   "ab": "07fd12939d8a.m4a",
+   "xab": "b9a59cd636a0.m4a"
+  },
+  {
+   "w": "covered in",
+   "ipa": "/ˈkʌvərd ɪn/",
+   "pos": "표현",
+   "ko": "~으로 덮인",
+   "ex": [
+    "Everything is covered in plastic.",
+    "모든 게 비닐로 덮여 있어요."
+   ],
+   "i": 29,
+   "a": "16e1099cf954.m4a",
+   "xa": "7805184bf881.m4a",
+   "ab": "0212f7bcdb53.m4a",
+   "xab": "5d47dda21178.m4a"
+  },
+  {
+   "w": "reusable",
+   "ipa": "/ˌriːˈjuːzəbl/",
+   "pos": "형용사",
+   "ko": "재사용할 수 있는",
+   "ex": [
+    "I carry a reusable water bottle.",
+    "저는 다회용 물병을 들고 다녀요."
+   ],
+   "i": 31,
+   "a": "6ea18203c8a5.m4a",
+   "xa": "b7a04e6d8bd7.m4a",
+   "ab": "e4ee553bf9f7.m4a",
+   "xab": "06bce2e38a61.m4a"
   },
   {
    "w": "single-use plastic",
@@ -63,35 +200,65 @@
    "xab": "c2bbfba39a4a.m4a"
   },
   {
-   "w": "reusable",
-   "ipa": "/ˌriːˈjuːzəbl/",
-   "pos": "형용사",
-   "ko": "재사용할 수 있는",
+   "w": "avoid",
+   "ipa": "/əˈvɔɪd/",
+   "pos": "동사",
+   "ko": "피하다",
    "ex": [
-    "I carry a reusable water bottle.",
-    "저는 다회용 물병을 들고 다녀요."
+    "Try to avoid single-use plastic.",
+    "일회용 플라스틱을 피하려고 해 보세요."
    ],
-   "i": 31,
-   "a": "6ea18203c8a5.m4a",
-   "xa": "b7a04e6d8bd7.m4a",
-   "ab": "e4ee553bf9f7.m4a",
-   "xab": "06bce2e38a61.m4a"
+   "i": 41,
+   "a": "2803b4774119.m4a",
+   "xa": "c5f69c2bfea9.m4a",
+   "ab": "b9a39730e593.m4a",
+   "xab": "3b89239d925d.m4a"
   },
   {
-   "w": "rely on",
-   "ipa": "/rɪˈlaɪ ɒn/",
-   "pos": "동사구",
-   "ko": "~에 의존하다",
+   "w": "guilty",
+   "ipa": "/ˈɡɪlti/",
+   "pos": "형용사",
+   "ko": "죄책감이 드는",
    "ex": [
-    "We rely on our phones too much.",
-    "우리는 휴대폰에 너무 의존해요."
+    "I feel guilty about using so much water.",
+    "물을 너무 많이 써서 죄책감이 들어요."
    ],
-   "find": "rely on",
-   "i": 29,
-   "a": "c4c8c688b7e2.m4a",
-   "xa": "86b116201c60.m4a",
-   "ab": "07fd12939d8a.m4a",
-   "xab": "b9a59cd636a0.m4a"
+   "i": 44,
+   "a": "b80e24199b97.m4a",
+   "xa": "dedc8bfe7ea3.m4a",
+   "ab": "2a96e3318b04.m4a",
+   "xab": "ebbad7fa07f6.m4a"
+  },
+  {
+   "w": "use up",
+   "ipa": "/juːz ʌp/",
+   "pos": "동사구",
+   "ko": "다 써 버리다",
+   "ex": [
+    "Baths use up a lot of water.",
+    "목욕은 물을 많이 써요."
+   ],
+   "find": "us(e|ing) up",
+   "i": 44,
+   "a": "834de28b2c8f.m4a",
+   "xa": "9e47d914fdae.m4a",
+   "ab": "c26c8e7ff28f.m4a",
+   "xab": "cccb6167130f.m4a"
+  },
+  {
+   "w": "wasteful",
+   "ipa": "/ˈweɪstfəl/",
+   "pos": "형용사",
+   "ko": "낭비하는",
+   "ex": [
+    "Leaving the lights on is wasteful.",
+    "불을 켜 두는 건 낭비예요."
+   ],
+   "i": 50,
+   "a": "ceab5ad16eeb.m4a",
+   "xa": "8690c1b444e3.m4a",
+   "ab": "12e37356fcc0.m4a",
+   "xab": "19e29fd7f994.m4a"
   },
   {
    "w": "cut back on",
@@ -123,6 +290,51 @@
    "xa": "b49a0dbf40a8.m4a",
    "ab": "e9957855527e.m4a",
    "xab": "a57d8ce3a9c8.m4a"
+  },
+  {
+   "w": "convenient",
+   "ipa": "/kənˈviːniənt/",
+   "pos": "형용사",
+   "ko": "편리한",
+   "ex": [
+    "Clingfilm is really convenient.",
+    "랩은 정말 편리해요."
+   ],
+   "i": 56,
+   "a": "45a5a9b059c0.m4a",
+   "xa": "806d846e24e5.m4a",
+   "ab": "7d946eef719f.m4a",
+   "xab": "1e22f0d52246.m4a"
+  },
+  {
+   "w": "recyclable",
+   "ipa": "/riːˈsaɪkləbəl/",
+   "pos": "형용사",
+   "ko": "재활용 가능한",
+   "ex": [
+    "Is this box recyclable?",
+    "이 상자 재활용 돼요?"
+   ],
+   "i": 65,
+   "a": "d35b8c1f420f.m4a",
+   "xa": "2a683b52ad0a.m4a",
+   "ab": "437d38f997b1.m4a",
+   "xab": "48c3801715f5.m4a"
+  },
+  {
+   "w": "function",
+   "ipa": "/ˈfʌŋkʃən/",
+   "pos": "동사",
+   "ko": "작동하다, 기능하다",
+   "ex": [
+    "We need plastic to function in daily life.",
+    "일상생활을 하려면 플라스틱이 필요해요."
+   ],
+   "i": 69,
+   "a": "4df870a66d6b.m4a",
+   "xa": "44cafdd5c506.m4a",
+   "ab": "06007afcd594.m4a",
+   "xab": "cf35ffa87974.m4a"
   }
  ]
 }

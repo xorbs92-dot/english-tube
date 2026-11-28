@@ -17,36 +17,35 @@
    "xab": "c987e19a772a.m4a"
   },
   {
-   "w": "chores",
-   "ipa": "/tʃɔːz/",
-   "pos": "명사",
-   "ko": "(하나하나의) 집안일",
+   "w": "get ready",
+   "ipa": "/ɡet ˈredi/",
+   "pos": "숙어",
+   "ko": "준비하다",
    "ex": [
-    "Washing up is my least favourite chore.",
-    "설거지가 제일 싫은 집안일이에요."
+    "We had to get the house ready for our guests.",
+    "손님 맞을 준비로 집을 정리해야 했어요."
    ],
-   "find": "chores?",
-   "i": 36,
-   "a": "714da55e4ed6.m4a",
-   "xa": "9f6a1a034072.m4a",
-   "ab": "7bc621f6069f.m4a",
-   "xab": "00682016d337.m4a"
+   "find": "get (the house )?ready",
+   "i": 5,
+   "a": "c8fae800d717.m4a",
+   "xa": "714e912c08c7.m4a",
+   "ab": "293642451687.m4a",
+   "xab": "45f845579fd7.m4a"
   },
   {
-   "w": "do the laundry / washing",
-   "ipa": "/ˈlɔːndri/",
-   "pos": "표현",
-   "ko": "빨래하다",
+   "w": "share out",
+   "ipa": "/ʃer aʊt/",
+   "pos": "동사구",
+   "ko": "나누다, 분담하다",
    "ex": [
-    "I do the laundry on Sundays.",
-    "저는 일요일에 빨래해요."
+    "We share out the housework.",
+    "우리는 집안일을 나눠서 해요."
    ],
-   "find": "laundry",
-   "i": 66,
-   "a": "6e2c2f302fa6.m4a",
-   "xa": "986c562ad147.m4a",
-   "ab": "f568370e7029.m4a",
-   "xab": "6c0d73037194.m4a"
+   "i": 17,
+   "a": "2faa50ca2097.m4a",
+   "xa": "59e70d9a9dd2.m4a",
+   "ab": "f0c11e73d7c4.m4a",
+   "xab": "02225bd4532b.m4a"
   },
   {
    "w": "hoover / vacuum",
@@ -63,6 +62,82 @@
    "xa": "62ef486ac008.m4a",
    "ab": "e3b415a9be3b.m4a",
    "xab": "2317971ae408.m4a"
+  },
+  {
+   "w": "carpet",
+   "ipa": "/ˈkɑːrpɪt/",
+   "pos": "명사",
+   "ko": "카펫",
+   "ex": [
+    "I hoovered all the carpets.",
+    "카펫 전부 청소기를 돌렸어요."
+   ],
+   "find": "carpets?",
+   "i": 20,
+   "a": "f54ed3c8614f.m4a",
+   "xa": "238af9f91cfe.m4a",
+   "ab": "d193aa9e900e.m4a",
+   "xab": "27a9a660bf26.m4a"
+  },
+  {
+   "w": "communal areas",
+   "ipa": "/kəˈmjuːnəl ˈeriəz/",
+   "pos": "명사",
+   "ko": "공용 공간",
+   "ex": [
+    "One person cleans the communal areas.",
+    "한 사람이 공용 공간을 청소해요."
+   ],
+   "i": 22,
+   "a": "65ee55a77a95.m4a",
+   "xa": "27cd5e45a73e.m4a",
+   "ab": "773824e18144.m4a",
+   "xab": "fcbb0126367d.m4a"
+  },
+  {
+   "w": "properly",
+   "ipa": "/ˈprɑːpərli/",
+   "pos": "부사",
+   "ko": "제대로",
+   "ex": [
+    "Clean the kitchen properly.",
+    "부엌을 제대로 청소해."
+   ],
+   "i": 24,
+   "a": "9f10ce3c8b4e.m4a",
+   "xa": "99d71553cb80.m4a",
+   "ab": "aeb1c14a6ba7.m4a",
+   "xab": "157e40da62ef.m4a"
+  },
+  {
+   "w": "crumbs",
+   "ipa": "/krʌmz/",
+   "pos": "명사",
+   "ko": "부스러기",
+   "ex": [
+    "There are crumbs all over the table.",
+    "식탁에 부스러기가 잔뜩 있어요."
+   ],
+   "i": 25,
+   "a": "48352c4abf66.m4a",
+   "xa": "bc8a2bc5cb17.m4a",
+   "ab": "87f40257539b.m4a",
+   "xab": "5f9248f32339.m4a"
+  },
+  {
+   "w": "wipe",
+   "ipa": "/waɪp/",
+   "pos": "동사",
+   "ko": "닦다",
+   "ex": [
+    "Wipe the surfaces after cooking.",
+    "요리 후에 표면을 닦으세요."
+   ],
+   "i": 25,
+   "a": "17010a05f098.m4a",
+   "xa": "fbb967edf93b.m4a",
+   "ab": "a0f53ac2eb2b.m4a",
+   "xab": "bd51b13cb2c8.m4a"
   },
   {
    "w": "sweep",
@@ -96,19 +171,19 @@
    "xab": "89a839d13201.m4a"
   },
   {
-   "w": "crumbs",
-   "ipa": "/krʌmz/",
-   "pos": "명사",
-   "ko": "부스러기",
+   "w": "impressive",
+   "ipa": "/ɪmˈpresɪv/",
+   "pos": "형용사",
+   "ko": "인상적인, 대단한",
    "ex": [
-    "There are crumbs all over the table.",
-    "식탁에 부스러기가 잔뜩 있어요."
+    "That's a really impressive system.",
+    "정말 대단한 체계네요."
    ],
-   "i": 25,
-   "a": "48352c4abf66.m4a",
-   "xa": "bc8a2bc5cb17.m4a",
-   "ab": "87f40257539b.m4a",
-   "xab": "5f9248f32339.m4a"
+   "i": 30,
+   "a": "1ac98ad336d1.m4a",
+   "xa": "0f06aa9c4af6.m4a",
+   "ab": "2fe00c0fbfb3.m4a",
+   "xab": "b6885e7ca1bd.m4a"
   },
   {
    "w": "put off",
@@ -125,6 +200,160 @@
    "xa": "19286cc5c164.m4a",
    "ab": "d891216d8f1e.m4a",
    "xab": "30126d27a5c9.m4a"
+  },
+  {
+   "w": "run out of time",
+   "ipa": "/rʌn aʊt əv taɪm/",
+   "pos": "숙어",
+   "ko": "시간이 부족하다",
+   "ex": [
+    "We always run out of time at the weekend.",
+    "주말엔 늘 시간이 모자라요."
+   ],
+   "i": 32,
+   "a": "e19c4bc3dde9.m4a",
+   "xa": "7d8eacf84497.m4a",
+   "ab": "4db0e0394e9e.m4a",
+   "xab": "8e775f44c8d8.m4a"
+  },
+  {
+   "w": "chores",
+   "ipa": "/tʃɔːz/",
+   "pos": "명사",
+   "ko": "(하나하나의) 집안일",
+   "ex": [
+    "Washing up is my least favourite chore.",
+    "설거지가 제일 싫은 집안일이에요."
+   ],
+   "find": "chores?",
+   "i": 36,
+   "a": "714da55e4ed6.m4a",
+   "xa": "9f6a1a034072.m4a",
+   "ab": "7bc621f6069f.m4a",
+   "xab": "00682016d337.m4a"
+  },
+  {
+   "w": "come to mind",
+   "ipa": "/kʌm tə maɪnd/",
+   "pos": "숙어",
+   "ko": "생각나다",
+   "ex": [
+    "One job comes to mind immediately.",
+    "바로 생각나는 일이 하나 있어요."
+   ],
+   "find": "comes? to mind",
+   "i": 38,
+   "a": "edc2e17e7361.m4a",
+   "xa": "88d20823b7d4.m4a",
+   "ab": "f758c6833271.m4a",
+   "xab": "f653b43531eb.m4a"
+  },
+  {
+   "w": "scrub",
+   "ipa": "/skrʌb/",
+   "pos": "동사",
+   "ko": "문질러 닦다",
+   "ex": [
+    "You have to scrub it really hard.",
+    "정말 세게 문질러 닦아야 해요."
+   ],
+   "i": 44,
+   "a": "27beacd0097f.m4a",
+   "xa": "56c4a79447bf.m4a",
+   "ab": "d077dbd93e93.m4a",
+   "xab": "d8f90de8cd7f.m4a"
+  },
+  {
+   "w": "help out",
+   "ipa": "/help aʊt/",
+   "pos": "동사구",
+   "ko": "돕다",
+   "ex": [
+    "Can you help out in the kitchen?",
+    "부엌일 좀 도와줄래?"
+   ],
+   "i": 56,
+   "a": "cf175dbedf36.m4a",
+   "xa": "54f2a1a98b44.m4a",
+   "ab": "a2abe86ce059.m4a",
+   "xab": "adc519577807.m4a"
+  },
+  {
+   "w": "put away",
+   "ipa": "/pʊt əˈweɪ/",
+   "pos": "동사구",
+   "ko": "치우다, 제자리에 두다",
+   "ex": [
+    "Put your toys away, please.",
+    "장난감 좀 치워 줘."
+   ],
+   "find": "putting things away|put (it |them |things )?away",
+   "i": 56,
+   "a": "b7b6a5a2e972.m4a",
+   "xa": "4f0cdf7a7722.m4a",
+   "ab": "62b0fa744128.m4a",
+   "xab": "3dd9cb15254e.m4a"
+  },
+  {
+   "w": "appreciate",
+   "ipa": "/əˈpriːʃieɪt/",
+   "pos": "동사",
+   "ko": "진가를 알다, 고마워하다",
+   "ex": [
+    "As an adult, you appreciate a clean space.",
+    "어른이 되면 깨끗한 공간의 소중함을 알게 돼요."
+   ],
+   "i": 60,
+   "a": "26e6c8ab70db.m4a",
+   "xa": "44dc37cb386a.m4a",
+   "ab": "0a26283a0d11.m4a",
+   "xab": "d17e83819472.m4a"
+  },
+  {
+   "w": "do the laundry / washing",
+   "ipa": "/ˈlɔːndri/",
+   "pos": "표현",
+   "ko": "빨래하다",
+   "ex": [
+    "I do the laundry on Sundays.",
+    "저는 일요일에 빨래해요."
+   ],
+   "find": "laundry",
+   "i": 66,
+   "a": "6e2c2f302fa6.m4a",
+   "xa": "986c562ad147.m4a",
+   "ab": "f568370e7029.m4a",
+   "xab": "6c0d73037194.m4a"
+  },
+  {
+   "w": "washing machine",
+   "ipa": "/ˈwɑːʃɪŋ məˈʃiːn/",
+   "pos": "명사",
+   "ko": "세탁기",
+   "ex": [
+    "I've just got a new washing machine.",
+    "새 세탁기를 막 샀어요."
+   ],
+   "i": 68,
+   "a": "a5315d4b394d.m4a",
+   "xa": "f59e086072f5.m4a",
+   "ab": "cc6f0d260479.m4a",
+   "xab": "2d50521e642c.m4a"
+  },
+  {
+   "w": "disappointed",
+   "ipa": "/ˌdɪsəˈpɔɪntɪd/",
+   "pos": "형용사",
+   "ko": "실망한",
+   "ex": [
+    "I was disappointed with the result.",
+    "결과에 실망했어요."
+   ],
+   "i": 77,
+   "a": "6bc3e694176d.m4a",
+   "xa": "ff3b3ee3da92.m4a",
+   "ab": "b5b0c670644e.m4a",
+   "xab": "63df26211f16.m4a"
   }
  ]
 }

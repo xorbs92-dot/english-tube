@@ -2,20 +2,35 @@
  "videoId": "n0rrgJ4MGdY",
  "words": [
   {
-   "w": "straight / wavy / curly",
-   "ipa": "/streɪt/ /ˈweɪvi/ /ˈkɜːli/",
+   "w": "fantastic",
+   "ipa": "/fænˈtæstɪk/",
    "pos": "형용사",
-   "ko": "곧은 / 물결 모양의 / 곱슬곱슬한",
+   "ko": "환상적인, 멋진",
    "ex": [
-    "Her hair is long and wavy.",
-    "그녀의 머리는 길고 물결 모양이에요."
+    "Your hair is looking fantastic today.",
+    "오늘 머리 정말 멋져요."
    ],
-   "find": "wavy",
-   "i": 18,
-   "a": "68201d17b2d3.m4a",
-   "xa": "65605cde159f.m4a",
-   "ab": "cafe2d4c7f22.m4a",
-   "xab": "3b93ebe6e505.m4a"
+   "i": 7,
+   "a": "0f6c94df638c.m4a",
+   "xa": "082afa956bca.m4a",
+   "ab": "1908b9697d5d.m4a",
+   "xab": "cec9b0623c95.m4a"
+  },
+  {
+   "w": "grey",
+   "ipa": "/ɡreɪ/",
+   "pos": "형용사",
+   "ko": "회색의, 흰머리의",
+   "ex": [
+    "My hair is going grey.",
+    "머리가 하얗게 세고 있어요."
+   ],
+   "find": "grey(er)?",
+   "i": 14,
+   "a": "49533e8adcd5.m4a",
+   "xa": "85dd3f8a6f2b.m4a",
+   "ab": "517e8cef5492.m4a",
+   "xab": "86c060122a2d.m4a"
   },
   {
    "w": "ginger",
@@ -33,36 +48,95 @@
    "xab": "d346b411066b.m4a"
   },
   {
-   "w": "blonde",
-   "ipa": "/blɒnd/",
-   "pos": "형용사",
-   "ko": "금발의",
+   "w": "naturally",
+   "ipa": "/ˈnætʃərəli/",
+   "pos": "부사",
+   "ko": "원래, 자연적으로",
    "ex": [
-    "She dyed her hair blonde.",
-    "그녀는 머리를 금발로 염색했어요."
+    "My hair is naturally dark brown.",
+    "제 머리는 원래 짙은 갈색이에요."
    ],
-   "find": "blond",
-   "i": 56,
-   "a": "c5e5747b2215.m4a",
-   "xa": "2d6083d33328.m4a",
-   "ab": "d3d35297c669.m4a",
-   "xab": "1ae9b9541cb9.m4a"
+   "i": 17,
+   "a": "3b71a57cf6ed.m4a",
+   "xa": "8d5a85a1ad16.m4a",
+   "ab": "e8961ac2027c.m4a",
+   "xab": "0366c384b3fd.m4a"
   },
   {
-   "w": "dye",
-   "ipa": "/daɪ/",
-   "pos": "동사",
-   "ko": "염색하다",
+   "w": "straight / wavy / curly",
+   "ipa": "/streɪt/ /ˈweɪvi/ /ˈkɜːli/",
+   "pos": "형용사",
+   "ko": "곧은 / 물결 모양의 / 곱슬곱슬한",
    "ex": [
-    "I want to dye my hair brown.",
-    "머리를 갈색으로 염색하고 싶어요."
+    "Her hair is long and wavy.",
+    "그녀의 머리는 길고 물결 모양이에요."
    ],
-   "find": "\\bdye",
-   "i": 46,
-   "a": "daba7abdd2d6.m4a",
-   "xa": "54abcdac970b.m4a",
-   "ab": "52c1743aabe8.m4a",
-   "xab": "c7454d66fa2e.m4a"
+   "find": "wavy",
+   "i": 18,
+   "a": "68201d17b2d3.m4a",
+   "xa": "65605cde159f.m4a",
+   "ab": "cafe2d4c7f22.m4a",
+   "xab": "3b93ebe6e505.m4a"
+  },
+  {
+   "w": "straighten",
+   "ipa": "/ˈstreɪtən/",
+   "pos": "동사",
+   "ko": "곧게 펴다",
+   "ex": [
+    "I used to straighten my hair.",
+    "예전엔 머리를 펴곤 했어요."
+   ],
+   "i": 22,
+   "a": "0a8ee9d860a4.m4a",
+   "xa": "5fb6aa4ad33e.m4a",
+   "ab": "a3ddc94a53cf.m4a",
+   "xab": "d89ed1c38bac.m4a"
+  },
+  {
+   "w": "wild",
+   "ipa": "/waɪld/",
+   "pos": "형용사",
+   "ko": "제멋대로인, 거친",
+   "ex": [
+    "My hair looks a bit wild today.",
+    "오늘 머리가 좀 제멋대로네요."
+   ],
+   "i": 24,
+   "a": "8fd46131118d.m4a",
+   "xa": "4d01ad0fe591.m4a",
+   "ab": "c3fd28543cf7.m4a",
+   "xab": "36b660d18fa7.m4a"
+  },
+  {
+   "w": "hair gel",
+   "ipa": "/her dʒel/",
+   "pos": "명사",
+   "ko": "헤어젤",
+   "ex": [
+    "He puts hair gel in his hair every morning.",
+    "그는 매일 아침 머리에 젤을 발라요."
+   ],
+   "i": 29,
+   "a": "12f662992e61.m4a",
+   "xa": "00ffa5f507f3.m4a",
+   "ab": "7504a5acf21e.m4a",
+   "xab": "335f3b755c7e.m4a"
+  },
+  {
+   "w": "older and wiser",
+   "ipa": "/ˈoʊldər ən ˈwaɪzər/",
+   "pos": "표현",
+   "ko": "나이 들고 철들어서",
+   "ex": [
+    "As you get older and wiser, you worry less.",
+    "나이 들고 현명해지면 걱정이 줄어요."
+   ],
+   "i": 31,
+   "a": "a2aaab032dc9.m4a",
+   "xa": "46e90ce5ea7c.m4a",
+   "ab": "51f473298671.m4a",
+   "xab": "0016d92689ab.m4a"
   },
   {
    "w": "get my hair cut",
@@ -81,6 +155,36 @@
    "xab": "7477b9177331.m4a"
   },
   {
+   "w": "messy",
+   "ipa": "/ˈmesi/",
+   "pos": "형용사",
+   "ko": "부스스한, 지저분한",
+   "ex": [
+    "My hair gets long and messy.",
+    "머리가 길고 부스스해져요."
+   ],
+   "i": 33,
+   "a": "aad2d4e4985f.m4a",
+   "xa": "08cdba8f259b.m4a",
+   "ab": "fec6fac5cec9.m4a",
+   "xab": "2e6d29466c24.m4a"
+  },
+  {
+   "w": "put up with",
+   "ipa": "/pʊt ʌp wɪð/",
+   "pos": "동사구",
+   "ko": "참다, 견디다",
+   "ex": [
+    "I can't put up with the noise any longer.",
+    "더는 그 소음을 못 참겠어요."
+   ],
+   "i": 34,
+   "a": "adb68d81592a.m4a",
+   "xa": "963aca9298ef.m4a",
+   "ab": "b67c3b7c4d9f.m4a",
+   "xab": "6a960b26c740.m4a"
+  },
+  {
    "w": "hairdresser",
    "ipa": "/ˈheədresə/",
    "pos": "명사",
@@ -94,6 +198,117 @@
    "xa": "ecc4a24b541c.m4a",
    "ab": "53793493357c.m4a",
    "xab": "b768a22a97b8.m4a"
+  },
+  {
+   "w": "neat",
+   "ipa": "/niːt/",
+   "pos": "형용사",
+   "ko": "단정한, 깔끔한",
+   "ex": [
+    "It looks much neater now.",
+    "이제 훨씬 단정해 보여요."
+   ],
+   "find": "neat(er)?",
+   "i": 40,
+   "a": "2745caad74e8.m4a",
+   "xa": "b3d51a373f7f.m4a",
+   "ab": "ddeb944fc919.m4a",
+   "xab": "eecaed3a42dc.m4a"
+  },
+  {
+   "w": "appointment",
+   "ipa": "/əˈpɔɪntmənt/",
+   "pos": "명사",
+   "ko": "예약, 약속",
+   "ex": [
+    "I have a hairdresser's appointment at three.",
+    "3시에 미용실 예약이 있어요."
+   ],
+   "i": 41,
+   "a": "5bd0f5c8a7c5.m4a",
+   "xa": "9d8cf48f8fc8.m4a",
+   "ab": "22444e5d54c5.m4a",
+   "xab": "4617bed6ceff.m4a"
+  },
+  {
+   "w": "dye",
+   "ipa": "/daɪ/",
+   "pos": "동사",
+   "ko": "염색하다",
+   "ex": [
+    "I want to dye my hair brown.",
+    "머리를 갈색으로 염색하고 싶어요."
+   ],
+   "find": "\\bdye",
+   "i": 46,
+   "a": "daba7abdd2d6.m4a",
+   "xa": "54abcdac970b.m4a",
+   "ab": "52c1743aabe8.m4a",
+   "xab": "c7454d66fa2e.m4a"
+  },
+  {
+   "w": "permanent / temporary",
+   "ipa": "/ˈpɜːrmənənt ˈtempəreri/",
+   "pos": "형용사",
+   "ko": "영구적인 / 일시적인",
+   "ex": [
+    "The hair dye wasn't permanent. It was temporary.",
+    "염색약이 영구적인 게 아니라 일시적인 거였어요."
+   ],
+   "find": "permanent|temporary",
+   "i": 52,
+   "a": "06d78fe08bbf.m4a",
+   "xa": "e5d4e8524817.m4a",
+   "ab": "f037290f6164.m4a",
+   "xab": "b543a43ee466.m4a"
+  },
+  {
+   "w": "suit",
+   "ipa": "/suːt/",
+   "pos": "동사",
+   "ko": "어울리다",
+   "ex": [
+    "That colour really suits you.",
+    "그 색 정말 잘 어울려요."
+   ],
+   "find": "suit(ed)?",
+   "i": 54,
+   "a": "1ac1d2cbcb90.m4a",
+   "xa": "b0c2b3ddb424.m4a",
+   "ab": "16e3b7f0f2f1.m4a",
+   "xab": "f818784a8b20.m4a"
+  },
+  {
+   "w": "grow your hair",
+   "ipa": "/ɡroʊ jər her/",
+   "pos": "숙어",
+   "ko": "머리를 기르다",
+   "ex": [
+    "I'm going to grow my hair long.",
+    "머리를 길게 기를 거예요."
+   ],
+   "find": "grow(ing)? my hair",
+   "i": 55,
+   "a": "8ebb54911a72.m4a",
+   "xa": "999c50b4b1f6.m4a",
+   "ab": "a3a7b25c52bf.m4a",
+   "xab": "f86a648ada39.m4a"
+  },
+  {
+   "w": "blonde",
+   "ipa": "/blɒnd/",
+   "pos": "형용사",
+   "ko": "금발의",
+   "ex": [
+    "She dyed her hair blonde.",
+    "그녀는 머리를 금발로 염색했어요."
+   ],
+   "find": "blond",
+   "i": 56,
+   "a": "c5e5747b2215.m4a",
+   "xa": "2d6083d33328.m4a",
+   "ab": "d3d35297c669.m4a",
+   "xab": "1ae9b9541cb9.m4a"
   },
   {
    "w": "bald",

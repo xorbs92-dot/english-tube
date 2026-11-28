@@ -18,6 +18,70 @@
    "xab": "601adcdc2eaf.m4a"
   },
   {
+   "w": "Oh dear.",
+   "ipa": "/oʊ dɪr/",
+   "pos": "감탄사",
+   "ko": "이런, 저런",
+   "ex": [
+    "I'm bored. — Oh dear.",
+    "심심해. — 저런."
+   ],
+   "find": "oh dear",
+   "i": 5,
+   "a": "88ad8b469deb.m4a",
+   "xa": "6821c93b572c.m4a",
+   "ab": "e6d49e81710d.m4a",
+   "xab": "6c0fdd2a6767.m4a"
+  },
+  {
+   "w": "Let's play a game!",
+   "ipa": "/lets pleɪ ə ɡeɪm/",
+   "pos": "표현",
+   "ko": "게임하자!",
+   "ex": [
+    "I'm bored. — Let's play a game!",
+    "심심해. — 게임하자!"
+   ],
+   "find": "let's play a game",
+   "i": 6,
+   "a": "094e348cc363.m4a",
+   "xa": "fa641ed70d25.m4a",
+   "ab": "bf4a9f93f85c.m4a",
+   "xab": "3510046c4d3b.m4a"
+  },
+  {
+   "w": "Sounds great!",
+   "ipa": "/saʊndz ɡreɪt/",
+   "pos": "표현",
+   "ko": "좋아!",
+   "ex": [
+    "Let's get pizza. — Sounds great!",
+    "피자 먹자. — 좋아!"
+   ],
+   "find": "sounds great",
+   "i": 7,
+   "a": "14e2ae2fea9e.m4a",
+   "xa": "2982d98fa195.m4a",
+   "ab": "ea5860900797.m4a",
+   "xab": "b50efe42d35b.m4a"
+  },
+  {
+   "w": "Can you remember ...?",
+   "ipa": "/kən juː rɪˈmembə/",
+   "pos": "표현",
+   "ko": "~을 기억할 수 있어요?",
+   "ex": [
+    "Can you remember her name?",
+    "그녀 이름 기억나요?"
+   ],
+   "find": "remember",
+   "i": 8,
+   "a": "ae167d4b8f7f.m4a",
+   "xa": "900d86c4d993.m4a",
+   "ab": "4694d0c9fa26.m4a",
+   "xab": "2704ab718b24.m4a"
+  },
+  {
    "w": "cuddly toy",
    "ipa": "/ˈkʌdli tɔɪ/",
    "pos": "명사",
@@ -81,20 +145,35 @@
    "xab": "43fb03be98a8.m4a"
   },
   {
-   "w": "Can you remember ...?",
-   "ipa": "/kən juː rɪˈmembə/",
+   "w": "You're late.",
+   "ipa": "/jʊr leɪt/",
    "pos": "표현",
-   "ko": "~을 기억할 수 있어요?",
+   "ko": "늦었네",
    "ex": [
-    "Can you remember her name?",
-    "그녀 이름 기억나요?"
+    "You're late again!",
+    "또 늦었네!"
    ],
-   "find": "remember",
-   "i": 8,
-   "a": "ae167d4b8f7f.m4a",
-   "xa": "900d86c4d993.m4a",
-   "ab": "4694d0c9fa26.m4a",
-   "xab": "2704ab718b24.m4a"
+   "find": "you're late",
+   "i": 21,
+   "a": "6385c229e8e9.m4a",
+   "xa": "16e13ddd7a5e.m4a",
+   "ab": "33f593ba2091.m4a",
+   "xab": "10919c314afe.m4a"
+  },
+  {
+   "w": "watch",
+   "ipa": "/wɑːtʃ/",
+   "pos": "명사",
+   "ko": "손목시계",
+   "ex": [
+    "This is an expensive watch.",
+    "이건 비싼 손목시계예요."
+   ],
+   "i": 29,
+   "a": "4bdfa10e0005.m4a",
+   "xa": "c1f3731428dd.m4a",
+   "ab": "51374b73e7dc.m4a",
+   "xab": "27073640f62d.m4a"
   },
   {
    "w": "Well done!",
@@ -111,6 +190,83 @@
    "xa": "39cf12fce321.m4a",
    "ab": "98a110d2ae99.m4a",
    "xab": "bb32161a5a9d.m4a"
+  },
+  {
+   "w": "prize",
+   "ipa": "/praɪz/",
+   "pos": "명사",
+   "ko": "상, 상품",
+   "ex": [
+    "What's the prize?",
+    "상품이 뭐예요?"
+   ],
+   "i": 37,
+   "a": "e17b3ce9c9b5.m4a",
+   "xa": "09711cd4f62d.m4a",
+   "ab": "8b0eba4d467d.m4a",
+   "xab": "eef896aec76d.m4a"
+  },
+  {
+   "w": "a round of applause",
+   "ipa": "/ə raʊnd əv əˈplɔːz/",
+   "pos": "숙어",
+   "ko": "박수갈채",
+   "ex": [
+    "Let's give her a round of applause!",
+    "그녀에게 큰 박수 부탁드려요!"
+   ],
+   "i": 42,
+   "a": "a0a42541eab4.m4a",
+   "xa": "b3e4f4b842ac.m4a",
+   "ab": "ebfeb54049c6.m4a",
+   "xab": "ade3019398d2.m4a"
+  },
+  {
+   "w": "Yes, please.",
+   "ipa": "/jes pliːz/",
+   "pos": "표현",
+   "ko": "네, 좋아요(제안에 응할 때)",
+   "ex": [
+    "Do you want some tea? — Yes, please.",
+    "차 드실래요? — 네, 주세요."
+   ],
+   "find": "yes, please",
+   "i": 50,
+   "a": "b04ea656cd6c.m4a",
+   "xa": "1b609681df5f.m4a",
+   "ab": "d7c1c785b113.m4a",
+   "xab": "b607bb3cb9d2.m4a"
+  },
+  {
+   "w": "one more time",
+   "ipa": "/wʌn mɔːr taɪm/",
+   "pos": "표현",
+   "ko": "한 번 더",
+   "ex": [
+    "Can you say that one more time, please?",
+    "한 번 더 말해 줄 수 있어요?"
+   ],
+   "i": 60,
+   "a": "37ac0c763be8.m4a",
+   "xa": "5e61801f1b8f.m4a",
+   "ab": "1b2abb36abc4.m4a",
+   "xab": "a9a497450735.m4a"
+  },
+  {
+   "w": "Of course.",
+   "ipa": "/əv kɔːrs/",
+   "pos": "표현",
+   "ko": "물론이죠",
+   "ex": [
+    "Can you help me? — Of course.",
+    "도와줄 수 있어요? — 물론이죠."
+   ],
+   "find": "of course",
+   "i": 61,
+   "a": "ce4eb55b20c1.m4a",
+   "xa": "24e488cc817f.m4a",
+   "ab": "1c3346524599.m4a",
+   "xab": "c36faf9f6945.m4a"
   }
  ]
 }

@@ -2,6 +2,37 @@
  "videoId": "LMtpF7ZQqGA",
  "words": [
   {
+   "w": "seaside",
+   "ipa": "/ˈsiːsaɪd/",
+   "pos": "명사",
+   "ko": "바닷가, 해변",
+   "ex": [
+    "We spent a week at the seaside.",
+    "우리는 바닷가에서 일주일을 보냈어요."
+   ],
+   "i": 5,
+   "a": "ebbc260a7e9d.m4a",
+   "xa": "c18979eae2bb.m4a",
+   "ab": "8f37e0eb8477.m4a",
+   "xab": "6bfa83f49ade.m4a"
+  },
+  {
+   "w": "sea creature",
+   "ipa": "/siː ˈkriːtʃər/",
+   "pos": "명사",
+   "ko": "바다 생물",
+   "ex": [
+    "There are lots of amazing sea creatures.",
+    "놀라운 바다 생물이 많아요."
+   ],
+   "find": "sea creatures?",
+   "i": 8,
+   "a": "4443843e85b3.m4a",
+   "xa": "89cf8e4e4800.m4a",
+   "ab": "fe4f0653904a.m4a",
+   "xab": "bf91860c8b62.m4a"
+  },
+  {
    "w": "octopus",
    "ipa": "/ˈɒktəpəs/",
    "pos": "명사",
@@ -15,6 +46,21 @@
    "xa": "c0356989b9df.m4a",
    "ab": "345e5e6af66d.m4a",
    "xab": "943f48cd5338.m4a"
+  },
+  {
+   "w": "intelligent",
+   "ipa": "/ɪnˈtelɪdʒənt/",
+   "pos": "형용사",
+   "ko": "지능이 높은, 똑똑한",
+   "ex": [
+    "Dolphins are very intelligent animals.",
+    "돌고래는 아주 영리한 동물이에요."
+   ],
+   "i": 14,
+   "a": "850618bd38a3.m4a",
+   "xa": "bc818f645af7.m4a",
+   "ab": "935b73b10a8d.m4a",
+   "xab": "661f216af4d5.m4a"
   },
   {
    "w": "tentacles",
@@ -31,6 +77,86 @@
    "xa": "ad9a217ed383.m4a",
    "ab": "3b18a35d7c6f.m4a",
    "xab": "319b8736eb33.m4a"
+  },
+  {
+   "w": "pick up",
+   "ipa": "/pɪk ʌp/",
+   "pos": "동사구",
+   "ko": "집어 들다",
+   "ex": [
+    "Can you pick up that pen for me?",
+    "그 펜 좀 집어 줄래요?"
+   ],
+   "find": "pick (things )?up",
+   "i": 19,
+   "a": "dca9ce6aa3c2.m4a",
+   "xa": "cd5fad9eeb09.m4a",
+   "ab": "d28615590a16.m4a",
+   "xab": "28d4c368f460.m4a"
+  },
+  {
+   "w": "dolphin",
+   "ipa": "/ˈdɒlfɪn/",
+   "pos": "명사",
+   "ko": "돌고래",
+   "ex": [
+    "We saw dolphins from the boat.",
+    "배에서 돌고래를 봤어요."
+   ],
+   "find": "dolphins?",
+   "i": 23,
+   "a": "379406f63578.m4a",
+   "xa": "78c2587243aa.m4a",
+   "ab": "6ab3703953b7.m4a",
+   "xab": "910316508114.m4a"
+  },
+  {
+   "w": "Hold on.",
+   "ipa": "/hoʊld ɑːn/",
+   "pos": "표현",
+   "ko": "잠깐만",
+   "ex": [
+    "Hold on, I don't agree with you.",
+    "잠깐만, 난 네 말에 동의 못 해."
+   ],
+   "find": "hold on",
+   "i": 26,
+   "a": "8a2e66b6540f.m4a",
+   "xa": "77a79d1df315.m4a",
+   "ab": "4f317617f77d.m4a",
+   "xab": "2779d0158d4b.m4a"
+  },
+  {
+   "w": "It doesn't matter.",
+   "ipa": "/ɪt ˈdʌzənt ˈmætər/",
+   "pos": "표현",
+   "ko": "상관없어요",
+   "ex": [
+    "It doesn't matter if you're late.",
+    "늦어도 상관없어요."
+   ],
+   "find": "it doesn't matter",
+   "i": 28,
+   "a": "2e443c0511a8.m4a",
+   "xa": "7d85d040bd30.m4a",
+   "ab": "1b0215224e87.m4a",
+   "xab": "37161c457e8d.m4a"
+  },
+  {
+   "w": "in a good condition",
+   "ipa": "/ɪn ə ɡʊd kənˈdɪʃən/",
+   "pos": "표현",
+   "ko": "상태가 좋은",
+   "ex": [
+    "The car is old but in good condition.",
+    "그 차는 오래됐지만 상태가 좋아요."
+   ],
+   "find": "in (a )?good condition",
+   "i": 30,
+   "a": "1a9104697328.m4a",
+   "xa": "16797513dd7b.m4a",
+   "ab": "b558ff31cd85.m4a",
+   "xab": "89602e1488f2.m4a"
   },
   {
    "w": "threat",
@@ -63,6 +189,38 @@
    "xab": "8577272b743f.m4a"
   },
   {
+   "w": "end up",
+   "ipa": "/end ʌp/",
+   "pos": "동사구",
+   "ko": "결국 ~에 이르다",
+   "ex": [
+    "A lot of plastic ends up in the ocean.",
+    "많은 플라스틱이 결국 바다로 가요."
+   ],
+   "find": "ends? up",
+   "i": 35,
+   "a": "21d7e2e462af.m4a",
+   "xa": "c56ae5127481.m4a",
+   "ab": "9f1acf584a43.m4a",
+   "xab": "efc659ae074f.m4a"
+  },
+  {
+   "w": "get stuck",
+   "ipa": "/ɡet stʌk/",
+   "pos": "숙어",
+   "ko": "끼이다, 갇히다",
+   "ex": [
+    "The cat got stuck in the tree.",
+    "고양이가 나무에 갇혔어요."
+   ],
+   "find": "getting stuck|get stuck",
+   "i": 36,
+   "a": "ef52a12f87b2.m4a",
+   "xa": "1325d629028d.m4a",
+   "ab": "a29974f98960.m4a",
+   "xab": "599f57a37ae8.m4a"
+  },
+  {
    "w": "single-use plastic",
    "ipa": "/ˌsɪŋɡl juːs ˈplæstɪk/",
    "pos": "명사",
@@ -79,20 +237,81 @@
    "xab": "e8e6162b4fdd.m4a"
   },
   {
-   "w": "dolphin",
-   "ipa": "/ˈdɒlfɪn/",
-   "pos": "명사",
-   "ko": "돌고래",
+   "w": "major",
+   "ipa": "/ˈmeɪdʒər/",
+   "pos": "형용사",
+   "ko": "주요한, 중대한",
    "ex": [
-    "We saw dolphins from the boat.",
-    "배에서 돌고래를 봤어요."
+    "Pollution is a major problem.",
+    "오염은 중대한 문제예요."
    ],
-   "find": "dolphins?",
-   "i": 23,
-   "a": "379406f63578.m4a",
-   "xa": "78c2587243aa.m4a",
-   "ab": "6ab3703953b7.m4a",
-   "xab": "910316508114.m4a"
+   "i": 37,
+   "a": "9424d18a812a.m4a",
+   "xa": "d3508587fc05.m4a",
+   "ab": "997f0c37308d.m4a",
+   "xab": "1effd5692f71.m4a"
+  },
+  {
+   "w": "protect",
+   "ipa": "/prəˈtekt/",
+   "pos": "동사",
+   "ko": "보호하다",
+   "ex": [
+    "We must protect the environment.",
+    "우리는 환경을 보호해야 해요."
+   ],
+   "i": 42,
+   "a": "d747fcd7fc6f.m4a",
+   "xa": "8223be3de71d.m4a",
+   "ab": "bb7652d4f3c8.m4a",
+   "xab": "8c383cd55bab.m4a"
+  },
+  {
+   "w": "throw away",
+   "ipa": "/θroʊ əˈweɪ/",
+   "pos": "동사구",
+   "ko": "버리다",
+   "ex": [
+    "Don't throw away that box. I need it.",
+    "그 상자 버리지 마. 필요해."
+   ],
+   "find": "throw (it )?away",
+   "i": 45,
+   "a": "ba74b5f188e3.m4a",
+   "xa": "8f12a005cb30.m4a",
+   "ab": "430f41461edb.m4a",
+   "xab": "39c3d2dc4ada.m4a"
+  },
+  {
+   "w": "straw",
+   "ipa": "/strɔː/",
+   "pos": "명사",
+   "ko": "빨대",
+   "ex": [
+    "Can I have a paper straw?",
+    "종이 빨대 하나 주실래요?"
+   ],
+   "find": "straws?",
+   "i": 46,
+   "a": "dd9132e3252e.m4a",
+   "xa": "e263fe5b74dd.m4a",
+   "ab": "e903a7f96a26.m4a",
+   "xab": "0b26cbb20f54.m4a"
+  },
+  {
+   "w": "harmful",
+   "ipa": "/ˈhɑːrmfəl/",
+   "pos": "형용사",
+   "ko": "해로운",
+   "ex": [
+    "Smoking is harmful to your health.",
+    "흡연은 건강에 해로워요."
+   ],
+   "i": 57,
+   "a": "6cd798ee16a7.m4a",
+   "xa": "5e6fe79374d2.m4a",
+   "ab": "ba7083db2e68.m4a",
+   "xab": "d26e6e26a6cb.m4a"
   }
  ]
 }

@@ -18,6 +18,52 @@
    "xab": "64bdeead30ad.m4a"
   },
   {
+   "w": "often",
+   "ipa": "/ˈɒfn/",
+   "pos": "부사",
+   "ko": "자주",
+   "ex": [
+    "We often eat out on Fridays.",
+    "우리는 금요일에 자주 외식해요."
+   ],
+   "find": "\\boften\\b",
+   "i": 1,
+   "a": "225749182479.m4a",
+   "xa": "f1334f2d3c15.m4a",
+   "ab": "5c699c38dddb.m4a",
+   "xab": "dacd176c500a.m4a"
+  },
+  {
+   "w": "go swimming",
+   "ipa": "/ɡoʊ ˈswɪmɪŋ/",
+   "pos": "표현",
+   "ko": "수영하러 가다",
+   "ex": [
+    "I sometimes go swimming after work.",
+    "저는 가끔 퇴근 후 수영하러 가요."
+   ],
+   "i": 1,
+   "a": "371a9b2eb791.m4a",
+   "xa": "18ce19436cea.m4a",
+   "ab": "e7ba50790ff8.m4a",
+   "xab": "f086ee3370a2.m4a"
+  },
+  {
+   "w": "daily routine",
+   "ipa": "/ˈdeɪli ruːˈtiːn/",
+   "pos": "명사",
+   "ko": "일과, 매일 하는 일",
+   "ex": [
+    "What is your daily routine?",
+    "하루 일과가 어떻게 돼요?"
+   ],
+   "i": 4,
+   "a": "401bfd61d106.m4a",
+   "xa": "60dc3f6ef965.m4a",
+   "ab": "4c3755431b4f.m4a",
+   "xab": "ecc654ce7a0b.m4a"
+  },
+  {
    "w": "always",
    "ipa": "/ˈɔːlweɪz/",
    "pos": "부사",
@@ -46,22 +92,6 @@
    "xa": "94968fe849d3.m4a",
    "ab": "e2ef9a776e4a.m4a",
    "xab": "e8bdc2f5c7b2.m4a"
-  },
-  {
-   "w": "often",
-   "ipa": "/ˈɒfn/",
-   "pos": "부사",
-   "ko": "자주",
-   "ex": [
-    "We often eat out on Fridays.",
-    "우리는 금요일에 자주 외식해요."
-   ],
-   "find": "\\boften\\b",
-   "i": 1,
-   "a": "225749182479.m4a",
-   "xa": "f1334f2d3c15.m4a",
-   "ab": "5c699c38dddb.m4a",
-   "xab": "dacd176c500a.m4a"
   },
   {
    "w": "sometimes",
@@ -94,6 +124,38 @@
    "xab": "bad133146204.m4a"
   },
   {
+   "w": "watch a film",
+   "ipa": "/wɑːtʃ ə fɪlm/",
+   "pos": "표현",
+   "ko": "영화를 보다",
+   "ex": [
+    "I occasionally watch a film.",
+    "저는 가끔 영화를 봐요."
+   ],
+   "find": "watch(es)? a film",
+   "i": 9,
+   "a": "dddefd3cf160.m4a",
+   "xa": "0ebba724c4c9.m4a",
+   "ab": "787d6639c56a.m4a",
+   "xab": "6d97cf5d0552.m4a"
+  },
+  {
+   "w": "go clothes shopping",
+   "ipa": "/ɡoʊ kloʊðz ˈʃɑːpɪŋ/",
+   "pos": "표현",
+   "ko": "옷 쇼핑하러 가다",
+   "ex": [
+    "I hardly ever go clothes shopping.",
+    "저는 옷 쇼핑을 거의 안 가요."
+   ],
+   "find": "go clothes shopping",
+   "i": 10,
+   "a": "85835504d434.m4a",
+   "xa": "08bbb5c1a42c.m4a",
+   "ab": "dcb1b2727dd4.m4a",
+   "xab": "fdb44f70bd84.m4a"
+  },
+  {
    "w": "hardly ever",
    "ipa": "/ˈhɑːdli ˈevə/",
    "pos": "부사",
@@ -107,6 +169,21 @@
    "xa": "64ba05eed0a0.m4a",
    "ab": "601acf23b24a.m4a",
    "xab": "efa007352f26.m4a"
+  },
+  {
+   "w": "skateboarding",
+   "ipa": "/ˈskeɪtbɔːrdɪŋ/",
+   "pos": "명사",
+   "ko": "스케이트보드 타기",
+   "ex": [
+    "Do you go skateboarding?",
+    "스케이트보드 타러 가요?"
+   ],
+   "i": 12,
+   "a": "e4cd1f129b52.m4a",
+   "xa": "a48d491e5cca.m4a",
+   "ab": "3fa88725251a.m4a",
+   "xab": "d30d0ccc03e7.m4a"
   },
   {
    "w": "never",
@@ -123,6 +200,68 @@
    "xa": "2265796f41c6.m4a",
    "ab": "b86e0c678b03.m4a",
    "xab": "77b4172c5220.m4a"
+  },
+  {
+   "w": "drink tea",
+   "ipa": "/drɪŋk tiː/",
+   "pos": "표현",
+   "ko": "차를 마시다",
+   "ex": [
+    "I never drink tea.",
+    "저는 차를 절대 안 마셔요."
+   ],
+   "i": 25,
+   "a": "2c8b8ed8a654.m4a",
+   "xa": "a332605ceead.m4a",
+   "ab": "b2182c977aff.m4a",
+   "xab": "8669cb5c7dc6.m4a"
+  },
+  {
+   "w": "read the news",
+   "ipa": "/riːd ðə nuːz/",
+   "pos": "표현",
+   "ko": "뉴스를 읽다",
+   "ex": [
+    "I always read the news on the train.",
+    "저는 늘 기차에서 뉴스를 읽어요."
+   ],
+   "find": "reads? the news",
+   "i": 34,
+   "a": "918c409b8dd1.m4a",
+   "xa": "37481c931aff.m4a",
+   "ab": "dcf9724b5338.m4a",
+   "xab": "88bc15c514e9.m4a"
+  },
+  {
+   "w": "go camping",
+   "ipa": "/ɡoʊ ˈkæmpɪŋ/",
+   "pos": "표현",
+   "ko": "캠핑하러 가다",
+   "ex": [
+    "We go camping every summer.",
+    "우리는 매년 여름 캠핑하러 가요."
+   ],
+   "i": 49,
+   "a": "4cc28a5af616.m4a",
+   "xa": "9da5118863b9.m4a",
+   "ab": "53f87fb898d0.m4a",
+   "xab": "b29e1b740420.m4a"
+  },
+  {
+   "w": "cartoon",
+   "ipa": "/kɑːrˈtuːn/",
+   "pos": "명사",
+   "ko": "만화 (영화)",
+   "ex": [
+    "My kids love watching cartoons.",
+    "우리 애들은 만화 보는 걸 좋아해요."
+   ],
+   "find": "cartoons?",
+   "i": 51,
+   "a": "25c10d2059ce.m4a",
+   "xa": "c1d4a398b2f3.m4a",
+   "ab": "db1aa84e6a57.m4a",
+   "xab": "f3b94b0f131f.m4a"
   }
  ]
 }

@@ -18,6 +18,22 @@
    "xab": "5ac7cbbb0e16.m4a"
   },
   {
+   "w": "do some clothes shopping",
+   "ipa": "/duː sʌm kloʊðz ˈʃɑːpɪŋ/",
+   "pos": "표현",
+   "ko": "옷 쇼핑을 하다",
+   "ex": [
+    "I'm doing some clothes shopping.",
+    "옷 쇼핑 좀 하고 있어요."
+   ],
+   "find": "doing some clothes shopping",
+   "i": 5,
+   "a": "26c4242aaa87.m4a",
+   "xa": "d75400a033bb.m4a",
+   "ab": "81943fbccca2.m4a",
+   "xab": "d3a021fbabf1.m4a"
+  },
+  {
    "w": "a bit big / small",
    "ipa": "/ə bɪt bɪɡ/",
    "pos": "표현",
@@ -32,38 +48,6 @@
    "xa": "96d298fb8c7c.m4a",
    "ab": "6902b785501e.m4a",
    "xab": "dbbe24d0aa45.m4a"
-  },
-  {
-   "w": "Do you have this in a smaller size?",
-   "ipa": "/ə ˈsmɔːlə saɪz/",
-   "pos": "표현",
-   "ko": "이거 더 작은 사이즈 있어요?",
-   "ex": [
-    "Do you have this in a larger size?",
-    "이거 더 큰 사이즈 있어요?"
-   ],
-   "find": "in a (smaller|larger) size",
-   "i": 13,
-   "a": "5f9ef8ca8d32.m4a",
-   "xa": "7d0307ac2d71.m4a",
-   "ab": "b54bd4e635e5.m4a",
-   "xab": "2dc71290cc0f.m4a"
-  },
-  {
-   "w": "Do you have this in blue?",
-   "ipa": "/ɪn bluː/",
-   "pos": "표현",
-   "ko": "이거 파란색 있어요? (in + 색깔)",
-   "ex": [
-    "Do you have this in black?",
-    "이거 검은색 있어요?"
-   ],
-   "find": "do you have (this|these|it) in \\w+\\?",
-   "i": 22,
-   "a": "53d961d64c77.m4a",
-   "xa": "4370b208c9ec.m4a",
-   "ab": "6ffe0181e1c6.m4a",
-   "xab": "34a70f436f46.m4a"
   },
   {
    "w": "Excuse me.",
@@ -82,6 +66,85 @@
    "xab": "6284a860683c.m4a"
   },
   {
+   "w": "I'll ask.",
+   "ipa": "/aɪl æsk/",
+   "pos": "표현",
+   "ko": "제가 물어볼게요",
+   "ex": [
+    "Do they have it in black? — I'll ask.",
+    "검은색 있대? — 물어볼게."
+   ],
+   "find": "I'll ask",
+   "i": 11,
+   "a": "2f44e439ae57.m4a",
+   "xa": "c9b674730c2d.m4a",
+   "ab": "d2492ae6d109.m4a",
+   "xab": "d63bcab7c4d3.m4a"
+  },
+  {
+   "w": "Do you have this in a smaller size?",
+   "ipa": "/ə ˈsmɔːlə saɪz/",
+   "pos": "표현",
+   "ko": "이거 더 작은 사이즈 있어요?",
+   "ex": [
+    "Do you have this in a larger size?",
+    "이거 더 큰 사이즈 있어요?"
+   ],
+   "find": "in a (smaller|larger) size",
+   "i": 13,
+   "a": "5f9ef8ca8d32.m4a",
+   "xa": "7d0307ac2d71.m4a",
+   "ab": "b54bd4e635e5.m4a",
+   "xab": "2dc71290cc0f.m4a"
+  },
+  {
+   "w": "That's perfect.",
+   "ipa": "/ðæts ˈpɜːrfɪkt/",
+   "pos": "표현",
+   "ko": "딱 좋아요",
+   "ex": [
+    "How's this size? — That's perfect.",
+    "이 사이즈 어때요? — 딱 좋아요."
+   ],
+   "find": "(that's|this is|they're) perfect",
+   "i": 16,
+   "a": "78167ade73ca.m4a",
+   "xa": "ffbc235c2ef6.m4a",
+   "ab": "f6393c068c38.m4a",
+   "xab": "16fc8cd46856.m4a"
+  },
+  {
+   "w": "Do you have this in blue?",
+   "ipa": "/ɪn bluː/",
+   "pos": "표현",
+   "ko": "이거 파란색 있어요? (in + 색깔)",
+   "ex": [
+    "Do you have this in black?",
+    "이거 검은색 있어요?"
+   ],
+   "find": "do you have (this|these|it) in \\w+\\?",
+   "i": 22,
+   "a": "53d961d64c77.m4a",
+   "xa": "4370b208c9ec.m4a",
+   "ab": "6ffe0181e1c6.m4a",
+   "xab": "34a70f436f46.m4a"
+  },
+  {
+   "w": "much better",
+   "ipa": "/mʌtʃ ˈbetər/",
+   "pos": "표현",
+   "ko": "훨씬 나은",
+   "ex": [
+    "That's much better.",
+    "그게 훨씬 낫네요."
+   ],
+   "i": 24,
+   "a": "a75aaffff15f.m4a",
+   "xa": "cf6a55e456b7.m4a",
+   "ab": "6ea260b7a359.m4a",
+   "xab": "fc6eeec9d6f0.m4a"
+  },
+  {
    "w": "I'll take it / them.",
    "ipa": "/aɪl teɪk ɪt/",
    "pos": "표현",
@@ -96,6 +159,82 @@
    "xa": "9a2390b094dc.m4a",
    "ab": "32524f3fe353.m4a",
    "xab": "bbfa690affd0.m4a"
+  },
+  {
+   "w": "dress",
+   "ipa": "/dres/",
+   "pos": "명사",
+   "ko": "원피스, 드레스",
+   "ex": [
+    "How does this dress look?",
+    "이 원피스 어때 보여요?"
+   ],
+   "i": 33,
+   "a": "e620345bad42.m4a",
+   "xa": "ecaa96331638.m4a",
+   "ab": "7b9db1e5d14f.m4a",
+   "xab": "f2186e80630b.m4a"
+  },
+  {
+   "w": "coat",
+   "ipa": "/koʊt/",
+   "pos": "명사",
+   "ko": "코트",
+   "ex": [
+    "I need a warm coat.",
+    "따뜻한 코트가 필요해요."
+   ],
+   "i": 45,
+   "a": "e7a86bb8bd54.m4a",
+   "xa": "0dc5cefddcd6.m4a",
+   "ab": "66f774c9122f.m4a",
+   "xab": "adbeb8d0a747.m4a"
+  },
+  {
+   "w": "It's your turn.",
+   "ipa": "/ɪts jər tɜːrn/",
+   "pos": "표현",
+   "ko": "네 차례야",
+   "ex": [
+    "Now it's your turn. Can you fill in the gaps?",
+    "이제 여러분 차례예요. 빈칸을 채울 수 있나요?"
+   ],
+   "find": "your turn",
+   "i": 52,
+   "a": "764ea3f446f6.m4a",
+   "xa": "5082409dfd2c.m4a",
+   "ab": "0d9567634e52.m4a",
+   "xab": "82d44d818059.m4a"
+  },
+  {
+   "w": "fill in the gaps",
+   "ipa": "/fɪl ɪn ðə ɡæps/",
+   "pos": "숙어",
+   "ko": "빈칸을 채우다",
+   "ex": [
+    "Fill in the gaps with the right words.",
+    "알맞은 단어로 빈칸을 채우세요."
+   ],
+   "i": 53,
+   "a": "c15ee63f9ec0.m4a",
+   "xa": "86309f85d810.m4a",
+   "ab": "8bb0c1413a40.m4a",
+   "xab": "b78ff7bc7df8.m4a"
+  },
+  {
+   "w": "gloves",
+   "ipa": "/ɡlʌvz/",
+   "pos": "명사",
+   "ko": "장갑",
+   "ex": [
+    "Wear gloves — it's cold outside.",
+    "장갑 껴요. 밖이 추워요."
+   ],
+   "i": 77,
+   "a": "baf08222ddf3.m4a",
+   "xa": "f247a64fe93e.m4a",
+   "ab": "229587a4ff41.m4a",
+   "xab": "e6b62cc471fb.m4a"
   },
   {
    "w": "trousers",
@@ -113,19 +252,34 @@
    "xab": "bc719d253fdf.m4a"
   },
   {
-   "w": "gloves",
-   "ipa": "/ɡlʌvz/",
+   "w": "socks",
+   "ipa": "/sɑːks/",
    "pos": "명사",
-   "ko": "장갑",
+   "ko": "양말",
    "ex": [
-    "Wear gloves — it's cold outside.",
-    "장갑 껴요. 밖이 추워요."
+    "I need some new socks.",
+    "새 양말이 좀 필요해요."
    ],
-   "i": 77,
-   "a": "baf08222ddf3.m4a",
-   "xa": "f247a64fe93e.m4a",
-   "ab": "229587a4ff41.m4a",
-   "xab": "e6b62cc471fb.m4a"
+   "i": 98,
+   "a": "e24eeace7248.m4a",
+   "xa": "7bf11d22dbe6.m4a",
+   "ab": "22141a36b99e.m4a",
+   "xab": "b05ec5c44f2c.m4a"
+  },
+  {
+   "w": "a larger size",
+   "ipa": "/ə ˈlɑːrdʒər saɪz/",
+   "pos": "표현",
+   "ko": "더 큰 사이즈",
+   "ex": [
+    "Do you have these in a larger size?",
+    "이거 더 큰 사이즈 있어요?"
+   ],
+   "i": 101,
+   "a": "513de8fc0e44.m4a",
+   "xa": "51f7d7c6febe.m4a",
+   "ab": "a844dd6f7ae2.m4a",
+   "xab": "bfde03bb4b49.m4a"
   }
  ]
 }

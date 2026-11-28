@@ -2,6 +2,21 @@
  "videoId": "bq6GBbh3uhU",
  "words": [
   {
+   "w": "every day",
+   "ipa": "/ˈevri deɪ/",
+   "pos": "표현",
+   "ko": "매일",
+   "ex": [
+    "What do you do every day?",
+    "매일 뭐 해요?"
+   ],
+   "i": 1,
+   "a": "e58f19179adc.m4a",
+   "xa": "caff967c74c7.m4a",
+   "ab": "f14c5881e373.m4a",
+   "xab": "2d2cf2e9d3c8.m4a"
+  },
+  {
    "w": "wake up",
    "ipa": "/weɪk ʌp/",
    "pos": "동사구",
@@ -33,21 +48,6 @@
    "xab": "cffbaaf23ac0.m4a"
   },
   {
-   "w": "get the bus",
-   "ipa": "/ɡet ðə bʌs/",
-   "pos": "표현",
-   "ko": "버스를 타다",
-   "ex": [
-    "I get the bus to school every day.",
-    "저는 매일 버스를 타고 학교에 가요."
-   ],
-   "i": 10,
-   "a": "96c457f81fbb.m4a",
-   "xa": "63665658c521.m4a",
-   "ab": "2a44b52d7148.m4a",
-   "xab": "a53044b486cd.m4a"
-  },
-  {
    "w": "go jogging",
    "ipa": "/ɡəʊ ˈdʒɒɡɪŋ/",
    "pos": "표현",
@@ -64,6 +64,67 @@
    "xab": "3c034439da72.m4a"
   },
   {
+   "w": "get the bus",
+   "ipa": "/ɡet ðə bʌs/",
+   "pos": "표현",
+   "ko": "버스를 타다",
+   "ex": [
+    "I get the bus to school every day.",
+    "저는 매일 버스를 타고 학교에 가요."
+   ],
+   "i": 10,
+   "a": "96c457f81fbb.m4a",
+   "xa": "63665658c521.m4a",
+   "ab": "2a44b52d7148.m4a",
+   "xab": "a53044b486cd.m4a"
+  },
+  {
+   "w": "read a book",
+   "ipa": "/riːd ə bʊk/",
+   "pos": "표현",
+   "ko": "책을 읽다",
+   "ex": [
+    "I read a book on the bus.",
+    "저는 버스에서 책을 읽어요."
+   ],
+   "i": 11,
+   "a": "1ca2ed571abc.m4a",
+   "xa": "eb0e49493ab5.m4a",
+   "ab": "b7c2435664d9.m4a",
+   "xab": "33632623157e.m4a"
+  },
+  {
+   "w": "eat lunch",
+   "ipa": "/iːt lʌntʃ/",
+   "pos": "표현",
+   "ko": "점심을 먹다",
+   "ex": [
+    "We eat lunch at one o'clock.",
+    "우리는 1시에 점심을 먹어요."
+   ],
+   "i": 12,
+   "a": "96cb4a5f5cf9.m4a",
+   "xa": "8524b89a5ff5.m4a",
+   "ab": "c1916f323e08.m4a",
+   "xab": "82d06c8f6ca2.m4a"
+  },
+  {
+   "w": "after I finish work",
+   "ipa": "/ˈæftər aɪ ˈfɪnɪʃ wɜːrk/",
+   "pos": "표현",
+   "ko": "일이 끝난 후에",
+   "ex": [
+    "After I finish work, I go to the gym.",
+    "일이 끝나면 헬스장에 가요."
+   ],
+   "find": "after I finish work",
+   "i": 13,
+   "a": "fa34b0ea5ecb.m4a",
+   "xa": "c39f4c82c211.m4a",
+   "ab": "066f9d647ba2.m4a",
+   "xab": "c994bc07e0ac.m4a"
+  },
+  {
    "w": "have a shower",
    "ipa": "/hæv ə ˈʃaʊə/",
    "pos": "표현",
@@ -77,6 +138,21 @@
    "xa": "0758998d12ce.m4a",
    "ab": "a63ccd812bcb.m4a",
    "xab": "48a0a21761c1.m4a"
+  },
+  {
+   "w": "go to sleep",
+   "ipa": "/ɡəʊ tə sliːp/",
+   "pos": "표현",
+   "ko": "잠자리에 들다, 자다",
+   "ex": [
+    "I go to sleep at eleven.",
+    "저는 11시에 자요."
+   ],
+   "i": 16,
+   "a": "793316e8d7e4.m4a",
+   "xa": "93441bf58912.m4a",
+   "ab": "8bf66f821a89.m4a",
+   "xab": "d54909924015.m4a"
   },
   {
    "w": "drive to work",
@@ -95,19 +171,95 @@
    "xab": "fa08e9ed3ca8.m4a"
   },
   {
-   "w": "go to sleep",
-   "ipa": "/ɡəʊ tə sliːp/",
+   "w": "listen to a podcast",
+   "ipa": "/ˈlɪsən tə ə ˈpɑːdkæst/",
    "pos": "표현",
-   "ko": "잠자리에 들다, 자다",
+   "ko": "팟캐스트를 듣다",
    "ex": [
-    "I go to sleep at eleven.",
-    "저는 11시에 자요."
+    "I listen to a podcast in the car.",
+    "저는 차에서 팟캐스트를 들어요."
    ],
-   "i": 16,
-   "a": "793316e8d7e4.m4a",
-   "xa": "93441bf58912.m4a",
-   "ab": "8bf66f821a89.m4a",
-   "xab": "d54909924015.m4a"
+   "find": "listen to a podcast",
+   "i": 23,
+   "a": "accddc0dfa2b.m4a",
+   "xa": "6deb596f423e.m4a",
+   "ab": "e6c73a4d80b3.m4a",
+   "xab": "7a58a108c4c5.m4a"
+  },
+  {
+   "w": "cook dinner",
+   "ipa": "/kʊk ˈdɪnər/",
+   "pos": "표현",
+   "ko": "저녁을 요리하다",
+   "ex": [
+    "I go home and cook dinner.",
+    "집에 가서 저녁을 요리해요."
+   ],
+   "i": 28,
+   "a": "e015d7087a4f.m4a",
+   "xa": "598a0dc735aa.m4a",
+   "ab": "3f88ea4d1a84.m4a",
+   "xab": "44ebbb360ef8.m4a"
+  },
+  {
+   "w": "lastly",
+   "ipa": "/ˈlæstli/",
+   "pos": "부사",
+   "ko": "마지막으로",
+   "ex": [
+    "Lastly, I brush my teeth and go to bed.",
+    "마지막으로 이를 닦고 잠자리에 들어요."
+   ],
+   "i": 30,
+   "a": "1593a73e794d.m4a",
+   "xa": "2daa58c1a54f.m4a",
+   "ab": "9c7498ab4ab0.m4a",
+   "xab": "d5d25c648d14.m4a"
+  },
+  {
+   "w": "walk to work",
+   "ipa": "/wɔːk tə wɜːrk/",
+   "pos": "표현",
+   "ko": "걸어서 출근하다",
+   "ex": [
+    "I walk to work every morning.",
+    "저는 매일 아침 걸어서 출근해요."
+   ],
+   "i": 40,
+   "a": "38a2753d9ebb.m4a",
+   "xa": "d7e25533a40d.m4a",
+   "ab": "5ab07891d813.m4a",
+   "xab": "56d33c89b3ee.m4a"
+  },
+  {
+   "w": "cereal",
+   "ipa": "/ˈsɪriəl/",
+   "pos": "명사",
+   "ko": "시리얼",
+   "ex": [
+    "I eat cereal for breakfast.",
+    "저는 아침으로 시리얼을 먹어요."
+   ],
+   "i": 68,
+   "a": "beef37b1e633.m4a",
+   "xa": "56137ac356db.m4a",
+   "ab": "5ebe5860120f.m4a",
+   "xab": "290dc2e098fe.m4a"
+  },
+  {
+   "w": "yoghurt",
+   "ipa": "/ˈjoʊɡərt/",
+   "pos": "명사",
+   "ko": "요거트",
+   "ex": [
+    "I eat fruit and yoghurt.",
+    "저는 과일과 요거트를 먹어요."
+   ],
+   "i": 70,
+   "a": "edda7335ce9f.m4a",
+   "xa": "021db3702782.m4a",
+   "ab": "1b6832e1ae6a.m4a",
+   "xab": "707cc6742738.m4a"
   },
   {
    "w": "porridge",

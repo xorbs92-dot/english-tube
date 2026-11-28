@@ -18,20 +18,20 @@
    "xab": "ea7773263d55.m4a"
   },
   {
-   "w": "When I was younger, I wanted to be ...",
-   "ipa": "/ˈjʌŋɡə/",
+   "w": "Sounds good.",
+   "ipa": "/saʊndz ɡʊd/",
    "pos": "표현",
-   "ko": "어렸을 땐 ~가 되고 싶었어요",
+   "ko": "좋아요",
    "ex": [
-    "When I was younger, I wanted to be a doctor.",
-    "어렸을 땐 의사가 되고 싶었어요."
+    "Let's meet at six. — Sounds good.",
+    "6시에 만나자. — 좋아."
    ],
-   "find": "wanted to be",
-   "i": 14,
-   "a": "2d1721eedebe.m4a",
-   "xa": "16d368d470bf.m4a",
-   "ab": "7830fcbfc756.m4a",
-   "xab": "e743102ec055.m4a"
+   "find": "sounds good",
+   "i": 9,
+   "a": "832dab3e7fd9.m4a",
+   "xa": "a3c5d03a8353.m4a",
+   "ab": "3a9d436fc49b.m4a",
+   "xab": "b5b1444161b4.m4a"
   },
   {
    "w": "grow up",
@@ -48,6 +48,97 @@
    "xa": "514fd6124877.m4a",
    "ab": "99c086ac88dc.m4a",
    "xab": "0c73f55521a3.m4a"
+  },
+  {
+   "w": "When I was younger, I wanted to be ...",
+   "ipa": "/ˈjʌŋɡə/",
+   "pos": "표현",
+   "ko": "어렸을 땐 ~가 되고 싶었어요",
+   "ex": [
+    "When I was younger, I wanted to be a doctor.",
+    "어렸을 땐 의사가 되고 싶었어요."
+   ],
+   "find": "wanted to be",
+   "i": 14,
+   "a": "2d1721eedebe.m4a",
+   "xa": "16d368d470bf.m4a",
+   "ab": "7830fcbfc756.m4a",
+   "xab": "e743102ec055.m4a"
+  },
+  {
+   "w": "princess",
+   "ipa": "/ˈprɪnses/",
+   "pos": "명사",
+   "ko": "공주",
+   "ex": [
+    "She wanted to be a princess.",
+    "그녀는 공주가 되고 싶었어요."
+   ],
+   "i": 14,
+   "a": "acbadfa86d75.m4a",
+   "xa": "adce57fc52e1.m4a",
+   "ab": "59fc344f771c.m4a",
+   "xab": "3f0ef22c28a1.m4a"
+  },
+  {
+   "w": "pop star",
+   "ipa": "/pɑːp stɑːr/",
+   "pos": "명사",
+   "ko": "팝 스타",
+   "ex": [
+    "My next dream was to be a pop star.",
+    "다음 꿈은 팝 스타였어요."
+   ],
+   "i": 15,
+   "a": "acba6ce575fd.m4a",
+   "xa": "3b17d39fe9e4.m4a",
+   "ab": "4cbe2387ce85.m4a",
+   "xab": "3575cf89eba9.m4a"
+  },
+  {
+   "w": "professional",
+   "ipa": "/prəˈfeʃənəl/",
+   "pos": "형용사",
+   "ko": "프로의, 전문적인",
+   "ex": [
+    "He wanted to be a professional footballer.",
+    "그는 프로 축구 선수가 되고 싶었어요."
+   ],
+   "i": 18,
+   "a": "6f8a7478841f.m4a",
+   "xa": "54e7afe8efae.m4a",
+   "ab": "18ce6dc8806a.m4a",
+   "xab": "a70186bddba8.m4a"
+  },
+  {
+   "w": "more than anything else",
+   "ipa": "/mɔːr ðæn ˈeniθɪŋ els/",
+   "pos": "숙어",
+   "ko": "그 무엇보다도",
+   "ex": [
+    "I wanted to travel more than anything else.",
+    "저는 무엇보다도 여행하고 싶었어요."
+   ],
+   "i": 24,
+   "a": "3d75fac6c577.m4a",
+   "xa": "868f0872e4cc.m4a",
+   "ab": "80611a0cbd33.m4a",
+   "xab": "7162dd0b043a.m4a"
+  },
+  {
+   "w": "foreign countries",
+   "ipa": "/ˈfɔːrən ˈkʌntriz/",
+   "pos": "명사",
+   "ko": "외국",
+   "ex": [
+    "I wanted to live in foreign countries.",
+    "외국에서 살고 싶었어요."
+   ],
+   "i": 25,
+   "a": "77d2a53dd00c.m4a",
+   "xa": "535250d0d7e2.m4a",
+   "ab": "3df76952ebcd.m4a",
+   "xab": "7af9f05cca82.m4a"
   },
   {
    "w": "live abroad",
@@ -82,6 +173,36 @@
    "xab": "5f70e73617eb.m4a"
   },
   {
+   "w": "nine to five",
+   "ipa": "/naɪn tə faɪv/",
+   "pos": "숙어",
+   "ko": "9시부터 5시까지(일반 직장 근무)",
+   "ex": [
+    "I work nine to five.",
+    "저는 9시에서 5시까지 일해요."
+   ],
+   "i": 33,
+   "a": "910705fb99bf.m4a",
+   "xa": "05611252516b.m4a",
+   "ab": "6826da39253d.m4a",
+   "xab": "bd350c95c7be.m4a"
+  },
+  {
+   "w": "useful",
+   "ipa": "/ˈjuːsfəl/",
+   "pos": "형용사",
+   "ko": "유용한, 쓸모 있는",
+   "ex": [
+    "It's important to feel you're doing something useful.",
+    "쓸모 있는 일을 한다고 느끼는 게 중요해요."
+   ],
+   "i": 38,
+   "a": "4ca7a05bab17.m4a",
+   "xa": "453b20216c13.m4a",
+   "ab": "80f5f2dcb758.m4a",
+   "xab": "9be2667808b8.m4a"
+  },
+  {
    "w": "If I could ..., I would ...",
    "ipa": "/ɪf aɪ kʊd/ /aɪ wʊd/",
    "pos": "문법",
@@ -96,6 +217,82 @@
    "xa": "b79264389fff.m4a",
    "ab": "7668c8895ac0.m4a",
    "xab": "17263d35b3f5.m4a"
+  },
+  {
+   "w": "follow your dream",
+   "ipa": "/ˈfɑːloʊ jər driːm/",
+   "pos": "숙어",
+   "ko": "꿈을 좇다",
+   "ex": [
+    "Never stop following your dream.",
+    "꿈을 좇는 걸 멈추지 마세요."
+   ],
+   "find": "follow my dream|follow your dream",
+   "i": 44,
+   "a": "30a6d0d11902.m4a",
+   "xa": "7d1f923be4e0.m4a",
+   "ab": "f6b4e6b69e72.m4a",
+   "xab": "dbf4c5165253.m4a"
+  },
+  {
+   "w": "documentary",
+   "ipa": "/ˌdɑːkjuˈmentəri/",
+   "pos": "명사",
+   "ko": "다큐멘터리",
+   "ex": [
+    "I love nature documentaries.",
+    "저는 자연 다큐멘터리를 좋아해요."
+   ],
+   "find": "documentar(y|ies)",
+   "i": 46,
+   "a": "7f4cfd1725fc.m4a",
+   "xa": "b8141c493fad.m4a",
+   "ab": "01cf11365ac1.m4a",
+   "xab": "371b82094996.m4a"
+  },
+  {
+   "w": "be involved in",
+   "ipa": "/bi ɪnˈvɑːlvd ɪn/",
+   "pos": "숙어",
+   "ko": "~에 참여하다",
+   "ex": [
+    "It would be fun to be involved in those.",
+    "그런 일에 참여하면 재밌을 거예요."
+   ],
+   "i": 47,
+   "a": "bff7e307c624.m4a",
+   "xa": "e13e1e67e2a1.m4a",
+   "ab": "6298c7e69d29.m4a",
+   "xab": "071f9e73bb3c.m4a"
+  },
+  {
+   "w": "conditionals",
+   "ipa": "/kənˈdɪʃənəlz/",
+   "pos": "명사",
+   "ko": "(문법) 조건문",
+   "ex": [
+    "We use conditionals to talk about dreams.",
+    "꿈을 말할 때 조건문을 써요."
+   ],
+   "i": 54,
+   "a": "59bb0f5a33dc.m4a",
+   "xa": "357bd2d08f15.m4a",
+   "ab": "ca56d26cdaeb.m4a",
+   "xab": "cae725004060.m4a"
+  },
+  {
+   "w": "do a good job",
+   "ipa": "/duː ə ɡʊd dʒɑːb/",
+   "pos": "숙어",
+   "ko": "일을 잘하다",
+   "ex": [
+    "You did a good job on the report.",
+    "보고서 잘 썼어요."
+   ],
+   "a": "c80d9d4fe3d7.m4a",
+   "xa": "96d084bb259d.m4a",
+   "ab": "26549e558682.m4a",
+   "xab": "38cdce2fa0a4.m4a"
   }
  ]
 }

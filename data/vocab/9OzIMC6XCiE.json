@@ -18,6 +18,38 @@
    "xab": "b8ee76f73b2f.m4a"
   },
   {
+   "w": "Happy birthday!",
+   "ipa": "/ˈhæpi ˈbɜːrθdeɪ/",
+   "pos": "표현",
+   "ko": "생일 축하해!",
+   "ex": [
+    "Happy birthday, Buli!",
+    "생일 축하해, 불리!"
+   ],
+   "find": "happy birthday",
+   "i": 3,
+   "a": "bdf8f96da28a.m4a",
+   "xa": "a3d239248977.m4a",
+   "ab": "9975318a4641.m4a",
+   "xab": "e46a3c391d73.m4a"
+  },
+  {
+   "w": "It's right here.",
+   "ipa": "/ɪts raɪt hɪr/",
+   "pos": "표현",
+   "ko": "바로 여기 있어요",
+   "ex": [
+    "Where's my phone? — It's right here.",
+    "내 휴대폰 어디 있지? — 바로 여기 있어."
+   ],
+   "find": "right here",
+   "i": 6,
+   "a": "e445f2e22dbf.m4a",
+   "xa": "93a24d239d8a.m4a",
+   "ab": "4812d267f3c0.m4a",
+   "xab": "6676c6be9aa4.m4a"
+  },
+  {
    "w": "short / long hair",
    "ipa": "/ʃɔːt/ /lɒŋ heə/",
    "pos": "표현",
@@ -32,6 +64,22 @@
    "xa": "7fbff18d7ec1.m4a",
    "ab": "cac25952043c.m4a",
    "xab": "e0f82b5c75fa.m4a"
+  },
+  {
+   "w": "What colour ...?",
+   "ipa": "/wʌt ˈkʌlər/",
+   "pos": "표현",
+   "ko": "무슨 색 ~?",
+   "ex": [
+    "What colour hair did he have?",
+    "그 남자 머리가 무슨 색이었어요?"
+   ],
+   "find": "what colour",
+   "i": 15,
+   "a": "4f7bc430c2ec.m4a",
+   "xa": "59488764e2fa.m4a",
+   "ab": "d468ccc8afd0.m4a",
+   "xab": "35082eeff51e.m4a"
   },
   {
    "w": "blond(e)",
@@ -112,6 +160,84 @@
    "xa": "1c03477872b0.m4a",
    "ab": "d981e5aaf904.m4a",
    "xab": "6b8c9c15839b.m4a"
+  },
+  {
+   "w": "that's him / that's her",
+   "ipa": "/ðæts hɪm ðæts hɜːr/",
+   "pos": "표현",
+   "ko": "그 사람이에요",
+   "ex": [
+    "Is this him? — Yes, that's him.",
+    "이 사람이에요? — 네, 그 사람이에요."
+   ],
+   "find": "that's (him|her)",
+   "i": 28,
+   "a": "76ac44a10d9b.m4a",
+   "xa": "a857bbb1dcd6.m4a",
+   "ab": "a9580f2ff8b6.m4a",
+   "xab": "8330090ec1c7.m4a"
+  },
+  {
+   "w": "blue eyes",
+   "ipa": "/bluː aɪz/",
+   "pos": "명사",
+   "ko": "파란 눈",
+   "ex": [
+    "She has long hair and blue eyes.",
+    "그녀는 긴 머리에 파란 눈이에요."
+   ],
+   "i": 40,
+   "a": "ce716d4ce9fd.m4a",
+   "xa": "9a773bb326ca.m4a",
+   "ab": "9de28dbaae62.m4a",
+   "xab": "5485c69ceaa9.m4a"
+  },
+  {
+   "w": "That's terrible!",
+   "ipa": "/ðæts ˈterəbəl/",
+   "pos": "표현",
+   "ko": "끔찍하다!, 큰일이네!",
+   "ex": [
+    "Someone took my bike! — That's terrible!",
+    "누가 내 자전거를 가져갔어! — 큰일이네!"
+   ],
+   "find": "that's terrible",
+   "i": 67,
+   "a": "b6268401ca3b.m4a",
+   "xa": "5b21d89e82ec.m4a",
+   "ab": "5f3a936d2323.m4a",
+   "xab": "7d45627db3aa.m4a"
+  },
+  {
+   "w": "over there",
+   "ipa": "/ˈoʊvər ðer/",
+   "pos": "표현",
+   "ko": "저기에",
+   "ex": [
+    "Your cake is over there.",
+    "네 케이크 저기 있어."
+   ],
+   "i": 101,
+   "a": "d674ca7079de.m4a",
+   "xa": "ab5285ed7ef3.m4a",
+   "ab": "df21c9172668.m4a",
+   "xab": "06371bf8fc5d.m4a"
+  },
+  {
+   "w": "Here it is!",
+   "ipa": "/hɪr ɪt ɪz/",
+   "pos": "표현",
+   "ko": "여기 있다!",
+   "ex": [
+    "Where's my key? Ah! Here it is.",
+    "내 열쇠 어디 있지? 아! 여기 있다."
+   ],
+   "find": "here it is",
+   "i": 102,
+   "a": "bfa16ce71228.m4a",
+   "xa": "b844d56d272e.m4a",
+   "ab": "b294e47c7fa0.m4a",
+   "xab": "ec69b3e941ef.m4a"
   }
  ]
 }

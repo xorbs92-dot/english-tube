@@ -17,6 +17,115 @@
    "xab": "967eecdc8fc3.m4a"
   },
   {
+   "w": "fall off",
+   "ipa": "/fɔːl ɔːf/",
+   "pos": "동사구",
+   "ko": "떨어지다",
+   "ex": [
+    "The leaves fall off the trees in autumn.",
+    "가을엔 나뭇잎이 나무에서 떨어져요."
+   ],
+   "find": "fall (off|from)",
+   "i": 6,
+   "a": "96ddee0fc173.m4a",
+   "xa": "92d1c11cbe18.m4a",
+   "ab": "13e8b2b51ade.m4a",
+   "xab": "eebdd082e99d.m4a"
+  },
+  {
+   "w": "crunchy",
+   "ipa": "/ˈkrʌntʃi/",
+   "pos": "형용사",
+   "ko": "바삭바삭한, 바스락거리는",
+   "ex": [
+    "I love walking on crunchy leaves.",
+    "바스락거리는 낙엽 위를 걷는 게 좋아요."
+   ],
+   "i": 14,
+   "a": "0f07d3183d18.m4a",
+   "xa": "2c88d6235294.m4a",
+   "ab": "844205f4b0c4.m4a",
+   "xab": "e881edcb23af.m4a"
+  },
+  {
+   "w": "pile",
+   "ipa": "/paɪl/",
+   "pos": "명사",
+   "ko": "더미",
+   "ex": [
+    "The kids jumped into a pile of leaves.",
+    "아이들이 낙엽 더미에 뛰어들었어요."
+   ],
+   "find": "piles?",
+   "i": 15,
+   "a": "9df0c960dad4.m4a",
+   "xa": "904558ec41cf.m4a",
+   "ab": "54dfe91da2c6.m4a",
+   "xab": "9b491c114fc1.m4a"
+  },
+  {
+   "w": "turn into",
+   "ipa": "/tɜːrn ˈɪntuː/",
+   "pos": "동사구",
+   "ko": "~으로 변하다",
+   "ex": [
+    "The leaves turn into a beautiful orange colour.",
+    "나뭇잎이 아름다운 주황색으로 변해요."
+   ],
+   "find": "turn(s)? into",
+   "i": 18,
+   "a": "0d83d111d11d.m4a",
+   "xa": "3ade2ba478e1.m4a",
+   "ab": "2a5e3ac270e8.m4a",
+   "xab": "0e676afcd486.m4a"
+  },
+  {
+   "w": "autumnal",
+   "ipa": "/ɔːˈtʌmnəl/",
+   "pos": "형용사",
+   "ko": "가을 같은, 가을의",
+   "ex": [
+    "The room was decorated in autumnal colours.",
+    "방이 가을 색으로 꾸며져 있었어요."
+   ],
+   "i": 19,
+   "a": "63c1280b6bad.m4a",
+   "xa": "65afc69bcebe.m4a",
+   "ab": "9b3a82d858c9.m4a",
+   "xab": "91a3728f2e24.m4a"
+  },
+  {
+   "w": "jumper",
+   "ipa": "/ˈdʒʌmpər/",
+   "pos": "명사",
+   "ko": "(영국) 스웨터",
+   "ex": [
+    "It's cold. Wear a jumper.",
+    "추워. 스웨터 입어."
+   ],
+   "find": "jumpers?",
+   "i": 24,
+   "a": "442c51ec02f6.m4a",
+   "xa": "8a8e0360f514.m4a",
+   "ab": "868d8178b4be.m4a",
+   "xab": "323fed484acf.m4a"
+  },
+  {
+   "w": "boots",
+   "ipa": "/buːts/",
+   "pos": "명사",
+   "ko": "부츠, 장화",
+   "ex": [
+    "I love wearing big boots in winter.",
+    "겨울엔 큰 부츠 신는 걸 좋아해요."
+   ],
+   "i": 24,
+   "a": "257e9a909f4f.m4a",
+   "xa": "6cbf44347aaf.m4a",
+   "ab": "7c54f4660b71.m4a",
+   "xab": "6fc38b8bbcd1.m4a"
+  },
+  {
    "w": "cosy",
    "ipa": "/ˈkəʊzi/",
    "pos": "형용사",
@@ -30,6 +139,67 @@
    "xa": "0a8b09e09345.m4a",
    "ab": "3cdee7913886.m4a",
    "xab": "202327bd1c2e.m4a"
+  },
+  {
+   "w": "have had enough of",
+   "ipa": "/hæv hæd ɪˈnʌf əv/",
+   "pos": "숙어",
+   "ko": "~에 질리다, 지긋지긋하다",
+   "ex": [
+    "I've had enough of this hot weather.",
+    "이 더운 날씨는 이제 지긋지긋해요."
+   ],
+   "find": "had enough of",
+   "i": 33,
+   "a": "175b5b9b426a.m4a",
+   "xa": "22987a64920e.m4a",
+   "ab": "2eb5d1782377.m4a",
+   "xab": "485aaeb0a766.m4a"
+  },
+  {
+   "w": "welcome",
+   "ipa": "/ˈwelkəm/",
+   "pos": "동사",
+   "ko": "반기다, 환영하다",
+   "ex": [
+    "We welcome the cooler weather.",
+    "선선한 날씨가 반가워요."
+   ],
+   "i": 38,
+   "a": "9bed283dc207.m4a",
+   "xa": "dcb5c67f4446.m4a",
+   "ab": "b3994e6bbc0f.m4a",
+   "xab": "e355671f3ebc.m4a"
+  },
+  {
+   "w": "Halloween",
+   "ipa": "/ˌhæloʊˈiːn/",
+   "pos": "명사",
+   "ko": "핼러윈",
+   "ex": [
+    "Are you dressing up for Halloween?",
+    "핼러윈에 분장할 거야?"
+   ],
+   "i": 40,
+   "a": "83911322364d.m4a",
+   "xa": "df624d493c28.m4a",
+   "ab": "8ef4ad2e8302.m4a",
+   "xab": "fcb3fa6cf9b2.m4a"
+  },
+  {
+   "w": "scary",
+   "ipa": "/ˈskeri/",
+   "pos": "형용사",
+   "ko": "무서운",
+   "ex": [
+    "I love scary films.",
+    "저는 무서운 영화를 좋아해요."
+   ],
+   "i": 41,
+   "a": "4bb13c8b17c1.m4a",
+   "xa": "36e65be38ffa.m4a",
+   "ab": "811ba481d158.m4a",
+   "xab": "2d2b0b3e31e4.m4a"
   },
   {
    "w": "bonfire",
@@ -62,34 +232,96 @@
    "xab": "b5f2fdd8e721.m4a"
   },
   {
-   "w": "crunchy",
-   "ipa": "/ˈkrʌntʃi/",
-   "pos": "형용사",
-   "ko": "바삭바삭한, 바스락거리는",
+   "w": "explosion",
+   "ipa": "/ɪkˈsploʊʒən/",
+   "pos": "명사",
+   "ko": "폭발",
    "ex": [
-    "I love walking on crunchy leaves.",
-    "바스락거리는 낙엽 위를 걷는 게 좋아요."
+    "Fireworks are pretty explosions in the sky.",
+    "불꽃놀이는 하늘의 예쁜 폭발이에요."
    ],
-   "i": 14,
-   "a": "0f07d3183d18.m4a",
-   "xa": "2c88d6235294.m4a",
-   "ab": "844205f4b0c4.m4a",
-   "xab": "e881edcb23af.m4a"
+   "find": "explosions?",
+   "i": 45,
+   "a": "139dc1bc4b2d.m4a",
+   "xa": "a438d9508e4d.m4a",
+   "ab": "df6418d5619b.m4a",
+   "xab": "b4bf0de7700a.m4a"
   },
   {
-   "w": "autumnal",
-   "ipa": "/ɔːˈtʌmnəl/",
-   "pos": "형용사",
-   "ko": "가을 같은, 가을의",
+   "w": "lit up",
+   "ipa": "/lɪt ʌp/",
+   "pos": "동사구",
+   "ko": "환하게 밝혀진",
    "ex": [
-    "The room was decorated in autumnal colours.",
-    "방이 가을 색으로 꾸며져 있었어요."
+    "The sky was lit up with fireworks.",
+    "하늘이 불꽃으로 환하게 밝혀졌어요."
    ],
-   "i": 19,
-   "a": "63c1280b6bad.m4a",
-   "xa": "65afc69bcebe.m4a",
-   "ab": "9b3a82d858c9.m4a",
-   "xab": "91a3728f2e24.m4a"
+   "i": 46,
+   "a": "c7e4153bc8bd.m4a",
+   "xa": "643528c9ac28.m4a",
+   "ab": "af23c6e3d13b.m4a",
+   "xab": "ee4948e8b38e.m4a"
+  },
+  {
+   "w": "neighbour",
+   "ipa": "/ˈneɪbər/",
+   "pos": "명사",
+   "ko": "이웃",
+   "ex": [
+    "My neighbours are very friendly.",
+    "우리 이웃들은 아주 친절해요."
+   ],
+   "find": "neighbours?",
+   "i": 49,
+   "a": "3298de3b8faa.m4a",
+   "xa": "ee9d58464767.m4a",
+   "ab": "211cde0f232f.m4a",
+   "xab": "f1d9208a74e3.m4a"
+  },
+  {
+   "w": "wrap",
+   "ipa": "/ræp/",
+   "pos": "동사",
+   "ko": "싸다, 포장하다",
+   "ex": [
+    "Wrap the potato in foil.",
+    "감자를 호일로 싸세요."
+   ],
+   "i": 57,
+   "a": "7b35fafcfebd.m4a",
+   "xa": "94d8c830a05e.m4a",
+   "ab": "93cd8083f42f.m4a",
+   "xab": "ec78bb0d257e.m4a"
+  },
+  {
+   "w": "tasty",
+   "ipa": "/ˈteɪsti/",
+   "pos": "형용사",
+   "ko": "맛있는",
+   "ex": [
+    "That doesn't sound very tasty.",
+    "그건 별로 맛있을 것 같지 않네요."
+   ],
+   "i": 59,
+   "a": "3fd9d18568fc.m4a",
+   "xa": "e371e320e69b.m4a",
+   "ab": "431726124ffd.m4a",
+   "xab": "0f68036b64f0.m4a"
+  },
+  {
+   "w": "get it right",
+   "ipa": "/ɡet ɪt raɪt/",
+   "pos": "숙어",
+   "ko": "제대로 하다",
+   "ex": [
+    "It's difficult to get it right the first time.",
+    "처음부터 제대로 하기는 어려워요."
+   ],
+   "i": 60,
+   "a": "0cbceba53f8a.m4a",
+   "xa": "bba2d1d6b038.m4a",
+   "ab": "8ff0949461c5.m4a",
+   "xab": "2f156fc4e27f.m4a"
   }
  ]
 }
