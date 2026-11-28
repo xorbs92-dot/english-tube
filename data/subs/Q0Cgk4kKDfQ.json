@@ -1,0 +1,393 @@
+{
+ "videoId": "Q0Cgk4kKDfQ",
+ "title": "Is Gen Z getting less intelligent? ⏲️ 6 Minute English",
+ "channel": "BBC Learning English",
+ "enSource": "manual",
+ "koSource": "none",
+ "sentences": [
+  {
+   "s": 0.16,
+   "e": 1.48,
+   "en": "Hi Phil.",
+   "ko": ""
+  },
+  {
+   "s": 1.48,
+   "e": 2.8,
+   "en": "Hi Georgie.",
+   "ko": ""
+  },
+  {
+   "s": 2.8,
+   "e": 6.48,
+   "en": "Georgie, how do you find tests and exams?",
+   "ko": ""
+  },
+  {
+   "s": 6.48,
+   "e": 14.2,
+   "en": "Well, it's been a while since I've taken an exam, but when I was at school I was a bit of a nerd, so I actually quite enjoyed exams.",
+   "ko": ""
+  },
+  {
+   "s": 14.2,
+   "e": 16.04,
+   "en": "You know what? Me too.",
+   "ko": ""
+  },
+  {
+   "s": 16.04,
+   "e": 18.48,
+   "en": "But let's talk about Gen Z.",
+   "ko": ""
+  },
+  {
+   "s": 18.48,
+   "e": 23.0,
+   "en": "Something is going on with Gen Z's test scores.",
+   "ko": ""
+  },
+  {
+   "s": 23.0,
+   "e": 32.52,
+   "en": "Since 2012, when this generation were at school, results of a big international test of 15-year-olds have got worse.",
+   "ko": ""
+  },
+  {
+   "s": 32.52,
+   "e": 45.6,
+   "en": "Today on 6 Minute English, we'll be hearing about some reasons why test scores are falling and asking, 'Is Gen Z getting less intelligent?'",
+   "ko": ""
+  },
+  {
+   "s": 45.6,
+   "e": 49.52,
+   "en": "Well, speaking of tests, we'll start with our quiz question.",
+   "ko": ""
+  },
+  {
+   "s": 49.52,
+   "e": 61.68,
+   "en": "We're looking at some data from the Programme for International Students Assessment, or PISA, but how many 15-year-olds around the world take this assessment?",
+   "ko": ""
+  },
+  {
+   "s": 61.68,
+   "e": 74.0,
+   "en": "Is it: a) 250,000, b) 500,000, or c) 750,000?",
+   "ko": ""
+  },
+  {
+   "s": 74.0,
+   "e": 77.4,
+   "en": "Phil, I'm not feeling too confident about this one. I might fail.",
+   "ko": ""
+  },
+  {
+   "s": 77.4,
+   "e": 80.0,
+   "en": "I'm going to go with b) 500,000.",
+   "ko": ""
+  },
+  {
+   "s": 80.0,
+   "e": 83.44,
+   "en": "Well, we'll find out at the end of the programme.",
+   "ko": ""
+  },
+  {
+   "s": 83.44,
+   "e": 87.64,
+   "en": "OK Phil. So, you said that Gen Z's test scores have been falling.",
+   "ko": ""
+  },
+  {
+   "s": 87.64,
+   "e": 89.42,
+   "en": "Can you explain a bit more?",
+   "ko": ""
+  },
+  {
+   "s": 89.42,
+   "e": 98.56,
+   "en": "OK. So, every three years, 15-year-olds around the world take tests in reading, maths and science.",
+   "ko": ""
+  },
+  {
+   "s": 98.56,
+   "e": 102.6,
+   "en": "And the PISA tests started 25 years ago.",
+   "ko": ""
+  },
+  {
+   "s": 102.6,
+   "e": 112.72,
+   "en": "And if you look at the average scores across the 30 countries that have been doing it since the beginning, they're all going down.",
+   "ko": ""
+  },
+  {
+   "s": 112.72,
+   "e": 114.36,
+   "en": "OK. So, what is going on?",
+   "ko": ""
+  },
+  {
+   "s": 114.36,
+   "e": 116.48,
+   "en": "Why are the test scores going down?",
+   "ko": ""
+  },
+  {
+   "s": 116.48,
+   "e": 125.24,
+   "en": "Well, the reasons behind the scores are complicated, but one factor that many experts point to is Covid.",
+   "ko": ""
+  },
+  {
+   "s": 125.24,
+   "e": 132.42,
+   "en": "Professor Amy Orben from the University of Cambridge explained more to the BBC World Service.",
+   "ko": ""
+  },
+  {
+   "s": 132.42,
+   "e": 141.58,
+   "en": "Covid was a massive disruption in our children's lives, with school closures as well as, just, disruptions in both the family and society.",
+   "ko": ""
+  },
+  {
+   "s": 141.58,
+   "e": 146.1,
+   "en": "Amy reminds us that Covid was a big disruption for school children.",
+   "ko": ""
+  },
+  {
+   "s": 146.1,
+   "e": 150.98,
+   "en": "A disruption is something which stops someone from doing what they normally do.",
+   "ko": ""
+  },
+  {
+   "s": 150.98,
+   "e": 159.5,
+   "en": "OK. So, Covid has likely impacted test scores, but you mentioned that the scores have been lower since 2012, several years before Covid.",
+   "ko": ""
+  },
+  {
+   "s": 159.5,
+   "e": 162.94,
+   "en": "So, are there any other reasons for the fall in test scores?",
+   "ko": ""
+  },
+  {
+   "s": 162.94,
+   "e": 170.98,
+   "en": "Well, there's been another big change impacting schoolchildren in that time, and that's the use of technology.",
+   "ko": ""
+  },
+  {
+   "s": 170.98,
+   "e": 177.7,
+   "en": "The theory is that replacing textbooks and notebooks with laptops and tablets in schools...",
+   "ko": ""
+  },
+  {
+   "s": 177.7,
+   "e": 180.5,
+   "en": "it can directly affect test scores.",
+   "ko": ""
+  },
+  {
+   "s": 180.5,
+   "e": 189.74,
+   "en": "Andreas Schleicher is the head of the PISA study, and he thinks we may be seeing the impact of tech in the test results.",
+   "ko": ""
+  },
+  {
+   "s": 189.74,
+   "e": 192.3,
+   "en": "The elephant in the room is technology itself.",
+   "ko": ""
+  },
+  {
+   "s": 192.3,
+   "e": 199.3,
+   "en": "If we were to see the same decline in all subject areas, you might say, Well, education is deteriorating, but that's not the case.",
+   "ko": ""
+  },
+  {
+   "s": 199.3,
+   "e": 208.06,
+   "en": "The steep drop really is in reading, and this steep drop is along those lines that actually, you know, mark the digital world.",
+   "ko": ""
+  },
+  {
+   "s": 208.06,
+   "e": 215.3,
+   "en": "Andreas calls technology the elephant in the room, meaning the obvious thing that people don't want to talk about.",
+   "ko": ""
+  },
+  {
+   "s": 215.3,
+   "e": 223.42,
+   "en": "Right. Andreas says that it's not true that all education is deteriorating or getting worse.",
+   "ko": ""
+  },
+  {
+   "s": 223.42,
+   "e": 230.3,
+   "en": "Andreas says there has been a steep drop, which means a big fall, in reading test scores in particular.",
+   "ko": ""
+  },
+  {
+   "s": 230.3,
+   "e": 235.14,
+   "en": "And he believes this suggests that learning through screens could be behind the scores.",
+   "ko": ""
+  },
+  {
+   "s": 235.14,
+   "e": 240.46,
+   "en": "So, Phil, do experts believe that we should stop using technology in schools?",
+   "ko": ""
+  },
+  {
+   "s": 240.46,
+   "e": 242.5,
+   "en": "Well, it's complicated.",
+   "ko": ""
+  },
+  {
+   "s": 242.5,
+   "e": 245.98,
+   "en": "Other evidence suggests that screens aren't the problem.",
+   "ko": ""
+  },
+  {
+   "s": 245.98,
+   "e": 257.82,
+   "en": "If we look at Singapore, students there have some of the best test scores in all subjects, but they also say they use technology in class more than almost anyone else.",
+   "ko": ""
+  },
+  {
+   "s": 257.82,
+   "e": 262.82,
+   "en": "And of course, 15-year-olds don't just use technology in schools.",
+   "ko": ""
+  },
+  {
+   "s": 262.82,
+   "e": 268.08,
+   "en": "Let's hear from Jade Bowler, an education content creator.",
+   "ko": ""
+  },
+  {
+   "s": 268.08,
+   "e": 279.98,
+   "en": "Even if you were to just put a blanket ban on technology at schools, they will come home to environments where they can go on their phone for as long as they like, if they want to.",
+   "ko": ""
+  },
+  {
+   "s": 279.98,
+   "e": 288.52,
+   "en": "You know, they could literally come home after a day of not using tech and scroll for the next eight hours if they wanted to.",
+   "ko": ""
+  },
+  {
+   "s": 288.52,
+   "e": 294.08,
+   "en": "Jade talks about what might happen if there was a blanket ban on technology in schools.",
+   "ko": ""
+  },
+  {
+   "s": 294.08,
+   "e": 298.26,
+   "en": "A blanket ban is completely stopping people from doing something.",
+   "ko": ""
+  },
+  {
+   "s": 298.26,
+   "e": 309.94,
+   "en": "Yes, and Jade points out that if technology in schools was banned, teenagers could scroll outside school, meaning they could look at the internet with no limits or end.",
+   "ko": ""
+  },
+  {
+   "s": 309.94,
+   "e": 314.14,
+   "en": "So, are Gen Z getting less intelligent?",
+   "ko": ""
+  },
+  {
+   "s": 314.14,
+   "e": 324.62,
+   "en": "Well, their PISA test scores have got worse, but as we've heard, their education has been impacted by some big changes.",
+   "ko": ""
+  },
+  {
+   "s": 324.62,
+   "e": 329.7,
+   "en": "OK. Phil, I think it's time we revealed whether I have failed this week's quiz question.",
+   "ko": ""
+  },
+  {
+   "s": 329.7,
+   "e": 344.68,
+   "en": "Well, yes. I asked you how many people take the PISA assessment and you said it was b) 500,000, which means you failed because it's c) 750,000.",
+   "ko": ""
+  },
+  {
+   "s": 344.68,
+   "e": 353.5,
+   "en": "OK. It's time to recap the vocabulary we learned in this programme, starting with 'disruption', which means stopping people doing what they normally do.",
+   "ko": ""
+  },
+  {
+   "s": 353.5,
+   "e": 361.34,
+   "en": "The expression 'the elephant in the room' is used to refer to something that's obvious, but nobody is talking about.",
+   "ko": ""
+  },
+  {
+   "s": 361.34,
+   "e": 364.3,
+   "en": "If something deteriorates, it gets worse.",
+   "ko": ""
+  },
+  {
+   "s": 364.3,
+   "e": 367.22,
+   "en": "A 'steep drop' is a big fall.",
+   "ko": ""
+  },
+  {
+   "s": 367.22,
+   "e": 371.74,
+   "en": "A 'blanket ban' means completely stopping someone from doing something.",
+   "ko": ""
+  },
+  {
+   "s": 371.74,
+   "e": 377.78,
+   "en": "And if someone scrolls, they look at the internet with no limits or end.",
+   "ko": ""
+  },
+  {
+   "s": 377.78,
+   "e": 379.7,
+   "en": "Once again, our six minutes are up.",
+   "ko": ""
+  },
+  {
+   "s": 379.7,
+   "e": 381.68,
+   "en": "Thanks for joining us and goodbye.",
+   "ko": ""
+  },
+  {
+   "s": 381.68,
+   "e": 383.16,
+   "en": "Goodbye!",
+   "ko": ""
+  }
+ ]
+}

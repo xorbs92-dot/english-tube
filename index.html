@@ -26,7 +26,8 @@
     <section class="left">
       <div class="stick">
         <div class="lesson-bar">
-          <a href="#/" class="home-btn">← 홈</a>
+          <button id="back-btn" class="home-btn" title="직전 화면으로">←</button>
+          <a href="#/" class="home-btn" title="시작 페이지">홈</a>
           <span class="lb-title" id="lb-title"></span>
           <button id="vocab-btn" class="vocab-btn">📖 단어</button>
         </div>
@@ -68,15 +69,23 @@
       <div class="script-head">
         <div class="tabs" id="tabs">
           <button data-tab="script" class="on" id="script-title">스크립트</button>
+          <button data-tab="en">영어</button>
+          <button data-tab="ko">한글</button>
+          <button data-tab="study">분석</button>
           <button data-tab="vocab" id="vocab-title">단어</button>
         </div>
-        <label id="follow-wrap"><input type="checkbox" id="follow" checked> 자동 스크롤</label>
+        <label id="follow-wrap"><input type="checkbox" id="follow" checked> 따라가기</label>
       </div>
-      <ol class="script" id="script"></ol>
-      <ol class="vocab" id="vocab" hidden></ol>
+      <ol class="pane script" id="script"></ol>
+      <div class="pane read" id="read-en" hidden></div>
+      <div class="pane read read-ko" id="read-ko" hidden></div>
+      <ol class="pane study" id="study" hidden></ol>
+      <ol class="pane vocab" id="vocab" hidden></ol>
     </section>
   </div>
 </template>
+
+<div class="wpop" id="wpop" hidden><div class="wp-card"><button class="wp-x" title="닫기">✕</button><div class="wp-body"></div></div></div>
 
 <script src="https://www.youtube.com/iframe_api"></script>
 <script src="app.js"></script>

@@ -60,3 +60,15 @@ stale = [f for f in os.listdir(OUT) if f.endswith(".m4a") and f not in used]
 for f in stale:
     os.remove(f"{OUT}/{f}")
 print(f"발음 파일 {len(jobs)}개 (새로 만듦 {made}, 지운 옛 파일 {len(stale)})")
+
+# 전체 단어 사전: 단어를 누르면 다른 강의에서 정리한 단어도 찾을 수 있게 (data/dict.json)
+DKEYS = ("w", "ipa", "pos", "ko", "ex", "a", "ab", "xa", "xab")
+dic = {}
+for p, d in files:
+    for w in d["words"]:
+        k = w["w"].lower().strip(" ?!.")
+        if k not in dic:
+            dic[k] = {x: w[x] for x in DKEYS if x in w}
+with open(f"{APP}/data/dict.json", "w", encoding="utf-8") as f:
+    json.dump(dic, f, ensure_ascii=False, separators=(",", ":"))
+print(f"사전 {len(dic)}개 → data/dict.json")
