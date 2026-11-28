@@ -1,0 +1,235 @@
+{
+ "videoId": "z0qA_5vDl0g",
+ "words": [
+  {
+   "w": "mess",
+   "ipa": "/mes/",
+   "pos": "명사",
+   "ko": "엉망, 어질러진 상태",
+   "ex": [
+    "Sorry about the mess. I'll clean it up.",
+    "어질러져 있어서 미안. 내가 치울게."
+   ],
+   "i": 9,
+   "a": "bd7301088942.m4a",
+   "xa": "0a3fb88e1a32.m4a",
+   "ab": "f16ec8e9bc38.m4a",
+   "xab": "bf0c216daf8e.m4a"
+  },
+  {
+   "w": "untidy",
+   "ipa": "/ʌnˈtaɪdi/",
+   "pos": "형용사",
+   "ko": "정돈되지 않은, 어수선한",
+   "ex": [
+    "His room is always untidy.",
+    "그의 방은 늘 어수선해요."
+   ],
+   "i": 10,
+   "a": "db0f27c19833.m4a",
+   "xa": "044d9241b51d.m4a",
+   "ab": "1e01c0c057f6.m4a",
+   "xab": "457adb095e76.m4a"
+  },
+  {
+   "w": "tidy",
+   "ipa": "/ˈtaɪdi/",
+   "pos": "형용사·동사",
+   "ko": "깔끔한; 정리하다",
+   "ex": [
+    "I tidy my room every Sunday.",
+    "저는 일요일마다 방을 정리해요."
+   ],
+   "i": 10,
+   "a": "16007bfc26d2.m4a",
+   "xa": "adb745af5178.m4a",
+   "ab": "8645d67fbdfe.m4a",
+   "xab": "ba27c7b1e262.m4a"
+  },
+  {
+   "w": "sleep in",
+   "ipa": "/sliːp ɪn/",
+   "pos": "동사구",
+   "ko": "늦잠 자다",
+   "ex": [
+    "I slept in and missed the bus.",
+    "늦잠 자서 버스를 놓쳤어요."
+   ],
+   "find": "slept in|sleep in",
+   "i": 13,
+   "a": "39559e83dde4.m4a",
+   "xa": "5046e7307880.m4a",
+   "ab": "6ddde93468fb.m4a",
+   "xab": "e61a9400c21f.m4a"
+  },
+  {
+   "w": "messy",
+   "ipa": "/ˈmesi/",
+   "pos": "형용사",
+   "ko": "지저분한, 어지르는",
+   "ex": [
+    "My brother is very messy.",
+    "우리 형은 아주 지저분해요."
+   ],
+   "i": 18,
+   "a": "aad2d4e4985f.m4a",
+   "xa": "371f1b7f9272.m4a",
+   "ab": "fec6fac5cec9.m4a",
+   "xab": "6f3f315215a6.m4a"
+  },
+  {
+   "w": "sort out",
+   "ipa": "/sɔːrt aʊt/",
+   "pos": "동사구",
+   "ko": "정리하다, 해결하다",
+   "ex": [
+    "I need to sort out my desk.",
+    "책상 정리를 해야 해요."
+   ],
+   "i": 20,
+   "a": "48984d02a7f9.m4a",
+   "xa": "2d161fdaa1b1.m4a",
+   "ab": "80921a7de7f1.m4a",
+   "xab": "4f3587008d72.m4a"
+  },
+  {
+   "w": "do the washing up",
+   "ipa": "/duː ðə ˈwɑːʃɪŋ ʌp/",
+   "pos": "숙어",
+   "ko": "설거지하다",
+   "ex": [
+    "I'll do the washing up after dinner.",
+    "저녁 먹고 내가 설거지할게."
+   ],
+   "find": "(do|doing) the washing up",
+   "i": 20,
+   "a": "bbc4b78aadce.m4a",
+   "xa": "af36796eb150.m4a",
+   "ab": "4bed44170cee.m4a",
+   "xab": "92215db04ce6.m4a"
+  },
+  {
+   "w": "considerate",
+   "ipa": "/kənˈsɪdərət/",
+   "pos": "형용사",
+   "ko": "배려하는, 사려 깊은",
+   "ex": [
+    "It's considerate to keep the music down at night.",
+    "밤에 음악 소리를 줄이는 건 배려예요."
+   ],
+   "i": 29,
+   "a": "a9c4f0616263.m4a",
+   "xa": "29d2ee776f46.m4a",
+   "ab": "0b0f37fe258a.m4a",
+   "xab": "47b6ca262d73.m4a"
+  },
+  {
+   "w": "shared spaces",
+   "ipa": "/ʃerd ˈspeɪsɪz/",
+   "pos": "명사",
+   "ko": "공용 공간",
+   "ex": [
+    "Please keep the shared spaces clean.",
+    "공용 공간을 깨끗하게 써 주세요."
+   ],
+   "find": "shared spaces?",
+   "i": 29,
+   "a": "2306e1215f52.m4a",
+   "xa": "16931fe7dd07.m4a",
+   "ab": "1dcbc63f0cde.m4a",
+   "xab": "ddd678c0ba9f.m4a"
+  },
+  {
+   "w": "dishwasher",
+   "ipa": "/ˈdɪʃwɑːʃər/",
+   "pos": "명사",
+   "ko": "식기세척기",
+   "ex": [
+    "Put the plates in the dishwasher.",
+    "접시를 식기세척기에 넣어."
+   ],
+   "i": 37,
+   "a": "3565a2b9750d.m4a",
+   "xa": "ea1f4e2220c3.m4a",
+   "ab": "675d7a816710.m4a",
+   "xab": "5c9f5566c9b9.m4a"
+  },
+  {
+   "w": "sing along",
+   "ipa": "/sɪŋ əˈlɔːŋ/",
+   "pos": "동사구",
+   "ko": "따라 부르다",
+   "ex": [
+    "Everyone sang along to the song.",
+    "모두가 그 노래를 따라 불렀어요."
+   ],
+   "find": "s[ia]ng along",
+   "i": 41,
+   "a": "fe866cc4166e.m4a",
+   "xa": "9041713e3db8.m4a",
+   "ab": "d57cf3f470a9.m4a",
+   "xab": "1dc9daa4af04.m4a"
+  },
+  {
+   "w": "satisfying",
+   "ipa": "/ˈsætɪsfaɪɪŋ/",
+   "pos": "형용사",
+   "ko": "만족스러운, 뿌듯한",
+   "ex": [
+    "Finishing a big puzzle is very satisfying.",
+    "큰 퍼즐을 다 맞추면 정말 뿌듯해요."
+   ],
+   "i": 43,
+   "a": "dcc48c75d222.m4a",
+   "xa": "4454ed5acfae.m4a",
+   "ab": "03599f406934.m4a",
+   "xab": "1df62934766c.m4a"
+  },
+  {
+   "w": "to-do list",
+   "ipa": "/təˈduː lɪst/",
+   "pos": "명사",
+   "ko": "할 일 목록",
+   "ex": [
+    "Calling the dentist is on my to-do list.",
+    "치과에 전화하기가 내 할 일 목록에 있어요."
+   ],
+   "i": 45,
+   "a": "4098d4153bdb.m4a",
+   "xa": "f5a2bda54b56.m4a",
+   "ab": "96498c16e36c.m4a",
+   "xab": "760a6ae5ef57.m4a"
+  },
+  {
+   "w": "hoover",
+   "ipa": "/ˈhuːvər/",
+   "pos": "동사",
+   "ko": "(영국) 청소기를 돌리다",
+   "ex": [
+    "I hoover the living room every week.",
+    "매주 거실 청소기를 돌려요."
+   ],
+   "find": "hoover(ing)?",
+   "i": 48,
+   "a": "6ee68320a57f.m4a",
+   "xa": "2d72fdd8c87c.m4a",
+   "ab": "ca54ddb2fce2.m4a",
+   "xab": "d9414f4eac47.m4a"
+  },
+  {
+   "w": "housework",
+   "ipa": "/ˈhaʊswɜːrk/",
+   "pos": "명사",
+   "ko": "집안일",
+   "ex": [
+    "We share the housework equally.",
+    "우리는 집안일을 똑같이 나눠요."
+   ],
+   "i": 62,
+   "a": "7b8dca79f962.m4a",
+   "xa": "3382bfaf7438.m4a",
+   "ab": "55510e44e733.m4a",
+   "xab": "1f6344294b86.m4a"
+  }
+ ]
+}

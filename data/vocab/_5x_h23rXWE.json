@@ -1,0 +1,238 @@
+{
+ "videoId": "_5x_h23rXWE",
+ "words": [
+  {
+   "w": "I'm starving.",
+   "ipa": "/aɪm ˈstɑːrvɪŋ/",
+   "pos": "표현",
+   "ko": "배고파 죽겠어",
+   "ex": [
+    "I'm starving. Let's eat!",
+    "배고파 죽겠어. 먹자!"
+   ],
+   "find": "starving",
+   "i": 7,
+   "a": "a8482b229d4e.m4a",
+   "xa": "1bfe4abefc22.m4a",
+   "ab": "4f5d85bea603.m4a",
+   "xab": "289bb04e2c4e.m4a"
+  },
+  {
+   "w": "no wonder",
+   "ipa": "/noʊ ˈwʌndər/",
+   "pos": "숙어",
+   "ko": "~하는 게 당연하다",
+   "ex": [
+    "You didn't sleep. No wonder you're tired.",
+    "잠을 안 잤잖아. 피곤한 게 당연하지."
+   ],
+   "find": "no wonder",
+   "i": 9,
+   "a": "c973bdfbd89c.m4a",
+   "xa": "c3569b349e10.m4a",
+   "ab": "03a1c2987a45.m4a",
+   "xab": "d1e5748b309e.m4a"
+  },
+  {
+   "w": "tummy",
+   "ipa": "/ˈtʌmi/",
+   "pos": "명사",
+   "ko": "(구어) 배",
+   "ex": [
+    "My tummy is rumbling.",
+    "배에서 꼬르륵 소리가 나요."
+   ],
+   "find": "tumm(y|ies)",
+   "i": 10,
+   "a": "d8d3df5b3989.m4a",
+   "xa": "adcd47e4a3ad.m4a",
+   "ab": "bef1de9d673f.m4a",
+   "xab": "6bf14219bf27.m4a"
+  },
+  {
+   "w": "rumble",
+   "ipa": "/ˈrʌmbəl/",
+   "pos": "동사",
+   "ko": "(배가) 꼬르륵거리다",
+   "ex": [
+    "My stomach is rumbling. I need food.",
+    "배에서 꼬르륵 소리 나. 뭐 좀 먹어야겠어."
+   ],
+   "find": "rumbl(e|ing)",
+   "i": 10,
+   "a": "50332c12a14e.m4a",
+   "xa": "52240f57d920.m4a",
+   "ab": "093264c53d82.m4a",
+   "xab": "75a7142993b5.m4a"
+  },
+  {
+   "w": "leftovers",
+   "ipa": "/ˈleftoʊvərz/",
+   "pos": "명사",
+   "ko": "남은 음식",
+   "ex": [
+    "We had leftovers from last night for lunch.",
+    "점심으로 어젯밤 남은 음식을 먹었어요."
+   ],
+   "i": 16,
+   "a": "ee425905d891.m4a",
+   "xa": "8df9ae8e9ff1.m4a",
+   "ab": "f45ff475e006.m4a",
+   "xab": "9410779121a7.m4a"
+  },
+  {
+   "w": "heat up",
+   "ipa": "/hiːt ʌp/",
+   "pos": "동사구",
+   "ko": "데우다",
+   "ex": [
+    "Can you heat up the soup?",
+    "수프 좀 데워 줄래?"
+   ],
+   "find": "heat(ed)? (it )?up",
+   "i": 16,
+   "a": "a3d6cb17c3b4.m4a",
+   "xa": "5501d40a0e8d.m4a",
+   "ab": "c8d4e2de96f1.m4a",
+   "xab": "c4d5e6bfc4a7.m4a"
+  },
+  {
+   "w": "go for",
+   "ipa": "/ɡoʊ fɔːr/",
+   "pos": "동사구",
+   "ko": "~을 고르다, 택하다",
+   "ex": [
+    "I think I'll go for the chicken.",
+    "저는 치킨으로 할게요."
+   ],
+   "i": 25,
+   "a": "898bfa4b39b4.m4a",
+   "xa": "7427b972f88d.m4a",
+   "ab": "f4be4e3f1d1c.m4a",
+   "xab": "4a3097b1c4ae.m4a"
+  },
+  {
+   "w": "skip",
+   "ipa": "/skɪp/",
+   "pos": "동사",
+   "ko": "거르다, 건너뛰다",
+   "ex": [
+    "Don't skip breakfast.",
+    "아침 거르지 마."
+   ],
+   "i": 39,
+   "a": "d182366975ea.m4a",
+   "xa": "091bc9008273.m4a",
+   "ab": "1e07d7fdd60d.m4a",
+   "xab": "de6c63c10a8e.m4a"
+  },
+  {
+   "w": "in a horrible mood",
+   "ipa": "/ɪn ə ˈhɔːrəbəl muːd/",
+   "pos": "표현",
+   "ko": "기분이 아주 나쁜",
+   "ex": [
+    "He's in a horrible mood today.",
+    "그는 오늘 기분이 아주 나빠요."
+   ],
+   "find": "in a horrible mood",
+   "i": 41,
+   "a": "71982fd9d4b2.m4a",
+   "xa": "380fc635d877.m4a",
+   "ab": "943dbb562aea.m4a",
+   "xab": "76c665ab8418.m4a"
+  },
+  {
+   "w": "hangry",
+   "ipa": "/ˈhæŋɡri/",
+   "pos": "형용사",
+   "ko": "배고파서 화가 난",
+   "ex": [
+    "Don't talk to me before lunch. I get hangry.",
+    "점심 전엔 말 걸지 마. 배고프면 예민해져."
+   ],
+   "i": 44,
+   "a": "9c0dfeb0cf84.m4a",
+   "xa": "46b307cbb5d0.m4a",
+   "ab": "ef457f38b3e4.m4a",
+   "xab": "e9da748dcd89.m4a"
+  },
+  {
+   "w": "brunch",
+   "ipa": "/brʌntʃ/",
+   "pos": "명사",
+   "ko": "브런치(아침 겸 점심)",
+   "ex": [
+    "We had brunch at a nice café.",
+    "우리는 멋진 카페에서 브런치를 먹었어요."
+   ],
+   "i": 51,
+   "a": "7837518c3e91.m4a",
+   "xa": "bf7debbdbf9e.m4a",
+   "ab": "8e5f68c95071.m4a",
+   "xab": "4ae5f2019788.m4a"
+  },
+  {
+   "w": "working lunch",
+   "ipa": "/ˈwɜːrkɪŋ lʌntʃ/",
+   "pos": "명사",
+   "ko": "일하면서 먹는 점심",
+   "ex": [
+    "We had a working lunch in the office.",
+    "우리는 사무실에서 일하면서 점심을 먹었어요."
+   ],
+   "find": "working lunch(es)?",
+   "i": 53,
+   "a": "15ed399d2de2.m4a",
+   "xa": "549472db57f4.m4a",
+   "ab": "f276806b2ea8.m4a",
+   "xab": "380ffef229c7.m4a"
+  },
+  {
+   "w": "carry on",
+   "ipa": "/ˈkæri ɑːn/",
+   "pos": "동사구",
+   "ko": "계속하다",
+   "ex": [
+    "Carry on. I'm listening.",
+    "계속해. 듣고 있어."
+   ],
+   "i": 55,
+   "a": "1175f379d7f3.m4a",
+   "xa": "75e9cd0a0945.m4a",
+   "ab": "7b46085b9e2e.m4a",
+   "xab": "49f83024fdd3.m4a"
+  },
+  {
+   "w": "would rather",
+   "ipa": "/wʊd ˈræðər/",
+   "pos": "숙어",
+   "ko": "차라리 ~하겠다",
+   "ex": [
+    "I'd rather stay home tonight.",
+    "오늘 밤엔 차라리 집에 있을래."
+   ],
+   "find": "would rather|'d rather",
+   "i": 59,
+   "a": "345e22b0d084.m4a",
+   "xa": "b88a6d37a906.m4a",
+   "ab": "c2ed719dfb8b.m4a",
+   "xab": "882a40653262.m4a"
+  },
+  {
+   "w": "prefer",
+   "ipa": "/prɪˈfɜːr/",
+   "pos": "동사",
+   "ko": "더 좋아하다",
+   "ex": [
+    "I prefer tea to coffee.",
+    "저는 커피보다 차가 더 좋아요."
+   ],
+   "i": 60,
+   "a": "36799ea7a03f.m4a",
+   "xa": "8928ee45e4ca.m4a",
+   "ab": "dd41968a94c0.m4a",
+   "xab": "0e8f64751f91.m4a"
+  }
+ ]
+}

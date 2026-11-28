@@ -1,0 +1,237 @@
+{
+ "videoId": "HRjIzEmaKVs",
+ "words": [
+  {
+   "w": "blind date",
+   "ipa": "/blaɪnd deɪt/",
+   "pos": "명사",
+   "ko": "소개팅",
+   "ex": [
+    "My friend set me up on a blind date.",
+    "친구가 소개팅을 시켜 줬어요."
+   ],
+   "i": 1,
+   "a": "9ebebb29fb42.m4a",
+   "xa": "f3a4a9bdc4ab.m4a",
+   "ab": "f80f39d6f1d9.m4a",
+   "xab": "1f9b6b443c8d.m4a"
+  },
+  {
+   "w": "a disaster",
+   "ipa": "/ə dɪˈzæstər/",
+   "pos": "명사",
+   "ko": "완전히 망한 일, 재앙",
+   "ex": [
+    "The party was a disaster. Nobody came.",
+    "파티는 완전 망했어요. 아무도 안 왔어요."
+   ],
+   "i": 2,
+   "a": "93b5eb5d2efb.m4a",
+   "xa": "ffa36e44be49.m4a",
+   "ab": "45c9cc03ec45.m4a",
+   "xab": "faaf637928b4.m4a"
+  },
+  {
+   "w": "follow someone's advice",
+   "ipa": "/ˈfɑːloʊ ədˈvaɪs/",
+   "pos": "표현",
+   "ko": "~의 조언을 따르다",
+   "ex": [
+    "I followed my doctor's advice and slept more.",
+    "의사 조언대로 잠을 더 잤어요."
+   ],
+   "find": "follow(ed)? (my|your|his|her)( \\w+'s)? advice",
+   "i": 3,
+   "a": "ce09c8327698.m4a",
+   "xa": "52a7dee6f620.m4a",
+   "ab": "5b2991aebc57.m4a",
+   "xab": "33737cbff0fc.m4a"
+  },
+  {
+   "w": "small talk",
+   "ipa": "/smɔːl tɔːk/",
+   "pos": "명사",
+   "ko": "가벼운 대화, 스몰토크",
+   "ex": [
+    "I'm not good at small talk with strangers.",
+    "저는 모르는 사람과 가벼운 대화를 잘 못해요."
+   ],
+   "i": 4,
+   "a": "db2215a45c07.m4a",
+   "xa": "b0f903ecc7d6.m4a",
+   "ab": "8e7d4da0c890.m4a",
+   "xab": "3b6f69b0ce4d.m4a"
+  },
+  {
+   "w": "turn up",
+   "ipa": "/tɜːrn ʌp/",
+   "pos": "동사구",
+   "ko": "(모임 등에) 나타나다",
+   "ex": [
+    "He turned up an hour late.",
+    "그는 한 시간 늦게 나타났어요."
+   ],
+   "find": "turn(ed)? up",
+   "i": 4,
+   "a": "4d6dcc2d4584.m4a",
+   "xa": "fd0f2ab52fc7.m4a",
+   "ab": "0fd6af040432.m4a",
+   "xab": "cb14f5371d97.m4a"
+  },
+  {
+   "w": "walk off",
+   "ipa": "/wɔːk ɔːf/",
+   "pos": "동사구",
+   "ko": "(말없이) 가 버리다",
+   "ex": [
+    "She got angry and walked off.",
+    "그녀는 화가 나서 가 버렸어요."
+   ],
+   "find": "walk(ed)? off",
+   "i": 6,
+   "a": "3500176f43be.m4a",
+   "xa": "1691197efb71.m4a",
+   "ab": "c7c3ed2b80d8.m4a",
+   "xab": "a3fb18a72c5b.m4a"
+  },
+  {
+   "w": "get the wrong end of the stick",
+   "ipa": "/ðə rɔːŋ end əv ðə stɪk/",
+   "pos": "숙어",
+   "ko": "완전히 잘못 이해하다",
+   "ex": [
+    "No, you've got the wrong end of the stick.",
+    "아니, 완전히 잘못 알아들었어."
+   ],
+   "find": "the wrong end of the stick",
+   "i": 9,
+   "a": "63fbfb95bbc9.m4a",
+   "xa": "b308dfa9a829.m4a",
+   "ab": "d67bcff24ad1.m4a",
+   "xab": "f76401c83867.m4a"
+  },
+  {
+   "w": "break the ice",
+   "ipa": "/breɪk ðə aɪs/",
+   "pos": "숙어",
+   "ko": "어색한 분위기를 깨다",
+   "ex": [
+    "He told a joke to break the ice.",
+    "그는 어색함을 깨려고 농담을 했어요."
+   ],
+   "i": 10,
+   "a": "48c36e1e5a75.m4a",
+   "xa": "260d70358ee7.m4a",
+   "ab": "fffd3f6d1c3b.m4a",
+   "xab": "6ff9fcbf05f7.m4a"
+  },
+  {
+   "w": "shy",
+   "ipa": "/ʃaɪ/",
+   "pos": "형용사",
+   "ko": "수줍은",
+   "ex": [
+    "She's shy at first, but very friendly.",
+    "그녀는 처음엔 수줍어하지만 아주 다정해요."
+   ],
+   "i": 14,
+   "a": "96382913db8b.m4a",
+   "xa": "f73e8500f0a4.m4a",
+   "ab": "fe0e96c92209.m4a",
+   "xab": "45143c5b67d6.m4a"
+  },
+  {
+   "w": "stand around",
+   "ipa": "/stænd əˈraʊnd/",
+   "pos": "동사구",
+   "ko": "(하는 일 없이) 서성이다",
+   "ex": [
+    "We stood around waiting for the bus.",
+    "우리는 버스를 기다리며 서성였어요."
+   ],
+   "find": "st(an|oo)d around",
+   "i": 16,
+   "a": "bd2314b8eb72.m4a",
+   "xa": "b6fd31f78591.m4a",
+   "ab": "3a3d80a04963.m4a",
+   "xab": "4b266d3ea9c9.m4a"
+  },
+  {
+   "w": "embarrassing silence",
+   "ipa": "/ɪmˈbærəsɪŋ ˈsaɪləns/",
+   "pos": "표현",
+   "ko": "어색한 침묵",
+   "ex": [
+    "There was an embarrassing silence after his joke.",
+    "그의 농담 뒤에 어색한 침묵이 흘렀어요."
+   ],
+   "i": 17,
+   "a": "e5702b555598.m4a",
+   "xa": "0cdb98f96165.m4a",
+   "ab": "aabbd82aff86.m4a",
+   "xab": "654410aa5dad.m4a"
+  },
+  {
+   "w": "speak up",
+   "ipa": "/spiːk ʌp/",
+   "pos": "동사구",
+   "ko": "(자기 생각을) 말하다, 크게 말하다",
+   "ex": [
+    "If you have an idea, speak up!",
+    "아이디어가 있으면 말해!"
+   ],
+   "i": 21,
+   "a": "ad0a91a9f737.m4a",
+   "xa": "d2c8c553025d.m4a",
+   "ab": "0b3e67a3d8e3.m4a",
+   "xab": "de68d08af752.m4a"
+  },
+  {
+   "w": "arrogant",
+   "ipa": "/ˈærəɡənt/",
+   "pos": "형용사",
+   "ko": "거만한",
+   "ex": [
+    "He's rude and arrogant.",
+    "그는 무례하고 거만해요."
+   ],
+   "i": 25,
+   "a": "8d15043c1245.m4a",
+   "xa": "90aeb81b2b0d.m4a",
+   "ab": "2abc7067d478.m4a",
+   "xab": "5ee14f73e01a.m4a"
+  },
+  {
+   "w": "get a word in edgeways",
+   "ipa": "/ɡet ə wɜːrd ɪn ˈedʒweɪz/",
+   "pos": "숙어",
+   "ko": "(상대가 말을 많이 해서) 한마디도 끼어들다",
+   "ex": [
+    "She talked so much I couldn't get a word in edgeways.",
+    "그녀가 말을 너무 많이 해서 한마디도 못 끼어들었어요."
+   ],
+   "find": "a word in edgeways",
+   "i": 25,
+   "a": "8f899762e636.m4a",
+   "xa": "5f9542dbbaa9.m4a",
+   "ab": "eedb90edb052.m4a",
+   "xab": "1c82fa09e3a1.m4a"
+  },
+  {
+   "w": "remind someone of",
+   "ipa": "/rɪˈmaɪnd əv/",
+   "pos": "숙어",
+   "ko": "~에게 …을 떠올리게 하다",
+   "ex": [
+    "This song reminds me of my school days.",
+    "이 노래를 들으면 학창 시절이 떠올라요."
+   ],
+   "find": "remind(s)? me of",
+   "i": 26,
+   "a": "c23dc033f4ac.m4a",
+   "xa": "0a4612eb8aae.m4a",
+   "ab": "28d51803f349.m4a",
+   "xab": "1ceb79cebc37.m4a"
+  }
+ ]
+}

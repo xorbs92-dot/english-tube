@@ -1,0 +1,206 @@
+{
+ "videoId": "SuV-uETO1hc",
+ "words": [
+  {
+   "w": "Go on.",
+   "ipa": "/ɡoʊ ɑːn/",
+   "pos": "표현",
+   "ko": "(말해 봐, 계속해 봐)",
+   "ex": [
+    "I have a question. — Go on.",
+    "질문이 있어요. — 말해 봐요."
+   ],
+   "i": 3,
+   "a": "d4b47d40432d.m4a",
+   "xa": "e62919de1dba.m4a",
+   "ab": "e47f6723b03f.m4a",
+   "xab": "bca510ed7506.m4a"
+  },
+  {
+   "w": "creepy",
+   "ipa": "/ˈkriːpi/",
+   "pos": "형용사",
+   "ko": "소름 끼치는, 좀 이상한",
+   "ex": [
+    "He kept staring at me. It was creepy.",
+    "그가 계속 나를 쳐다봤어. 소름 끼쳤어."
+   ],
+   "i": 5,
+   "a": "27502dc2a18d.m4a",
+   "xa": "adb1911413a5.m4a",
+   "ab": "ec6044067bd8.m4a",
+   "xab": "b8faf73d0eb2.m4a"
+  },
+  {
+   "w": "can't find the words",
+   "ipa": "/kænt faɪnd ðə wɜːrdz/",
+   "pos": "표현",
+   "ko": "할 말이 떠오르지 않다",
+   "ex": [
+    "I can't find the words to thank you.",
+    "어떻게 감사를 표현해야 할지 모르겠어요."
+   ],
+   "find": "find the words",
+   "i": 7,
+   "a": "a9348962fb4b.m4a",
+   "xa": "bbce1ab0d97d.m4a",
+   "ab": "c8bf2a07ff0a.m4a",
+   "xab": "b5d562c330ad.m4a"
+  },
+  {
+   "w": "stick",
+   "ipa": "/stɪk/",
+   "pos": "동사",
+   "ko": "(아무렇게나) 붙이다, 넣다",
+   "ex": [
+    "Just stick a stamp on the letter.",
+    "편지에 우표 하나만 붙여."
+   ],
+   "find": "Stick",
+   "i": 8,
+   "a": "9c9010b69e24.m4a",
+   "xa": "1327bd1b4f2b.m4a",
+   "ab": "a9b693a893ce.m4a",
+   "xab": "d28b746bd66c.m4a"
+  },
+  {
+   "w": "so last year",
+   "ipa": "/soʊ læst jɪr/",
+   "pos": "표현",
+   "ko": "한물간, 유행이 지난",
+   "ex": [
+    "Those shoes are so last year.",
+    "그 신발은 완전 한물갔어."
+   ],
+   "find": "so last year",
+   "i": 11,
+   "a": "14ef28f905d0.m4a",
+   "xa": "ecf307e3508e.m4a",
+   "ab": "d93ef6bbb563.m4a",
+   "xab": "0197ce18fe88.m4a"
+  },
+  {
+   "w": "a bit too much",
+   "ipa": "/ə bɪt tuː mʌtʃ/",
+   "pos": "표현",
+   "ko": "좀 과한, 지나친",
+   "ex": [
+    "A love heart on the first message? That's a bit too much.",
+    "첫 메시지에 하트라니? 그건 좀 과해."
+   ],
+   "i": 13,
+   "a": "633c17edb823.m4a",
+   "xa": "b67ca4526978.m4a",
+   "ab": "f879536127db.m4a",
+   "xab": "7bd30891664a.m4a"
+  },
+  {
+   "w": "up your game",
+   "ipa": "/ʌp jər ɡeɪm/",
+   "pos": "숙어",
+   "ko": "실력을 끌어올리다, 분발하다",
+   "ex": [
+    "If you want to win, you need to up your game.",
+    "이기고 싶으면 분발해야 해."
+   ],
+   "find": "(up|raise) (your|my|her|his|our) (\\w+ )?game",
+   "i": 14,
+   "a": "59307a7d7816.m4a",
+   "xa": "24153a4a7af4.m4a",
+   "ab": "ec76a4086910.m4a",
+   "xab": "0475ea5ff7b5.m4a"
+  },
+  {
+   "w": "could do with",
+   "ipa": "/kʊd duː wɪð/",
+   "pos": "숙어",
+   "ko": "~이 있으면 좋겠다, ~이 필요하다",
+   "ex": [
+    "I could do with a cup of coffee.",
+    "커피 한 잔 마시면 좋겠다."
+   ],
+   "i": 26,
+   "a": "2d1a6b544009.m4a",
+   "xa": "b0b98294fcc9.m4a",
+   "ab": "ccdb78fbf223.m4a",
+   "xab": "19d7221e669c.m4a"
+  },
+  {
+   "w": "mate",
+   "ipa": "/meɪt/",
+   "pos": "명사",
+   "ko": "(영국 구어) 친구",
+   "ex": [
+    "Thanks, mate!",
+    "고마워, 친구!"
+   ],
+   "i": 26,
+   "a": "154acf6ae9d3.m4a",
+   "xa": "cf473b18c8b9.m4a",
+   "ab": "9a0d134ffdbc.m4a",
+   "xab": "ae5280b11229.m4a"
+  },
+  {
+   "w": "Here goes.",
+   "ipa": "/hɪr ɡoʊz/",
+   "pos": "표현",
+   "ko": "자, 해 볼게(어려운 걸 시작할 때)",
+   "ex": [
+    "OK, here goes. Wish me luck!",
+    "좋아, 해 볼게. 행운을 빌어 줘!"
+   ],
+   "find": "Here goes",
+   "i": 30,
+   "a": "658e9c727466.m4a",
+   "xa": "5eb12863387d.m4a",
+   "ab": "e206c5b292b3.m4a",
+   "xab": "a64ffb3ba1da.m4a"
+  },
+  {
+   "w": "direct",
+   "ipa": "/dəˈrekt/",
+   "pos": "형용사",
+   "ko": "직설적인, 솔직한",
+   "ex": [
+    "She's very direct. She always says what she thinks.",
+    "그녀는 아주 직설적이에요. 늘 생각을 그대로 말해요."
+   ],
+   "i": 31,
+   "a": "e0b809dca2a0.m4a",
+   "xa": "756a3dc838d8.m4a",
+   "ab": "ee5ce031f33a.m4a",
+   "xab": "d45bcb36356a.m4a"
+  },
+  {
+   "w": "I thought you'd never ask!",
+   "ipa": "/aɪ θɔːt juːd ˈnevər æsk/",
+   "pos": "표현",
+   "ko": "언제 물어보나 했어!",
+   "ex": [
+    "Do you want to dance? — I thought you'd never ask!",
+    "춤출래? — 언제 물어보나 했어!"
+   ],
+   "find": "thought you'd never ask",
+   "i": 38,
+   "a": "23bbd7186b14.m4a",
+   "xa": "9f0acf77b843.m4a",
+   "ab": "99ea2fd99b5b.m4a",
+   "xab": "d761ed962406.m4a"
+  },
+  {
+   "w": "Looks like it!",
+   "ipa": "/lʊks laɪk ɪt/",
+   "pos": "표현",
+   "ko": "그런 것 같네!",
+   "ex": [
+    "Is it going to rain? — Looks like it!",
+    "비 올 것 같아? — 그런 것 같네!"
+   ],
+   "i": 43,
+   "a": "c51c5a3dd5c3.m4a",
+   "xa": "3c7c6715f681.m4a",
+   "ab": "cee466b46611.m4a",
+   "xab": "6805086c59a1.m4a"
+  }
+ ]
+}

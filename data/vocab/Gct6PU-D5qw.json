@@ -1,0 +1,239 @@
+{
+ "videoId": "Gct6PU-D5qw",
+ "words": [
+  {
+   "w": "secret",
+   "ipa": "/ˈsiːkrət/",
+   "pos": "명사",
+   "ko": "비밀",
+   "ex": [
+    "Can you keep a secret?",
+    "비밀 지킬 수 있어?"
+   ],
+   "find": "secrets?",
+   "i": 11,
+   "a": "97b84bab3ac7.m4a",
+   "xa": "c5e098140ad4.m4a",
+   "ab": "89405d503630.m4a",
+   "xab": "8c4f8613dd70.m4a"
+  },
+  {
+   "w": "keep a secret",
+   "ipa": "/kiːp ə ˈsiːkrət/",
+   "pos": "숙어",
+   "ko": "비밀을 지키다",
+   "ex": [
+    "I promise I'll keep it a secret.",
+    "비밀로 할게, 약속해."
+   ],
+   "find": "keep(ing)? (it )?a secret|keep(ing)? secrets",
+   "i": 17,
+   "a": "df5aff6048b8.m4a",
+   "xa": "d79092877773.m4a",
+   "ab": "535066b57250.m4a",
+   "xab": "87860119be33.m4a"
+  },
+  {
+   "w": "an open book",
+   "ipa": "/ən ˈoʊpən bʊk/",
+   "pos": "숙어",
+   "ko": "속이 훤히 보이는 사람, 숨기는 게 없는 사람",
+   "ex": [
+    "Ask me anything. I'm an open book.",
+    "뭐든 물어봐. 난 숨기는 게 없어."
+   ],
+   "find": "open book",
+   "i": 19,
+   "a": "d68575e56e3d.m4a",
+   "xa": "f228a1d928d2.m4a",
+   "ab": "d3410478bd43.m4a",
+   "xab": "4003d8473d61.m4a"
+  },
+  {
+   "w": "surprise",
+   "ipa": "/sərˈpraɪz/",
+   "pos": "동사",
+   "ko": "깜짝 놀라게 하다",
+   "ex": [
+    "We want to surprise her on her birthday.",
+    "그녀 생일에 깜짝 놀라게 해 주고 싶어요."
+   ],
+   "i": 25,
+   "a": "3974844cb94d.m4a",
+   "xa": "792acdc5fc0f.m4a",
+   "ab": "c4efd472852c.m4a",
+   "xab": "4221a9561953.m4a"
+  },
+  {
+   "w": "pretend",
+   "ipa": "/prɪˈtend/",
+   "pos": "동사",
+   "ko": "~인 척하다",
+   "ex": [
+    "We pretended we were at home.",
+    "우리는 집에 있는 척했어요."
+   ],
+   "find": "pretend(ed)?",
+   "i": 27,
+   "a": "c2313f07e371.m4a",
+   "xa": "4ab83b429ea7.m4a",
+   "ab": "16c9a23ac019.m4a",
+   "xab": "5e80694d32a9.m4a"
+  },
+  {
+   "w": "Oh my gosh.",
+   "ipa": "/oʊ maɪ ɡɑːʃ/",
+   "pos": "감탄사",
+   "ko": "세상에, 어머나",
+   "ex": [
+    "Oh my gosh, look at that dog!",
+    "세상에, 저 강아지 좀 봐!"
+   ],
+   "find": "oh my gosh",
+   "i": 28,
+   "a": "d94718c2eda6.m4a",
+   "xa": "9e9f17c8c6e2.m4a",
+   "ab": "7b0475604fd9.m4a",
+   "xab": "71238ff14b34.m4a"
+  },
+  {
+   "w": "propose",
+   "ipa": "/prəˈpoʊz/",
+   "pos": "동사",
+   "ko": "청혼하다",
+   "ex": [
+    "He proposed to her on the beach.",
+    "그는 해변에서 그녀에게 청혼했어요."
+   ],
+   "i": 36,
+   "a": "0a740effd5fa.m4a",
+   "xa": "1db7565e2ae1.m4a",
+   "ab": "7cd8b9442e39.m4a",
+   "xab": "4a2d553bfda1.m4a"
+  },
+  {
+   "w": "manage to",
+   "ipa": "/ˈmænɪdʒ tə/",
+   "pos": "숙어",
+   "ko": "간신히 ~해내다",
+   "ex": [
+    "I managed to finish the report on time.",
+    "간신히 보고서를 제시간에 끝냈어요."
+   ],
+   "find": "manag(e|ed) to",
+   "i": 40,
+   "a": "5ca38a005c9e.m4a",
+   "xa": "8e255b4bab38.m4a",
+   "ab": "27def52ad190.m4a",
+   "xab": "00f0efb4b90c.m4a"
+  },
+  {
+   "w": "by accident",
+   "ipa": "/baɪ ˈæksɪdənt/",
+   "pos": "숙어",
+   "ko": "실수로, 우연히",
+   "ex": [
+    "I deleted the file by accident.",
+    "실수로 파일을 지웠어요."
+   ],
+   "i": 44,
+   "a": "fe51e01c96d4.m4a",
+   "xa": "61c2d03f1990.m4a",
+   "ab": "8f0b23b0cfd1.m4a",
+   "xab": "e9d2b28a154b.m4a"
+  },
+  {
+   "w": "reveal",
+   "ipa": "/rɪˈviːl/",
+   "pos": "동사",
+   "ko": "밝히다, 드러내다",
+   "ex": [
+    "She refused to reveal the secret.",
+    "그녀는 비밀을 밝히길 거부했어요."
+   ],
+   "i": 46,
+   "a": "3632ccf6f44f.m4a",
+   "xa": "d7e8a8d2c8f4.m4a",
+   "ab": "781c60bcfa07.m4a",
+   "xab": "973be87a52fb.m4a"
+  },
+  {
+   "w": "pregnant",
+   "ipa": "/ˈpreɡnənt/",
+   "pos": "형용사",
+   "ko": "임신한",
+   "ex": [
+    "My sister is pregnant with twins.",
+    "언니가 쌍둥이를 임신했어요."
+   ],
+   "i": 47,
+   "a": "0e3c5f8fff08.m4a",
+   "xa": "7b56cb41112e.m4a",
+   "ab": "94b33c83dcee.m4a",
+   "xab": "ef37cf615093.m4a"
+  },
+  {
+   "w": "be supposed to",
+   "ipa": "/bi səˈpoʊzd tə/",
+   "pos": "숙어",
+   "ko": "~하기로 되어 있다",
+   "ex": [
+    "You weren't supposed to tell anyone!",
+    "아무한테도 말하면 안 되는 거였잖아!"
+   ],
+   "find": "supposed to",
+   "i": 53,
+   "a": "12cc0b1a8cdb.m4a",
+   "xa": "c0a2bdf9657c.m4a",
+   "ab": "f56be30e5f1f.m4a",
+   "xab": "47ed9b07eaf0.m4a"
+  },
+  {
+   "w": "liar",
+   "ipa": "/ˈlaɪər/",
+   "pos": "명사",
+   "ko": "거짓말쟁이",
+   "ex": [
+    "I'm a terrible liar. My face shows everything.",
+    "저는 거짓말을 정말 못해요. 얼굴에 다 드러나요."
+   ],
+   "i": 70,
+   "a": "61cb7dae38f2.m4a",
+   "xa": "cc4bff858573.m4a",
+   "ab": "24338a2912d5.m4a",
+   "xab": "d784a8c01f0e.m4a"
+  },
+  {
+   "w": "hold in",
+   "ipa": "/hoʊld ɪn/",
+   "pos": "동사구",
+   "ko": "(감정 등을) 참다, 억누르다",
+   "ex": [
+    "It's hard to hold in a secret.",
+    "비밀을 참고 있기는 힘들어요."
+   ],
+   "find": "hold(ing)? in",
+   "i": 72,
+   "a": "e4406c8bd303.m4a",
+   "xa": "160f9c687ddd.m4a",
+   "ab": "909cccffb9cf.m4a",
+   "xab": "08707b812d5d.m4a"
+  },
+  {
+   "w": "You can tell from",
+   "ipa": "/juː kæn tel frəm/",
+   "pos": "표현",
+   "ko": "~을 보면 알 수 있다",
+   "ex": [
+    "You can tell from her face that she's tired.",
+    "얼굴을 보면 그녀가 피곤하다는 걸 알 수 있어요."
+   ],
+   "find": "tell from",
+   "i": 75,
+   "a": "e412370fa9f8.m4a",
+   "xa": "bd9e4614eba1.m4a",
+   "ab": "108e1f97987b.m4a",
+   "xab": "8cbbb146f694.m4a"
+  }
+ ]
+}

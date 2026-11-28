@@ -5,6 +5,7 @@ batch.json = { "<videoId>": [ [단어, 발음기호, 품사, 뜻, 예문EN, 예�
 - 영상 자막에서 단어가 처음 나오는 문장을 찾아 "영상 속 문장"(i)으로 연결한다.
 - 찾을 정규식을 생략하면 단어 그대로 찾는다 (대소문자 무시).
 - 결과: data/vocab/<videoId>.json
+  이미 있는 단어장에 더한다 (같은 단어는 새 내용으로 바꿈). 영상에 나오는 순서대로 정렬.
 """
 import json, os, re, sys
 
@@ -13,6 +14,8 @@ batch = json.load(open(sys.argv[1], encoding="utf-8"))
 bad = 0
 for vid, rows in batch.items():
     S = json.load(open(f"{APP}/data/subs/{vid}.json", encoding="utf-8"))["sentences"]
+    out = f"{APP}/data/vocab/{vid}.json"
+    old = json.load(open(out, encoding="utf-8"))["words"] if os.path.exists(out) else []
     words = []
     for r in rows:
         w, ipa, pos, ko, ex_en, ex_ko = r[:6]
@@ -30,8 +33,11 @@ for vid, rows in batch.items():
         if i is not None:
             d["i"] = i
         words.append(d)
+    new_keys = {w["w"].lower() for w in words}
+    words = [w for w in old if w["w"].lower() not in new_keys] + words
+    words.sort(key=lambda w: w.get("i", 10**6))
     os.makedirs(f"{APP}/data/vocab", exist_ok=True)
-    with open(f"{APP}/data/vocab/{vid}.json", "w", encoding="utf-8") as f:
+    with open(out, "w", encoding="utf-8") as f:
         json.dump({"videoId": vid, "words": words}, f, ensure_ascii=False, indent=1)
     print(f"✓ {vid}: {len(words)}단어")
 print("못 찾은 단어:", bad)

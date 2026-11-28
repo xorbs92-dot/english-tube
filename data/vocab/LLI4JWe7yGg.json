@@ -1,0 +1,206 @@
+{
+ "videoId": "LLI4JWe7yGg",
+ "words": [
+  {
+   "w": "breathless",
+   "ipa": "/ˈbreθləs/",
+   "pos": "형용사",
+   "ko": "숨이 찬",
+   "ex": [
+    "I was breathless after climbing the stairs.",
+    "계단을 올라가고 나서 숨이 찼어요."
+   ],
+   "i": 2,
+   "a": "aefa1cc8370d.m4a",
+   "xa": "0006262a2b5d.m4a",
+   "ab": "3a0c8e39403c.m4a",
+   "xab": "7fa273ccb273.m4a"
+  },
+  {
+   "w": "a wake-up call",
+   "ipa": "/ə ˈweɪk ʌp kɔːl/",
+   "pos": "숙어",
+   "ko": "경각심을 일깨우는 일, 경고 신호",
+   "ex": [
+    "The heart attack was a wake-up call for him to stop smoking.",
+    "심장마비는 그에게 담배를 끊으라는 경고였어요."
+   ],
+   "find": "wake-up call",
+   "i": 4,
+   "a": "24337cb1c236.m4a",
+   "xa": "f0209ecac509.m4a",
+   "ab": "eee4dbda152f.m4a",
+   "xab": "c6039fd47b00.m4a"
+  },
+  {
+   "w": "set my alarm",
+   "ipa": "/set maɪ əˈlɑːrm/",
+   "pos": "표현",
+   "ko": "알람을 맞추다",
+   "ex": [
+    "I set my alarm for 6 a.m.",
+    "알람을 아침 6시에 맞췄어요."
+   ],
+   "find": "set (my|an|the) alarm",
+   "i": 5,
+   "a": "064dddc33db3.m4a",
+   "xa": "733baaf8c700.m4a",
+   "ab": "5b877484f8da.m4a",
+   "xab": "26174f639a64.m4a"
+  },
+  {
+   "w": "get out of bed",
+   "ipa": "/ɡet aʊt əv bed/",
+   "pos": "표현",
+   "ko": "잠자리에서 일어나다",
+   "ex": [
+    "It's hard to get out of bed on cold mornings.",
+    "추운 아침엔 일어나기가 힘들어요."
+   ],
+   "find": "got out of bed|get out of bed",
+   "i": 5,
+   "a": "7eb967f7aedf.m4a",
+   "xa": "f4efd834a83e.m4a",
+   "ab": "f54801d015cc.m4a",
+   "xab": "b7845e5afedb.m4a"
+  },
+  {
+   "w": "current situation",
+   "ipa": "/ˈkɜːrənt ˌsɪtʃuˈeɪʃən/",
+   "pos": "명사",
+   "ko": "현재 상황",
+   "ex": [
+    "We need to change our current situation.",
+    "우리는 지금 상황을 바꿔야 해요."
+   ],
+   "i": 6,
+   "a": "332647a6c599.m4a",
+   "xa": "a57f71228b41.m4a",
+   "ab": "936c64e84cf2.m4a",
+   "xab": "1f23d528c29d.m4a"
+  },
+  {
+   "w": "get worse",
+   "ipa": "/ɡet wɜːrs/",
+   "pos": "표현",
+   "ko": "더 나빠지다",
+   "ex": [
+    "Take some medicine before your cold gets worse.",
+    "감기가 더 심해지기 전에 약을 먹어."
+   ],
+   "find": "gets? (any )?worse|getting (any )?worse",
+   "i": 6,
+   "a": "aa5486afa638.m4a",
+   "xa": "7b303d8b7be3.m4a",
+   "ab": "deb1edad0be2.m4a",
+   "xab": "e719f7d72337.m4a"
+  },
+  {
+   "w": "unfit",
+   "ipa": "/ʌnˈfɪt/",
+   "pos": "형용사",
+   "ko": "몸이 건강하지 않은, 체력이 약한",
+   "ex": [
+    "I'm so unfit. I can't run for five minutes.",
+    "체력이 너무 약해서 5분도 못 뛰어요."
+   ],
+   "i": 8,
+   "a": "3814628e6b7e.m4a",
+   "xa": "ba52fb1976fa.m4a",
+   "ab": "d9e9fd402843.m4a",
+   "xab": "0c81eb0685dd.m4a"
+  },
+  {
+   "w": "move with the times",
+   "ipa": "/muːv wɪð ðə taɪmz/",
+   "pos": "숙어",
+   "ko": "시대의 흐름을 따르다",
+   "ex": [
+    "Companies have to move with the times.",
+    "회사들은 시대 변화에 맞춰야 해요."
+   ],
+   "find": "move with (the )?times",
+   "i": 10,
+   "a": "eb1faea9131b.m4a",
+   "xa": "7bef3f148581.m4a",
+   "ab": "06f349e371b1.m4a",
+   "xab": "26fb17885ce0.m4a"
+  },
+  {
+   "w": "fashionable",
+   "ipa": "/ˈfæʃənəbəl/",
+   "pos": "형용사",
+   "ko": "유행하는",
+   "ex": [
+    "She always wears fashionable clothes.",
+    "그녀는 늘 유행하는 옷을 입어요."
+   ],
+   "i": 10,
+   "a": "9b96cd914c24.m4a",
+   "xa": "7d0f9d7c1574.m4a",
+   "ab": "1f0229559069.m4a",
+   "xab": "7c53505c0284.m4a"
+  },
+  {
+   "w": "climate change",
+   "ipa": "/ˈklaɪmət tʃeɪndʒ/",
+   "pos": "명사",
+   "ko": "기후 변화",
+   "ex": [
+    "Climate change affects everyone.",
+    "기후 변화는 모두에게 영향을 줘요."
+   ],
+   "i": 11,
+   "a": "cba21097f4d6.m4a",
+   "xa": "a6d4a42e8554.m4a",
+   "ab": "232bf7a4348f.m4a",
+   "xab": "22df95b43570.m4a"
+  },
+  {
+   "w": "punctual",
+   "ipa": "/ˈpʌŋktʃuəl/",
+   "pos": "형용사",
+   "ko": "시간을 잘 지키는",
+   "ex": [
+    "Please be punctual for the meeting.",
+    "회의 시간을 꼭 지켜 주세요."
+   ],
+   "i": 17,
+   "a": "d667c330c93e.m4a",
+   "xa": "6daf15695b1f.m4a",
+   "ab": "87212066e130.m4a",
+   "xab": "5e14f6bf741c.m4a"
+  },
+  {
+   "w": "get the sack",
+   "ipa": "/ɡet ðə sæk/",
+   "pos": "숙어",
+   "ko": "해고당하다",
+   "ex": [
+    "If you keep being late, you'll get the sack.",
+    "계속 늦으면 잘릴 거야."
+   ],
+   "find": "get the sack",
+   "i": 17,
+   "a": "e3b74fc82277.m4a",
+   "xa": "b54dc56af6ed.m4a",
+   "ab": "cc2d528c2dad.m4a",
+   "xab": "61e47970158d.m4a"
+  },
+  {
+   "w": "get fit",
+   "ipa": "/ɡet fɪt/",
+   "pos": "숙어",
+   "ko": "체력을 기르다",
+   "ex": [
+    "I want to get fit before summer.",
+    "여름 전에 체력을 기르고 싶어요."
+   ],
+   "i": 20,
+   "a": "59a86937fca2.m4a",
+   "xa": "f670817095b0.m4a",
+   "ab": "b7c6cda616af.m4a",
+   "xab": "907b87f4dd7e.m4a"
+  }
+ ]
+}

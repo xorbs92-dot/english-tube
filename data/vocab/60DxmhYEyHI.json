@@ -1,0 +1,302 @@
+{
+ "videoId": "60DxmhYEyHI",
+ "words": [
+  {
+   "w": "embarrassed",
+   "ipa": "/ɪmˈbærəst/",
+   "pos": "형용사",
+   "ko": "창피한, 당황한",
+   "ex": [
+    "I felt so embarrassed when I fell over.",
+    "넘어졌을 때 너무 창피했어요."
+   ],
+   "i": 2,
+   "a": "8d27f0404943.m4a",
+   "xa": "600e43051a4e.m4a",
+   "ab": "af0ccd0ceadb.m4a",
+   "xab": "c408e3f127b6.m4a"
+  },
+  {
+   "w": "frequently",
+   "ipa": "/ˈfriːkwəntli/",
+   "pos": "부사",
+   "ko": "자주, 빈번히",
+   "ex": [
+    "I frequently forget my keys.",
+    "저는 자주 열쇠를 잊어버려요."
+   ],
+   "i": 4,
+   "a": "f1e72348be04.m4a",
+   "xa": "b0eee3183524.m4a",
+   "ab": "315f11906623.m4a",
+   "xab": "d6576220f340.m4a"
+  },
+  {
+   "w": "have a habit of",
+   "ipa": "/hæv ə ˈhæbɪt əv/",
+   "pos": "숙어",
+   "ko": "~하는 버릇이 있다",
+   "ex": [
+    "He has a habit of biting his nails.",
+    "그는 손톱을 물어뜯는 버릇이 있어요."
+   ],
+   "find": "ha(ve|s) a habit of",
+   "i": 6,
+   "a": "6e162d91edf8.m4a",
+   "xa": "7e2f7ef86c54.m4a",
+   "ab": "e7e8ff8f79ef.m4a",
+   "xab": "60a0f8468058.m4a"
+  },
+  {
+   "w": "wave at",
+   "ipa": "/weɪv æt/",
+   "pos": "동사구",
+   "ko": "~에게 손을 흔들다",
+   "ex": [
+    "The kids waved at me from the bus.",
+    "아이들이 버스에서 나에게 손을 흔들었어요."
+   ],
+   "find": "wav(e|ed|ing) (at|back)",
+   "i": 6,
+   "a": "1027305c12a7.m4a",
+   "xa": "8b95dc2bfd0a.m4a",
+   "ab": "ef2c69c3ea22.m4a",
+   "xab": "865c4b1f7b41.m4a"
+  },
+  {
+   "w": "I can't wait",
+   "ipa": "/aɪ kænt weɪt/",
+   "pos": "표현",
+   "ko": "너무 기대돼, 빨리 ~하고 싶어",
+   "ex": [
+    "I can't wait to see you!",
+    "빨리 보고 싶어!"
+   ],
+   "find": "can't wait",
+   "i": 8,
+   "a": "ec14bd7028a5.m4a",
+   "xa": "6b0830e351ec.m4a",
+   "ab": "a12da9e7f0d3.m4a",
+   "xab": "42c91f079201.m4a"
+  },
+  {
+   "w": "awkward",
+   "ipa": "/ˈɔːkwərd/",
+   "pos": "형용사",
+   "ko": "어색한, 곤란한",
+   "ex": [
+    "There was an awkward silence.",
+    "어색한 침묵이 흘렀어요."
+   ],
+   "i": 10,
+   "a": "3f6d5fdf6ed9.m4a",
+   "xa": "f165c7a7b3a9.m4a",
+   "ab": "13c4fd774530.m4a",
+   "xab": "0e94b8a6212c.m4a"
+  },
+  {
+   "w": "in particular",
+   "ipa": "/ɪn pərˈtɪkjələr/",
+   "pos": "숙어",
+   "ko": "특히",
+   "ex": [
+    "I love Italian food, pasta in particular.",
+    "이탈리아 음식, 특히 파스타를 좋아해요."
+   ],
+   "find": "in particular|particular occasion",
+   "i": 14,
+   "a": "262ea9141839.m4a",
+   "xa": "d05849224373.m4a",
+   "ab": "38a9fedfc92c.m4a",
+   "xab": "9d9db01ab8ea.m4a"
+  },
+  {
+   "w": "realise",
+   "ipa": "/ˈriːəlaɪz/",
+   "pos": "동사",
+   "ko": "깨닫다, 알아차리다",
+   "ex": [
+    "I realised I'd left my phone at home.",
+    "휴대폰을 집에 두고 온 걸 깨달았어요."
+   ],
+   "find": "realis(e|ed)",
+   "i": 19,
+   "a": "0fcb6051fa7c.m4a",
+   "xa": "a1d89a09d723.m4a",
+   "ab": "cd5aa6d453ce.m4a",
+   "xab": "370f23527722.m4a"
+  },
+  {
+   "w": "there was nowhere to hide",
+   "ipa": "/ðer wəz ˈnoʊwer tə haɪd/",
+   "pos": "표현",
+   "ko": "숨을 데가 없었다",
+   "ex": [
+    "Everyone was looking at me and there was nowhere to hide.",
+    "모두 나를 보고 있었고 숨을 데가 없었어요."
+   ],
+   "find": "nowhere to hide",
+   "i": 23,
+   "a": "414714af1ae4.m4a",
+   "xa": "ecca52867b39.m4a",
+   "ab": "bbcefb703cd8.m4a",
+   "xab": "34b9fe7a6071.m4a"
+  },
+  {
+   "w": "Oh dear.",
+   "ipa": "/oʊ dɪr/",
+   "pos": "감탄사",
+   "ko": "아이고, 저런",
+   "ex": [
+    "Oh dear, I've spilled my coffee.",
+    "아이고, 커피를 쏟았네."
+   ],
+   "find": "oh dear",
+   "i": 26,
+   "a": "88ad8b469deb.m4a",
+   "xa": "544661cab981.m4a",
+   "ab": "e6d49e81710d.m4a",
+   "xab": "adca674936c6.m4a"
+  },
+  {
+   "w": "end up",
+   "ipa": "/end ʌp/",
+   "pos": "동사구",
+   "ko": "결국 ~하게 되다",
+   "ex": [
+    "We ended up staying until midnight.",
+    "결국 자정까지 있게 됐어요."
+   ],
+   "find": "end(ed)? up",
+   "i": 34,
+   "a": "21d7e2e462af.m4a",
+   "xa": "09f92c220924.m4a",
+   "ab": "9f1acf584a43.m4a",
+   "xab": "5fc46d9de016.m4a"
+  },
+  {
+   "w": "go red",
+   "ipa": "/ɡoʊ red/",
+   "pos": "표현",
+   "ko": "얼굴이 빨개지다",
+   "ex": [
+    "I always go red when I speak in public.",
+    "사람들 앞에서 말하면 늘 얼굴이 빨개져요."
+   ],
+   "find": "go(ing)? red",
+   "i": 39,
+   "a": "470fe572658f.m4a",
+   "xa": "fc9fe67a5046.m4a",
+   "ab": "9d3c391da001.m4a",
+   "xab": "ef9cfafc4a42.m4a"
+  },
+  {
+   "w": "blush",
+   "ipa": "/blʌʃ/",
+   "pos": "동사",
+   "ko": "얼굴이 빨개지다",
+   "ex": [
+    "She blushed when he smiled at her.",
+    "그가 웃어 주자 그녀는 얼굴이 빨개졌어요."
+   ],
+   "find": "blush(ed)?",
+   "i": 40,
+   "a": "137df92a6e4c.m4a",
+   "xa": "0db34e7a8a07.m4a",
+   "ab": "0f55df33e6f0.m4a",
+   "xab": "76499faaf24b.m4a"
+  },
+  {
+   "w": "mortified",
+   "ipa": "/ˈmɔːrtɪfaɪd/",
+   "pos": "형용사",
+   "ko": "몹시 창피한",
+   "ex": [
+    "I was mortified when my phone rang in the cinema.",
+    "영화관에서 전화가 울렸을 때 너무 창피했어요."
+   ],
+   "i": 52,
+   "a": "2035c560e88c.m4a",
+   "xa": "f0935b22fdf9.m4a",
+   "ab": "a9db2a66cc74.m4a",
+   "xab": "dff4dee81eb0.m4a"
+  },
+  {
+   "w": "pick out",
+   "ipa": "/pɪk aʊt/",
+   "pos": "동사구",
+   "ko": "고르다",
+   "ex": [
+    "Can you help me pick out a dress?",
+    "드레스 고르는 것 좀 도와줄래?"
+   ],
+   "i": 56,
+   "a": "cb25401d009c.m4a",
+   "xa": "eb2e2d9d7424.m4a",
+   "ab": "5e8508aba6b4.m4a",
+   "xab": "128a695268c4.m4a"
+  },
+  {
+   "w": "in case",
+   "ipa": "/ɪn keɪs/",
+   "pos": "숙어",
+   "ko": "~할 경우에 대비해서",
+   "ex": [
+    "Take an umbrella in case it rains.",
+    "비 올지 모르니 우산 가져가."
+   ],
+   "i": 68,
+   "a": "09890660ce3e.m4a",
+   "xa": "c8740b24425a.m4a",
+   "ab": "ea56f59537a8.m4a",
+   "xab": "ccd62cb87603.m4a"
+  },
+  {
+   "w": "cringe",
+   "ipa": "/krɪndʒ/",
+   "pos": "동사·형용사",
+   "ko": "(창피해서) 오그라들다; 오글거리는",
+   "ex": [
+    "I cringe when I watch my old videos.",
+    "옛날 영상을 보면 오그라들어요."
+   ],
+   "find": "cring(e|ing)",
+   "i": 71,
+   "a": "63c0ee2cceac.m4a",
+   "xa": "b461d35de9c7.m4a",
+   "ab": "c766af719979.m4a",
+   "xab": "24c3ac559e6e.m4a"
+  },
+  {
+   "w": "feel small",
+   "ipa": "/fiːl smɔːl/",
+   "pos": "숙어",
+   "ko": "작아지는 기분이다, 초라하게 느끼다",
+   "ex": [
+    "He made me feel small in front of everyone.",
+    "그는 모두 앞에서 나를 초라하게 만들었어요."
+   ],
+   "find": "felt really small|feel small",
+   "i": 80,
+   "a": "45553b6c6504.m4a",
+   "xa": "16697ba7c14a.m4a",
+   "ab": "d433cba12ca8.m4a",
+   "xab": "d9a32c72aba4.m4a"
+  },
+  {
+   "w": "swear word",
+   "ipa": "/swer wɜːrd/",
+   "pos": "명사",
+   "ko": "욕설",
+   "ex": [
+    "Please don't use swear words in class.",
+    "수업 중에 욕은 하지 마세요."
+   ],
+   "i": 83,
+   "a": "0f46c9189785.m4a",
+   "xa": "51e058acb063.m4a",
+   "ab": "25f89e22f0fc.m4a",
+   "xab": "8f97706ff236.m4a"
+  }
+ ]
+}

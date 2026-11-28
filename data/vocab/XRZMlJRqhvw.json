@@ -1,0 +1,206 @@
+{
+ "videoId": "XRZMlJRqhvw",
+ "words": [
+  {
+   "w": "support",
+   "ipa": "/səˈpɔːrt/",
+   "pos": "명사",
+   "ko": "응원, 지지",
+   "ex": [
+    "Thanks for your support. I couldn't do it without you.",
+    "응원해 줘서 고마워. 너 없이는 못 했을 거야."
+   ],
+   "i": 2,
+   "a": "47e326a73f24.m4a",
+   "xa": "9c921ae4855f.m4a",
+   "ab": "9eed4e846b61.m4a",
+   "xab": "f666a668cc39.m4a"
+  },
+  {
+   "w": "fit",
+   "ipa": "/fɪt/",
+   "pos": "형용사",
+   "ko": "(몸이) 건강한, 체력이 좋은",
+   "ex": [
+    "She runs every morning, so she's very fit.",
+    "그녀는 매일 아침 달려서 체력이 아주 좋아요."
+   ],
+   "i": 4,
+   "a": "a1f6ee429c99.m4a",
+   "xa": "d3179b01d3de.m4a",
+   "ab": "4fb2f196d8b4.m4a",
+   "xab": "cad7eebdee19.m4a"
+  },
+  {
+   "w": "training",
+   "ipa": "/ˈtreɪnɪŋ/",
+   "pos": "명사",
+   "ko": "훈련, 연습",
+   "ex": [
+    "He hasn't done much training for the race.",
+    "그는 경주를 위한 연습을 별로 안 했어요."
+   ],
+   "i": 4,
+   "a": "f101a17c6766.m4a",
+   "xa": "5e8878390d2e.m4a",
+   "ab": "b2c551baa122.m4a",
+   "xab": "fd4fa1c43673.m4a"
+  },
+  {
+   "w": "a walk in the park",
+   "ipa": "/ə wɔːk ɪn ðə pɑːrk/",
+   "pos": "숙어",
+   "ko": "식은 죽 먹기, 아주 쉬운 일",
+   "ex": [
+    "Don't worry, the test will be a walk in the park.",
+    "걱정 마, 시험은 식은 죽 먹기일 거야."
+   ],
+   "find": "(a|no) walk in the park",
+   "i": 5,
+   "a": "c53087d2fe00.m4a",
+   "xa": "6daabf346ed8.m4a",
+   "ab": "dce77620616a.m4a",
+   "xab": "218cbe4da9dc.m4a"
+  },
+  {
+   "w": "have no intention of",
+   "ipa": "/hæv noʊ ɪnˈtenʃən əv/",
+   "pos": "숙어",
+   "ko": "~할 생각이 전혀 없다",
+   "ex": [
+    "I have no intention of quitting my job.",
+    "나는 일을 그만둘 생각이 전혀 없어."
+   ],
+   "find": "ha(ve|s) no intention of",
+   "i": 7,
+   "a": "863b967954ee.m4a",
+   "xa": "91733f7dc0fe.m4a",
+   "ab": "07d5bb8698cf.m4a",
+   "xab": "23bd99abe35b.m4a"
+  },
+  {
+   "w": "especially",
+   "ipa": "/ɪˈspeʃəli/",
+   "pos": "부사",
+   "ko": "특히",
+   "ex": [
+    "I love fruit, especially strawberries.",
+    "저는 과일을 좋아해요, 특히 딸기요."
+   ],
+   "i": 7,
+   "a": "741dc40c7055.m4a",
+   "xa": "46884936ff30.m4a",
+   "ab": "715456806c9a.m4a",
+   "xab": "6b23d36c8c0c.m4a"
+  },
+  {
+   "w": "compared to",
+   "ipa": "/kəmˈperd tə/",
+   "pos": "표현",
+   "ko": "~에 비해, ~와 비교하면",
+   "ex": [
+    "Compared to London, my town is very quiet.",
+    "런던에 비하면 우리 동네는 아주 조용해요."
+   ],
+   "find": "compared (to|with)",
+   "i": 7,
+   "a": "99841a6d80c1.m4a",
+   "xa": "bbbc1770cd66.m4a",
+   "ab": "cd84b21a6df5.m4a",
+   "xab": "82ca73ab0863.m4a"
+  },
+  {
+   "w": "be about to",
+   "ipa": "/bi əˈbaʊt tə/",
+   "pos": "숙어",
+   "ko": "막 ~하려던 참이다",
+   "ex": [
+    "The movie is about to start. Hurry up!",
+    "영화가 막 시작하려고 해. 서둘러!"
+   ],
+   "find": "(is|are|am|was|'s) just about to|about to",
+   "i": 8,
+   "a": "9c9052e72cef.m4a",
+   "xa": "3127ae056234.m4a",
+   "ab": "cb0e775ed69f.m4a",
+   "xab": "939bec62372f.m4a"
+  },
+  {
+   "w": "by the time",
+   "ipa": "/baɪ ðə taɪm/",
+   "pos": "표현",
+   "ko": "~할 때쯤에는",
+   "ex": [
+    "By the time you get here, I'll have finished dinner.",
+    "네가 여기 올 때쯤엔 난 저녁을 다 먹었을 거야."
+   ],
+   "i": 9,
+   "a": "e28c7a21e292.m4a",
+   "xa": "973a22205d4f.m4a",
+   "ab": "1f6cb3ad6060.m4a",
+   "xab": "00af9dee81a5.m4a"
+  },
+  {
+   "w": "trek",
+   "ipa": "/trek/",
+   "pos": "동사",
+   "ko": "(오래 힘들게) 걷다, 트레킹하다",
+   "ex": [
+    "We trekked through the mountains for five days.",
+    "우리는 5일 동안 산을 트레킹했어요."
+   ],
+   "find": "trek(ked|king|s)?",
+   "i": 11,
+   "a": "6e601ce0a4dd.m4a",
+   "xa": "140bdf383330.m4a",
+   "ab": "d5ec0cf2ee94.m4a",
+   "xab": "80cffd66ae31.m4a"
+  },
+  {
+   "w": "That's a shame.",
+   "ipa": "/ðæts ə ʃeɪm/",
+   "pos": "표현",
+   "ko": "그거 아쉽네요, 안됐네요",
+   "ex": [
+    "You can't come to the party? That's a shame.",
+    "파티에 못 온다고? 아쉽다."
+   ],
+   "i": 17,
+   "a": "019ccf3ceaa5.m4a",
+   "xa": "58bfdfef8d4f.m4a",
+   "ab": "027a7a3159a9.m4a",
+   "xab": "c89e2d39e9cf.m4a"
+  },
+  {
+   "w": "park an idea",
+   "ipa": "/pɑːrk ən aɪˈdiːə/",
+   "pos": "숙어",
+   "ko": "(생각·계획을) 일단 보류하다",
+   "ex": [
+    "Let's park that idea and talk about it next week.",
+    "그 생각은 일단 접어 두고 다음 주에 얘기하자."
+   ],
+   "find": "park that idea|park (an|the) idea",
+   "i": 20,
+   "a": "8845d34e8557.m4a",
+   "xa": "25adcd36b848.m4a",
+   "ab": "9f2a7c637afc.m4a",
+   "xab": "eba6296f892f.m4a"
+  },
+  {
+   "w": "keep fit",
+   "ipa": "/kiːp fɪt/",
+   "pos": "숙어",
+   "ko": "건강을 유지하다",
+   "ex": [
+    "I go swimming twice a week to keep fit.",
+    "저는 건강을 유지하려고 일주일에 두 번 수영해요."
+   ],
+   "i": 20,
+   "a": "d9f96077eabc.m4a",
+   "xa": "f215189707a6.m4a",
+   "ab": "6cc2afef0448.m4a",
+   "xab": "c03e52ada29b.m4a"
+  }
+ ]
+}

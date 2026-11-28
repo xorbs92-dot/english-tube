@@ -1,0 +1,223 @@
+{
+ "videoId": "m7IlyBEyi3c",
+ "words": [
+  {
+   "w": "far too much",
+   "ipa": "/fɑːr tuː mʌtʃ/",
+   "pos": "표현",
+   "ko": "너무 지나치게 많이",
+   "ex": [
+    "I spend far too much time on my phone.",
+    "휴대폰에 시간을 너무 많이 써요."
+   ],
+   "i": 5,
+   "a": "f63e037b01b8.m4a",
+   "xa": "0735bef8b785.m4a",
+   "ab": "1529b1ee6965.m4a",
+   "xab": "0c48c4efee36.m4a"
+  },
+  {
+   "w": "You're not alone.",
+   "ipa": "/jʊr nɑːt əˈloʊn/",
+   "pos": "표현",
+   "ko": "너만 그런 게 아니야",
+   "ex": [
+    "Feeling nervous? You're not alone.",
+    "긴장돼? 너만 그런 거 아니야."
+   ],
+   "find": "(not|you're) alone",
+   "i": 6,
+   "a": "dc44ddc2ab3a.m4a",
+   "xa": "b140c997ff45.m4a",
+   "ab": "77d0d058c695.m4a",
+   "xab": "fd73fce8260d.m4a"
+  },
+  {
+   "w": "device",
+   "ipa": "/dɪˈvaɪs/",
+   "pos": "명사",
+   "ko": "기기, 장치",
+   "ex": [
+    "Please turn off all devices.",
+    "모든 기기를 꺼 주세요."
+   ],
+   "find": "devices?",
+   "i": 9,
+   "a": "4ed3bc0f5744.m4a",
+   "xa": "92b22000c56e.m4a",
+   "ab": "1da9e0e89590.m4a",
+   "xab": "a36184037dcc.m4a"
+  },
+  {
+   "w": "ban",
+   "ipa": "/bæn/",
+   "pos": "동사",
+   "ko": "금지하다",
+   "ex": [
+    "The school banned phones in class.",
+    "학교가 수업 중 휴대폰을 금지했어요."
+   ],
+   "find": "bann?ed",
+   "i": 11,
+   "a": "67a199d10725.m4a",
+   "xa": "220252f30208.m4a",
+   "ab": "f930fb7e761b.m4a",
+   "xab": "7156b46e93e5.m4a"
+  },
+  {
+   "w": "consider",
+   "ipa": "/kənˈsɪdər/",
+   "pos": "동사",
+   "ko": "고려하다, 검토하다",
+   "ex": [
+    "We're considering moving to the city.",
+    "우리는 도시로 이사 가는 걸 고려 중이에요."
+   ],
+   "find": "consider(ing)?",
+   "i": 11,
+   "a": "3f72b201ebf1.m4a",
+   "xa": "69d05f82bb75.m4a",
+   "ab": "4ef022857f0b.m4a",
+   "xab": "99cb2c035efc.m4a"
+  },
+  {
+   "w": "measure",
+   "ipa": "/ˈmeʒər/",
+   "pos": "명사",
+   "ko": "조치, 대책",
+   "ex": [
+    "The government took new safety measures.",
+    "정부는 새로운 안전 조치를 취했어요."
+   ],
+   "find": "measures",
+   "i": 11,
+   "a": "adfdd5333d1b.m4a",
+   "xa": "133328ab4aa4.m4a",
+   "ab": "f86ee6dd40e6.m4a",
+   "xab": "7d47e4dcda49.m4a"
+  },
+  {
+   "w": "intentional",
+   "ipa": "/ɪnˈtenʃənəl/",
+   "pos": "형용사",
+   "ko": "의도적인, 신중히 계획한",
+   "ex": [
+    "Be intentional about how you spend your time.",
+    "시간을 어떻게 쓸지 의도적으로 생각하세요."
+   ],
+   "i": 23,
+   "a": "66952e95f994.m4a",
+   "xa": "6d04bdf150c2.m4a",
+   "ab": "82cdd4efe5e1.m4a",
+   "xab": "b1eb92912b86.m4a"
+  },
+  {
+   "w": "the bar needs to be higher",
+   "ipa": "/ðə bɑːr niːdz tə bi ˈhaɪər/",
+   "pos": "숙어",
+   "ko": "기준을 더 높여야 한다",
+   "ex": [
+    "For a school this good, the bar needs to be higher.",
+    "이렇게 좋은 학교라면 기준을 더 높여야 해요."
+   ],
+   "find": "the bar (absolutely )?needs to be higher|set the bar|the bar is low",
+   "i": 24,
+   "a": "0417a46c4ac0.m4a",
+   "xa": "919776580ce2.m4a",
+   "ab": "4baa7747d282.m4a",
+   "xab": "1eb7028a9ae7.m4a"
+  },
+  {
+   "w": "enable",
+   "ipa": "/ɪˈneɪbəl/",
+   "pos": "동사",
+   "ko": "가능하게 하다",
+   "ex": [
+    "The internet enables us to work from home.",
+    "인터넷 덕분에 재택근무가 가능해요."
+   ],
+   "i": 25,
+   "a": "54a948afa4d4.m4a",
+   "xa": "454f2af688e1.m4a",
+   "ab": "0f625f973339.m4a",
+   "xab": "ef2984e89b1a.m4a"
+  },
+  {
+   "w": "eager",
+   "ipa": "/ˈiːɡər/",
+   "pos": "형용사",
+   "ko": "몹시 ~하고 싶어 하는, 열망하는",
+   "ex": [
+    "The kids were eager to open their presents.",
+    "아이들은 선물을 뜯어보고 싶어 안달이었어요."
+   ],
+   "i": 38,
+   "a": "01399a1ce90e.m4a",
+   "xa": "837971c4d8f8.m4a",
+   "ab": "d6a6fcb74f2b.m4a",
+   "xab": "4955be8ea0f0.m4a"
+  },
+  {
+   "w": "realistic",
+   "ipa": "/ˌriːəˈlɪstɪk/",
+   "pos": "형용사",
+   "ko": "현실적인",
+   "ex": [
+    "Set realistic goals.",
+    "현실적인 목표를 세우세요."
+   ],
+   "i": 39,
+   "a": "77c948947054.m4a",
+   "xa": "9de97a59112c.m4a",
+   "ab": "b6b640d9375d.m4a",
+   "xab": "cdfce2165733.m4a"
+  },
+  {
+   "w": "shift",
+   "ipa": "/ʃɪft/",
+   "pos": "명사·동사",
+   "ko": "(작은) 변화; 바꾸다",
+   "ex": [
+    "A small shift in your routine can help.",
+    "일상에 작은 변화를 주면 도움이 될 수 있어요."
+   ],
+   "find": "shifts?",
+   "i": 39,
+   "a": "6639ba8e12b7.m4a",
+   "xa": "5f986db3a16d.m4a",
+   "ab": "5b6aac21cb58.m4a",
+   "xab": "cfd3be6c5c08.m4a"
+  },
+  {
+   "w": "reduce",
+   "ipa": "/rɪˈduːs/",
+   "pos": "동사",
+   "ko": "줄이다",
+   "ex": [
+    "Try to reduce your sugar intake.",
+    "설탕 섭취를 줄여 보세요."
+   ],
+   "i": 45,
+   "a": "71fa2ddb948a.m4a",
+   "xa": "066a6ea5cadf.m4a",
+   "ab": "d572d2082b4b.m4a",
+   "xab": "079bb24808fd.m4a"
+  },
+  {
+   "w": "set someone up for success",
+   "ipa": "/set ʌp fər səkˈses/",
+   "pos": "숙어",
+   "ko": "~가 성공할 수 있게 준비시키다",
+   "ex": [
+    "Good sleep sets you up for success.",
+    "잘 자면 성공할 준비가 되는 거예요."
+   ],
+   "find": "set(s|ting)? (you|them|someone )?up for",
+   "i": 50,
+   "a": "aef2fe9f66d5.m4a",
+   "xa": "7d7faad5c6f8.m4a",
+   "ab": "90db584b3973.m4a",
+   "xab": "d49363078dfa.m4a"
+  }
+ ]
+}

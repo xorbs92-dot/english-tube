@@ -1,0 +1,194 @@
+{
+ "videoId": "DdIRNtbdKnM",
+ "words": [
+  {
+   "w": "obvious",
+   "ipa": "/ˈɑːbviəs/",
+   "pos": "형용사",
+   "ko": "명백한, 뻔한",
+   "ex": [
+    "Isn't it obvious? She likes you!",
+    "뻔하지 않아? 그녀가 너 좋아하잖아!"
+   ],
+   "i": 2,
+   "a": "66653064ab5b.m4a",
+   "xa": "14a9f2de0157.m4a",
+   "ab": "806947c96240.m4a",
+   "xab": "120a9f34d3ec.m4a"
+  },
+  {
+   "w": "wave",
+   "ipa": "/weɪv/",
+   "pos": "동사",
+   "ko": "흔들다",
+   "ex": [
+    "She was waving a piece of paper.",
+    "그녀는 종이 한 장을 흔들고 있었어요."
+   ],
+   "find": "wav(e|ing)",
+   "i": 3,
+   "a": "41dff6a95aa2.m4a",
+   "xa": "35cd763b9569.m4a",
+   "ab": "850ae6b84b2b.m4a",
+   "xab": "a69b1fc9ecc2.m4a"
+  },
+  {
+   "w": "be supposed to",
+   "ipa": "/bi səˈpoʊzd tə/",
+   "pos": "숙어",
+   "ko": "~하기로 되어 있다",
+   "ex": [
+    "We're supposed to meet at six.",
+    "우리 6시에 만나기로 했잖아."
+   ],
+   "find": "supposed to",
+   "i": 6,
+   "a": "12cc0b1a8cdb.m4a",
+   "xa": "3c3478b82fa6.m4a",
+   "ab": "f56be30e5f1f.m4a",
+   "xab": "0c6b6ffce594.m4a"
+  },
+  {
+   "w": "just the ticket",
+   "ipa": "/dʒʌst ðə ˈtɪkɪt/",
+   "pos": "숙어",
+   "ko": "딱 필요한 것, 안성맞춤",
+   "ex": [
+    "A hot bath would be just the ticket after a long day.",
+    "긴 하루 끝엔 따뜻한 목욕이 딱이지."
+   ],
+   "find": "just the ticket",
+   "i": 7,
+   "a": "9aa89700f531.m4a",
+   "xa": "b89c33c3035b.m4a",
+   "ab": "6cbb8e63e69c.m4a",
+   "xab": "3de52c27b334.m4a"
+  },
+  {
+   "w": "What a wasted trip!",
+   "ipa": "/wʌt ə ˈweɪstɪd trɪp/",
+   "pos": "표현",
+   "ko": "헛걸음했네!",
+   "ex": [
+    "The shop is closed. What a wasted trip!",
+    "가게가 닫았네. 헛걸음했다!"
+   ],
+   "find": "wasted trip",
+   "i": 11,
+   "a": "cdd20bfd79f4.m4a",
+   "xa": "f81a88c74f06.m4a",
+   "ab": "1c3d2468f7dd.m4a",
+   "xab": "26a90d6f5bac.m4a"
+  },
+  {
+   "w": "my nose is blocked",
+   "ipa": "/maɪ noʊz ɪz blɑːkt/",
+   "pos": "표현",
+   "ko": "코가 막혔다",
+   "ex": [
+    "I've got a cold and my nose is blocked.",
+    "감기에 걸려서 코가 막혔어요."
+   ],
+   "find": "nose (it|is) blocked",
+   "i": 13,
+   "a": "fb5a3e41a56f.m4a",
+   "xa": "588d4d237474.m4a",
+   "ab": "eed14d87a98d.m4a",
+   "xab": "76739c010280.m4a"
+  },
+  {
+   "w": "encourage",
+   "ipa": "/ɪnˈkɜːrɪdʒ/",
+   "pos": "동사",
+   "ko": "장려하다, 북돋우다",
+   "ex": [
+    "The new park will encourage people to exercise.",
+    "새 공원은 사람들이 운동하도록 장려할 거예요."
+   ],
+   "find": "encourag(e|ing)",
+   "i": 14,
+   "a": "5925a8620dfc.m4a",
+   "xa": "a86ef91fbb63.m4a",
+   "ab": "022f60bbca7e.m4a",
+   "xab": "12b53143874b.m4a"
+  },
+  {
+   "w": "generous",
+   "ipa": "/ˈdʒenərəs/",
+   "pos": "형용사",
+   "ko": "후한, 통 큰",
+   "ex": [
+    "That's really generous of you!",
+    "정말 통 크시네요!"
+   ],
+   "i": 22,
+   "a": "c7f67eb0eeae.m4a",
+   "xa": "4f09bc499f7e.m4a",
+   "ab": "047ad50853f2.m4a",
+   "xab": "c6c36ec3c5f5.m4a"
+  },
+  {
+   "w": "afford",
+   "ipa": "/əˈfɔːrd/",
+   "pos": "동사",
+   "ko": "(돈·시간의) 여유가 있다",
+   "ex": [
+    "I can't afford a new car.",
+    "새 차를 살 여유가 없어요."
+   ],
+   "i": 24,
+   "a": "3f420c29c570.m4a",
+   "xa": "ab4e85b628b8.m4a",
+   "ab": "9a0a5258f567.m4a",
+   "xab": "bbde5d9fb4dd.m4a"
+  },
+  {
+   "w": "be about to leave",
+   "ipa": "/bi əˈbaʊt tə liːv/",
+   "pos": "표현",
+   "ko": "막 떠나려 하다",
+   "ex": [
+    "Hurry, the train is about to leave!",
+    "서둘러, 기차가 막 떠나려고 해!"
+   ],
+   "find": "about to leave",
+   "i": 24,
+   "a": "13d5fc7eb8cf.m4a",
+   "xa": "979693c508c0.m4a",
+   "ab": "12017a7e1804.m4a",
+   "xab": "a09c37dcb992.m4a"
+  },
+  {
+   "w": "I'll be off then.",
+   "ipa": "/aɪl bi ɔːf ðen/",
+   "pos": "표현",
+   "ko": "그럼 가 볼게요",
+   "ex": [
+    "It's getting late. I'll be off then.",
+    "늦었네요. 그럼 가 볼게요."
+   ],
+   "find": "I'll be off",
+   "i": 25,
+   "a": "51a08815685f.m4a",
+   "xa": "2c209fd94a2a.m4a",
+   "ab": "d80ab1cf88ad.m4a",
+   "xab": "624c4ef45280.m4a"
+  },
+  {
+   "w": "Phew!",
+   "ipa": "/fjuː/",
+   "pos": "감탄사",
+   "ko": "휴!(안도)",
+   "ex": [
+    "Phew! We made it just in time.",
+    "휴! 겨우 시간 맞춰 왔다."
+   ],
+   "find": "phew",
+   "i": 27,
+   "a": "ad7060179ffd.m4a",
+   "xa": "9ba5557e2a0c.m4a",
+   "ab": "5fe5b155e94b.m4a",
+   "xab": "3d13b345ffe3.m4a"
+  }
+ ]
+}

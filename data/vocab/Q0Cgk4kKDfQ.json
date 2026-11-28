@@ -1,0 +1,221 @@
+{
+ "videoId": "Q0Cgk4kKDfQ",
+ "words": [
+  {
+   "w": "nerd",
+   "ipa": "/nɜːrd/",
+   "pos": "명사",
+   "ko": "범생이, (한 분야에) 빠진 사람",
+   "ex": [
+    "I was a bit of a nerd at school.",
+    "저는 학교 다닐 때 좀 범생이였어요."
+   ],
+   "i": 3,
+   "a": "ed24e77cc1bd.m4a",
+   "xa": "1ca18fcff299.m4a",
+   "ab": "d667facfcf6b.m4a",
+   "xab": "2b729899b642.m4a"
+  },
+  {
+   "w": "It's been a while",
+   "ipa": "/ɪts bɪn ə waɪl/",
+   "pos": "표현",
+   "ko": "꽤 오래됐다",
+   "ex": [
+    "It's been a while since I saw you!",
+    "너 본 지 꽤 오래됐다!"
+   ],
+   "find": "it's been a while",
+   "i": 3,
+   "a": "2958aad19a9b.m4a",
+   "xa": "efa2338eb549.m4a",
+   "ab": "41454c2c4cf5.m4a",
+   "xab": "dafeba8b6e26.m4a"
+  },
+  {
+   "w": "generation",
+   "ipa": "/ˌdʒenəˈreɪʃən/",
+   "pos": "명사",
+   "ko": "세대",
+   "ex": [
+    "My generation grew up without smartphones.",
+    "우리 세대는 스마트폰 없이 자랐어요."
+   ],
+   "i": 7,
+   "a": "b742713f2fad.m4a",
+   "xa": "2444173b71eb.m4a",
+   "ab": "746880a141b5.m4a",
+   "xab": "1ddb0ee12a01.m4a"
+  },
+  {
+   "w": "assessment",
+   "ipa": "/əˈsesmənt/",
+   "pos": "명사",
+   "ko": "평가",
+   "ex": [
+    "Students take an assessment at the end of the year.",
+    "학생들은 학년 말에 평가를 받아요."
+   ],
+   "i": 10,
+   "a": "1d4ae6be28e9.m4a",
+   "xa": "a45556ba15b9.m4a",
+   "ab": "9ff95843fb14.m4a",
+   "xab": "0982d25f8475.m4a"
+  },
+  {
+   "w": "fail",
+   "ipa": "/feɪl/",
+   "pos": "동사",
+   "ko": "(시험에) 떨어지다, 실패하다",
+   "ex": [
+    "I was worried I would fail the exam.",
+    "시험에 떨어질까 봐 걱정했어요."
+   ],
+   "find": "fail(ed)?",
+   "i": 12,
+   "a": "071036befda4.m4a",
+   "xa": "2b3110589135.m4a",
+   "ab": "5c7f1c85d96e.m4a",
+   "xab": "54c0d265001b.m4a"
+  },
+  {
+   "w": "average",
+   "ipa": "/ˈævərɪdʒ/",
+   "pos": "형용사·명사",
+   "ko": "평균(의)",
+   "ex": [
+    "The average score went down.",
+    "평균 점수가 떨어졌어요."
+   ],
+   "i": 19,
+   "a": "075ff4e19f0d.m4a",
+   "xa": "b0595e6ef513.m4a",
+   "ab": "9a2630fd3265.m4a",
+   "xab": "90667a8ce141.m4a"
+  },
+  {
+   "w": "factor",
+   "ipa": "/ˈfæktər/",
+   "pos": "명사",
+   "ko": "요인",
+   "ex": [
+    "Sleep is an important factor in health.",
+    "잠은 건강의 중요한 요인이에요."
+   ],
+   "i": 22,
+   "a": "ed3884118abd.m4a",
+   "xa": "2fbd9cb1076c.m4a",
+   "ab": "454195eb6d3d.m4a",
+   "xab": "2e560057b3ce.m4a"
+  },
+  {
+   "w": "disruption",
+   "ipa": "/dɪsˈrʌpʃən/",
+   "pos": "명사",
+   "ko": "지장, 혼란",
+   "ex": [
+    "The strike caused disruption to trains.",
+    "파업으로 기차 운행에 차질이 생겼어요."
+   ],
+   "find": "disruptions?",
+   "i": 24,
+   "a": "ede3686ec733.m4a",
+   "xa": "7bff1f21a79b.m4a",
+   "ab": "cb856d18bd68.m4a",
+   "xab": "ee516c8dd595.m4a"
+  },
+  {
+   "w": "the elephant in the room",
+   "ipa": "/ðə ˈelɪfənt ɪn ðə ruːm/",
+   "pos": "숙어",
+   "ko": "모두 알지만 말하지 않는 문제",
+   "ex": [
+    "Nobody mentioned the money problem. It was the elephant in the room.",
+    "아무도 돈 문제를 말하지 않았어요. 다들 알지만 말 못 하는 문제였죠."
+   ],
+   "i": 33,
+   "a": "18af4194070c.m4a",
+   "xa": "a727bdb029c9.m4a",
+   "ab": "5f75aed50741.m4a",
+   "xab": "0de447513537.m4a"
+  },
+  {
+   "w": "deteriorate",
+   "ipa": "/dɪˈtɪriəreɪt/",
+   "pos": "동사",
+   "ko": "악화되다",
+   "ex": [
+    "His health deteriorated quickly.",
+    "그의 건강이 빠르게 악화됐어요."
+   ],
+   "find": "deteriorat(e|ing|es|ed)",
+   "i": 34,
+   "a": "0c3eed395b3f.m4a",
+   "xa": "237c3320ea8b.m4a",
+   "ab": "82a99f6fa006.m4a",
+   "xab": "808c45c6b165.m4a"
+  },
+  {
+   "w": "steep drop",
+   "ipa": "/stiːp drɑːp/",
+   "pos": "명사",
+   "ko": "급격한 하락",
+   "ex": [
+    "There was a steep drop in sales.",
+    "매출이 급격히 떨어졌어요."
+   ],
+   "i": 35,
+   "a": "7533c418af18.m4a",
+   "xa": "5ebbb3c579cc.m4a",
+   "ab": "342210b08f41.m4a",
+   "xab": "c6f5ebb24442.m4a"
+  },
+  {
+   "w": "blanket ban",
+   "ipa": "/ˈblæŋkɪt bæn/",
+   "pos": "명사",
+   "ko": "전면 금지",
+   "ex": [
+    "There's a blanket ban on phones in class.",
+    "수업 중 휴대폰은 전면 금지예요."
+   ],
+   "i": 46,
+   "a": "d09d4eeda85c.m4a",
+   "xa": "f2873d30c946.m4a",
+   "ab": "b1d750036f25.m4a",
+   "xab": "db0457bb962e.m4a"
+  },
+  {
+   "w": "scroll",
+   "ipa": "/skroʊl/",
+   "pos": "동사",
+   "ko": "(화면을) 스크롤하다, 넘겨 보다",
+   "ex": [
+    "I scroll through my phone before bed.",
+    "자기 전에 휴대폰을 넘겨 봐요."
+   ],
+   "find": "scroll(s|ing)?",
+   "i": 47,
+   "a": "6a6da18faad0.m4a",
+   "xa": "10f6bdedab3c.m4a",
+   "ab": "6b9893ff5223.m4a",
+   "xab": "f6ff59881ac7.m4a"
+  },
+  {
+   "w": "point out",
+   "ipa": "/pɔɪnt aʊt/",
+   "pos": "동사구",
+   "ko": "지적하다, 짚어 주다",
+   "ex": [
+    "She pointed out a mistake in my report.",
+    "그녀가 내 보고서의 실수를 짚어 줬어요."
+   ],
+   "find": "point(s|ed)? out",
+   "i": 50,
+   "a": "a9b82030edfc.m4a",
+   "xa": "bc8d14dcdc23.m4a",
+   "ab": "d86017f9f2e4.m4a",
+   "xab": "ec9877f54ba2.m4a"
+  }
+ ]
+}

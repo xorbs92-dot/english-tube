@@ -1,0 +1,236 @@
+{
+ "videoId": "u5vTi-nrMnI",
+ "words": [
+  {
+   "w": "in a bit of a rush",
+   "ipa": "/ɪn ə bɪt əv ə rʌʃ/",
+   "pos": "표현",
+   "ko": "좀 급한",
+   "ex": [
+    "Sorry, I'm in a bit of a rush.",
+    "미안해요, 제가 좀 급해서요."
+   ],
+   "i": 1,
+   "a": "49d35a33fc83.m4a",
+   "xa": "4de35383c746.m4a",
+   "ab": "8eb023c39038.m4a",
+   "xab": "409193eee856.m4a"
+  },
+  {
+   "w": "nasty",
+   "ipa": "/ˈnæsti/",
+   "pos": "형용사",
+   "ko": "(상처 등이) 심한, 고약한",
+   "ex": [
+    "That's a nasty cut. You should see a doctor.",
+    "상처가 심하네. 병원에 가 봐."
+   ],
+   "i": 3,
+   "a": "f5634f2c5790.m4a",
+   "xa": "fc3b4610799e.m4a",
+   "ab": "b61f9f7be961.m4a",
+   "xab": "26e7d526f2fa.m4a"
+  },
+  {
+   "w": "swollen",
+   "ipa": "/ˈswoʊlən/",
+   "pos": "형용사",
+   "ko": "부어오른",
+   "ex": [
+    "My ankle is red and swollen.",
+    "발목이 빨갛게 부어올랐어요."
+   ],
+   "i": 3,
+   "a": "34c21679af83.m4a",
+   "xa": "b3d792e76a1a.m4a",
+   "ab": "a7132ab9d31b.m4a",
+   "xab": "2ef7a7604a02.m4a"
+  },
+  {
+   "w": "It's a good job",
+   "ipa": "/ɪts ə ɡʊd dʒɑːb/",
+   "pos": "표현",
+   "ko": "~해서 다행이다(영국 구어)",
+   "ex": [
+    "It's a good job you brought an umbrella.",
+    "우산 가져와서 다행이다."
+   ],
+   "find": "it('s| was| is) a good job",
+   "i": 3,
+   "a": "2327b079ecbb.m4a",
+   "xa": "ed74d6158ed8.m4a",
+   "ab": "83acb76e1459.m4a",
+   "xab": "67521d55042f.m4a"
+  },
+  {
+   "w": "step on it",
+   "ipa": "/step ɑːn ɪt/",
+   "pos": "숙어",
+   "ko": "(차를) 빨리 몰다, 서두르다",
+   "ex": [
+    "We're late. Step on it!",
+    "우리 늦었어. 빨리 가!"
+   ],
+   "find": "step on it",
+   "i": 4,
+   "a": "fe0216da6281.m4a",
+   "xa": "98c744e55b22.m4a",
+   "ab": "1d4c419ad2e6.m4a",
+   "xab": "5dbf0a9dac21.m4a"
+  },
+  {
+   "w": "a lift",
+   "ipa": "/ə lɪft/",
+   "pos": "명사",
+   "ko": "(차로) 태워 주기",
+   "ex": [
+    "Can you give me a lift to the station?",
+    "역까지 태워 줄 수 있어요?"
+   ],
+   "find": "the lift|a lift",
+   "i": 4,
+   "a": "e6e45bbc8406.m4a",
+   "xa": "f85269c8355b.m4a",
+   "ab": "cac54dbb6d6d.m4a",
+   "xab": "853c99a93d98.m4a"
+  },
+  {
+   "w": "odd",
+   "ipa": "/ɑːd/",
+   "pos": "형용사",
+   "ko": "이상한, 특이한",
+   "ex": [
+    "That's an odd request.",
+    "그거 이상한 부탁이네요."
+   ],
+   "i": 9,
+   "a": "21b7bf1dad86.m4a",
+   "xa": "52ff922f6705.m4a",
+   "ab": "f4d980c45275.m4a",
+   "xab": "617e3a2ea9f4.m4a"
+  },
+  {
+   "w": "hurry up",
+   "ipa": "/ˈhɜːri ʌp/",
+   "pos": "동사구",
+   "ko": "서두르다",
+   "ex": [
+    "Hurry up, or we'll miss the bus.",
+    "서둘러, 안 그러면 버스 놓쳐."
+   ],
+   "find": "hurry( up)?",
+   "i": 10,
+   "a": "eca4ebce77c3.m4a",
+   "xa": "986d44fcb30c.m4a",
+   "ab": "53d4e76de250.m4a",
+   "xab": "b283aea573a8.m4a"
+  },
+  {
+   "w": "hold on tight",
+   "ipa": "/hoʊld ɑːn taɪt/",
+   "pos": "표현",
+   "ko": "꽉 잡아",
+   "ex": [
+    "Hold on tight! The road is bumpy.",
+    "꽉 잡아! 길이 울퉁불퉁해."
+   ],
+   "find": "hold on tight",
+   "i": 12,
+   "a": "4a0617d206a5.m4a",
+   "xa": "1f9cc9cd0b53.m4a",
+   "ab": "e995fa2f7a47.m4a",
+   "xab": "0428b6ea16a7.m4a"
+  },
+  {
+   "w": "on time",
+   "ipa": "/ɑːn taɪm/",
+   "pos": "숙어",
+   "ko": "제시간에",
+   "ex": [
+    "The train arrived on time.",
+    "기차가 제시간에 도착했어요."
+   ],
+   "i": 14,
+   "a": "4491892ed28a.m4a",
+   "xa": "ccc1ec9316c3.m4a",
+   "ab": "2c6beaae5ae8.m4a",
+   "xab": "9c75312bceaa.m4a"
+  },
+  {
+   "w": "otherwise",
+   "ipa": "/ˈʌðərwaɪz/",
+   "pos": "부사",
+   "ko": "그렇지 않으면",
+   "ex": [
+    "Take a coat, otherwise you'll be cold.",
+    "코트 챙겨, 안 그러면 추울 거야."
+   ],
+   "i": 15,
+   "a": "2f95e6b5d791.m4a",
+   "xa": "db0fe3c9dff0.m4a",
+   "ab": "023c2121cbe6.m4a",
+   "xab": "59d95ddcd397.m4a"
+  },
+  {
+   "w": "urgent",
+   "ipa": "/ˈɜːrdʒənt/",
+   "pos": "형용사",
+   "ko": "긴급한, 시급한",
+   "ex": [
+    "I need to talk to you. It's urgent.",
+    "얘기 좀 해야 해. 급한 일이야."
+   ],
+   "i": 18,
+   "a": "0aab511c6bd7.m4a",
+   "xa": "0ffffb02085e.m4a",
+   "ab": "76a49f56aed6.m4a",
+   "xab": "7d2d7dd3cf79.m4a"
+  },
+  {
+   "w": "emergency",
+   "ipa": "/ɪˈmɜːrdʒənsi/",
+   "pos": "명사",
+   "ko": "응급 상황, 비상",
+   "ex": [
+    "Call 911 in an emergency.",
+    "응급 상황엔 911에 전화하세요."
+   ],
+   "i": 22,
+   "a": "084305e3a4d5.m4a",
+   "xa": "4faa44e281cb.m4a",
+   "ab": "7d5155037503.m4a",
+   "xab": "cafca475d0cf.m4a"
+  },
+  {
+   "w": "had better",
+   "ipa": "/hæd ˈbetər/",
+   "pos": "숙어",
+   "ko": "~하는 게 좋을 것이다",
+   "ex": [
+    "You had better leave now.",
+    "지금 출발하는 게 좋을 거야."
+   ],
+   "find": "had better|'d better",
+   "i": 24,
+   "a": "21c6915947b0.m4a",
+   "xa": "a6f491b069fc.m4a",
+   "ab": "a830032e7c2a.m4a",
+   "xab": "7dd6d7a223fc.m4a"
+  },
+  {
+   "w": "casualty department",
+   "ipa": "/ˈkæʒuəlti dɪˈpɑːrtmənt/",
+   "pos": "명사",
+   "ko": "(영국) 응급실",
+   "ex": [
+    "He was taken to the casualty department.",
+    "그는 응급실로 실려 갔어요."
+   ],
+   "i": 24,
+   "a": "3076cde7caf5.m4a",
+   "xa": "9ddb15b9e5ea.m4a",
+   "ab": "f5eddd5fc30f.m4a",
+   "xab": "b96e6660f476.m4a"
+  }
+ ]
+}

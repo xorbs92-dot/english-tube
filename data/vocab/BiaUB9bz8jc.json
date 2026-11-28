@@ -1,0 +1,222 @@
+{
+ "videoId": "BiaUB9bz8jc",
+ "words": [
+  {
+   "w": "in a rush",
+   "ipa": "/ɪn ə rʌʃ/",
+   "pos": "표현",
+   "ko": "급한, 서두르는",
+   "ex": [
+    "Sorry, I'm in a rush. Can we talk later?",
+    "미안, 지금 급해. 나중에 얘기할 수 있어?"
+   ],
+   "i": 0,
+   "a": "5f60b9b36a18.m4a",
+   "xa": "8c0824cf09c9.m4a",
+   "ab": "ad21c568740c.m4a",
+   "xab": "a2ea966749a7.m4a"
+  },
+  {
+   "w": "The usual.",
+   "ipa": "/ðə ˈjuːʒuəl/",
+   "pos": "표현",
+   "ko": "늘 그렇지 뭐, 평소대로",
+   "ex": [
+    "What did you do at the weekend? — Oh, the usual.",
+    "주말에 뭐 했어? — 아, 늘 하던 거지."
+   ],
+   "i": 1,
+   "a": "687d98914b71.m4a",
+   "xa": "4addb0d4c274.m4a",
+   "ab": "6f518775a47b.m4a",
+   "xab": "a882ae02da75.m4a"
+  },
+  {
+   "w": "ironed",
+   "ipa": "/ˈaɪərnd/",
+   "pos": "형용사",
+   "ko": "다림질한",
+   "ex": [
+    "Your shirt isn't ironed.",
+    "셔츠가 안 다려져 있네요."
+   ],
+   "i": 2,
+   "a": "e19a5400a39d.m4a",
+   "xa": "5fc63414a1d1.m4a",
+   "ab": "489f01b49359.m4a",
+   "xab": "6f462b3fecc9.m4a"
+  },
+  {
+   "w": "attentive",
+   "ipa": "/əˈtentɪv/",
+   "pos": "형용사",
+   "ko": "주의 깊은, 세심한",
+   "ex": [
+    "The waiter was very attentive.",
+    "그 웨이터는 아주 세심했어요."
+   ],
+   "i": 3,
+   "a": "7231a8e804f7.m4a",
+   "xa": "241b32b086a4.m4a",
+   "ab": "253609db4340.m4a",
+   "xab": "6ca454df3823.m4a"
+  },
+  {
+   "w": "shave",
+   "ipa": "/ʃeɪv/",
+   "pos": "동사",
+   "ko": "면도하다",
+   "ex": [
+    "He shaves every morning.",
+    "그는 매일 아침 면도해요."
+   ],
+   "find": "shav(e|ed|ing)",
+   "i": 6,
+   "a": "7f3c547e40ec.m4a",
+   "xa": "15d32cf5ed64.m4a",
+   "ab": "94c7fe7180c8.m4a",
+   "xab": "9c5a3d68f7de.m4a"
+  },
+  {
+   "w": "make an effort",
+   "ipa": "/meɪk ən ˈefərt/",
+   "pos": "숙어",
+   "ko": "노력하다, 신경 쓰다",
+   "ex": [
+    "You need to make more of an effort at school.",
+    "학교에서 좀 더 노력해야 해."
+   ],
+   "find": "make (more of )?an effort",
+   "i": 8,
+   "a": "c55904e85b70.m4a",
+   "xa": "f8bdbc1716d0.m4a",
+   "ab": "0b5e03154341.m4a",
+   "xab": "ca2e6ced36cc.m4a"
+  },
+  {
+   "w": "have a go at someone",
+   "ipa": "/hæv ə ɡoʊ æt/",
+   "pos": "숙어",
+   "ko": "~를 나무라다, 비난하다",
+   "ex": [
+    "Why do you always have a go at me?",
+    "넌 왜 맨날 나한테 뭐라고 해?"
+   ],
+   "find": "ha(ve|d|ving) a go at (me|her|him|someone)",
+   "i": 9,
+   "a": "67562595f4d1.m4a",
+   "xa": "cd85779a80c3.m4a",
+   "ab": "6dde97ffbadf.m4a",
+   "xab": "538fa2df6d7b.m4a"
+  },
+  {
+   "w": "have a go",
+   "ipa": "/hæv ə ɡoʊ/",
+   "pos": "숙어",
+   "ko": "한번 해 보다, 시도하다",
+   "ex": [
+    "I've never tried surfing, but I'll have a go.",
+    "서핑은 해 본 적 없지만 한번 해 볼게."
+   ],
+   "find": "ha(ve|d|ving) a go",
+   "i": 9,
+   "a": "3f971a0e7fe8.m4a",
+   "xa": "d11b21fd814f.m4a",
+   "ab": "f7638f05a68e.m4a",
+   "xab": "3b6a14543dcc.m4a"
+  },
+  {
+   "w": "That's a relief.",
+   "ipa": "/ðæts ə rɪˈliːf/",
+   "pos": "표현",
+   "ko": "휴, 다행이다",
+   "ex": [
+    "The test was easy. — That's a relief!",
+    "시험 쉬웠어. — 다행이다!"
+   ],
+   "find": "a relief",
+   "i": 11,
+   "a": "624abc00cb7f.m4a",
+   "xa": "78eb6340a5b1.m4a",
+   "ab": "21990e12c305.m4a",
+   "xab": "0988746becde.m4a"
+  },
+  {
+   "w": "criticise",
+   "ipa": "/ˈkrɪtɪsaɪz/",
+   "pos": "동사",
+   "ko": "비판하다, 나무라다",
+   "ex": [
+    "Don't criticise him in front of everyone.",
+    "모두 앞에서 그를 나무라지 마."
+   ],
+   "find": "criticis(e|ing)",
+   "i": 12,
+   "a": "e274fa8a03bf.m4a",
+   "xa": "11c60f0768a6.m4a",
+   "ab": "f1da89950c13.m4a",
+   "xab": "d3e9d6c17d41.m4a"
+  },
+  {
+   "w": "offend",
+   "ipa": "/əˈfend/",
+   "pos": "동사",
+   "ko": "기분을 상하게 하다",
+   "ex": [
+    "I'm sorry. I didn't mean to offend you.",
+    "미안해요. 기분 상하게 할 생각은 없었어요."
+   ],
+   "find": "offend(ed)?",
+   "i": 14,
+   "a": "4cd38add3569.m4a",
+   "xa": "b35de8db534e.m4a",
+   "ab": "b0af31957a73.m4a",
+   "xab": "0aa008732c0c.m4a"
+  },
+  {
+   "w": "from scratch",
+   "ipa": "/frəm skrætʃ/",
+   "pos": "숙어",
+   "ko": "처음부터, 맨 처음부터 직접",
+   "ex": [
+    "She made the cake from scratch.",
+    "그녀는 케이크를 처음부터 직접 만들었어요."
+   ],
+   "i": 27,
+   "a": "017231374c2a.m4a",
+   "xa": "f1a121e00fb8.m4a",
+   "ab": "dcc81bfadd61.m4a",
+   "xab": "55beb5a83867.m4a"
+  },
+  {
+   "w": "scruffy",
+   "ipa": "/ˈskrʌfi/",
+   "pos": "형용사",
+   "ko": "꾀죄죄한, 단정치 못한",
+   "ex": [
+    "You look a bit scruffy today.",
+    "오늘 좀 꾀죄죄해 보여."
+   ],
+   "i": 30,
+   "a": "c1dd2a148592.m4a",
+   "xa": "1ee5bc84ead8.m4a",
+   "ab": "486dca311780.m4a",
+   "xab": "345b24d6f420.m4a"
+  },
+  {
+   "w": "once in a while",
+   "ipa": "/wʌns ɪn ə waɪl/",
+   "pos": "숙어",
+   "ko": "가끔, 이따금",
+   "ex": [
+    "We go to the cinema once in a while.",
+    "우리는 가끔 영화관에 가요."
+   ],
+   "i": 32,
+   "a": "2638e0af0d6f.m4a",
+   "xa": "0ae5082e0012.m4a",
+   "ab": "3be1c9ed6c45.m4a",
+   "xab": "ba8eb82b7805.m4a"
+  }
+ ]
+}

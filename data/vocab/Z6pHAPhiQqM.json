@@ -1,0 +1,278 @@
+{
+ "videoId": "Z6pHAPhiQqM",
+ "words": [
+  {
+   "w": "jealous",
+   "ipa": "/ˈdʒeləs/",
+   "pos": "형용사",
+   "ko": "부러운, 질투하는",
+   "ex": [
+    "I'm a bit jealous of your holiday.",
+    "네 휴가가 좀 부러워."
+   ],
+   "i": 5,
+   "a": "af6fb2c79267.m4a",
+   "xa": "17aa87488fb2.m4a",
+   "ab": "3f837e0faec0.m4a",
+   "xab": "d42826f126d8.m4a"
+  },
+  {
+   "w": "help someone out",
+   "ipa": "/help ˈsʌmwʌn aʊt/",
+   "pos": "동사구",
+   "ko": "~를 도와주다",
+   "ex": [
+    "Can you help me out with this box?",
+    "이 상자 좀 도와줄래?"
+   ],
+   "find": "help us out|help (me|you) out",
+   "i": 8,
+   "a": "2848bc20b5f9.m4a",
+   "xa": "be2c36f81338.m4a",
+   "ab": "ac3e16497d7e.m4a",
+   "xab": "6e2ccba51db7.m4a"
+  },
+  {
+   "w": "field",
+   "ipa": "/fiːld/",
+   "pos": "명사",
+   "ko": "들판, 밭",
+   "ex": [
+    "Cows were eating grass in the field.",
+    "소들이 들판에서 풀을 뜯고 있었어요."
+   ],
+   "find": "fields?",
+   "i": 9,
+   "a": "76a433d2afa3.m4a",
+   "xa": "ec6c8a4f2661.m4a",
+   "ab": "d9d28831d89e.m4a",
+   "xab": "0624dd379216.m4a"
+  },
+  {
+   "w": "lush",
+   "ipa": "/lʌʃ/",
+   "pos": "형용사",
+   "ko": "(초목이) 무성한, 푸르른",
+   "ex": [
+    "The garden is lush and green after the rain.",
+    "비가 온 뒤 정원이 푸르고 무성해요."
+   ],
+   "i": 19,
+   "a": "a7064c68b3d2.m4a",
+   "xa": "e0f30088bdae.m4a",
+   "ab": "6b583c253e5a.m4a",
+   "xab": "be26223f5ae9.m4a"
+  },
+  {
+   "w": "wildlife",
+   "ipa": "/ˈwaɪldlaɪf/",
+   "pos": "명사",
+   "ko": "야생 동물",
+   "ex": [
+    "The park is full of wildlife.",
+    "공원에는 야생 동물이 가득해요."
+   ],
+   "i": 21,
+   "a": "c2f607994b0f.m4a",
+   "xa": "c6a749acf8c7.m4a",
+   "ab": "d6aff1b7cc2d.m4a",
+   "xab": "c21abdb3d321.m4a"
+  },
+  {
+   "w": "identify",
+   "ipa": "/aɪˈdentɪfaɪ/",
+   "pos": "동사",
+   "ko": "알아보다, 식별하다",
+   "ex": [
+    "Can you identify this bird?",
+    "이 새가 뭔지 알아보겠어요?"
+   ],
+   "i": 26,
+   "a": "2e08b3d28807.m4a",
+   "xa": "b9ac806ce7c6.m4a",
+   "ab": "c36b62971916.m4a",
+   "xab": "9b67458ca2ce.m4a"
+  },
+  {
+   "w": "pace",
+   "ipa": "/peɪs/",
+   "pos": "명사",
+   "ko": "속도, 페이스",
+   "ex": [
+    "Walk at your own pace.",
+    "자기 속도대로 걸으세요."
+   ],
+   "i": 31,
+   "a": "d6cc62b0df20.m4a",
+   "xa": "a1bc4f64562a.m4a",
+   "ab": "f689eff35b25.m4a",
+   "xab": "52311095b6c9.m4a"
+  },
+  {
+   "w": "downside",
+   "ipa": "/ˈdaʊnsaɪd/",
+   "pos": "명사",
+   "ko": "단점, 불리한 면",
+   "ex": [
+    "The downside of city life is the noise.",
+    "도시 생활의 단점은 소음이에요."
+   ],
+   "i": 34,
+   "a": "b2b3ea6b42a2.m4a",
+   "xa": "23dbb93f0f53.m4a",
+   "ab": "8abf5045fa78.m4a",
+   "xab": "8ef16fc080d3.m4a"
+  },
+  {
+   "w": "muddy",
+   "ipa": "/ˈmʌdi/",
+   "pos": "형용사",
+   "ko": "진흙투성이의",
+   "ex": [
+    "My boots are muddy after the walk.",
+    "산책하고 나니 부츠가 진흙투성이예요."
+   ],
+   "i": 34,
+   "a": "75cd4da16a6e.m4a",
+   "xa": "b9d617b4c4ef.m4a",
+   "ab": "736e3e9ddd65.m4a",
+   "xab": "4dfc5e3c3921.m4a"
+  },
+  {
+   "w": "dull",
+   "ipa": "/dʌl/",
+   "pos": "형용사",
+   "ko": "지루한, 따분한",
+   "ex": [
+    "The movie was a bit dull.",
+    "그 영화는 좀 지루했어요."
+   ],
+   "i": 38,
+   "a": "92a8eb083b54.m4a",
+   "xa": "5109800201ee.m4a",
+   "ab": "16f0e6a03e11.m4a",
+   "xab": "4a394f807b0f.m4a"
+  },
+  {
+   "w": "remote",
+   "ipa": "/rɪˈmoʊt/",
+   "pos": "형용사",
+   "ko": "외딴, 멀리 떨어진",
+   "ex": [
+    "They live in a remote village.",
+    "그들은 외딴 마을에 살아요."
+   ],
+   "i": 39,
+   "a": "0520550de8f0.m4a",
+   "xa": "abe7f8a61dc2.m4a",
+   "ab": "60106f206b4b.m4a",
+   "xab": "5ad5f661523a.m4a"
+  },
+  {
+   "w": "get around",
+   "ipa": "/ɡet əˈraʊnd/",
+   "pos": "동사구",
+   "ko": "돌아다니다, 이동하다",
+   "ex": [
+    "It's easy to get around the city by bike.",
+    "자전거로 도시를 돌아다니기 쉬워요."
+   ],
+   "i": 42,
+   "a": "6d1086a773f8.m4a",
+   "xa": "cf2bff882f97.m4a",
+   "ab": "5007956f7559.m4a",
+   "xab": "1792c3792b53.m4a"
+  },
+  {
+   "w": "scenery",
+   "ipa": "/ˈsiːnəri/",
+   "pos": "명사",
+   "ko": "경치, 풍경",
+   "ex": [
+    "The scenery in the mountains is amazing.",
+    "산의 경치가 정말 멋져요."
+   ],
+   "i": 52,
+   "a": "2944496fe9d2.m4a",
+   "xa": "a4389f59e2d8.m4a",
+   "ab": "1587ea3f0609.m4a",
+   "xab": "af2c08e20dee.m4a"
+  },
+  {
+   "w": "spectacular",
+   "ipa": "/spekˈtækjələr/",
+   "pos": "형용사",
+   "ko": "장관을 이루는, 멋진",
+   "ex": [
+    "We saw a spectacular sunset.",
+    "우리는 장관인 일몰을 봤어요."
+   ],
+   "i": 57,
+   "a": "687e817ed807.m4a",
+   "xa": "815f0a9c2f6e.m4a",
+   "ab": "c23a19efc4a7.m4a",
+   "xab": "0590476c5bb5.m4a"
+  },
+  {
+   "w": "hedge",
+   "ipa": "/hedʒ/",
+   "pos": "명사",
+   "ko": "산울타리",
+   "ex": [
+    "There's a tall hedge around the garden.",
+    "정원 둘레에 키 큰 산울타리가 있어요."
+   ],
+   "find": "hedges?",
+   "i": 65,
+   "a": "b037b0b3352f.m4a",
+   "xa": "6d1be86a8a93.m4a",
+   "ab": "71e89e0ec2db.m4a",
+   "xab": "e5b75a0a5e46.m4a"
+  },
+  {
+   "w": "nightmare",
+   "ipa": "/ˈnaɪtmer/",
+   "pos": "명사",
+   "ko": "악몽, 끔찍한 일",
+   "ex": [
+    "Driving in the snow was a nightmare.",
+    "눈길 운전은 악몽이었어요."
+   ],
+   "i": 67,
+   "a": "381d729e3adb.m4a",
+   "xa": "18c0429b067f.m4a",
+   "ab": "833decc367f5.m4a",
+   "xab": "d9edb8e9f1e1.m4a"
+  },
+  {
+   "w": "reverse",
+   "ipa": "/rɪˈvɜːrs/",
+   "pos": "동사",
+   "ko": "(차를) 후진하다",
+   "ex": [
+    "I had to reverse all the way down the road.",
+    "길을 따라 끝까지 후진해야 했어요."
+   ],
+   "i": 68,
+   "a": "62934208651d.m4a",
+   "xa": "209eed01ccae.m4a",
+   "ab": "ffe90f9b9f66.m4a",
+   "xab": "15c7d43b20b9.m4a"
+  },
+  {
+   "w": "for ages",
+   "ipa": "/fər ˈeɪdʒɪz/",
+   "pos": "숙어",
+   "ko": "오랫동안, 한참",
+   "ex": [
+    "I haven't seen her for ages.",
+    "그녀를 못 본 지 한참 됐어요."
+   ],
+   "i": 68,
+   "a": "9300ff17447c.m4a",
+   "xa": "021f55022475.m4a",
+   "ab": "27880c3b6dd9.m4a",
+   "xab": "280bb6ec312c.m4a"
+  }
+ ]
+}

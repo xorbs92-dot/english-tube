@@ -1,0 +1,250 @@
+{
+ "videoId": "fLB70DZdqIE",
+ "words": [
+  {
+   "w": "worry",
+   "ipa": "/ˈwɜːri/",
+   "pos": "명사·동사",
+   "ko": "걱정; 걱정하다",
+   "ex": [
+    "Don't worry. Everything will be fine.",
+    "걱정 마. 다 잘될 거야."
+   ],
+   "find": "worr(y|ies)",
+   "i": 7,
+   "a": "c9ce2e51c2d0.m4a",
+   "xa": "ae2a64e7c29b.m4a",
+   "ab": "1ef55e5d9206.m4a",
+   "xab": "23cc99c9b5ec.m4a"
+  },
+  {
+   "w": "upset",
+   "ipa": "/ʌpˈset/",
+   "pos": "형용사",
+   "ko": "속상한",
+   "ex": [
+    "She was upset about the news.",
+    "그녀는 그 소식에 속상해했어요."
+   ],
+   "i": 9,
+   "a": "c309a3c0efae.m4a",
+   "xa": "0c1fa1de34eb.m4a",
+   "ab": "538e1d6c9c17.m4a",
+   "xab": "8d625bf2bd4f.m4a"
+  },
+  {
+   "w": "get hurt",
+   "ipa": "/ɡet hɜːrt/",
+   "pos": "숙어",
+   "ko": "다치다",
+   "ex": [
+    "Be careful or you'll get hurt.",
+    "조심해, 안 그러면 다쳐."
+   ],
+   "find": "got hurt|get hurt",
+   "i": 15,
+   "a": "31b636db1b9f.m4a",
+   "xa": "4425bb868500.m4a",
+   "ab": "a759162d5758.m4a",
+   "xab": "cf4d411c16c6.m4a"
+  },
+  {
+   "w": "make sure",
+   "ipa": "/meɪk ʃʊr/",
+   "pos": "숙어",
+   "ko": "확인하다, 반드시 ~하게 하다",
+   "ex": [
+    "Make sure you lock the door.",
+    "문 꼭 잠가."
+   ],
+   "i": 16,
+   "a": "19cefb19de46.m4a",
+   "xa": "7ae497f25821.m4a",
+   "ab": "2700fff02f3a.m4a",
+   "xab": "dff4179b4ad9.m4a"
+  },
+  {
+   "w": "bruised",
+   "ipa": "/bruːzd/",
+   "pos": "형용사",
+   "ko": "멍든",
+   "ex": [
+    "My knee is bruised from the fall.",
+    "넘어져서 무릎에 멍이 들었어요."
+   ],
+   "i": 20,
+   "a": "7c73b7b5c694.m4a",
+   "xa": "36c3c8a71f74.m4a",
+   "ab": "43586fba5995.m4a",
+   "xab": "4efb53aedad7.m4a"
+  },
+  {
+   "w": "injury",
+   "ipa": "/ˈɪndʒəri/",
+   "pos": "명사",
+   "ko": "부상",
+   "ex": [
+    "He missed the game because of an injury.",
+    "그는 부상 때문에 경기에 못 나갔어요."
+   ],
+   "i": 21,
+   "a": "fd88bf5a2fec.m4a",
+   "xa": "e36783aaad70.m4a",
+   "ab": "d2e65c05d97e.m4a",
+   "xab": "6dce20ea6dfb.m4a"
+  },
+  {
+   "w": "affect",
+   "ipa": "/əˈfekt/",
+   "pos": "동사",
+   "ko": "영향을 주다",
+   "ex": [
+    "Lack of sleep affects your mood.",
+    "수면 부족은 기분에 영향을 줘요."
+   ],
+   "i": 31,
+   "a": "bbec1d1472d4.m4a",
+   "xa": "21c62de54292.m4a",
+   "ab": "0e9ab20df0a2.m4a",
+   "xab": "94ff1966f27b.m4a"
+  },
+  {
+   "w": "Whatever happens, happens.",
+   "ipa": "/wʌtˈevər ˈhæpənz/",
+   "pos": "표현",
+   "ko": "될 대로 되겠지",
+   "ex": [
+    "I've done my best. Whatever happens, happens.",
+    "최선을 다했어. 될 대로 되겠지."
+   ],
+   "find": "whatever happens",
+   "i": 35,
+   "a": "468f73918710.m4a",
+   "xa": "91203fb8909b.m4a",
+   "ab": "ae7fca6f599c.m4a",
+   "xab": "8fa23a3976a9.m4a"
+  },
+  {
+   "w": "chilled",
+   "ipa": "/tʃɪld/",
+   "pos": "형용사",
+   "ko": "(구어) 느긋한, 태평한",
+   "ex": [
+    "He's very chilled about everything.",
+    "그는 모든 일에 아주 느긋해요."
+   ],
+   "i": 36,
+   "a": "023dcfecc89b.m4a",
+   "xa": "3964b06fe074.m4a",
+   "ab": "2ca4455fcb9b.m4a",
+   "xab": "67a0b7d92ca5.m4a"
+  },
+  {
+   "w": "go wrong",
+   "ipa": "/ɡoʊ rɔːŋ/",
+   "pos": "숙어",
+   "ko": "잘못되다",
+   "ex": [
+    "What if something goes wrong?",
+    "뭔가 잘못되면 어떡해?"
+   ],
+   "find": "go(es)? wrong",
+   "i": 37,
+   "a": "55a7bd417a26.m4a",
+   "xa": "e9d94ea35f35.m4a",
+   "ab": "52c78609ff4b.m4a",
+   "xab": "29929ce89bfe.m4a"
+  },
+  {
+   "w": "attitude",
+   "ipa": "/ˈætɪtuːd/",
+   "pos": "명사",
+   "ko": "태도, 사고방식",
+   "ex": [
+    "She has a positive attitude.",
+    "그녀는 긍정적인 태도를 가지고 있어요."
+   ],
+   "i": 41,
+   "a": "13e9130fcaa7.m4a",
+   "xa": "175fd84044f3.m4a",
+   "ab": "f46b4c46690e.m4a",
+   "xab": "4227177838dc.m4a"
+  },
+  {
+   "w": "rational",
+   "ipa": "/ˈræʃənəl/",
+   "pos": "형용사",
+   "ko": "이성적인",
+   "ex": [
+    "Try to be rational about it.",
+    "그 일은 이성적으로 생각해 봐."
+   ],
+   "i": 45,
+   "a": "e5fd6dadfd43.m4a",
+   "xa": "48ae2ab3b501.m4a",
+   "ab": "f595459cca8c.m4a",
+   "xab": "67223c8e1b56.m4a"
+  },
+  {
+   "w": "likely",
+   "ipa": "/ˈlaɪkli/",
+   "pos": "형용사",
+   "ko": "~할 것 같은, 가능성 있는",
+   "ex": [
+    "It's likely to rain tomorrow.",
+    "내일 비가 올 것 같아요."
+   ],
+   "i": 47,
+   "a": "6e15ddf67ab1.m4a",
+   "xa": "cc01022368c9.m4a",
+   "ab": "f6dbdb8f274a.m4a",
+   "xab": "68212247c2ff.m4a"
+  },
+  {
+   "w": "distraction",
+   "ipa": "/dɪˈstrækʃən/",
+   "pos": "명사",
+   "ko": "기분 전환거리, 주의를 돌리는 것",
+   "ex": [
+    "Music is a good distraction from stress.",
+    "음악은 스트레스를 잊게 하는 좋은 기분 전환거리예요."
+   ],
+   "i": 52,
+   "a": "bfe5e80a86e1.m4a",
+   "xa": "55db7cc0f70d.m4a",
+   "ab": "64badb653cf1.m4a",
+   "xab": "b778e1f3f9e4.m4a"
+  },
+  {
+   "w": "mindfulness",
+   "ipa": "/ˈmaɪndfəlnəs/",
+   "pos": "명사",
+   "ko": "마음챙김",
+   "ex": [
+    "Mindfulness can help you feel calm.",
+    "마음챙김은 마음을 차분하게 하는 데 도움이 돼요."
+   ],
+   "i": 56,
+   "a": "3b7d4595e7f6.m4a",
+   "xa": "b04d1a8425f0.m4a",
+   "ab": "9ff9932da6bd.m4a",
+   "xab": "74dd6caf4bd3.m4a"
+  },
+  {
+   "w": "take your mind off",
+   "ipa": "/teɪk jər maɪnd ɔːf/",
+   "pos": "숙어",
+   "ko": "(걱정 등을) 잊게 하다",
+   "ex": [
+    "Go for a walk. It'll take your mind off things.",
+    "산책해. 이것저것 잊는 데 도움이 될 거야."
+   ],
+   "find": "take(s)? (your|my) mind off",
+   "i": 66,
+   "a": "330d7917695d.m4a",
+   "xa": "e5703f1b217c.m4a",
+   "ab": "e83f51041567.m4a",
+   "xab": "89f2c6e1656b.m4a"
+  }
+ ]
+}

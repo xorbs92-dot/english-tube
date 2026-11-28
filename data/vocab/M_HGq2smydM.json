@@ -1,0 +1,235 @@
+{
+ "videoId": "M_HGq2smydM",
+ "words": [
+  {
+   "w": "siblings",
+   "ipa": "/ˈsɪblɪŋz/",
+   "pos": "명사",
+   "ko": "형제자매",
+   "ex": [
+    "Do you have any siblings?",
+    "형제자매 있어요?"
+   ],
+   "i": 12,
+   "a": "73ad12feabd4.m4a",
+   "xa": "5d52e0b812d0.m4a",
+   "ab": "0e5c79ffe29e.m4a",
+   "xab": "aabbeaaad8b5.m4a"
+  },
+  {
+   "w": "mature",
+   "ipa": "/məˈtʃʊr/",
+   "pos": "형용사",
+   "ko": "성숙한",
+   "ex": [
+    "She's very mature for her age.",
+    "그녀는 나이에 비해 아주 성숙해요."
+   ],
+   "i": 15,
+   "a": "1f6029587126.m4a",
+   "xa": "a609c4dab995.m4a",
+   "ab": "25b43b4c9c61.m4a",
+   "xab": "34b300430592.m4a"
+  },
+  {
+   "w": "sensible",
+   "ipa": "/ˈsensəbəl/",
+   "pos": "형용사",
+   "ko": "분별 있는, 철든",
+   "ex": [
+    "That's a sensible decision.",
+    "그거 현명한 결정이에요."
+   ],
+   "i": 15,
+   "a": "a1359e4a5ac6.m4a",
+   "xa": "e920635eb4bd.m4a",
+   "ab": "bb6fca1b1f32.m4a",
+   "xab": "fb0072b58e73.m4a"
+  },
+  {
+   "w": "grown-up",
+   "ipa": "/ˌɡroʊn ˈʌp/",
+   "pos": "형용사·명사",
+   "ko": "어른스러운; 어른",
+   "ex": [
+    "My little sister is more grown-up than me.",
+    "여동생이 저보다 더 어른스러워요."
+   ],
+   "i": 18,
+   "a": "b8ccecf47f21.m4a",
+   "xa": "7fc5facd9c43.m4a",
+   "ab": "8a0d1eeb11dd.m4a",
+   "xab": "e24310251657.m4a"
+  },
+  {
+   "w": "similarity",
+   "ipa": "/ˌsɪməˈlærəti/",
+   "pos": "명사",
+   "ko": "비슷한 점, 유사점",
+   "ex": [
+    "There are many similarities between the two cities.",
+    "두 도시 사이에는 비슷한 점이 많아요."
+   ],
+   "find": "similarit(y|ies)",
+   "i": 22,
+   "a": "9851a811a996.m4a",
+   "xa": "1437282a4fae.m4a",
+   "ab": "49fdfc9e01c3.m4a",
+   "xab": "86f644e02ea7.m4a"
+  },
+  {
+   "w": "personality",
+   "ipa": "/ˌpɜːrsəˈnæləti/",
+   "pos": "명사",
+   "ko": "성격",
+   "ex": [
+    "She has a great personality.",
+    "그녀는 성격이 정말 좋아요."
+   ],
+   "i": 25,
+   "a": "e20c256a57d9.m4a",
+   "xa": "62e8e5478d4b.m4a",
+   "ab": "1ec7381a0906.m4a",
+   "xab": "2ec934d45b1e.m4a"
+  },
+  {
+   "w": "regularly",
+   "ipa": "/ˈreɡjələrli/",
+   "pos": "부사",
+   "ko": "자주, 규칙적으로",
+   "ex": [
+    "We meet regularly for coffee.",
+    "우리는 자주 만나서 커피를 마셔요."
+   ],
+   "i": 33,
+   "a": "8fb876323d6e.m4a",
+   "xa": "61516636ae6c.m4a",
+   "ab": "116e858e04a9.m4a",
+   "xab": "3f369528ba2d.m4a"
+  },
+  {
+   "w": "close",
+   "ipa": "/kloʊs/",
+   "pos": "형용사",
+   "ko": "(사이가) 가까운, 친한",
+   "ex": [
+    "I'm very close to my mum.",
+    "저는 엄마랑 아주 친해요."
+   ],
+   "i": 34,
+   "a": "889084c6d8a0.m4a",
+   "xa": "7181170e0aba.m4a",
+   "ab": "47a7a385a953.m4a",
+   "xab": "8f483042e3b1.m4a"
+  },
+  {
+   "w": "grow up",
+   "ipa": "/ɡroʊ ʌp/",
+   "pos": "동사구",
+   "ko": "자라다, 성장하다",
+   "ex": [
+    "I grew up in a small town.",
+    "저는 작은 마을에서 자랐어요."
+   ],
+   "find": "grow(ing)? up|grew up",
+   "i": 36,
+   "a": "b5bcb54ef3b7.m4a",
+   "xa": "2ce2590b4b09.m4a",
+   "ab": "99c086ac88dc.m4a",
+   "xab": "084ab5349b34.m4a"
+  },
+  {
+   "w": "get on well",
+   "ipa": "/ɡet ɑːn wel/",
+   "pos": "숙어",
+   "ko": "사이좋게 지내다",
+   "ex": [
+    "I get on well with my colleagues.",
+    "저는 동료들과 사이좋게 지내요."
+   ],
+   "find": "get on (well )?with|get on well",
+   "i": 43,
+   "a": "fdd20a752e86.m4a",
+   "xa": "4a3a1118a75e.m4a",
+   "ab": "30a9e9ca2889.m4a",
+   "xab": "2c3c595d1a85.m4a"
+  },
+  {
+   "w": "dynamic",
+   "ipa": "/daɪˈnæmɪk/",
+   "pos": "명사",
+   "ko": "(관계의) 역학, 분위기",
+   "ex": [
+    "A new baby changes the family dynamic.",
+    "아기가 태어나면 가족 분위기가 바뀌어요."
+   ],
+   "i": 50,
+   "a": "2d68c83781be.m4a",
+   "xa": "2aafbe1bd928.m4a",
+   "ab": "2591a9d22dc3.m4a",
+   "xab": "e9e48bcdccc8.m4a"
+  },
+  {
+   "w": "show someone the way",
+   "ipa": "/ʃoʊ ðə weɪ/",
+   "pos": "숙어",
+   "ko": "길을 알려 주다, 본보기가 되다",
+   "ex": [
+    "My older cousin showed me the way at school.",
+    "사촌 형이 학교에서 나에게 본보기가 돼 줬어요."
+   ],
+   "find": "show (you|me|someone) the way",
+   "i": 52,
+   "a": "eaeca41cb242.m4a",
+   "xa": "ea90f51c1720.m4a",
+   "ab": "23d2614df4e9.m4a",
+   "xab": "bd82c0f67dd5.m4a"
+  },
+  {
+   "w": "stereotype",
+   "ipa": "/ˈsteriətaɪp/",
+   "pos": "명사",
+   "ko": "고정관념",
+   "ex": [
+    "That's just a stereotype. It's not true.",
+    "그건 그냥 고정관념이에요. 사실이 아니에요."
+   ],
+   "i": 55,
+   "a": "e90c6eff97af.m4a",
+   "xa": "6abfc4b0de94.m4a",
+   "ab": "a35c321ff469.m4a",
+   "xab": "8c9ea6359e50.m4a"
+  },
+  {
+   "w": "responsible",
+   "ipa": "/rɪˈspɑːnsəbəl/",
+   "pos": "형용사",
+   "ko": "책임감 있는",
+   "ex": [
+    "She's a very responsible student.",
+    "그녀는 아주 책임감 있는 학생이에요."
+   ],
+   "i": 55,
+   "a": "d850510078e9.m4a",
+   "xa": "0c1633223fed.m4a",
+   "ab": "d66a5147e844.m4a",
+   "xab": "2403b5194dee.m4a"
+  },
+  {
+   "w": "well behaved",
+   "ipa": "/wel bɪˈheɪvd/",
+   "pos": "형용사",
+   "ko": "얌전한, 행실이 바른",
+   "ex": [
+    "Your children are so well behaved!",
+    "아이들이 정말 얌전하네요!"
+   ],
+   "find": "better behaved|well[- ]behaved",
+   "i": 57,
+   "a": "ace1a210fe32.m4a",
+   "xa": "80c467519358.m4a",
+   "ab": "eb22d30f9a13.m4a",
+   "xab": "dbd59c2bc866.m4a"
+  }
+ ]
+}
