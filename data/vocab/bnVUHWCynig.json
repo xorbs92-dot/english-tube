@@ -1,6 +1,28 @@
 {
  "videoId": "bnVUHWCynig",
  "about": "비욘세의 2008년 곡이에요. 사랑하면 상처받을까 봐 마음에 벽을 쌓았던 사람이, 연인을 만나 그 벽이 무너지고 상대에게서 '후광(halo)'처럼 빛나는 은혜를 느낀다는 내용이에요. 사랑을 종교적인 구원과 빛의 이미지로 표현한 노래라서 halo, grace, angel, pray 같은 단어가 많이 나와요.",
+ "guide": [
+  [
+   "1절",
+   "예전에 상처받지 않으려고 마음의 벽을 쌓아 뒀는데, 이 사람이 나타나자 그 벽이 별 저항도 없이 무너졌다고 고백해요."
+  ],
+  [
+   "프리코러스",
+   "이제는 그 사람의 빛 속에 서 있고, 그 사람이 내 기도에 대한 응답 같다고 느껴요."
+  ],
+  [
+   "후렴",
+   "어디를 봐도 그 사람의 품에 둘러싸인 것 같고, 그 사람에게서 '후광'이 보인다며 감격해요."
+  ],
+  [
+   "2절",
+   "이 사랑이 중독처럼 끊을 수 없고, 다시 무너질 위험이 있어도 모든 걸 걸겠다고 해요."
+  ],
+  [
+   "브리지·끝",
+   "그 사람이 영원히 사라지지 않기를 바라며 '후광'을 반복해요."
+  ]
+ ],
  "words": [
   {
    "w": "halo",
@@ -253,6 +275,146 @@
    "xa": "3edc747d0be7.m4a",
    "ab": "5a40fce64d3d.m4a",
    "xab": "1bbfb0e21385.m4a"
+  },
+  {
+   "w": "tumble",
+   "ipa": "/ˈtʌmbəl/",
+   "pos": "동사",
+   "ko": "굴러떨어지다, 무너지다",
+   "ex": [
+    "The books tumbled off the shelf.",
+    "책들이 선반에서 굴러떨어졌어요."
+   ],
+   "a": "8ac690da13bb.m4a",
+   "xa": "400dfa58fb75.m4a",
+   "ab": "263a9e3f3978.m4a",
+   "xab": "be9e9a755794.m4a"
+  },
+  {
+   "w": "walls",
+   "ipa": "/wɔːlz/",
+   "pos": "명사",
+   "ko": "벽",
+   "ex": [
+    "The house has thick stone walls.",
+    "그 집은 두꺼운 돌벽으로 되어 있어요."
+   ],
+   "a": "276bd6b66b09.m4a",
+   "xa": "ad93117dcb14.m4a",
+   "ab": "d484aad377be.m4a",
+   "xab": "92cecc4d04fb.m4a"
+  },
+  {
+   "w": "standing in the light",
+   "ipa": "/ˈstændɪŋ ɪn ðə laɪt/",
+   "pos": "핵심 표현",
+   "ko": "빛 속에 서 있다",
+   "ex": [
+    "After a hard year, I feel like I'm finally standing in the light.",
+    "힘든 한 해를 지나 드디어 빛 속에 선 기분이에요."
+   ],
+   "a": "931dd88fef82.m4a",
+   "xa": "00039a996ba0.m4a",
+   "ab": "feaaf609b8d9.m4a",
+   "xab": "4b3df5f5405e.m4a"
+  },
+  {
+   "w": "answer to my prayers",
+   "ipa": "/ˈænsər tə maɪ prerz/",
+   "pos": "핵심 표현",
+   "ko": "기도에 대한 응답, 간절히 바라던 것",
+   "ex": [
+    "This job is the answer to my prayers.",
+    "이 일자리는 내가 간절히 바라던 거예요."
+   ],
+   "a": "9333a738dd3a.m4a",
+   "xa": "2966980dab8c.m4a",
+   "ab": "fe92bbdd5d7a.m4a",
+   "xab": "d88d0b4997a2.m4a"
+  },
+  {
+   "w": "everywhere I look",
+   "ipa": "/ˈevriwer aɪ lʊk/",
+   "pos": "핵심 표현",
+   "ko": "내가 보는 곳 어디든",
+   "ex": [
+    "Everywhere I look, I see happy families.",
+    "어디를 봐도 행복한 가족들이 보여요."
+   ],
+   "a": "595d84500a95.m4a",
+   "xa": "d6ceb9c0b16a.m4a",
+   "ab": "f275eda2c673.m4a",
+   "xab": "c0e297159068.m4a"
+  },
+  {
+   "w": "the risk",
+   "ipa": "/ðə rɪsk/",
+   "pos": "명사",
+   "ko": "위험",
+   "ex": [
+    "Is it worth the risk?",
+    "위험을 감수할 가치가 있을까?"
+   ],
+   "a": "64e6077aa459.m4a",
+   "xa": "1398e7d54823.m4a",
+   "ab": "247bf476822a.m4a",
+   "xab": "4ade195c8705.m4a"
+  },
+  {
+   "w": "fall again",
+   "ipa": "/fɔːl əˈɡen/",
+   "pos": "핵심 표현",
+   "ko": "다시 넘어지다, 다시 사랑에 빠지다",
+   "ex": [
+    "I'm afraid to fall again.",
+    "다시 넘어질까 봐 두려워요."
+   ],
+   "a": "d7831e388450.m4a",
+   "xa": "2d5430b247f1.m4a",
+   "ab": "11ee54d4cc51.m4a",
+   "xab": "d8ec90e172b3.m4a"
+  },
+  {
+   "w": "never fade",
+   "ipa": "/ˈnevər feɪd/",
+   "pos": "핵심 표현",
+   "ko": "결코 바래지 않다",
+   "ex": [
+    "Our friendship will never fade.",
+    "우리 우정은 결코 바래지 않을 거야."
+   ],
+   "a": "18629007be90.m4a",
+   "xa": "a4c202335a62.m4a",
+   "ab": "f7d675d130d3.m4a",
+   "xab": "fab8c14a0360.m4a"
+  },
+  {
+   "w": "save",
+   "ipa": "/seɪv/",
+   "pos": "동사",
+   "ko": "구하다",
+   "ex": [
+    "You saved me from a terrible mistake.",
+    "네가 끔찍한 실수에서 날 구해 줬어."
+   ],
+   "a": "b9fc40dd28ce.m4a",
+   "xa": "7cbe8de4d408.m4a",
+   "ab": "e2d52edc3630.m4a",
+   "xab": "42dda81de950.m4a"
+  },
+  {
+   "w": "shine",
+   "ipa": "/ʃaɪn/",
+   "pos": "동사",
+   "ko": "빛나다",
+   "ex": [
+    "The stars shine brightly tonight.",
+    "오늘 밤 별이 밝게 빛나요."
+   ],
+   "a": "2858a187a0c8.m4a",
+   "xa": "88b04f71bca0.m4a",
+   "ab": "d906bee28ed5.m4a",
+   "xab": "4eec770f1bbe.m4a"
   }
  ]
 }

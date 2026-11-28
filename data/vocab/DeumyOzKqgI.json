@@ -1,6 +1,28 @@
 {
  "videoId": "DeumyOzKqgI",
  "about": "아델의 2012년 곡으로, 영화 '007 스카이폴'의 주제가예요. 하늘이 무너지는(sky fall) 것 같은 끝의 순간에도 함께라면 당당히 맞서겠다는 내용이에요. 아카데미 주제가상을 받았어요. 이 영상은 공식 '리릭 비디오'라서 화면에 영어 가사가 나와요.",
+ "guide": [
+  [
+   "1절",
+   "모든 게 끝나는 순간, 숨을 참고 열까지 세며 땅이 흔들리는 걸 느낀다고 해요."
+  ],
+  [
+   "후렴",
+   "하늘이 무너져도 함께 당당히 맞서겠다고, 무너지는 순간에도 함께 버티겠다고 다짐해요."
+  ],
+  [
+   "2절",
+   "상대의 품이 주는 안정감이 없었다면 자신은 자신일 수 없었다며, 이 사람이 자신을 지켜 준다고 말해요."
+  ],
+  [
+   "브리지",
+   "네가 가는 곳이면 나도 가고, 네가 보는 걸 나도 본다며 운명을 함께하겠다고 해요."
+  ],
+  [
+   "끝",
+   "다시 '하늘이 무너져도'를 반복하며 웅장하게 끝나요."
+  ]
+ ],
  "words": [
   {
    "w": "This is the end.",
@@ -217,6 +239,147 @@
    "xa": "3bec26ecc2a0.m4a",
    "ab": "24ab0e2fd204.m4a",
    "xab": "ee64595db119.m4a"
+  },
+  {
+   "w": "count",
+   "ipa": "/kaʊnt/",
+   "pos": "동사",
+   "ko": "세다",
+   "ex": [
+    "Count to three and jump!",
+    "셋까지 세고 뛰어!"
+   ],
+   "a": "b01607542867.m4a",
+   "xa": "5c8f9bfe7353.m4a",
+   "ab": "ef010727dc46.m4a",
+   "xab": "8e1c7e9502f1.m4a"
+  },
+  {
+   "w": "the earth",
+   "ipa": "/ði ɜːrθ/",
+   "pos": "명사",
+   "ko": "땅, 지구",
+   "ex": [
+    "The earth shook during the storm.",
+    "폭풍 동안 땅이 흔들렸어요."
+   ],
+   "a": "3a369697fb69.m4a",
+   "xa": "812541e805a2.m4a",
+   "ab": "ab933e7eb869.m4a",
+   "xab": "f0d4061445a9.m4a"
+  },
+  {
+   "w": "again",
+   "ipa": "/əˈɡen/",
+   "pos": "부사",
+   "ko": "다시",
+   "ex": [
+    "Let's try again.",
+    "다시 해 보자."
+   ],
+   "a": "2e9dd2093187.m4a",
+   "xa": "7ebda4803120.m4a",
+   "ab": "9be362e515ad.m4a",
+   "xab": "070306e71503.m4a"
+  },
+  {
+   "w": "drown",
+   "ipa": "/draʊn/",
+   "pos": "동사",
+   "ko": "물에 빠지다, 잠기다",
+   "ex": [
+    "The noise drowned out his voice.",
+    "소음 때문에 그의 목소리가 묻혔어요."
+   ],
+   "a": "c80185b301c0.m4a",
+   "xa": "7f2a24c00b7b.m4a",
+   "ab": "f98b1417729e.m4a",
+   "xab": "4bbd616aee9d.m4a"
+  },
+  {
+   "w": "together",
+   "ipa": "/təˈɡeðər/",
+   "pos": "부사",
+   "ko": "함께",
+   "ex": [
+    "We'll get through this together.",
+    "우리 함께 이겨 낼 거야."
+   ],
+   "a": "8fa349d86df2.m4a",
+   "xa": "d4d6d8a5714a.m4a",
+   "ab": "26bc8b545ecb.m4a",
+   "xab": "d900605ceaf0.m4a"
+  },
+  {
+   "w": "loving arms",
+   "ipa": "/ˈlʌvɪŋ ɑːrmz/",
+   "pos": "핵심 표현",
+   "ko": "다정한 품",
+   "ex": [
+    "The child ran into her mother's loving arms.",
+    "아이가 엄마의 다정한 품으로 달려갔어요."
+   ],
+   "a": "baa0b3e754ea.m4a",
+   "xa": "0afe967cc1c5.m4a",
+   "ab": "5a82b4f064ee.m4a",
+   "xab": "97b02762249f.m4a"
+  },
+  {
+   "w": "what you see, I see",
+   "ipa": "/wʌt juː siː aɪ siː/",
+   "pos": "핵심 표현",
+   "ko": "네가 보는 걸 나도 본다",
+   "ex": [
+    "We're a team. What you see, I see.",
+    "우린 한 팀이야. 네가 보는 걸 나도 봐."
+   ],
+   "find": "what you see,? I see",
+   "a": "e78d29b5835c.m4a",
+   "xa": "5cae3ee8c559.m4a",
+   "ab": "7e16393bd7c8.m4a",
+   "xab": "e48a930730af.m4a"
+  },
+  {
+   "w": "fate",
+   "ipa": "/feɪt/",
+   "pos": "명사",
+   "ko": "운명",
+   "ex": [
+    "Maybe it was fate that we met.",
+    "우리가 만난 건 운명이었을지도 몰라요."
+   ],
+   "a": "25b9d96b021e.m4a",
+   "xa": "3a33ea9b7ab1.m4a",
+   "ab": "fa6d26e0a176.m4a",
+   "xab": "b2d3d64ac396.m4a"
+  },
+  {
+   "w": "dramatic",
+   "ipa": "/drəˈmætɪk/",
+   "pos": "형용사",
+   "ko": "극적인, 웅장한",
+   "ex": [
+    "The song has a dramatic ending.",
+    "그 노래는 웅장하게 끝나요."
+   ],
+   "a": "508d1cd2b6e6.m4a",
+   "xa": "0d0351d472b2.m4a",
+   "ab": "adfdc1e76f96.m4a",
+   "xab": "a253898902ec.m4a"
+  },
+  {
+   "w": "spy film",
+   "ipa": "/spaɪ fɪlm/",
+   "pos": "명사",
+   "ko": "스파이 영화",
+   "ex": [
+    "James Bond is the most famous spy film series.",
+    "제임스 본드는 가장 유명한 스파이 영화 시리즈예요."
+   ],
+   "a": "28cc7599a720.m4a",
+   "xa": "966bb3580fd0.m4a",
+   "ab": "4053c94712a7.m4a",
+   "xab": "9cf654b81cf0.m4a"
   }
  ]
 }

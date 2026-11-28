@@ -1,6 +1,28 @@
 {
  "videoId": "YQHsXMglC9A",
  "about": "아델의 2015년 곡이에요. 오랜 시간이 지난 뒤 헤어진 옛 연인에게 전화를 걸어, 그때 상처 준 것을 사과하고 싶다고 말하는 노래예요. 상대는 전화를 받지 않고, 화자는 시간이 지나도 다 낫지 않은 마음을 털어놓아요. 첫마디 'Hello, it's me'는 전화할 때 쓰는 일상 표현이에요.",
+ "guide": [
+  [
+   "1절",
+   "몇 년 만에 옛 연인에게 연락해, 만나서 지난 일을 다 털어놓고 싶다고 말해요. 시간이 약이라는데 자신은 별로 나아지지 않았다고 해요."
+  ],
+  [
+   "프리코러스",
+   "지금 어디에 있든 상대는 잘 지내는 것 같고, 자신은 그때를 계속 떠올린다고 해요."
+  ],
+  [
+   "후렴",
+   "수없이 전화해서 상처 준 걸 미안하다고 말하고 싶었지만 상대가 받지 않는다며, 적어도 노력은 했다고 말해요."
+  ],
+  [
+   "2절",
+   "잘 지내냐고 묻고, 둘이 함께였던 어린 시절을 떠올리며 시간이 다 되어 간다고 느껴요."
+  ],
+  [
+   "끝",
+   "상대의 마음을 아프게 한 일이 이제는 상관없어 보인다며, 그래도 마음이 무겁다고 반복해요."
+  ]
+ ],
  "words": [
   {
    "w": "Hello, it's me.",
@@ -254,6 +276,146 @@
    "xa": "adac730fc526.m4a",
    "ab": "6153792efbe7.m4a",
    "xab": "489028e2eaa9.m4a"
+  },
+  {
+   "w": "meet",
+   "ipa": "/miːt/",
+   "pos": "동사",
+   "ko": "만나다",
+   "ex": [
+    "Would you like to meet for coffee?",
+    "커피 한잔하러 만날래요?"
+   ],
+   "a": "f49b3e939bbf.m4a",
+   "xa": "29eab1f5050b.m4a",
+   "ab": "aa49bb55e2bc.m4a",
+   "xab": "a78ea2da2ced.m4a"
+  },
+  {
+   "w": "everything",
+   "ipa": "/ˈevriθɪŋ/",
+   "pos": "대명사",
+   "ko": "모든 것",
+   "ex": [
+    "Tell me everything.",
+    "다 말해 줘."
+   ],
+   "a": "79e9cdb75086.m4a",
+   "xa": "d3979a1868aa.m4a",
+   "ab": "17fa2d935ef1.m4a",
+   "xab": "ef7231dee8e1.m4a"
+  },
+  {
+   "w": "a thousand times",
+   "ipa": "/ə ˈθaʊzənd taɪmz/",
+   "pos": "핵심 표현",
+   "ko": "수천 번, 수도 없이",
+   "ex": [
+    "I've told you a thousand times!",
+    "내가 수도 없이 말했잖아!"
+   ],
+   "a": "4441b021540f.m4a",
+   "xa": "9b105744f20c.m4a",
+   "ab": "f11dd990ff47.m4a",
+   "xab": "52efd7e3a181.m4a"
+  },
+  {
+   "w": "I'm sorry for",
+   "ipa": "/aɪm ˈsɑːri fɔːr/",
+   "pos": "핵심 표현",
+   "ko": "~해서 미안해",
+   "ex": [
+    "I'm sorry for everything I've done.",
+    "내가 한 모든 일이 미안해."
+   ],
+   "a": "12ca8820f553.m4a",
+   "xa": "e735a2209678.m4a",
+   "ab": "98bf45726276.m4a",
+   "xab": "815c6901f2f6.m4a"
+  },
+  {
+   "w": "never seem to",
+   "ipa": "/ˈnevər siːm tə/",
+   "pos": "핵심 표현",
+   "ko": "도무지 ~하지 않는 것 같다",
+   "ex": [
+    "You never seem to be home when I call.",
+    "내가 전화할 때마다 넌 집에 없는 것 같아."
+   ],
+   "a": "337a0ff52027.m4a",
+   "xa": "f70fbc5483c7.m4a",
+   "ab": "ee60d8898652.m4a",
+   "xab": "cd4d4ee6ad76.m4a"
+  },
+  {
+   "w": "how are you",
+   "ipa": "/haʊ ɑːr juː/",
+   "pos": "핵심 표현",
+   "ko": "어떻게 지내",
+   "ex": [
+    "It's been ages. How are you?",
+    "정말 오랜만이야. 어떻게 지내?"
+   ],
+   "a": "7ba99323d2a4.m4a",
+   "xa": "7f7ab322b74e.m4a",
+   "ab": "cd2201b8292e.m4a",
+   "xab": "2608e186356f.m4a"
+  },
+  {
+   "w": "I'm in California",
+   "ipa": "/aɪm ɪn ˌkæləˈfɔːrnjə/",
+   "pos": "표현",
+   "ko": "(장소) 나 지금 ~에 있어",
+   "ex": [
+    "Guess where I am? I'm in California!",
+    "나 어디게? 캘리포니아에 있어!"
+   ],
+   "a": "67e493b2981a.m4a",
+   "xa": "90448d5924e0.m4a",
+   "ab": "1b4e9016d274.m4a",
+   "xab": "ae4ff66a4aff.m4a"
+  },
+  {
+   "w": "typical",
+   "ipa": "/ˈtɪpɪkəl/",
+   "pos": "형용사",
+   "ko": "전형적인, 늘 그런",
+   "ex": [
+    "It's typical of him to be late.",
+    "늦는 건 그 사람답죠."
+   ],
+   "a": "9e683f059e40.m4a",
+   "xa": "10dbfcfacc42.m4a",
+   "ab": "bf4e4fed240b.m4a",
+   "xab": "4427142cf9c1.m4a"
+  },
+  {
+   "w": "make it up to you",
+   "ipa": "/meɪk ɪt ʌp tə juː/",
+   "pos": "숙어",
+   "ko": "만회하다, 보상하다",
+   "ex": [
+    "I'm sorry I forgot. I'll make it up to you.",
+    "잊어서 미안해. 꼭 보상할게."
+   ],
+   "a": "40b79ce3474a.m4a",
+   "xa": "c6c3cdb05e2c.m4a",
+   "ab": "b67d1c1658b6.m4a",
+   "xab": "925caa4e5796.m4a"
+  },
+  {
+   "w": "phone call",
+   "ipa": "/foʊn kɔːl/",
+   "pos": "명사",
+   "ko": "전화 통화",
+   "ex": [
+    "I'm waiting for an important phone call.",
+    "중요한 전화를 기다리고 있어요."
+   ],
+   "a": "daa4a5c8dac7.m4a",
+   "xa": "5bb7e7a01268.m4a",
+   "ab": "b40dc065214f.m4a",
+   "xab": "807340370ea1.m4a"
   }
  ]
 }

@@ -267,7 +267,7 @@ async function showLesson(course, idx, tab0 = "script") {
   // ---- 탭 5: 단어장 ----
   const vlist = $("#vocab");
   const nPh = W.filter(isPhrase).length;
-  vlist.innerHTML = (isSong && vocab?.about ? `<li class="song-about"><b>곡 이야기</b><p>${esc(vocab.about)}</p><p class="song-note">가사는 저작권 때문에 싣지 않았어요. 영상의 CC(자막) 버튼으로 유튜브 공식 자막을 켤 수 있어요.</p></li>` : "") +
+  vlist.innerHTML = (isSong && vocab?.about ? `<li class="song-about"><b>곡 이야기</b><p>${esc(vocab.about)}</p>${vocab.guide ? `<ol class="song-guide">${vocab.guide.map((g) => `<li><b>${esc(g[0])}</b> ${esc(g[1])}</li>`).join("")}</ol>` : ""}<p class="song-note">가사는 저작권 때문에 싣지 않았어요. 영상에 유튜브 공식 영어 자막이 켜져요. 한글로 보려면 영상의 ⚙ 설정 → 자막 → 자동 번역 → 한국어를 고르세요(기계 번역).</p></li>` : "") +
     (W.length ? `<li class="vw-filter"><button data-f="all" class="on">전체 ${W.length}</button><button data-f="word">단어 ${W.length - nPh}</button><button data-f="phrase">숙어·표현 ${nPh}</button></li>` +
     W.map((w, k) => `<li data-k="${k}" class="vw-item ${isPhrase(w) ? "is-phrase" : "is-word"}">${cardHTML(w, k)}</li>`).join("")
     : `<li class="vw-empty">이 강의는 아직 단어 정리가 없어요.</li>`);
@@ -475,7 +475,7 @@ async function showLesson(course, idx, tab0 = "script") {
   setTab(tab0);
   player = new YT.Player("player", {
     videoId: vid,
-    playerVars: { start: Math.floor(Math.max(0, resumeAt - 1)), rel: 0, modestbranding: 1, playsinline: 1, iv_load_policy: 3, ...(isSong ? { cc_load_policy: 1, cc_lang_pref: "ko", hl: "ko" } : { cc_load_policy: 0 }) },
+    playerVars: { start: Math.floor(Math.max(0, resumeAt - 1)), rel: 0, modestbranding: 1, playsinline: 1, iv_load_policy: 3, ...(isSong ? { cc_load_policy: 1, cc_lang_pref: "en", hl: "ko" } : { cc_load_policy: 0 }) },
     events: {
       onReady: () => {
         setRate(settings.rate); show(findIdx(resumeAt));

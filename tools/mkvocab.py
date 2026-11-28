@@ -13,9 +13,9 @@ APP = os.path.dirname(os.path.dirname(os.path.abspath(__file__)))
 batch = json.load(open(sys.argv[1], encoding="utf-8"))
 bad = 0
 for vid, rows in batch.items():
-    about = None
-    if isinstance(rows, dict):  # 팝송: {"about": 곡 소개, "words": [...]} — 자막(가사) 없음
-        about, rows = rows.get("about"), rows["words"]
+    about = guide = None
+    if isinstance(rows, dict):  # 팝송: {"about": 곡 소개, "guide": [[구간, 요약]], "words": [...]} — 자막(가사) 없음
+        about, guide, rows = rows.get("about"), rows.get("guide"), rows["words"]
     sp = f"{APP}/data/subs/{vid}.json"
     S = json.load(open(sp, encoding="utf-8"))["sentences"] if os.path.exists(sp) else []
     out = f"{APP}/data/vocab/{vid}.json"
@@ -40,9 +40,12 @@ for vid, rows in batch.items():
     new_keys = {w["w"].lower() for w in words}
     words = [w for w in old if w["w"].lower() not in new_keys] + words
     words.sort(key=lambda w: w.get("i", 10**6))
+    if os.path.exists(out) and not about:  # 기존 곡 소개는 유지
+        prev = json.load(open(out, encoding="utf-8"))
+        about, guide = prev.get("about"), guide or prev.get("guide")
     os.makedirs(f"{APP}/data/vocab", exist_ok=True)
     with open(out, "w", encoding="utf-8") as f:
-        json.dump({"videoId": vid, **({"about": about} if about else {}), "words": words}, f, ensure_ascii=False, indent=1)
+        json.dump({"videoId": vid, **({"about": about} if about else {}), **({"guide": guide} if guide else {}), "words": words}, f, ensure_ascii=False, indent=1)
     print(f"✓ {vid}: {len(words)}단어")
 print("못 찾은 단어:", bad)
 

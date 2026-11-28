@@ -1,6 +1,28 @@
 {
  "videoId": "rYEDA3JcQqw",
  "about": "아델의 2010년 곡이에요. 자신을 배신하고 떠난 연인에게 분노를 터뜨리며 '우리는 모든 걸 가질 수 있었는데'라고 원망하는 노래예요. 제목 'rolling in the deep'은 깊은 감정에 휩쓸린다는 느낌으로, 아델이 영국식 속어 'roll deep(늘 곁에 있어 주다)'에서 따왔다고 설명한 적이 있어요.",
+ "guide": [
+  [
+   "1절",
+   "가슴속에서 불이 붙어 감정이 최고조에 달했고, 이제야 상대의 정체가 또렷이 보인다고 말해요."
+  ],
+  [
+   "프리코러스",
+   "상대가 자신을 배신해도 자기는 계속 상대의 거짓을 드러내겠다고, 남은 흉터가 둘을 떠올리게 한다고 해요."
+  ],
+  [
+   "후렴",
+   "우리는 모든 걸 가질 수 있었는데, 상대가 내 마음을 손에 쥐고 마음대로 다뤘다며 원망해요."
+  ],
+  [
+   "2절",
+   "상대가 자기를 생각하며 외로워하길 바라고, 뿌린 대로 거두게 될 거라고 말해요."
+  ],
+  [
+   "브리지·끝",
+   "결국 상대는 후회하며 울게 될 거라고, 그래도 우리는 다 가질 수 있었다고 반복해요."
+  ]
+ ],
  "words": [
   {
    "w": "a fire starting in my heart",
@@ -244,6 +266,147 @@
    "xa": "30300a0d9653.m4a",
    "ab": "d46d15f0ee25.m4a",
    "xab": "e76fe5698c20.m4a"
+  },
+  {
+   "w": "dark",
+   "ipa": "/dɑːrk/",
+   "pos": "명사",
+   "ko": "어둠",
+   "ex": [
+    "Bring me out of the dark.",
+    "날 어둠에서 꺼내 줘."
+   ],
+   "a": "a4c1a8f2ede4.m4a",
+   "xa": "db662cdc127f.m4a",
+   "ab": "dcd0cd3919ea.m4a",
+   "xab": "26014a80d3cd.m4a"
+  },
+  {
+   "w": "go ahead",
+   "ipa": "/ɡoʊ əˈhed/",
+   "pos": "핵심 표현",
+   "ko": "해 봐, 마음대로 해",
+   "ex": [
+    "Go ahead, ask me anything.",
+    "어서 뭐든 물어봐."
+   ],
+   "a": "83adcc651938.m4a",
+   "xa": "16b86ba291ee.m4a",
+   "ab": "17b7040399cd.m4a",
+   "xab": "13479492d864.m4a"
+  },
+  {
+   "w": "leave me breathless",
+   "ipa": "/liːv miː ˈbreθləs/",
+   "pos": "핵심 표현",
+   "ko": "숨 막히게 하다",
+   "ex": [
+    "The view left me breathless.",
+    "그 경치에 숨이 멎을 것 같았어요."
+   ],
+   "a": "6d79c37be3b3.m4a",
+   "xa": "1cb6d846d28f.m4a",
+   "ab": "6c12f75149df.m4a",
+   "xab": "f19e82c0e4ed.m4a"
+  },
+  {
+   "w": "can't help feeling",
+   "ipa": "/kænt help ˈfiːlɪŋ/",
+   "pos": "핵심 표현",
+   "ko": "~라고 느낄 수밖에 없다",
+   "ex": [
+    "I can't help feeling a little sad.",
+    "조금 슬픈 건 어쩔 수 없어요."
+   ],
+   "a": "7c57683e9872.m4a",
+   "xa": "0499b98ff9c2.m4a",
+   "ab": "09f8154304c0.m4a",
+   "xab": "d732a2c9aa26.m4a"
+  },
+  {
+   "w": "inside your hand",
+   "ipa": "/ɪnˈsaɪd jər hænd/",
+   "pos": "표현",
+   "ko": "네 손 안에",
+   "ex": [
+    "You had my heart inside your hand.",
+    "넌 내 마음을 손에 쥐고 있었어."
+   ],
+   "find": "inside (your|my) hand",
+   "a": "ef4037d2bfa7.m4a",
+   "xa": "8b59fdb4ff39.m4a",
+   "ab": "84f6c4683e48.m4a",
+   "xab": "ebbde3181728.m4a"
+  },
+  {
+   "w": "revenge",
+   "ipa": "/rɪˈvendʒ/",
+   "pos": "명사",
+   "ko": "복수",
+   "ex": [
+    "The song feels like a kind of revenge.",
+    "그 노래는 일종의 복수처럼 느껴져요."
+   ],
+   "a": "5fde5b14ba00.m4a",
+   "xa": "58726edd3ec1.m4a",
+   "ab": "481aeaabc8b2.m4a",
+   "xab": "811d3987607b.m4a"
+  },
+  {
+   "w": "lonely",
+   "ipa": "/ˈloʊnli/",
+   "pos": "형용사",
+   "ko": "외로운",
+   "ex": [
+    "I felt lonely in the new city.",
+    "새 도시에서 외로웠어요."
+   ],
+   "a": "c91a45102241.m4a",
+   "xa": "be621a5bf644.m4a",
+   "ab": "65a5d038c601.m4a",
+   "xab": "b422367b32ac.m4a"
+  },
+  {
+   "w": "think of me",
+   "ipa": "/θɪŋk əv miː/",
+   "pos": "핵심 표현",
+   "ko": "나를 생각하다",
+   "ex": [
+    "Think of me when you hear this song.",
+    "이 노래 들을 때 날 생각해 줘."
+   ],
+   "a": "cb4488159990.m4a",
+   "xa": "cafefd1347f3.m4a",
+   "ab": "06dbc0dfdb80.m4a",
+   "xab": "237dbab6aa7b.m4a"
+  },
+  {
+   "w": "throw away",
+   "ipa": "/θroʊ əˈweɪ/",
+   "pos": "동사구",
+   "ko": "버리다, 내던지다",
+   "ex": [
+    "Don't throw away your chance.",
+    "기회를 내던지지 마."
+   ],
+   "a": "ba74b5f188e3.m4a",
+   "xa": "2fe9f3eb0a25.m4a",
+   "ab": "430f41461edb.m4a",
+   "xab": "a91398cd1724.m4a"
+  },
+  {
+   "w": "anger",
+   "ipa": "/ˈæŋɡər/",
+   "pos": "명사",
+   "ko": "분노",
+   "ex": [
+    "She sang with real anger.",
+    "그녀는 진짜 분노를 담아 노래했어요."
+   ],
+   "a": "dd44d7505b53.m4a",
+   "xa": "13bde8afa060.m4a",
+   "ab": "45d602eae17e.m4a",
+   "xab": "ab6f8612c9ef.m4a"
   }
  ]
 }

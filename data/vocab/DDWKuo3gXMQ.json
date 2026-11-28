@@ -1,6 +1,28 @@
 {
  "videoId": "DDWKuo3gXMQ",
  "about": "아델의 2015년 곡이에요. 오랜만에 파티에서 옛 연인(또는 옛 친구들)을 다시 만나, 어리고 함께였던 시절을 그리워하는 노래예요. 나이 드는 것에 대한 아쉬움과, 그 순간이 마지막일지도 모른다는 마음이 담겨 있어요.",
+ "guide": [
+  [
+   "1절",
+   "모두가 좋아하는 상대의 말투와 모습을 보며, 이 사람을 다시 만난 순간이 꼭 영화 같다고 느껴요."
+  ],
+  [
+   "프리코러스",
+   "이 빛 속에서 사진을 찍어 두고 싶어 해요. 이게 마지막일지도 모르니까요."
+  ],
+  [
+   "후렴",
+   "상대가 영화 같고 노래 같다며, 그 모습이 우리가 어렸을 때를 떠올리게 한다고 해요."
+  ],
+  [
+   "2절",
+   "나이 드는 게 속상하고, 그 감정이 자신을 무모하게 만든다고 털어놓아요."
+  ],
+  [
+   "브리지·끝",
+   "함께 젊었던 시절로 잠깐 돌아가고 싶은 마음을 반복하며 끝나요."
+  ]
+ ],
  "words": [
   {
    "w": "when we were young",
@@ -226,6 +248,146 @@
    "xa": "afa013b1df51.m4a",
    "ab": "55e25a8c2d0c.m4a",
    "xab": "772eb12c98d3.m4a"
+  },
+  {
+   "w": "everybody loves",
+   "ipa": "/ˈevribɑːdi lʌvz/",
+   "pos": "핵심 표현",
+   "ko": "모두가 좋아하다",
+   "ex": [
+    "Everybody loves her cooking.",
+    "모두가 그녀의 요리를 좋아해요."
+   ],
+   "a": "f466d1a82220.m4a",
+   "xa": "415b264b7b28.m4a",
+   "ab": "486f16590a7f.m4a",
+   "xab": "aaa06bad4e1c.m4a"
+  },
+  {
+   "w": "the way you look",
+   "ipa": "/ðə weɪ juː lʊk/",
+   "pos": "핵심 표현",
+   "ko": "너의 모습",
+   "ex": [
+    "I love the way you look in that dress.",
+    "그 원피스 입은 네 모습이 정말 좋아."
+   ],
+   "a": "9130f40fac79.m4a",
+   "xa": "24948262fca4.m4a",
+   "ab": "feff906b8899.m4a",
+   "xab": "847e8fda6a67.m4a"
+  },
+  {
+   "w": "hold on to",
+   "ipa": "/hoʊld ɑːn tə/",
+   "pos": "숙어",
+   "ko": "~을 꼭 붙잡다",
+   "ex": [
+    "Hold on to your dreams.",
+    "꿈을 꼭 붙잡아."
+   ],
+   "a": "e396b95ca611.m4a",
+   "xa": "7b1cca1261c8.m4a",
+   "ab": "bc98e6d7c4f8.m4a",
+   "xab": "836a8db92152.m4a"
+  },
+  {
+   "w": "young",
+   "ipa": "/jʌŋ/",
+   "pos": "형용사",
+   "ko": "젊은, 어린",
+   "ex": [
+    "We were so young back then.",
+    "그땐 우리 정말 어렸지."
+   ],
+   "a": "1b9f38b5c28e.m4a",
+   "xa": "c7bb380098d2.m4a",
+   "ab": "840130e5f53b.m4a",
+   "xab": "37c1b01ea902.m4a"
+  },
+  {
+   "w": "the moment",
+   "ipa": "/ðə ˈmoʊmənt/",
+   "pos": "명사",
+   "ko": "그 순간",
+   "ex": [
+    "I knew from the moment I saw you.",
+    "널 본 순간 알았어."
+   ],
+   "a": "3fec3442f2e9.m4a",
+   "xa": "66d4c0e0397b.m4a",
+   "ab": "c2f1256b0acd.m4a",
+   "xab": "9910131278b7.m4a"
+  },
+  {
+   "w": "sad",
+   "ipa": "/sæd/",
+   "pos": "형용사",
+   "ko": "슬픈",
+   "ex": [
+    "It's sad that we don't talk anymore.",
+    "우리가 더는 연락 안 하는 게 슬퍼."
+   ],
+   "a": "4c59b214a8cc.m4a",
+   "xa": "22d28c7a1dbc.m4a",
+   "ab": "fedb0f889484.m4a",
+   "xab": "23b7f67cae95.m4a"
+  },
+  {
+   "w": "a little while",
+   "ipa": "/ə ˈlɪtəl waɪl/",
+   "pos": "표현",
+   "ko": "잠시",
+   "ex": [
+    "Can you stay a little while longer?",
+    "조금만 더 있을 수 있어?"
+   ],
+   "a": "d0511b058bbb.m4a",
+   "xa": "6dd9287af3c7.m4a",
+   "ab": "340db19c9079.m4a",
+   "xab": "e509738283e1.m4a"
+  },
+  {
+   "w": "party",
+   "ipa": "/ˈpɑːrti/",
+   "pos": "명사",
+   "ko": "파티",
+   "ex": [
+    "I met him again at a party.",
+    "파티에서 그를 다시 만났어요."
+   ],
+   "a": "06a57f41a80f.m4a",
+   "xa": "dda85252f564.m4a",
+   "ab": "6d9f5120f21f.m4a",
+   "xab": "a2470d484799.m4a"
+  },
+  {
+   "w": "fear",
+   "ipa": "/fɪr/",
+   "pos": "명사·동사",
+   "ko": "두려움; 두려워하다",
+   "ex": [
+    "Her biggest fear is getting old.",
+    "그녀의 가장 큰 두려움은 늙는 거예요."
+   ],
+   "a": "6375a10b35a2.m4a",
+   "xa": "e1f3044b561b.m4a",
+   "ab": "f79062e1e48b.m4a",
+   "xab": "63a0efdd95fa.m4a"
+  },
+  {
+   "w": "once more",
+   "ipa": "/wʌns mɔːr/",
+   "pos": "표현",
+   "ko": "한 번 더",
+   "ex": [
+    "Let me see you smile once more.",
+    "한 번만 더 웃는 모습 보여 줘."
+   ],
+   "a": "cbf893144681.m4a",
+   "xa": "e2203c2c7ea8.m4a",
+   "ab": "791ccbe17eed.m4a",
+   "xab": "82bf4ca61ddf.m4a"
   }
  ]
 }

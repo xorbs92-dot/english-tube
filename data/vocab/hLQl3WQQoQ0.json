@@ -1,6 +1,28 @@
 {
  "videoId": "hLQl3WQQoQ0",
  "about": "아델의 2011년 곡이에요. 헤어진 옛 연인이 다른 사람과 결혼해 행복하게 산다는 소식을 듣고 찾아가, 아쉬움과 축복이 섞인 마음으로 '너 같은 사람을 찾을 거야'라고 말하는 노래예요. 피아노 한 대와 목소리만으로 된 이별 노래의 대표곡이에요.",
+ "guide": [
+  [
+   "1절",
+   "옛 연인이 결혼해 정착했다는 소식을 듣고, 자신과 함께였을 때는 줄 수 없었던 것을 그 사람이 받았다고 생각해요."
+  ],
+  [
+   "프리코러스",
+   "초대받지 않았지만 찾아온 이유를, 끝났다는 걸 직접 확인하고 싶어서라고 말해요."
+  ],
+  [
+   "후렴",
+   "괜찮다고, 너 같은 사람을 찾을 거라고 하면서 행복을 빌어요. 사랑은 오래가기도 하지만 상처가 되기도 한다고요."
+  ],
+  [
+   "2절",
+   "함께했던 좋은 시절이 이렇게 빨리 지나갈 줄 몰랐다며, 후회와 추억이 뒤섞인 마음을 털어놓아요."
+  ],
+  [
+   "끝",
+   "마지막으로 '잊지 말아 달라'고 부탁하며 후렴을 반복해요."
+  ]
+ ],
  "words": [
   {
    "w": "settle down",
@@ -257,6 +279,147 @@
    "xa": "a99f519a7608.m4a",
    "ab": "d1f33df09de8.m4a",
    "xab": "d9c01c1cabb1.m4a"
+  },
+  {
+   "w": "married",
+   "ipa": "/ˈmærid/",
+   "pos": "형용사",
+   "ko": "결혼한",
+   "ex": [
+    "My sister got married last year.",
+    "언니가 작년에 결혼했어요."
+   ],
+   "a": "581fb9948296.m4a",
+   "xa": "395a2b4892e6.m4a",
+   "ab": "34375a11979a.m4a",
+   "xab": "a0a707fd8074.m4a"
+  },
+  {
+   "w": "give someone things",
+   "ipa": "/ɡɪv θɪŋz/",
+   "pos": "표현",
+   "ko": "~에게 (내가 못 준 것을) 주다",
+   "ex": [
+    "She gave him things I never could.",
+    "그녀는 내가 못 준 걸 그에게 줬어요."
+   ],
+   "find": "gave (you|him|her) things",
+   "a": "89e1865128a7.m4a",
+   "xa": "45355f60792f.m4a",
+   "ab": "63d3490e7391.m4a",
+   "xab": "558e88f4f168.m4a"
+  },
+  {
+   "w": "Old friend",
+   "ipa": "/oʊld frend/",
+   "pos": "명사",
+   "ko": "오랜 친구",
+   "ex": [
+    "I bumped into an old friend today.",
+    "오늘 오랜 친구를 우연히 만났어요."
+   ],
+   "a": "c884e3519ccb.m4a",
+   "xa": "22352d3b393e.m4a",
+   "ab": "b1da1a8cde2c.m4a",
+   "xab": "e6f18da21249.m4a"
+  },
+  {
+   "w": "face to face",
+   "ipa": "/feɪs tə feɪs/",
+   "pos": "숙어",
+   "ko": "얼굴을 마주하고",
+   "ex": [
+    "I'd rather talk face to face.",
+    "얼굴 보고 얘기하는 게 좋겠어요."
+   ],
+   "a": "f4b104552ab5.m4a",
+   "xa": "5dd1c0b84cbe.m4a",
+   "ab": "910cf1e2997d.m4a",
+   "xab": "85edb37e56ed.m4a"
+  },
+  {
+   "w": "it isn't over",
+   "ipa": "/ɪt ˈɪzənt ˈoʊvər/",
+   "pos": "핵심 표현",
+   "ko": "아직 끝나지 않았다",
+   "ex": [
+    "Don't give up. It isn't over yet.",
+    "포기하지 마. 아직 안 끝났어."
+   ],
+   "a": "b533ccf1ca60.m4a",
+   "xa": "908dc5c97767.m4a",
+   "ab": "6be6f539ce59.m4a",
+   "xab": "5f3c611b836b.m4a"
+  },
+  {
+   "w": "Don't forget me",
+   "ipa": "/doʊnt fərˈɡet miː/",
+   "pos": "핵심 표현",
+   "ko": "날 잊지 마",
+   "ex": [
+    "Write to me, and don't forget me.",
+    "편지해 줘, 그리고 날 잊지 마."
+   ],
+   "a": "dc093c1394c3.m4a",
+   "xa": "37a4447c01b1.m4a",
+   "ab": "dc5758a080e9.m4a",
+   "xab": "26e568c5a758.m4a"
+  },
+  {
+   "w": "I beg",
+   "ipa": "/aɪ beɡ/",
+   "pos": "핵심 표현",
+   "ko": "제발 부탁이야",
+   "ex": [
+    "I beg you, please listen.",
+    "제발 부탁이야, 들어 줘."
+   ],
+   "a": "70e8d00e6fd1.m4a",
+   "xa": "105e3eb96363.m4a",
+   "ab": "eb4502a3a639.m4a",
+   "xab": "ec4b683392cd.m4a"
+  },
+  {
+   "w": "haze",
+   "ipa": "/heɪz/",
+   "pos": "명사",
+   "ko": "아지랑이, 흐릿함",
+   "ex": [
+    "The summer days passed in a haze.",
+    "여름날들이 흐릿하게 지나갔어요."
+   ],
+   "a": "fc00b7169d0a.m4a",
+   "xa": "e5177b47557a.m4a",
+   "ab": "2d3fa81b44b1.m4a",
+   "xab": "c77fa78188c6.m4a"
+  },
+  {
+   "w": "fade",
+   "ipa": "/feɪd/",
+   "pos": "동사",
+   "ko": "(기억이) 흐려지다",
+   "ex": [
+    "The memory has faded over the years.",
+    "세월이 흐르며 그 기억이 흐려졌어요."
+   ],
+   "a": "1b5d26731f40.m4a",
+   "xa": "0f2297f9b228.m4a",
+   "ab": "a093fe75d242.m4a",
+   "xab": "ddb4be35156f.m4a"
+  },
+  {
+   "w": "move on",
+   "ipa": "/muːv ɑːn/",
+   "pos": "핵심 표현",
+   "ko": "(지난 일을) 잊고 나아가다",
+   "ex": [
+    "It's time to move on with your life.",
+    "이제 네 삶을 살아갈 때야."
+   ],
+   "a": "f4e9babb36da.m4a",
+   "xa": "59c2ded41559.m4a",
+   "ab": "361c08b0fd85.m4a",
+   "xab": "9061419c3e52.m4a"
   }
  ]
 }

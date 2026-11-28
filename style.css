@@ -242,3 +242,6 @@ button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .song-about p { margin: 6px 0 0; line-height: 1.6; }
 .song-note { font-size: 13px; color: var(--sub); }
 @media (max-width: 900px) { .lesson.song { padding-bottom: 0; } }
+.song-guide { margin: 10px 0 0; padding-left: 0; list-style: none; }
+.song-guide li { padding: 6px 0; border-top: 1px dashed var(--line); line-height: 1.55; font-size: 15px; }
+.song-guide b { color: var(--accent); margin-right: 4px; }

@@ -1,6 +1,28 @@
 {
  "videoId": "fk4BbF7B29w",
  "about": "아델의 2016년 곡이에요. 헤어진 옛 연인에게 '새 연인한테 내 안부 전해 줘, 그녀한테는 더 잘해 줘'라고 말하며, 이제는 미련 없이 떠나보낸다는 밝은 분위기의 이별 노래예요.",
+ "guide": [
+  [
+   "1절",
+   "옛 연인에게 그때 자신이 너무 강했고 상대는 떨고 있었다며, 이젠 둘 다 준비가 됐다고 말해요."
+  ],
+  [
+   "프리코러스",
+   "다시 우리가 함께할 일은 없을 거라고, 이제 떠나보낼 시간이라고 정리해요."
+  ],
+  [
+   "후렴",
+   "새 연인에게 내 안부를 전해 달라고, 그녀에게는 더 잘해 주라고 해요. 둘 다 지난 상처를 놓아줘야 한다고요."
+  ],
+  [
+   "2절",
+   "그동안 상대가 날 필요로 하지 않았다는 걸 알았다며, 다 용서했고 이제 자유롭게 놓아준다고 해요."
+  ],
+  [
+   "끝",
+   "후렴을 반복하며 밝고 홀가분하게 끝나요."
+  ]
+ ],
  "words": [
   {
    "w": "send my love to",
@@ -217,6 +239,146 @@
    "xa": "548644dbd6ae.m4a",
    "ab": "35c91e72d799.m4a",
    "xab": "5762e39d0d0b.m4a"
+  },
+  {
+   "w": "we both know",
+   "ipa": "/wiː boʊθ noʊ/",
+   "pos": "핵심 표현",
+   "ko": "우리 둘 다 알잖아",
+   "ex": [
+    "We both know this isn't working.",
+    "이게 안 되는 거 우리 둘 다 알잖아."
+   ],
+   "a": "cbc0464df7bb.m4a",
+   "xa": "b15d48702998.m4a",
+   "ab": "19a3c81ea0a0.m4a",
+   "xab": "ede227fbdf68.m4a"
+  },
+  {
+   "w": "it ain't over",
+   "ipa": "/ɪt eɪnt ˈoʊvər/",
+   "pos": "핵심 표현",
+   "ko": "아직 안 끝났어(구어)",
+   "ex": [
+    "Don't leave yet. It ain't over.",
+    "아직 가지 마. 안 끝났어."
+   ],
+   "a": "d7fbba8a8fc9.m4a",
+   "xa": "9fc5dbf85cdd.m4a",
+   "ab": "0baae505fead.m4a",
+   "xab": "df3bec06ae7a.m4a"
+  },
+  {
+   "w": "for good",
+   "ipa": "/fər ɡʊd/",
+   "pos": "숙어",
+   "ko": "영원히, 완전히",
+   "ex": [
+    "She's leaving the country for good.",
+    "그녀는 그 나라를 아주 떠나요."
+   ],
+   "a": "80e1b5c9d2df.m4a",
+   "xa": "07ee83dcb734.m4a",
+   "ab": "c4882ea90592.m4a",
+   "xab": "44f7e34e3b3e.m4a"
+  },
+  {
+   "w": "need",
+   "ipa": "/niːd/",
+   "pos": "동사",
+   "ko": "필요로 하다",
+   "ex": [
+    "You never really needed me.",
+    "넌 날 정말 필요로 한 적이 없었어."
+   ],
+   "a": "0797710ecf56.m4a",
+   "xa": "ecfd51b2cfae.m4a",
+   "ab": "20c00b6fd719.m4a",
+   "xab": "effd7637d304.m4a"
+  },
+  {
+   "w": "the way I feel",
+   "ipa": "/ðə weɪ aɪ fiːl/",
+   "pos": "핵심 표현",
+   "ko": "내 기분, 내 마음",
+   "ex": [
+    "Nobody understands the way I feel.",
+    "아무도 내 기분을 몰라."
+   ],
+   "a": "96904027c570.m4a",
+   "xa": "03b88bb7aad0.m4a",
+   "ab": "1e231be0cc6a.m4a",
+   "xab": "f790364f16a6.m4a"
+  },
+  {
+   "w": "better",
+   "ipa": "/ˈbetər/",
+   "pos": "부사·형용사",
+   "ko": "더 잘, 더 나은",
+   "ex": [
+    "I feel much better now.",
+    "이제 훨씬 나아졌어요."
+   ],
+   "a": "c67a2a27e269.m4a",
+   "xa": "2f3367eeef51.m4a",
+   "ab": "240abc6e9935.m4a",
+   "xab": "c47172b79d62.m4a"
+  },
+  {
+   "w": "little girl",
+   "ipa": "/ˈlɪtəl ɡɜːrl/",
+   "pos": "명사",
+   "ko": "어린 소녀",
+   "ex": [
+    "I was just a little girl then.",
+    "그때 난 어린 소녀였을 뿐이야."
+   ],
+   "a": "ba280db6ccb6.m4a",
+   "xa": "cd94a8d0aad3.m4a",
+   "ab": "d9847532b204.m4a",
+   "xab": "70647f43faac.m4a"
+  },
+  {
+   "w": "closure",
+   "ipa": "/ˈkloʊʒər/",
+   "pos": "명사",
+   "ko": "(감정의) 마무리, 정리",
+   "ex": [
+    "I finally got closure after we talked.",
+    "이야기를 나누고 나서야 마음이 정리됐어요."
+   ],
+   "a": "7ee83bf7fdee.m4a",
+   "xa": "bdb1417febae.m4a",
+   "ab": "d3f874669392.m4a",
+   "xab": "58c811b9618b.m4a"
+  },
+  {
+   "w": "peace",
+   "ipa": "/piːs/",
+   "pos": "명사",
+   "ko": "평화, 마음의 평온",
+   "ex": [
+    "I've made peace with the past.",
+    "과거와 화해했어요."
+   ],
+   "a": "e47c18eedb26.m4a",
+   "xa": "82d3475b84ef.m4a",
+   "ab": "5e0192a9087e.m4a",
+   "xab": "e73e8d24dc75.m4a"
+  },
+  {
+   "w": "dance",
+   "ipa": "/dæns/",
+   "pos": "동사",
+   "ko": "춤추다",
+   "ex": [
+    "This song makes me want to dance.",
+    "이 노래를 들으면 춤추고 싶어져요."
+   ],
+   "a": "870f7c75c32e.m4a",
+   "xa": "320600fe81b7.m4a",
+   "ab": "1add0ba23385.m4a",
+   "xab": "1b52a35c4cc1.m4a"
   }
  ]
 }
