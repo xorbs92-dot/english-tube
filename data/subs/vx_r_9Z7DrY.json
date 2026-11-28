@@ -3,439 +3,439 @@
  "title": "What are you doing this summer? 🏖️😎 Real Easy English",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 0.24,
    "e": 2.96,
    "en": "Hello and welcome to Real Easy English.",
-   "ko": ""
+   "ko": "안녕하세요, Real Easy English에 오신 걸 환영해요."
   },
   {
    "s": 2.96,
    "e": 7.68,
    "en": "In this podcast, we have real conversations in easy English to help you learn.",
-   "ko": ""
+   "ko": "이 팟캐스트에서는 여러분의 공부를 돕기 위해 쉬운 영어로 진짜 대화를 나눠요."
   },
   {
    "s": 7.68,
    "e": 8.48,
    "en": "I'm Neil.",
-   "ko": ""
+   "ko": "저는 닐이에요."
   },
   {
    "s": 8.48,
    "e": 9.68,
    "en": "And I'm Georgie.",
-   "ko": ""
+   "ko": "저는 조지예요."
   },
   {
    "s": 9.68,
    "e": 14.84,
    "en": "You can watch a video version of this podcast and find a free worksheet to help you learn.",
-   "ko": ""
+   "ko": "이 팟캐스트의 영상 버전을 보고 공부에 도움이 되는 무료 워크시트도 받을 수 있어요."
   },
   {
    "s": 14.84,
    "e": 17.6,
    "en": "Go to bbclearningenglish.com.",
-   "ko": ""
+   "ko": "bbclearningenglish.com으로 오세요."
   },
   {
    "s": 24.16,
    "e": 27.52,
    "en": "Hi Georgie. You're looking very summery today.",
-   "ko": ""
+   "ko": "안녕 조지. 오늘 아주 여름 분위기네요."
   },
   {
    "s": 27.52,
    "e": 31.76,
    "en": "Yes, well, that is because I'm going on my summer holiday tomorrow.",
-   "ko": ""
+   "ko": "네, 그게 내일 여름휴가를 떠나서 그래요."
   },
   {
    "s": 31.76,
    "e": 37.36,
    "en": "Well, that's exciting and very useful because we're talking about summer plans today.",
-   "ko": ""
+   "ko": "신나겠네요. 그리고 딱 좋네요, 오늘 여름 계획에 대해 이야기하거든요."
   },
   {
    "s": 37.36,
    "e": 42.88,
    "en": "It's summer in the UK at the moment, which is a time when people are often busy.",
-   "ko": ""
+   "ko": "지금 영국은 여름인데, 사람들이 바쁠 때가 많은 시기예요."
   },
   {
    "s": 42.88,
    "e": 45.08,
    "en": "So, Georgie, you're going on holiday.",
-   "ko": ""
+   "ko": "그래서 조지, 휴가 간다고요."
   },
   {
    "s": 45.08,
    "e": 46.8,
    "en": "Tell me more about that.",
-   "ko": ""
+   "ko": "더 얘기해 줘요."
   },
   {
    "s": 46.8,
    "e": 54.2,
    "en": "So, I'm at an age now where lots of my friends are getting married, so I have a few weddings this year.",
-   "ko": ""
+   "ko": "제가 지금 친구들이 많이 결혼하는 나이라서 올해 결혼식이 몇 개 있어요."
   },
   {
    "s": 54.2,
    "e": 62.72,
    "en": "But something that's quite traditional before a wedding is for the bride or the groom to have, like, a celebration.",
-   "ko": ""
+   "ko": "그런데 결혼식 전에 꽤 전통적으로 하는 게 신부나 신랑이 축하 행사를 하는 거예요."
   },
   {
    "s": 62.72,
    "e": 64.28,
    "en": "This could be a party.",
-   "ko": ""
+   "ko": "파티일 수도 있고요."
   },
   {
    "s": 64.28,
    "e": 70.12,
    "en": "Or more recently, it's become quite common to have a weekend away with a lot of their friends.",
-   "ko": ""
+   "ko": "아니면 요즘은 친구들 여러 명이랑 주말여행을 가는 게 꽤 흔해졌어요."
   },
   {
    "s": 70.12,
    "e": 72.64,
    "en": "So, that's what I'm doing this weekend.",
-   "ko": ""
+   "ko": "그래서 이번 주말에 그걸 하러 가요."
   },
   {
    "s": 72.64,
    "e": 82.16,
    "en": "And that's what's called a 'hen party' for a woman, or a 'stag party' for a man in the UK. I think in the US it's different.",
-   "ko": ""
+   "ko": "영국에서는 여자의 경우 'hen party', 남자의 경우 'stag party'라고 해요. 미국에서는 다른 것 같아요."
   },
   {
    "s": 82.16,
    "e": 84.04,
    "en": "A 'bachelor party'.",
-   "ko": ""
+   "ko": "'bachelor party'요."
   },
   {
    "s": 84.04,
    "e": 85.32,
    "en": "Yes. What about you, Neil?",
-   "ko": ""
+   "ko": "네. 닐은요?"
   },
   {
    "s": 85.32,
    "e": 87.32,
    "en": "What are you up to this summer?",
-   "ko": ""
+   "ko": "이번 여름에 뭐 해요(What are you up to)?"
   },
   {
    "s": 87.32,
    "e": 89.6,
    "en": "Well, we're not going away.",
-   "ko": ""
+   "ko": "음, 우리는 멀리 안 가요."
   },
   {
    "s": 89.6,
    "e": 96.72,
    "en": "We're staying in the UK, but that's OK for me because the weather is actually nice in the summer here, usually.",
-   "ko": ""
+   "ko": "영국에 있을 건데 저는 괜찮아요. 여기 여름 날씨가 보통은 꽤 좋거든요."
   },
   {
    "s": 96.72,
    "e": 108.36,
    "en": "So, we might do some day trips, go to the beach, maybe a bit of camping with the kids and then go on our proper holiday in October.",
-   "ko": ""
+   "ko": "그래서 당일치기 여행도 좀 하고, 해변에도 가고, 애들이랑 캠핑도 좀 하고, 진짜 휴가는 10월에 갈 거예요."
   },
   {
    "s": 108.36,
    "e": 109.8,
    "en": "That sounds nice.",
-   "ko": ""
+   "ko": "좋네요."
   },
   {
    "s": 109.8,
    "e": 120.32,
    "en": "So, if you're not going on holiday, do you have any goals, like things you want to complete or get done during the summer?",
-   "ko": ""
+   "ko": "그럼 휴가를 안 간다면 여름 동안 끝내거나 해 두고 싶은 목표 같은 게 있어요?"
   },
   {
    "s": 120.32,
    "e": 133.24,
    "en": "Well, I have a garden and it always needs things doing to it, but actually the only thing I really do is mow the lawn – cut the grass using that machine called a lawn mower.",
-   "ko": ""
+   "ko": "음, 정원이 있는데 늘 손볼 데가 있어요. 그런데 사실 제가 하는 건 잔디 깎기(mow the lawn)뿐이에요. 잔디깎이라는 기계로 풀을 깎는 거죠."
   },
   {
    "s": 133.24,
    "e": 135.64,
    "en": "I seem to do that a lot in the summer.",
-   "ko": ""
+   "ko": "여름엔 그걸 정말 자주 하는 것 같아요."
   },
   {
    "s": 135.64,
    "e": 136.8,
    "en": "How about you, Georgie?",
-   "ko": ""
+   "ko": "조지는요?"
   },
   {
    "s": 136.8,
    "e": 141.6,
    "en": "Have you got any goals or plans, things you want to do over the summer?",
-   "ko": ""
+   "ko": "여름 동안 하고 싶은 목표나 계획 있어요?"
   },
   {
    "s": 141.6,
    "e": 150.48,
    "en": "So, I don't have a garden at my flat, but we do have a roof terrace and at the moment it looks pretty disgusting.",
-   "ko": ""
+   "ko": "제 집에는 정원이 없는데 옥상 테라스가 있어요. 그런데 지금은 꽤 지저분해 보여요."
   },
   {
    "s": 150.48,
    "e": 152.84,
    "en": "It's not in a very good state.",
-   "ko": ""
+   "ko": "상태가 별로 좋지 않아요."
   },
   {
    "s": 152.84,
    "e": 157.64,
    "en": "So, my housemates and I want to clean that up a little bit.",
-   "ko": ""
+   "ko": "그래서 하우스메이트들이랑 거기를 좀 치우고 싶어요."
   },
   {
    "s": 157.64,
    "e": 165.0,
    "en": "And we're also planning to buy some outdoor furniture, maybe even a barbecue.",
-   "ko": ""
+   "ko": "그리고 야외용 가구도 사고, 어쩌면 바비큐 그릴도 살 계획이에요."
   },
   {
    "s": 165.0,
    "e": 166.12,
    "en": "Wow, that sounds good.",
-   "ko": ""
+   "ko": "와, 좋네요."
   },
   {
    "s": 166.12,
    "e": 171.52,
    "en": "Do you like DIY when you have to build and make things?",
-   "ko": ""
+   "ko": "뭔가 조립하고 만들어야 하는 DIY 좋아해요?"
   },
   {
    "s": 171.52,
    "e": 176.0,
    "en": "It's not my favourite thing, to be honest. I think I'm a bit too lazy for it.",
-   "ko": ""
+   "ko": "솔직히 제일 좋아하는 건 아니에요. 제가 좀 게으른 것 같아요."
   },
   {
    "s": 176.0,
    "e": 185.24,
    "en": "But if there's a... you know, a goal and something nice that we'll have at the end, then I'll do it. Why not?",
-   "ko": ""
+   "ko": "그래도... 목표가 있고 끝에 뭔가 좋은 게 생긴다면 할 거예요. 안 할 이유 없죠."
   },
   {
    "s": 185.24,
    "e": 187.08,
    "en": "I love to barbecue in the summer.",
-   "ko": ""
+   "ko": "저는 여름에 바비큐하는 걸 정말 좋아해요."
   },
   {
    "s": 187.08,
    "e": 187.72,
    "en": "Do you?",
-   "ko": ""
+   "ko": "그래요?"
   },
   {
    "s": 187.72,
    "e": 188.48,
    "en": "Yeah.",
-   "ko": ""
+   "ko": "네."
   },
   {
    "s": 188.48,
    "e": 191.08,
    "en": "What do you like to put on the barbecue?",
-   "ko": ""
+   "ko": "바비큐에 뭘 올리는 걸 좋아해요?"
   },
   {
    "s": 191.08,
    "e": 193.36,
    "en": "Well, all kinds of things.",
-   "ko": ""
+   "ko": "음, 이것저것 다요."
   },
   {
    "s": 193.36,
    "e": 200.72,
    "en": "So, people often think about burgers and sausages, but I like to do some other things. Quite a lot of fish.",
-   "ko": ""
+   "ko": "사람들은 보통 버거랑 소시지를 떠올리는데, 저는 다른 것도 해요. 생선을 꽤 많이 해요."
   },
   {
    "s": 200.72,
    "e": 203.84,
    "en": "I like to grill fish on the barbecue.",
-   "ko": ""
+   "ko": "바비큐에 생선 굽는 걸 좋아해요."
   },
   {
    "s": 203.84,
    "e": 205.48,
    "en": "You're making me hungry.",
-   "ko": ""
+   "ko": "배고프게 만드네요."
   },
   {
    "s": 205.48,
    "e": 207.0,
    "en": "It's nearly lunchtime.",
-   "ko": ""
+   "ko": "점심시간이 거의 다 됐어요."
   },
   {
    "s": 207.0,
    "e": 220.04,
    "en": "Yeah. And something that you can't do in the UK in the winter, which you can do in the summer, which I love, is stay out late in the evening because it's light.",
-   "ko": ""
+   "ko": "네. 그리고 영국에서 겨울엔 못 하고 여름엔 할 수 있는, 제가 정말 좋아하는 건 저녁 늦게까지 밖에 있는 거예요. 날이 밝으니까요."
   },
   {
    "s": 220.04,
    "e": 223.0,
    "en": "Right now it's light until almost 10 o'clock at night.",
-   "ko": ""
+   "ko": "요즘은 밤 10시 가까이까지 밝아요."
   },
   {
    "s": 223.0,
    "e": 225.28,
    "en": "So, I like barbecuing in the summer.",
-   "ko": ""
+   "ko": "그래서 여름엔 바비큐하는 게 좋아요."
   },
   {
    "s": 225.28,
    "e": 233.0,
    "en": "Georgie, is there anything that you do or like doing in the summer that you can't do other times of year?",
-   "ko": ""
+   "ko": "조지, 다른 계절엔 못 하고 여름에 하거나 즐겨 하는 게 있어요?"
   },
   {
    "s": 233.0,
    "e": 236.16,
    "en": "Good question. Yes.",
-   "ko": ""
+   "ko": "좋은 질문이에요. 있어요."
   },
   {
    "s": 236.16,
    "e": 243.12,
    "en": "I really like going on picnics with friends, and I actually did that last week with some friends.",
-   "ko": ""
+   "ko": "친구들이랑 소풍 가는 걸 정말 좋아하는데, 사실 지난주에도 친구들이랑 갔어요."
   },
   {
    "s": 243.12,
    "e": 250.68,
    "en": "So, you just buy lots of small snacks from the shop, or you can cook stuff, I guess, and bring it.",
-   "ko": ""
+   "ko": "가게에서 작은 간식거리를 잔뜩 사거나, 아니면 음식을 만들어서 가져가도 되고요."
   },
   {
    "s": 250.68,
    "e": 256.52,
    "en": "You find a park and then sit and eat with friends, maybe play some music.",
-   "ko": ""
+   "ko": "공원을 찾아서 친구들이랑 앉아서 먹고, 음악도 좀 틀고요."
   },
   {
    "s": 262.08,
    "e": 266.0,
    "en": "Let's recap the vocabulary we heard in this conversation.",
-   "ko": ""
+   "ko": "이번 대화에서 나온 어휘를 정리해 봐요."
   },
   {
    "s": 266.0,
    "e": 268.88,
    "en": "Starting with the question 'what are you up to?'",
-   "ko": ""
+   "ko": "'what are you up to?'라는 질문부터요."
   },
   {
    "s": 268.88,
    "e": 271.04,
    "en": "Which means what are you doing?",
-   "ko": ""
+   "ko": "무엇을 하고 있냐, 뭐 하냐는 뜻이에요."
   },
   {
    "s": 271.04,
    "e": 273.12,
    "en": "What are you up to tomorrow, Georgie?",
-   "ko": ""
+   "ko": "조지, 내일 뭐 해요?"
   },
   {
    "s": 273.12,
    "e": 275.64,
    "en": "I am going to the airport tomorrow.",
-   "ko": ""
+   "ko": "내일 공항에 가요."
   },
   {
    "s": 275.64,
    "e": 279.6,
    "en": "We've also had 'DIY', which is short for 'do it yourself'.",
-   "ko": ""
+   "ko": "'DIY'도 나왔는데, 'do it yourself'의 줄임말이에요."
   },
   {
    "s": 279.6,
    "e": 288.32,
    "en": "And it means tasks around the house, like painting or building furniture. For example, I'm going to do some DIY on my roof terrace this summer.",
-   "ko": ""
+   "ko": "페인트칠이나 가구 조립 같은 집안 작업을 말해요. 예를 들어, 저는 이번 여름에 옥상 테라스에서 DIY를 좀 할 거예요."
   },
   {
    "s": 288.32,
    "e": 289.76,
    "en": "We've heard 'barbecue'.",
-   "ko": ""
+   "ko": "'barbecue'도 나왔어요."
   },
   {
    "s": 289.76,
    "e": 302.44,
    "en": "Now a barbecue is an outdoor grill for cooking on, but it's also the name of the meal that you cook on the barbecue, or the event or party that you have with barbecued food.",
-   "ko": ""
+   "ko": "barbecue는 야외에서 요리하는 그릴이기도 하고, 바비큐로 만든 음식이나 바비큐 음식을 먹는 모임·파티를 가리키기도 해요."
   },
   {
    "s": 302.44,
    "e": 307.16,
    "en": "A 'picnic' is when you take food to an outdoor space, like a park or the beach.",
-   "ko": ""
+   "ko": "'picnic'은 공원이나 해변 같은 야외로 음식을 가져가는 거예요."
   },
   {
    "s": 307.16,
    "e": 310.64,
    "en": "You usually sit on a blanket and eat on the ground.",
-   "ko": ""
+   "ko": "보통 담요를 깔고 앉아서 바닥에서 먹어요."
   },
   {
    "s": 310.64,
    "e": 313.0,
    "en": "And we heard 'mow the lawn'.",
-   "ko": ""
+   "ko": "그리고 'mow the lawn'도 나왔어요."
   },
   {
    "s": 313.0,
    "e": 316.88,
    "en": "And that means cutting the grass with a lawn mower.",
-   "ko": ""
+   "ko": "잔디깎이로 잔디를 깎는다는 뜻이에요."
   },
   {
    "s": 316.88,
    "e": 320.32,
    "en": "And that's it for this episode of Real Easy English.",
-   "ko": ""
+   "ko": "이번 Real Easy English는 여기까지예요."
   },
   {
    "s": 320.32,
    "e": 324.88,
    "en": "Now test the vocabulary you've learnt using the worksheet on our website.",
-   "ko": ""
+   "ko": "이제 우리 웹사이트의 워크시트로 배운 어휘를 확인해 보세요."
   },
   {
    "s": 324.88,
    "e": 330.44,
    "en": "Find it in the links below this episode or visit bbclearningenglish.com.",
-   "ko": ""
+   "ko": "이 에피소드 아래 링크에서 찾거나 bbclearningenglish.com을 방문하세요."
   },
   {
    "s": 330.44,
    "e": 331.64,
    "en": "Goodbye!",
-   "ko": ""
+   "ko": "안녕!"
   }
  ]
 }

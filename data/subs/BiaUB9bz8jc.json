@@ -3,217 +3,217 @@
  "title": "Have a go - The English We Speak",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 6.72,
    "e": 9.36,
    "en": "Feifei: Morning Neil. In a rush today, were you?",
-   "ko": ""
+   "ko": "페이페이: 좋은 아침, 닐. 오늘 좀 바빴나 봐요?"
   },
   {
    "s": 9.52,
    "e": 16.14,
    "en": "Neil: Just a bit, Feifei. You know, kids, breakfast, commute. The usual. Why?",
-   "ko": ""
+   "ko": "닐: 좀요, 페이페이. 알잖아요, 애들, 아침밥, 출근. 늘 그렇죠. 왜요?"
   },
   {
    "s": 16.14,
    "e": 19.62,
    "en": "Feifei: Well - I noticed your shirt isn't ironed.",
-   "ko": ""
+   "ko": "페이페이: 음, 셔츠가 안 다려져 있길래요."
   },
   {
    "s": 19.8,
    "e": 21.26,
    "en": "Neil: Very attentive of you.",
-   "ko": ""
+   "ko": "닐: 관찰력이 대단하네요."
   },
   {
    "s": 21.5,
    "e": 24.9,
    "en": "Feifei: And your shirt has ... ketchup on it?",
-   "ko": ""
+   "ko": "페이페이: 그리고 셔츠에... 케첩이 묻었어요?"
   },
   {
    "s": 24.91,
    "e": 27.47,
    "en": "Neil: Oops, yes - beans for breakfast.",
-   "ko": ""
+   "ko": "닐: 이런, 네. 아침으로 콩 요리를 먹었거든요."
   },
   {
    "s": 27.47,
    "e": 30.34,
    "en": "Feifei: And you haven't shaved, have you?",
-   "ko": ""
+   "ko": "페이페이: 면도도 안 했죠, 그렇죠?"
   },
   {
    "s": 30.34,
    "e": 32.14,
    "en": "Neil: Well, no. Erm...",
-   "ko": ""
+   "ko": "닐: 음, 안 했어요. 어..."
   },
   {
    "s": 32.14,
    "e": 35.24,
    "en": "Feifei: You really do need to make more of an effort.",
-   "ko": ""
+   "ko": "페이페이: 정말 좀 더 신경 써야겠어요."
   },
   {
    "s": 35.24,
    "e": 37.56,
    "en": "Neil: Feifei, why are you having a go at me?",
-   "ko": ""
+   "ko": "닐: 페이페이, 왜 저한테 뭐라고 하는 거예요(having a go at me)?"
   },
   {
    "s": 37.56,
    "e": 44.42,
    "en": "Feifei: Relax, Neil. I'm just giving you the opportunity to use the phrase, we are teaching which is: 'have a go'!",
-   "ko": ""
+   "ko": "페이페이: 진정해요, 닐. 오늘 배우는 표현을 쓸 기회를 주려는 것뿐이에요. 바로 'have a go'예요!"
   },
   {
    "s": 44.42,
    "e": 45.63,
    "en": "Neil: Well that's a relief.",
-   "ko": ""
+   "ko": "닐: 휴, 다행이다."
   },
   {
    "s": 45.63,
    "e": 50.78,
    "en": "Feifei: 'To have a go at someone', as we've just seen, means to criticise someone.",
-   "ko": ""
+   "ko": "페이페이: 방금 본 것처럼 'to have a go at someone'은 누군가를 나무란다, 비난한다는 뜻이에요."
   },
   {
    "s": 50.88,
    "e": 53.26,
    "en": "Neil: That's right. Here are some examples.",
-   "ko": ""
+   "ko": "닐: 맞아요. 예문을 들어 볼게요."
   },
   {
    "s": 55.76,
    "e": 60.0,
    "en": "Examples: The boss really had a go at Michaela after she offended our clients.",
-   "ko": ""
+   "ko": "예문: 미카엘라가 고객들 기분을 상하게 하자 사장님이 그녀를 엄청 나무랐어요."
   },
   {
    "s": 60.0,
    "e": 62.5,
    "en": "Susie had a go at her husband last night.",
-   "ko": ""
+   "ko": "수지가 어젯밤 남편한테 한바탕 했어요."
   },
   {
    "s": 62.5,
    "e": 64.76,
    "en": "He'd forgotten all about her birthday.",
-   "ko": ""
+   "ko": "남편이 그녀 생일을 까맣게 잊었거든요."
   },
   {
    "s": 65.2,
    "e": 67.8,
    "en": "Why do you always have a go at me?",
-   "ko": ""
+   "ko": "넌 왜 맨날 나한테 뭐라고 해?"
   },
   {
    "s": 68.1,
    "e": 70.06,
    "en": "Why can't you say something nice?",
-   "ko": ""
+   "ko": "좋은 말 좀 해 주면 안 돼?"
   },
   {
    "s": 72.64,
    "e": 73.86,
    "en": "Feifei: That's our phrase.",
-   "ko": ""
+   "ko": "페이페이: 이게 오늘의 표현이에요."
   },
   {
    "s": 74.0,
    "e": 77.12,
    "en": "'To have a go at someone' - which means to criticise someone.",
-   "ko": ""
+   "ko": "'To have a go at someone', 누군가를 나무란다는 뜻이에요."
   },
   {
    "s": 77.48,
    "e": 80.0,
    "en": "Neil: There. Can we be nice to each other now?",
-   "ko": ""
+   "ko": "닐: 됐죠. 이제 서로 좀 친절하게 대할까요?"
   },
   {
    "s": 80.02,
    "e": 81.82,
    "en": "Feifei: Well, we can have a go!",
-   "ko": ""
+   "ko": "페이페이: 음, 한번 해 보죠(have a go)!"
   },
   {
    "s": 81.82,
    "e": 83.74,
    "en": "Neil: Ah, very clever.",
-   "ko": ""
+   "ko": "닐: 아, 아주 재치 있네요."
   },
   {
    "s": 83.82,
    "e": 86.98,
    "en": "'To have a go' has another meaning - 'to try'.",
-   "ko": ""
+   "ko": "'To have a go'에는 또 다른 뜻이 있어요. '시도하다, 해 보다'예요."
   },
   {
    "s": 87.12,
    "e": 90.54,
    "en": "Feifei: Yes - if you have a go at something, you try it.",
-   "ko": ""
+   "ko": "페이페이: 네, 무언가를 have a go 한다는 건 그걸 한번 해 본다는 거예요."
   },
   {
    "s": 90.54,
    "e": 93.64,
    "en": "Neil: Why don't you have a go at making an example sentence, Feifei?",
-   "ko": ""
+   "ko": "닐: 페이페이, 예문을 한번 만들어 보는 게 어때요?"
   },
   {
    "s": 93.88,
    "e": 98.8,
    "en": "Feifei: Ok then. I'm going to have a go at cooking a Thai curry from scratch.",
-   "ko": ""
+   "ko": "페이페이: 좋아요. 태국 카레를 처음부터 직접 한번 만들어 볼 거예요."
   },
   {
    "s": 98.8,
    "e": 102.44,
    "en": "Neil: Tasty. 'To have a go' meaning 'to try'.",
-   "ko": ""
+   "ko": "닐: 맛있겠네요. 'to have a go'는 '시도하다'라는 뜻이에요."
   },
   {
    "s": 102.44,
    "e": 103.42,
    "en": "And one last thing, Feifei.",
-   "ko": ""
+   "ko": "그리고 마지막으로 하나만요, 페이페이."
   },
   {
    "s": 103.42,
    "e": 105.1,
    "en": "Do I really look scruffy?",
-   "ko": ""
+   "ko": "저 정말 꾀죄죄해 보여요?"
   },
   {
    "s": 105.1,
    "e": 106.32,
    "en": "Feifei: Not at all.",
-   "ko": ""
+   "ko": "페이페이: 전혀요."
   },
   {
    "s": 106.34,
    "e": 108.88,
    "en": "Though you could shave once in a while.",
-   "ko": ""
+   "ko": "그래도 가끔은 면도를 해도 되겠죠."
   },
   {
    "s": 108.88,
    "e": 111.32,
    "en": "Neil: I'll have a go. Just for you Feifei.",
-   "ko": ""
+   "ko": "닐: 한번 해 볼게요. 페이페이를 위해서요."
   },
   {
    "s": 111.32,
    "e": 116.14,
    "en": "Feifei + Neil: Bye.",
-   "ko": ""
+   "ko": "페이페이와 닐: 안녕."
   }
  ]
 }

@@ -3,139 +3,139 @@
  "title": "A wake-up call: The English We Speak",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 9.48,
    "e": 19.44,
    "en": "Hello everyone. This is The English We Speak with me, Feifei… and… oh no, Rob is late again!",
-   "ko": ""
+   "ko": "안녕하세요, 여러분. 저 페이페이와 함께하는 The English We Speak예요... 그리고... 아 이런, 롭이 또 늦었네요!"
   },
   {
    "s": 19.44,
    "e": 27.24,
    "en": "…. Sorry I’m late, I missed my train and I had to wait for the next one…",
-   "ko": ""
+   "ko": "...늦어서 미안해요, 기차를 놓쳐서 다음 걸 기다려야 했어요..."
   },
   {
    "s": 27.24,
    "e": 31.64,
    "en": "Are you OK, Rob? You’re very breathless.",
-   "ko": ""
+   "ko": "괜찮아요, 롭? 숨이 엄청 차 보여요."
   },
   {
    "s": 31.64,
    "e": 39.62,
    "en": "Well, you would be if you had run to the station and from the station to the office.",
-   "ko": ""
+   "ko": "음, 역까지 뛰고 역에서 사무실까지 뛰어 보면 당신도 그럴걸요."
   },
   {
    "s": 39.62,
    "e": 45.92,
    "en": "Hmmm, it’s not that far, Rob! I think this a wake-up call.",
-   "ko": ""
+   "ko": "흠, 그렇게 먼 거리도 아니잖아요, 롭! 이건 경고 신호(a wake-up call)인 것 같아요."
   },
   {
    "s": 45.92,
    "e": 54.75,
    "en": "A wake-up call? No, I set my alarm – I got out of bed – it just seems to take longer to walk to the station these days.",
-   "ko": ""
+   "ko": "모닝콜이요? 아니에요, 알람은 맞췄어요. 일어나기도 했고요. 그냥 요즘 역까지 걸어가는 데 시간이 더 걸리는 것 같아요."
   },
   {
    "s": 54.75,
    "e": 65.44,
    "en": "I didn’t mean your alarm, Rob. ‘A wake-up call’ is a warning that you need to change your current situation before it gets any worse.",
-   "ko": ""
+   "ko": "알람 얘기가 아니에요, 롭. 'a wake-up call'은 상황이 더 나빠지기 전에 지금 상황을 바꿔야 한다는 경고예요."
   },
   {
    "s": 65.44,
    "e": 67.44,
    "en": "And what is my ‘current situation’?",
-   "ko": ""
+   "ko": "그럼 제 '지금 상황'이 뭔데요?"
   },
   {
    "s": 67.44,
    "e": 75.94,
    "en": "You’re unfit – you need to do some more exercise! Let’s hear some examples of ‘a wake-up call’ shall we?",
-   "ko": ""
+   "ko": "체력이 엉망이에요. 운동을 좀 더 해야 해요! 'a wake-up call' 예문을 들어 볼까요?"
   },
   {
    "s": 78.52,
    "e": 84.67,
    "en": "Martha’s bad test results were a wake-up call for her to work harder before her final exams.",
-   "ko": ""
+   "ko": "마사의 나쁜 시험 결과는 기말고사 전에 더 열심히 하라는 경고가 됐어요."
   },
   {
    "s": 84.67,
    "e": 93.63,
    "en": "The store’s poor sales results are a wake-up call for the business to move with times and sell more fashionable clothes.",
-   "ko": ""
+   "ko": "그 가게의 저조한 매출은 시대에 맞춰 더 유행하는 옷을 팔라는 경고예요."
   },
   {
    "s": 93.63,
    "e": 98.48,
    "en": "The recent extreme weather is a wake-up call for us all to do something about climate change.",
-   "ko": ""
+   "ko": "최근의 극단적인 날씨는 우리 모두 기후 변화에 대해 뭔가 해야 한다는 경고예요."
   },
   {
    "s": 102.74,
    "e": 118.28,
    "en": "This is The English We Speak from BBC Learning English, and in this programme we’re learning about the phrase ‘a wake-up call’, which means a warning to change your current situation and stop things from getting any worse. It’s",
-   "ko": ""
+   "ko": "BBC Learning English의 The English We Speak예요. 이번 시간에는 'a wake-up call'이라는 표현을 배우고 있어요. 지금 상황을 바꿔서 더 나빠지지 않게 하라는 경고라는 뜻이에요. 이제"
   },
   {
    "s": 118.28,
    "e": 125.7,
    "en": "time to change - like Rob’s fitness! So Rob, how are you going to change your current situation?",
-   "ko": ""
+   "ko": "바꿀 때예요. 롭의 체력처럼요! 그래서 롭, 지금 상황을 어떻게 바꿀 거예요?"
   },
   {
    "s": 125.7,
    "e": 130.91,
    "en": "Well, that’s easy – I’m going to get a later train. More time in bed!",
-   "ko": ""
+   "ko": "음, 쉬워요. 더 늦은 기차를 탈 거예요. 침대에 더 오래 있을 수 있죠!"
   },
   {
    "s": 130.91,
    "e": 135.5,
    "en": "I wouldn’t, Rob – otherwise you’ll get another ‘wake-up call’.",
-   "ko": ""
+   "ko": "저라면 안 그래요, 롭. 안 그러면 또 다른 '경고'를 받게 될 거예요."
   },
   {
    "s": 135.5,
    "e": 136.89,
    "en": "Who from?",
-   "ko": ""
+   "ko": "누구한테서요?"
   },
   {
    "s": 136.89,
    "e": 145.02,
    "en": "The boss – he hates people being late all the time. So if you’re not punctual, you might get the sack!",
-   "ko": ""
+   "ko": "사장님이요. 사람들이 맨날 늦는 걸 아주 싫어하시거든요. 시간을 안 지키면 잘릴 수도 있어요!"
   },
   {
    "s": 145.02,
    "e": 146.39,
    "en": "Oh right, I’m off!",
-   "ko": ""
+   "ko": "아 그렇군요, 저 가요!"
   },
   {
    "s": 146.39,
    "e": 148.24,
    "en": "Where are you going?",
-   "ko": ""
+   "ko": "어디 가요?"
   },
   {
    "s": 148.24,
    "e": 154.18,
    "en": "To do some exercise. Like you said, I need to get fit – quickly! Bye.",
-   "ko": ""
+   "ko": "운동하러요. 말한 대로 체력을 길러야겠어요. 빨리요! 안녕."
   },
   {
    "s": 154.18,
    "e": 155.82,
    "en": "Good luck, Rob.",
-   "ko": ""
+   "ko": "행운을 빌어요, 롭."
   }
  ]
 }

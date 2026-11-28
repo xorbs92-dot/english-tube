@@ -3,373 +3,373 @@
  "title": "Is our health being affected by microplastics? ⏲️ 6 Minute English",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 0.12,
    "e": 0.9,
    "en": "Hi Becca.",
-   "ko": ""
+   "ko": "안녕, 베카."
   },
   {
    "s": 0.9,
    "e": 1.68,
    "en": "Hi Phil.",
-   "ko": ""
+   "ko": "안녕, 필."
   },
   {
    "s": 1.68,
    "e": 4.0,
    "en": "Becca, I've got a question for you.",
-   "ko": ""
+   "ko": "베카, 질문이 하나 있어요."
   },
   {
    "s": 4.0,
    "e": 7.08,
    "en": "What's the last plastic thing you had in your hands?",
-   "ko": ""
+   "ko": "마지막으로 손에 쥐었던 플라스틱 물건이 뭐예요?"
   },
   {
    "s": 7.08,
    "e": 11.76,
    "en": "Well, I just did my makeup, so probably a makeup brush.",
-   "ko": ""
+   "ko": "음, 방금 화장을 했으니까 아마 화장 브러시일 거예요."
   },
   {
    "s": 11.76,
    "e": 15.92,
    "en": "Many of us own lots of things made of plastic.",
-   "ko": ""
+   "ko": "우리 대부분은 플라스틱으로 만든 물건을 많이 가지고 있어요."
   },
   {
    "s": 15.92,
    "e": 21.8,
    "en": "It's cheap, easy to shape and long lasting, but that's not always a good thing.",
-   "ko": ""
+   "ko": "싸고, 모양을 만들기 쉽고, 오래가죠. 그런데 그게 늘 좋은 건 아니에요."
   },
   {
    "s": 21.8,
    "e": 31.52,
    "en": "In this episode of 6 Minute English, we'll be hearing from experts as they teach us about microplastics – those are tiny plastic pieces.",
-   "ko": ""
+   "ko": "이번 6 Minute English에서는 전문가들이 미세플라스틱, 즉 아주 작은 플라스틱 조각에 대해 알려 주는 이야기를 들을 거예요."
   },
   {
    "s": 31.52,
    "e": 38.82,
    "en": "And we'll be asking the question, Are microplastics affecting our health?",
-   "ko": ""
+   "ko": "그리고 '미세플라스틱이 우리 건강에 영향을 주고 있을까?'라는 질문을 던질 거예요."
   },
   {
    "s": 38.82,
    "e": 42.0,
    "en": "OK. Well, let's start with our quiz, Becca.",
-   "ko": ""
+   "ko": "좋아요. 퀴즈로 시작해 볼게요, 베카."
   },
   {
    "s": 42.0,
    "e": 52.68,
    "en": "There was a social media post that says that every week we ingest the same amount of plastic as there is in a credit card, but that's not true.",
-   "ko": ""
+   "ko": "매주 우리가 신용카드 한 장만큼의 플라스틱을 섭취한다는 SNS 게시물이 있었는데, 그건 사실이 아니에요."
   },
   {
    "s": 52.68,
    "e": 53.5,
    "en": "Oh, thank goodness!",
-   "ko": ""
+   "ko": "아, 다행이다!"
   },
   {
    "s": 53.5,
    "e": 60.56,
    "en": "So, my question for you is how long would it really take to ingest that amount of microplastics?",
-   "ko": ""
+   "ko": "그래서 질문은, 실제로 그만큼의 미세플라스틱을 섭취하려면 얼마나 걸릴까요?"
   },
   {
    "s": 60.56,
    "e": 70.96,
    "en": "Would it be: a) 13,000 years, b) 23,000 years, or c) 33,000 years?",
-   "ko": ""
+   "ko": "a) 1만 3천 년, b) 2만 3천 년, c) 3만 3천 년 중 무엇일까요?"
   },
   {
    "s": 70.96,
    "e": 75.88,
    "en": "Well, I want to be hopeful, so I'll go with the longest period of time.",
-   "ko": ""
+   "ko": "음, 희망적으로 생각하고 싶으니까 가장 긴 기간으로 할게요."
   },
   {
    "s": 75.88,
    "e": 78.2,
    "en": "That would be 33,000 years.",
-   "ko": ""
+   "ko": "3만 3천 년이요."
   },
   {
    "s": 78.2,
    "e": 81.56,
    "en": "OK. Well, we'll find out the answer at the end of the programme.",
-   "ko": ""
+   "ko": "좋아요. 프로그램 끝에 답을 알아봐요."
   },
   {
    "s": 81.56,
    "e": 88.12,
    "en": "So, the World Health Organisation says that microplastics have been found in many different food groups.",
-   "ko": ""
+   "ko": "세계보건기구에 따르면 미세플라스틱이 여러 식품군에서 발견됐대요."
   },
   {
    "s": 88.12,
    "e": 92.44,
    "en": "But Phil, what is the food group that is more affected by microplastics?",
-   "ko": ""
+   "ko": "그런데 필, 미세플라스틱의 영향을 더 많이 받는 식품군은 뭐예요?"
   },
   {
    "s": 92.44,
    "e": 104.84,
    "en": "Well, scientists have found that seafood is one of the main food groups where microplastics can be found, and BBC World Service programme The Evidence has been investigating this.",
-   "ko": ""
+   "ko": "음, 과학자들은 해산물이 미세플라스틱이 발견되는 주요 식품군 중 하나라는 걸 알아냈고, BBC 월드 서비스 프로그램 The Evidence에서 이걸 조사해 왔어요."
   },
   {
    "s": 104.84,
    "e": 114.52,
    "en": "Professor Shilpa Chokshi told host Claudia Hammond about some pictures that she was shown by a microplastics expert.",
-   "ko": ""
+   "ko": "실파 촉시 교수는 진행자 클라우디아 해먼드에게 한 미세플라스틱 전문가가 보여 준 사진들에 대해 이야기했어요."
   },
   {
    "s": 114.52,
    "e": 119.8,
    "en": "And he showed me all these marine animals that looked like they had plastics in their livers and hind guts.",
-   "ko": ""
+   "ko": "그리고 그는 간과 뒷창자에 플라스틱이 있는 것처럼 보이는 이런 해양 동물들을 보여 줬어요."
   },
   {
    "s": 119.8,
    "e": 133.16,
    "en": "And from that initial discussion, I went away and I looked at the literature and I looked at the data, and there was emerging evidence that there was plastics in the liver, and there was this correlation increase.",
-   "ko": ""
+   "ko": "그 첫 대화 이후 저는 문헌과 데이터를 찾아봤는데, 간에 플라스틱이 있다는 새로운 증거가 나오고 있었고, 상관관계가 커지는 게 보였어요."
   },
   {
    "s": 133.16,
    "e": 137.32,
    "en": "Shilpa says that plastics have been found in marine animals.",
-   "ko": ""
+   "ko": "실파는 해양 동물에서 플라스틱이 발견됐다고 말해요."
   },
   {
    "s": 137.32,
    "e": 142.6,
    "en": "'Marine' describes anything related to, found in or produced by the sea.",
-   "ko": ""
+   "ko": "'Marine'은 바다와 관련되거나, 바다에서 발견되거나, 바다에서 생산되는 모든 것을 묘사해요."
   },
   {
    "s": 142.6,
    "e": 150.36,
    "en": "Yes, these pictures of marine animals with plastics in their bodies inspired Shilpa to dive deeper into the data.",
-   "ko": ""
+   "ko": "네, 몸속에 플라스틱이 있는 해양 동물 사진들을 보고 실파는 데이터를 더 깊이 파고들게 됐어요."
   },
   {
    "s": 150.36,
    "e": 161.76,
    "en": "She found emerging evidence, and the adjective 'emerging' describes something coming into view after being hidden, allowing it to develop or be better understood.",
-   "ko": ""
+   "ko": "그녀는 emerging evidence를 발견했는데, 형용사 'emerging'은 숨겨져 있던 것이 드러나서 발전하거나 더 잘 이해될 수 있게 되는 것을 묘사해요."
   },
   {
    "s": 161.76,
    "e": 166.24,
    "en": "And from this emerging evidence, Shilpa noticed a correlation.",
-   "ko": ""
+   "ko": "그리고 이 새로운 증거에서 실파는 상관관계(correlation)를 발견했어요."
   },
   {
    "s": 166.24,
    "e": 169.08,
    "en": "You'll hear this word a lot when talking about data.",
-   "ko": ""
+   "ko": "데이터 이야기를 할 때 이 단어를 많이 듣게 될 거예요."
   },
   {
    "s": 169.08,
    "e": 173.12,
    "en": "A correlation is a link or connection between two or more things.",
-   "ko": ""
+   "ko": "correlation은 둘 이상의 것 사이의 연관성이나 관련성이에요."
   },
   {
    "s": 173.12,
    "e": 179.96,
    "en": "So, Phil, we know how toxic microplastics get into our body, but are they definitely harmful?",
-   "ko": ""
+   "ko": "그럼 필, 독성 미세플라스틱이 어떻게 몸에 들어오는지는 알겠는데, 확실히 해로운 거예요?"
   },
   {
    "s": 179.96,
    "e": 191.2,
    "en": "Well, plastics have been a big part of daily life since the 1950s, but it's only recently that we've started thinking about microplastics as a health issue.",
-   "ko": ""
+   "ko": "음, 플라스틱은 1950년대부터 일상생활의 큰 부분이었지만, 미세플라스틱을 건강 문제로 생각하기 시작한 건 최근이에요."
   },
   {
    "s": 191.2,
    "e": 199.16,
    "en": "For example, scientists have been looking at people who worked in nylon factories where they were exposed to high levels of microplastic.",
-   "ko": ""
+   "ko": "예를 들어 과학자들은 높은 수준의 미세플라스틱에 노출됐던 나일론 공장 노동자들을 살펴보고 있어요."
   },
   {
    "s": 199.16,
    "e": 207.64,
    "en": "And the scientists think that there may be a correlation between this and diseases that they developed later on.",
-   "ko": ""
+   "ko": "그리고 과학자들은 이것과 그들이 나중에 걸린 질병 사이에 상관관계가 있을 수 있다고 생각해요."
   },
   {
    "s": 207.64,
    "e": 220.2,
    "en": "Science professor Mark Miodownik, from University College London, has mixed feelings about microplastics and explained these to BBC World Service programme The Evidence.",
-   "ko": ""
+   "ko": "유니버시티 칼리지 런던의 과학 교수 마크 미오도닉은 미세플라스틱에 대해 복잡한 감정을 가지고 있고, 그걸 BBC 월드 서비스 프로그램 The Evidence에서 설명했어요."
   },
   {
    "s": 220.2,
    "e": 227.76,
    "en": "Well, you know, we have been exposed for decades and surely if it was that bad, you know, we'd have seen a spike or something by now.",
-   "ko": ""
+   "ko": "음, 우리는 수십 년 동안 노출돼 왔으니, 그렇게 나빴다면 분명 지금쯤 뭔가 급증(spike)하는 걸 봤겠죠."
   },
   {
    "s": 227.76,
    "e": 234.76,
    "en": "But on the other hand, you know, I think, you know, if you look at how much plastic packaging is in supermarkets, it's gone up and up and up and up.",
-   "ko": ""
+   "ko": "하지만 다른 한편으로는, 슈퍼마켓에 플라스틱 포장이 얼마나 많은지 보면 계속, 계속, 계속 늘어났어요."
   },
   {
    "s": 234.76,
    "e": 243.12,
    "en": "And this is not a quantified measure, but our exposure seems to be increasing, and that's the worry for me.",
-   "ko": ""
+   "ko": "그리고 이건 수치화된(quantified) 측정은 아니지만, 우리의 노출은 늘어나는 것 같고 그게 저는 걱정이에요."
   },
   {
    "s": 243.12,
    "e": 251.48,
    "en": "Mark mentions that some people say if microplastics were harmful, we surely would have seen a spike in issues related to them by now.",
-   "ko": ""
+   "ko": "마크는 미세플라스틱이 해롭다면 지금쯤 관련 문제가 분명 급증했을 거라고 말하는 사람들도 있다고 언급해요."
   },
   {
    "s": 251.48,
    "e": 257.7,
    "en": "A spike is literally a pointy shape, but here it means a sudden, sharp increase in something.",
-   "ko": ""
+   "ko": "spike는 말 그대로 뾰족한 모양인데, 여기서는 뭔가가 갑자기 급격히 증가하는 것을 뜻해요."
   },
   {
    "s": 257.7,
    "e": 265.52,
    "en": "Right. And though the amount of plastic packaging we use has increased, this isn't a quantified measure.",
-   "ko": ""
+   "ko": "맞아요. 그리고 우리가 쓰는 플라스틱 포장의 양이 늘긴 했지만, 이건 수치화된 측정이 아니에요."
   },
   {
    "s": 265.52,
    "e": 271.14,
    "en": "If something is quantified, then it's measured and given a number or a value.",
-   "ko": ""
+   "ko": "뭔가가 quantified 되면 측정해서 숫자나 값을 매긴 거예요."
   },
   {
    "s": 271.14,
    "e": 276.64,
    "en": "So, Mark concludes that he is worried about our exposure to plastics.",
-   "ko": ""
+   "ko": "그래서 마크는 우리가 플라스틱에 노출되는 것이 걱정된다고 결론 내려요."
   },
   {
    "s": 276.64,
    "e": 282.88,
    "en": "'Exposure' means coming into contact with something that may have an impact on you. OK.",
-   "ko": ""
+   "ko": "'Exposure'는 나에게 영향을 줄 수 있는 무언가와 접촉하는 것을 뜻해요. 좋아요."
   },
   {
    "s": 282.88,
    "e": 288.96,
    "en": "Phil, so, if people are worried about their exposure to microplastics, what can they do to reduce this?",
-   "ko": ""
+   "ko": "필, 그럼 미세플라스틱 노출이 걱정되는 사람들은 그걸 줄이려면 뭘 할 수 있어요?"
   },
   {
    "s": 288.96,
    "e": 296.84,
    "en": "Well, one thing they can do is to replace things like plastic chopping boards, utensils and food storage containers.",
-   "ko": ""
+   "ko": "음, 한 가지는 플라스틱 도마, 주방 도구, 음식 보관 용기 같은 걸 바꾸는 거예요."
   },
   {
    "s": 296.84,
    "e": 308.08,
    "en": "And another tip from BBC World Service's The Evidence is to replace tea bags, which often contain microplastics, with loose-leaf tea.",
-   "ko": ""
+   "ko": "그리고 BBC 월드 서비스 The Evidence의 또 다른 팁은 미세플라스틱이 들어 있는 경우가 많은 티백을 잎차로 바꾸는 거예요."
   },
   {
    "s": 308.08,
    "e": 312.92,
    "en": "OK. Becca, now it's time to get the answer to our quiz question.",
-   "ko": ""
+   "ko": "좋아요. 베카, 이제 퀴즈 정답을 알아볼 시간이에요."
   },
   {
    "s": 312.92,
    "e": 321.32,
    "en": "And I asked you how long it would take to ingest a credit-card-sized amount of microplastics.",
-   "ko": ""
+   "ko": "신용카드 크기만큼의 미세플라스틱을 섭취하려면 얼마나 걸리는지 물었죠."
   },
   {
    "s": 321.32,
    "e": 326.1,
    "en": "Yes, and I said 33,000 years.",
-   "ko": ""
+   "ko": "네, 저는 3만 3천 년이라고 했어요."
   },
   {
    "s": 326.1,
    "e": 328.82,
    "en": "OK. Well, I've got two bits of bad news for you, Becca.",
-   "ko": ""
+   "ko": "좋아요. 음, 베카한테 나쁜 소식이 두 개 있어요."
   },
   {
    "s": 328.82,
    "e": 330.66,
    "en": "One, you were wrong.",
-   "ko": ""
+   "ko": "하나, 틀렸어요."
   },
   {
    "s": 330.66,
    "e": 337.06,
    "en": "And two, I'm afraid it's only 23,000 years that it would take to ingest that plastic.",
-   "ko": ""
+   "ko": "둘, 안타깝게도 그 플라스틱을 섭취하는 데 2만 3천 년밖에 안 걸려요."
   },
   {
    "s": 337.06,
    "e": 349.86,
    "en": "OK. Let's recap the vocabulary we learned in this programme, starting with 'marine', which describes anything related to, found in or produced by the sea.",
-   "ko": ""
+   "ko": "좋아요. 이번 프로그램에서 배운 어휘를 정리해 봐요. 'marine'부터요. 바다와 관련되거나, 바다에서 발견되거나, 바다에서 생산되는 모든 것을 묘사해요."
   },
   {
    "s": 349.86,
    "e": 359.3,
    "en": "The adjective 'emerging' describes something coming into view after being hidden, allowing it to develop or be better understood.",
-   "ko": ""
+   "ko": "형용사 'emerging'은 숨겨져 있던 것이 드러나서 발전하거나 더 잘 이해될 수 있게 되는 것을 묘사해요."
   },
   {
    "s": 359.3,
    "e": 364.26,
    "en": "A correlation is a relationship between two or more things.",
-   "ko": ""
+   "ko": "correlation은 둘 이상의 것 사이의 관계예요."
   },
   {
    "s": 364.26,
    "e": 367.94,
    "en": "A spike is a sudden, sharp increase in something.",
-   "ko": ""
+   "ko": "spike는 뭔가가 갑자기 급격히 증가하는 거예요."
   },
   {
    "s": 367.94,
    "e": 373.78,
    "en": "If something is quantified, it's measured and given a number or a value.",
-   "ko": ""
+   "ko": "뭔가가 quantified 되면 측정해서 숫자나 값을 매긴 거예요."
   },
   {
    "s": 373.78,
    "e": 380.06,
    "en": "And 'exposure' means to come into contact with something that may have an impact on you.",
-   "ko": ""
+   "ko": "그리고 'exposure'는 나에게 영향을 줄 수 있는 무언가와 접촉하는 것을 뜻해요."
   },
   {
    "s": 380.06,
    "e": 382.82,
    "en": "Once again, our six minutes are up.",
-   "ko": ""
+   "ko": "이번에도 6분이 다 됐네요."
   },
   {
    "s": 382.82,
    "e": 388.32,
    "en": "Test what you've learned with the worksheet on our website, bbclearningenglish.com.",
-   "ko": ""
+   "ko": "우리 웹사이트 bbclearningenglish.com의 워크시트로 배운 걸 확인해 보세요."
   }
  ]
 }

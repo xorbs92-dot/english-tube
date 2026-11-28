@@ -3,199 +3,199 @@
  "title": "What does 'small talk' mean?",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 6.82,
    "e": 10.3,
    "en": "Feifei: Hello. This is The English We Speak. This is Rob...",
-   "ko": ""
+   "ko": "페이페이: 안녕하세요. The English We Speak예요. 여기는 롭이고요..."
   },
   {
    "s": 10.31,
    "e": 14.96,
    "en": "Rob: And this is Feifei. So, Feifei, how did the blind date go?",
-   "ko": ""
+   "ko": "롭: 여기는 페이페이예요. 그래서 페이페이, 소개팅은 어땠어요?"
   },
   {
    "s": 14.96,
    "e": 17.91,
    "en": "Feifei: Not great - a disaster in fact.",
-   "ko": ""
+   "ko": "페이페이: 별로였어요. 사실 완전 망했어요."
   },
   {
    "s": 17.91,
    "e": 20.96,
    "en": "Rob: Oh no. Why didn't you just follow my advice?",
-   "ko": ""
+   "ko": "롭: 저런. 왜 제 조언대로 안 했어요?"
   },
   {
    "s": 20.96,
    "e": 25.96,
    "en": "Feifei: I did! Wear something nice, turn up late and make small talk.",
-   "ko": ""
+   "ko": "페이페이: 했어요! 괜찮은 옷 입고, 좀 늦게 가고, 스몰토크(small talk)를 하라고 했잖아요."
   },
   {
    "s": 25.96,
    "e": 29.02,
    "en": "Rob: Yes, make small talk. Exactly.",
-   "ko": ""
+   "ko": "롭: 네, 스몰토크를 하라고요. 바로 그거죠."
   },
   {
    "s": 29.02,
    "e": 35.2,
    "en": "Feifei: Well, when I started making small talk, the guy looked at me in a strange way and then walked off.",
-   "ko": ""
+   "ko": "페이페이: 음, 제가 스몰토크를 시작하니까 그 남자가 이상하게 쳐다보더니 가 버렸어요."
   },
   {
    "s": 35.2,
    "e": 37.41,
    "en": "Rob: Oh no. What did you say?",
-   "ko": ""
+   "ko": "롭: 이런. 뭐라고 했는데요?"
   },
   {
    "s": 37.41,
    "e": 44.19,
    "en": "Feifei: Things like 'hi', 'good', 'yes', 'no', 'great' - small words.",
-   "ko": ""
+   "ko": "페이페이: '안녕', '좋아요', '네', '아니요', '멋져요' 같은 것들이요. 짧은(small) 단어들이요."
   },
   {
    "s": 44.19,
    "e": 56.25,
    "en": "Rob: But no sentences? I think you've got the wrong end of the stick here - I mean you've misunderstood - making small talk means making informal conversation about unimportant things.",
-   "ko": ""
+   "ko": "롭: 문장은 하나도 없이요? 완전히 잘못 알아들었네요. 그러니까 오해했다는 거예요. small talk는 중요하지 않은 것들에 대해 가볍게 나누는 대화예요."
   },
   {
    "s": 56.25,
    "e": 62.55,
    "en": "If you're meeting someone for the first time, it's a good way to make them feel relaxed - you know, break the ice.",
-   "ko": ""
+   "ko": "누군가를 처음 만날 때 상대를 편하게 해 주는 좋은 방법이에요. 그러니까 어색함을 깨는 거죠."
   },
   {
    "s": 62.55,
    "e": 65.3,
    "en": "Feifei: Right! Make 'small' conversation.",
-   "ko": ""
+   "ko": "페이페이: 아! '작은' 대화를 하라는 거군요."
   },
   {
    "s": 65.64,
    "e": 67.62,
    "en": "Rob: I guess we should hear some examples...",
-   "ko": ""
+   "ko": "롭: 예문을 좀 들어 봐야겠네요..."
   },
   {
    "s": 70.7,
    "e": 75.34,
    "en": "I didn't know anybody at my cousin's wedding so I tried to make small talk with the guests.",
-   "ko": ""
+   "ko": "사촌 결혼식에 아는 사람이 아무도 없어서 하객들이랑 가벼운 대화를 해 보려고 했어요."
   },
   {
    "s": 76.5,
    "e": 79.94,
    "en": "I'm shy and not very good at small talk.",
-   "ko": ""
+   "ko": "저는 수줍음이 많아서 스몰토크를 잘 못해요."
   },
   {
    "s": 79.94,
    "e": 82.5,
    "en": "That's why I hate going to parties.",
-   "ko": ""
+   "ko": "그래서 파티 가는 게 싫어요."
   },
   {
    "s": 83.74,
    "e": 90.46,
    "en": "At the office party, we all had to stand around making small talk, but all I really wanted to do was go home!",
-   "ko": ""
+   "ko": "회사 파티에서 다들 서서 가벼운 대화를 해야 했는데, 저는 그냥 집에 가고 싶었어요!"
   },
   {
    "s": 91.78,
    "e": 107.2,
    "en": "Feifei: This is The English We Speak from BBC Learning English. And we're learning about the expression 'small talk' - that's informal conversation which is meant to make people feel more relaxed and stops any embarrassing silence.",
-   "ko": ""
+   "ko": "페이페이: BBC Learning English의 The English We Speak예요. 우리는 'small talk'라는 표현을 배우고 있어요. 사람들을 편하게 해 주고 어색한 침묵을 막기 위한 가벼운 대화예요."
   },
   {
    "s": 107.68,
    "e": 111.96,
    "en": "Actually, Rob, I do know about small talk. It's just that...",
-   "ko": ""
+   "ko": "사실, 롭, 저 스몰토크가 뭔지 알아요. 그냥..."
   },
   {
    "s": 111.96,
    "e": 113.58,
    "en": "Rob: So, why didn't you say?",
-   "ko": ""
+   "ko": "롭: 그럼 왜 말 안 했어요?"
   },
   {
    "s": 113.58,
    "e": 115.84,
    "en": "Feifei: Well, I was going to tell you that...",
-   "ko": ""
+   "ko": "페이페이: 음, 말하려고 했는데..."
   },
   {
    "s": 115.84,
    "e": 119.0,
    "en": "Rob: You'll never get a boyfriend if you don't speak up, Feifei!",
-   "ko": ""
+   "ko": "롭: 말을 제대로 안 하면 남자 친구 절대 못 사귀어요, 페이페이!"
   },
   {
    "s": 119.0,
    "e": 120.58,
    "en": "You really need to talk more.",
-   "ko": ""
+   "ko": "정말 말을 더 해야 해요."
   },
   {
    "s": 120.58,
    "e": 121.5,
    "en": "Feifei: Rob.",
-   "ko": ""
+   "ko": "페이페이: 롭."
   },
   {
    "s": 121.5,
    "e": 122.5,
    "en": "Rob: Yes?",
-   "ko": ""
+   "ko": "롭: 네?"
   },
   {
    "s": 122.54,
    "e": 134.69,
    "en": "Feifei: What I was trying to say was, I did not have time for small talk because my date would not stop talking. He was rude, arrogant and wouldn't let me get a word in edgeways!",
-   "ko": ""
+   "ko": "페이페이: 제가 하려던 말은, 스몰토크를 할 시간이 없었다는 거예요. 소개팅 상대가 말을 멈추질 않았거든요. 무례하고 거만하고 제가 한마디도 끼어들 틈을 안 줬어요!"
   },
   {
    "s": 134.69,
    "e": 137.69,
    "en": "Now, who does that remind me of?!",
-   "ko": ""
+   "ko": "자, 그게 누구를 떠올리게 하는지 아세요?!"
   },
   {
    "s": 137.69,
    "e": 141.59,
    "en": "Rob: Err... Nice weather for the time of year, don't you think?",
-   "ko": ""
+   "ko": "롭: 어... 이맘때치고 날씨가 좋네요, 그렇죠?"
   },
   {
    "s": 141.59,
    "e": 146.6,
    "en": "Feifei: It's a bit late for small talk now, Rob. You've said far too much.",
-   "ko": ""
+   "ko": "페이페이: 이제 와서 스몰토크하기엔 좀 늦었어요, 롭. 이미 너무 많이 말했잖아요."
   },
   {
    "s": 146.6,
    "e": 147.16,
    "en": "Rob: Oh.",
-   "ko": ""
+   "ko": "롭: 아."
   },
   {
    "s": 147.16,
    "e": 147.9,
    "en": "Feifei: Bye bye!",
-   "ko": ""
+   "ko": "페이페이: 안녕!"
   },
   {
    "s": 147.9,
    "e": 148.52,
    "en": "Rob: Bye!",
-   "ko": ""
+   "ko": "롭: 안녕!"
   }
  ]
 }

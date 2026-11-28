@@ -3,175 +3,175 @@
  "title": "Just the ticket: The English we Speak",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 8.54,
    "e": 14.92,
    "en": "Feifei: Hello, I'm Feifei, and this is The English We Speak I'm with Rob. Hi Rob, how are you?",
-   "ko": ""
+   "ko": "페이페이: 안녕하세요, 저는 페이페이고 The English We Speak예요. 롭과 함께해요. 안녕 롭, 잘 지내요?"
   },
   {
    "s": 14.92,
    "e": 20.84,
    "en": "Rob: Hi Feifei... I'm fine but I just can't understand why you've brought me to a railway station.",
-   "ko": ""
+   "ko": "롭: 안녕 페이페이... 잘 지내는데, 왜 저를 기차역에 데려왔는지 도무지 모르겠어요."
   },
   {
    "s": 21.1,
    "e": 22.48,
    "en": "Feifei: Isn't that obvious?",
-   "ko": ""
+   "ko": "페이페이: 뻔하지 않아요?"
   },
   {
    "s": 22.88,
    "e": 26.88,
    "en": "Rob: No. And what's that piece of paper you're waving in your hand?",
-   "ko": ""
+   "ko": "롭: 아니요. 그리고 손에 흔들고 있는 그 종이는 뭐예요?"
   },
   {
    "s": 26.98,
    "e": 29.4,
    "en": "Feifei: Oh this? This is a ticket.",
-   "ko": ""
+   "ko": "페이페이: 아 이거요? 표예요."
   },
   {
    "s": 29.74,
    "e": 34.98,
    "en": "Rob: A ticket. Why would you bring me to a railway station and show me a ticket?",
-   "ko": ""
+   "ko": "롭: 표요. 왜 저를 기차역에 데려와서 표를 보여 주는 거예요?"
   },
   {
    "s": 35.24,
    "e": 44.4,
    "en": "It's cold and we could be in a warm studio presenting this programme. And anyway, don't you know it's my birthday and we're supposed to be going out to celebrate later?",
-   "ko": ""
+   "ko": "춥잖아요, 따뜻한 스튜디오에서 이 프로그램을 진행할 수도 있는데. 그리고 어쨌든 오늘 제 생일이라 이따 축하하러 나가기로 한 거 몰라요?"
   },
   {
    "s": 44.6,
    "e": 53.08,
    "en": "Feifei: I know it's your birthday, you told me last week and you said something about wanting a present that was 'just the ticket'.",
-   "ko": ""
+   "ko": "페이페이: 생일인 거 알아요. 지난주에 말했잖아요. 'just the ticket'인 선물을 원한다고 했죠."
   },
   {
    "s": 53.34,
    "e": 55.02,
    "en": "So here it is.",
-   "ko": ""
+   "ko": "그래서 여기 있어요."
   },
   {
    "s": 55.32,
    "e": 68.18,
    "en": "Rob: Oh Feifei - I didn't want a ticket - when I said 'just the ticket' I meant I wanted something that was exactly what I wanted or needed: You know... A camera, a computer game or maybe a nice bottle of whisky.",
-   "ko": ""
+   "ko": "롭: 아 페이페이, 표를 원한 게 아니에요. 'just the ticket'이라고 한 건 딱 내가 원하거나 필요한 걸 원한다는 뜻이었어요. 그러니까... 카메라나 컴퓨터 게임이나, 아니면 좋은 위스키 한 병 같은 거요."
   },
   {
    "s": 68.26,
    "e": 70.0,
    "en": "Feifei: Oh right, I see.",
-   "ko": ""
+   "ko": "페이페이: 아, 그렇군요."
   },
   {
    "s": 70.46,
    "e": 72.78,
    "en": "Rob: Oh dear, what a wasted trip Feifei.",
-   "ko": ""
+   "ko": "롭: 아이고, 헛걸음했네요, 페이페이."
   },
   {
    "s": 73.18,
    "e": 78.16,
    "en": "But now we're here, let's hear some more examples of the phrase 'just the ticket'...",
-   "ko": ""
+   "ko": "그래도 여기까지 왔으니 'just the ticket' 예문을 더 들어 봐요..."
   },
   {
    "s": 80.56,
    "e": 92.3,
    "en": "Examples: Oh I feel terrible: I've got a cold and my nose it blocked but a drink of hot honey and lemon would be just the ticket to make me feel better.",
-   "ko": ""
+   "ko": "예문: 아, 몸이 너무 안 좋아. 감기에 걸려서 코가 막혔는데 따뜻한 꿀 레몬차 한 잔이면 딱 좋겠어."
   },
   {
    "s": 92.88,
    "e": 100.86,
    "en": "I think a new art gallery will be just the ticket for improving the image of the town and encouraging more people to visit.",
-   "ko": ""
+   "ko": "새 미술관이 생기면 도시 이미지를 높이고 더 많은 사람이 찾아오게 하는 데 딱일 것 같아요."
   },
   {
    "s": 101.44,
    "e": 108.5,
    "en": "Our car has got seven seats, so it's just the ticket for taking all the kids to football practice every week.",
-   "ko": ""
+   "ko": "우리 차는 7인승이라 매주 아이들을 다 태우고 축구 연습에 데려가기에 딱이에요."
   },
   {
    "s": 112.08,
    "e": 119.1,
    "en": "Feifei: So that's 'just the ticket' - which describes something that exactly what is wanted or needed.",
-   "ko": ""
+   "ko": "페이페이: 이게 'just the ticket'이에요. 딱 원하거나 필요한 것을 말해요."
   },
   {
    "s": 119.1,
    "e": 126.4,
    "en": "OK Rob, so you wanted something for your birthday that was 'just the ticket' - well you're looking at it.",
-   "ko": ""
+   "ko": "자 롭, 생일 선물로 'just the ticket'인 걸 원했죠. 지금 보고 있잖아요."
   },
   {
    "s": 126.66,
    "e": 128.22,
    "en": "Rob: You Feifei?",
-   "ko": ""
+   "ko": "롭: 페이페이요?"
   },
   {
    "s": 128.52,
    "e": 132.12,
    "en": "Feifei: No Rob. This ticket in my hand.",
-   "ko": ""
+   "ko": "페이페이: 아니요, 롭. 제 손에 있는 이 표요."
   },
   {
    "s": 132.48,
    "e": 134.16,
    "en": "Have you actually looked at it?",
-   "ko": ""
+   "ko": "제대로 보긴 했어요?"
   },
   {
    "s": 134.48,
    "e": 135.64,
    "en": "Rob: OK let me see...",
-   "ko": ""
+   "ko": "롭: 알았어요, 어디 봐요..."
   },
   {
    "s": 137.36,
    "e": 143.52,
    "en": "Wow! A train ticket to Paris, for me? That's really generous of you.",
-   "ko": ""
+   "ko": "와! 파리행 기차표, 저한테요? 정말 통 크네요."
   },
   {
    "s": 143.68,
    "e": 145.6,
    "en": "Thanks Feifei! When do we go?",
-   "ko": ""
+   "ko": "고마워요, 페이페이! 우리 언제 가요?"
   },
   {
    "s": 145.86,
    "e": 154.42,
    "en": "Feifei: We? No, it's just one ticket - I couldn't afford two. Now look, the train's about to leave so you had better go. Have a good trip!",
-   "ko": ""
+   "ko": "페이페이: 우리요? 아니요, 표는 한 장뿐이에요. 두 장 살 돈은 없었어요. 자, 기차가 곧 떠나니까 얼른 가요. 좋은 여행 돼요!"
   },
   {
    "s": 154.7,
    "e": 157.42,
    "en": "Rob: Oh right. I'll be off then. Bye.",
-   "ko": ""
+   "ko": "롭: 아, 그래요. 그럼 가 볼게요. 안녕."
   },
   {
    "s": 158.56,
    "e": 159.26,
    "en": "Feifei: Bye Rob.",
-   "ko": ""
+   "ko": "페이페이: 안녕, 롭."
   },
   {
    "s": 160.14,
    "e": 165.64,
    "en": "Phew, two days in the office without Rob - that is 'just the ticket' for me!",
-   "ko": ""
+   "ko": "휴, 롭 없이 사무실에서 이틀이라니, 저한텐 그게 딱이에요!"
   }
  ]
 }

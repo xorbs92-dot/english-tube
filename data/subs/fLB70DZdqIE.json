@@ -3,493 +3,493 @@
  "title": "Don't worry! Learn the language you need to talk about your worries 😕🤦😬 Real Easy English",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 0.16,
    "e": 2.88,
    "en": "Hello and welcome to Real Easy English.",
-   "ko": ""
+   "ko": "안녕하세요, Real Easy English에 오신 걸 환영해요."
   },
   {
    "s": 2.88,
    "e": 8.04,
    "en": "In this podcast, we have real conversations in easy English to help you learn.",
-   "ko": ""
+   "ko": "이 팟캐스트에서는 여러분의 공부를 돕기 위해 쉬운 영어로 진짜 대화를 나눠요."
   },
   {
    "s": 8.04,
    "e": 8.8,
    "en": "I'm Neil.",
-   "ko": ""
+   "ko": "저는 닐이에요."
   },
   {
    "s": 8.8,
    "e": 9.88,
    "en": "And I'm Georgie.",
-   "ko": ""
+   "ko": "저는 조지예요."
   },
   {
    "s": 9.88,
    "e": 15.92,
    "en": "Remember, you can watch a video version of this podcast on our website – bbclearningenglish.com.",
-   "ko": ""
+   "ko": "기억하세요, 이 팟캐스트의 영상 버전을 우리 웹사이트 bbclearningenglish.com에서 볼 수 있어요."
   },
   {
    "s": 21.72,
    "e": 23.32,
    "en": "How are you today, Georgie?",
-   "ko": ""
+   "ko": "오늘 어때요, 조지?"
   },
   {
    "s": 23.32,
    "e": 26.4,
    "en": "I'm very well, thank you, today, Neil. How are you?",
-   "ko": ""
+   "ko": "오늘 아주 좋아요, 고마워요, 닐. 닐은요?"
   },
   {
    "s": 26.4,
    "e": 29.52,
    "en": "I'm OK. I've got one or two little worries.",
-   "ko": ""
+   "ko": "괜찮아요. 자잘한 걱정이 한두 개 있어요."
   },
   {
    "s": 29.52,
    "e": 34.92,
    "en": "Have you? Well, that's interesting because we are talking about worries today in this podcast.",
-   "ko": ""
+   "ko": "그래요? 재밌네요, 이번 팟캐스트에서 걱정에 대해 이야기하거든요."
   },
   {
    "s": 34.92,
    "e": 38.88,
    "en": "Worries are problems that make you feel upset or scared.",
-   "ko": ""
+   "ko": "걱정(worries)은 속상하거나 두렵게 만드는 문제들이에요."
   },
   {
    "s": 38.88,
    "e": 40.52,
    "en": "So, shall we start the conversation?",
-   "ko": ""
+   "ko": "그럼 대화를 시작해 볼까요?"
   },
   {
    "s": 40.52,
    "e": 42.24,
    "en": "Let's do it.",
-   "ko": ""
+   "ko": "해 봐요."
   },
   {
    "s": 42.24,
    "e": 45.6,
    "en": "So, Neil, you said you've got a couple of little worries.",
-   "ko": ""
+   "ko": "닐, 자잘한 걱정이 두어 개 있다고 했죠."
   },
   {
    "s": 45.6,
    "e": 47.08,
    "en": "Do you want to share them?",
-   "ko": ""
+   "ko": "얘기해 줄래요?"
   },
   {
    "s": 47.08,
    "e": 53.92,
    "en": "Yeah. I think... I think when you have kids, you're kind of slightly worried all the time.",
-   "ko": ""
+   "ko": "네. 제 생각에... 아이가 있으면 늘 조금씩 걱정하게 되는 것 같아요."
   },
   {
    "s": 53.92,
    "e": 58.44,
    "en": "And yesterday, my son got hurt playing cricket.",
-   "ko": ""
+   "ko": "그리고 어제 아들이 크리켓을 하다가 다쳤어요."
   },
   {
    "s": 58.44,
    "e": 64.76,
    "en": "And so this morning, I just wanted to make sure he was feeling OK before he went to school.",
-   "ko": ""
+   "ko": "그래서 오늘 아침 학교 가기 전에 괜찮은지 확인하고 싶었어요."
   },
   {
    "s": 64.76,
    "e": 66.08,
    "en": "And how was he this morning?",
-   "ko": ""
+   "ko": "오늘 아침엔 어땠어요?"
   },
   {
    "s": 66.08,
    "e": 66.96,
    "en": "He seemed OK.",
-   "ko": ""
+   "ko": "괜찮아 보였어요."
   },
   {
    "s": 66.96,
    "e": 67.56,
    "en": "Yeah?",
-   "ko": ""
+   "ko": "그래요?"
   },
   {
    "s": 67.56,
    "e": 68.72,
    "en": "He seemed a bit bruised.",
-   "ko": ""
+   "ko": "멍이 좀 든 것 같았어요."
   },
   {
    "s": 68.72,
    "e": 71.2,
    "en": "Oh no! An injury to the knee or something?",
-   "ko": ""
+   "ko": "저런! 무릎 같은 데를 다쳤어요?"
   },
   {
    "s": 71.2,
    "e": 71.92,
    "en": "Shoulder.",
-   "ko": ""
+   "ko": "어깨요."
   },
   {
    "s": 71.92,
    "e": 72.48,
    "en": "Ouch!",
-   "ko": ""
+   "ko": "아야!"
   },
   {
    "s": 72.48,
    "e": 73.4,
    "en": "And arm.",
-   "ko": ""
+   "ko": "그리고 팔이요."
   },
   {
    "s": 73.4,
    "e": 74.04,
    "en": "Gosh!",
-   "ko": ""
+   "ko": "세상에!"
   },
   {
    "s": 74.04,
    "e": 74.76,
    "en": "Yeah.",
-   "ko": ""
+   "ko": "네."
   },
   {
    "s": 74.76,
    "e": 78.2,
    "en": "And do you... are you someone that worries a lot?",
-   "ko": ""
+   "ko": "그럼 닐은... 걱정을 많이 하는 사람이에요?"
   },
   {
    "s": 78.2,
    "e": 80.8,
    "en": "No. Not really.",
-   "ko": ""
+   "ko": "아니요. 별로요."
   },
   {
    "s": 80.8,
    "e": 82.56,
    "en": "Sometimes.",
-   "ko": ""
+   "ko": "가끔은요."
   },
   {
    "s": 82.56,
    "e": 85.88,
    "en": "But I think there's lots of stuff that you can worry about.",
-   "ko": ""
+   "ko": "그런데 걱정할 거리는 정말 많잖아요."
   },
   {
    "s": 85.88,
    "e": 98.12,
    "en": "And if you... if you worry about all of it, it can really affect you badly, so I try – I know it's difficult sometimes – not to worry too much about things that aren't so important.",
-   "ko": ""
+   "ko": "그리고 그걸... 그걸 다 걱정하면 정말 나쁜 영향을 받을 수 있어서, 어려울 때도 있지만 그렇게 중요하지 않은 일은 너무 걱정하지 않으려고 해요."
   },
   {
    "s": 98.12,
    "e": 104.56,
    "en": "My thing is that worrying about a problem or a thing doesn't actually help.",
-   "ko": ""
+   "ko": "제 생각은, 문제나 어떤 일을 걱정한다고 실제로 도움이 되진 않는다는 거예요."
   },
   {
    "s": 104.56,
    "e": 106.48,
    "en": "So I'm... I'm a...",
-   "ko": ""
+   "ko": "그래서 저는... 저는..."
   },
   {
    "s": 106.48,
    "e": 109.48,
    "en": "In general, I'm a person that doesn't worry too much.",
-   "ko": ""
+   "ko": "대체로 저는 걱정을 별로 안 하는 사람이에요."
   },
   {
    "s": 109.48,
    "e": 112.92,
    "en": "I kind of just think whatever happens, happens.",
-   "ko": ""
+   "ko": "그냥 일어날 일은 일어난다고 생각하는 편이에요."
   },
   {
    "s": 112.92,
    "e": 125.44,
    "en": "So I'm generally quite chilled and relaxed and, yeah, my friend always says that to me because she's someone that worries a lot about everything – travel, you know, all of those things.",
-   "ko": ""
+   "ko": "그래서 대체로 꽤 느긋하고(chilled) 편안한데, 친구가 늘 그 얘기를 해요. 그 친구는 여행이든 뭐든 모든 걸 엄청 걱정하는 사람이거든요."
   },
   {
    "s": 125.44,
    "e": 129.6,
    "en": "And she always says, 'How are you always so relaxed about things that go wrong?'",
-   "ko": ""
+   "ko": "그래서 늘 '너는 일이 잘못돼도 어떻게 그렇게 늘 태평해?'라고 해요."
   },
   {
    "s": 129.6,
    "e": 131.48,
    "en": "But you can't change...",
-   "ko": ""
+   "ko": "그런데 바꿀 수가..."
   },
   {
    "s": 131.48,
    "e": 132.96,
    "en": "you can't change them, so...",
-   "ko": ""
+   "ko": "바꿀 수가 없잖아요, 그러니까..."
   },
   {
    "s": 132.96,
    "e": 134.12,
    "en": "That's true.",
-   "ko": ""
+   "ko": "맞는 말이에요."
   },
   {
    "s": 134.12,
    "e": 136.68,
    "en": "That's a very healthy attitude probably.",
-   "ko": ""
+   "ko": "아마 아주 건강한 태도일 거예요."
   },
   {
    "s": 136.68,
    "e": 138.84,
    "en": "So, I don't tend to worry a lot.",
-   "ko": ""
+   "ko": "그러니까 저는 걱정을 많이 하는 편이 아니에요."
   },
   {
    "s": 138.84,
    "e": 142.16,
    "en": "But you... you worry a little bit because you have kids.",
-   "ko": ""
+   "ko": "그런데 닐은... 아이가 있어서 조금 걱정하는군요."
   },
   {
    "s": 142.16,
    "e": 147.48,
    "en": "What kinds of things do you do to make yourself feel more relaxed?",
-   "ko": ""
+   "ko": "마음을 좀 더 편하게 하려고 어떤 걸 해요?"
   },
   {
    "s": 147.48,
    "e": 156.64,
    "en": "Well, I think, like you said, one useful thing to do could be to try to be rational.",
-   "ko": ""
+   "ko": "음, 말한 것처럼 이성적으로 생각해 보는 게 도움이 될 수 있을 것 같아요."
   },
   {
    "s": 156.64,
    "e": 164.2,
    "en": "So, to think that what you're worried about probably isn't that important or...",
-   "ko": ""
+   "ko": "그러니까 걱정하는 일이 아마 그렇게 중요하지 않거나..."
   },
   {
    "s": 164.2,
    "e": 166.0,
    "en": "or likely to happen.",
-   "ko": ""
+   "ko": "일어날 가능성이 크지 않다고 생각하는 거죠."
   },
   {
    "s": 166.0,
    "e": 168.92,
    "en": "Yeah. So, you're quite chilled, as you said.",
-   "ko": ""
+   "ko": "네. 말한 대로 조지는 꽤 느긋하네요."
   },
   {
    "s": 168.92,
    "e": 170.76,
    "en": "That must be nice for your friends.",
-   "ko": ""
+   "ko": "친구들한테는 참 좋겠어요."
   },
   {
    "s": 170.76,
    "e": 171.4,
    "en": "Yes.",
-   "ko": ""
+   "ko": "네."
   },
   {
    "s": 171.4,
    "e": 176.64,
    "en": "And if you have, like you said, a friend who worries about everything, how do you help them?",
-   "ko": ""
+   "ko": "그럼 말한 것처럼 모든 걸 걱정하는 친구가 있으면 어떻게 도와줘요?"
   },
   {
    "s": 176.64,
    "e": 178.72,
    "en": "Finding maybe a distraction.",
-   "ko": ""
+   "ko": "주의를 딴 데로 돌릴 거리를 찾는 거요."
   },
   {
    "s": 178.72,
    "e": 181.2,
    "en": "Like something that makes you feel good.",
-   "ko": ""
+   "ko": "기분 좋아지게 하는 것 같은 거요."
   },
   {
    "s": 181.2,
    "e": 183.4,
    "en": "Like a TV programme that you love.",
-   "ko": ""
+   "ko": "아주 좋아하는 TV 프로그램 같은 거요."
   },
   {
    "s": 183.4,
    "e": 190.88,
    "en": "Or seeing friends that love you, that can make you feel more relaxed.",
-   "ko": ""
+   "ko": "아니면 나를 아껴 주는 친구들을 만나면 마음이 더 편해질 수 있어요."
   },
   {
    "s": 190.88,
    "e": 192.44,
    "en": "Mindfulness techniques as well.",
-   "ko": ""
+   "ko": "마음챙김 기법도 있고요."
   },
   {
    "s": 192.44,
    "e": 193.52,
    "en": "Maybe jigsaws.",
-   "ko": ""
+   "ko": "직소 퍼즐도요."
   },
   {
    "s": 193.52,
    "e": 196.24,
    "en": "I've talked about puzzles in the past.",
-   "ko": ""
+   "ko": "예전에 퍼즐 얘기를 한 적이 있죠."
   },
   {
    "s": 196.24,
    "e": 198.68,
    "en": "Do you have any other tips?",
-   "ko": ""
+   "ko": "다른 팁 있어요?"
   },
   {
    "s": 198.68,
    "e": 200.84,
    "en": "No. These are all very good ideas.",
-   "ko": ""
+   "ko": "아니요. 다 아주 좋은 생각이에요."
   },
   {
    "s": 200.84,
    "e": 202.28,
    "en": "Thank you.",
-   "ko": ""
+   "ko": "고마워요."
   },
   {
    "s": 202.28,
    "e": 206.92,
    "en": "Yeah, I think it can be useful to have something that distracts you.",
-   "ko": ""
+   "ko": "네, 주의를 딴 데로 돌려 주는 게 있으면 도움이 될 수 있을 것 같아요."
   },
   {
    "s": 206.92,
    "e": 208.76,
    "en": "Like maybe drawing.",
-   "ko": ""
+   "ko": "그림 그리기 같은 거요."
   },
   {
    "s": 208.76,
    "e": 211.84,
    "en": "Listening to music, playing an instrument can help.",
-   "ko": ""
+   "ko": "음악 듣기나 악기 연주도 도움이 될 수 있어요."
   },
   {
    "s": 211.84,
    "e": 216.12,
    "en": "Something that just kind of takes that time away.",
-   "ko": ""
+   "ko": "그냥 그 시간을 다른 데로 돌려 주는 거요."
   },
   {
    "s": 216.12,
    "e": 220.32,
    "en": "It takes your mind off the stress, yeah.",
-   "ko": ""
+   "ko": "스트레스에서 마음을 돌려 주는(take your mind off) 거죠, 네."
   },
   {
    "s": 226.6,
    "e": 232.48,
    "en": "OK. Let's recap the vocabulary we heard during the conversation, starting with 'worry'.",
-   "ko": ""
+   "ko": "좋아요. 대화에서 나온 어휘를 정리해 봐요. 'worry'부터요."
   },
   {
    "s": 232.48,
    "e": 236.36,
    "en": "A worry is a problem that makes you feel upset or scared.",
-   "ko": ""
+   "ko": "worry는 속상하거나 두렵게 만드는 문제예요."
   },
   {
    "s": 236.36,
    "e": 238.16,
    "en": "And 'worry' is also a verb.",
-   "ko": ""
+   "ko": "그리고 'worry'는 동사이기도 해요."
   },
   {
    "s": 238.16,
    "e": 242.12,
    "en": "So, for example, I worry about my kids.",
-   "ko": ""
+   "ko": "예를 들어, 저는 아이들을 걱정해요."
   },
   {
    "s": 242.12,
    "e": 248.56,
    "en": "Yes. And we also use the adjective 'worried' to describe that feeling of being scared or upset about something.",
-   "ko": ""
+   "ko": "네. 그리고 어떤 일에 대해 두렵거나 속상한 기분을 말할 때 형용사 'worried'도 써요."
   },
   {
    "s": 248.56,
    "e": 251.84,
    "en": "For example, I'm worried about climate change.",
-   "ko": ""
+   "ko": "예를 들어, 저는 기후 변화가 걱정돼요."
   },
   {
    "s": 251.84,
    "e": 257.76,
    "en": "And we heard the expression 'take your mind off' something, which means to do something to stop you worrying.",
-   "ko": ""
+   "ko": "그리고 'take your mind off' 무언가라는 표현도 나왔는데, 걱정을 멈추게 해 주는 뭔가를 한다는 뜻이에요."
   },
   {
    "s": 257.76,
    "e": 262.36,
    "en": "For example, I play my guitar to take my mind off my worries.",
-   "ko": ""
+   "ko": "예를 들어, 저는 걱정을 잊으려고 기타를 쳐요."
   },
   {
    "s": 262.36,
    "e": 268.8,
    "en": "We also heard 'chilled', which is another word for relaxed or calm, and it's quite an informal word.",
-   "ko": ""
+   "ko": "'chilled'도 나왔는데, relaxed나 calm의 다른 말로 꽤 비격식적인 단어예요."
   },
   {
    "s": 268.8,
    "e": 271.68,
    "en": "That's it for this episode of Real Easy English.",
-   "ko": ""
+   "ko": "이번 Real Easy English는 여기까지예요."
   },
   {
    "s": 271.68,
    "e": 274.48,
    "en": "Try the worksheet on our website to test what you've learned.",
-   "ko": ""
+   "ko": "배운 걸 확인할 수 있게 웹사이트의 워크시트를 풀어 보세요."
   },
   {
    "s": 274.48,
    "e": 277.12,
    "en": "Go to bbclearningenglish.com.",
-   "ko": ""
+   "ko": "bbclearningenglish.com으로 오세요."
   },
   {
    "s": 277.12,
    "e": 277.86,
    "en": "See you then.",
-   "ko": ""
+   "ko": "그때 만나요."
   },
   {
    "s": 277.86,
    "e": 278.36,
    "en": "Goodbye.",
-   "ko": ""
+   "ko": "안녕."
   }
  ]
 }

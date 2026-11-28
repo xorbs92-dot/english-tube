@@ -3,535 +3,535 @@
  "title": "Learn the language of secrets 🤫🤐🙊 Real Easy English",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 0.4,
    "e": 4.28,
    "en": "Hello and welcome to Real Easy English.",
-   "ko": ""
+   "ko": "안녕하세요, Real Easy English에 오신 걸 환영해요."
   },
   {
    "s": 4.28,
    "e": 10.32,
    "en": "In this podcast, we have real conversations in easy English to help you learn.",
-   "ko": ""
+   "ko": "이 팟캐스트에서는 여러분의 공부를 돕기 위해 쉬운 영어로 진짜 대화를 나눠요."
   },
   {
    "s": 10.32,
    "e": 11.24,
    "en": "I'm Beth.",
-   "ko": ""
+   "ko": "저는 베스예요."
   },
   {
    "s": 11.24,
    "e": 12.6,
    "en": "And I'm Georgie.",
-   "ko": ""
+   "ko": "저는 조지예요."
   },
   {
    "s": 12.6,
    "e": 22.04,
    "en": "You can find a video version of this podcast and a worksheet to help you learn all on our website, bbclearningenglish.com",
-   "ko": ""
+   "ko": "이 팟캐스트의 영상 버전과 공부에 도움이 되는 워크시트는 모두 우리 웹사이트 bbclearningenglish.com에 있어요."
   },
   {
    "s": 27.4,
    "e": 28.24,
    "en": "Hi, Georgie.",
-   "ko": ""
+   "ko": "안녕, 조지."
   },
   {
    "s": 28.24,
    "e": 29.04,
    "en": "Hello, Beth.",
-   "ko": ""
+   "ko": "안녕, 베스."
   },
   {
    "s": 29.04,
    "e": 30.44,
    "en": "How is your week going?",
-   "ko": ""
+   "ko": "이번 주 어떻게 지내요?"
   },
   {
    "s": 30.44,
    "e": 32.8,
    "en": "It's going well. It's quite a busy one, isn't it?",
-   "ko": ""
+   "ko": "잘 지내요. 꽤 바쁜 주네요, 그렇죠?"
   },
   {
    "s": 32.8,
    "e": 34.72,
    "en": "It is. It's only Wednesday.",
-   "ko": ""
+   "ko": "그러게요. 아직 수요일밖에 안 됐는데."
   },
   {
    "s": 34.72,
    "e": 36.36,
    "en": "Yeah, it feels like Friday.",
-   "ko": ""
+   "ko": "네, 금요일 같은 기분이에요."
   },
   {
    "s": 36.36,
    "e": 40.08,
    "en": "But today we're talking about secrets.",
-   "ko": ""
+   "ko": "아무튼 오늘은 비밀에 대해 이야기해요."
   },
   {
    "s": 40.08,
    "e": 41.64,
    "en": "Secrets!",
-   "ko": ""
+   "ko": "비밀!"
   },
   {
    "s": 41.64,
    "e": 46.64,
    "en": "A secret is a piece of information that you don't tell other people.",
-   "ko": ""
+   "ko": "비밀(secret)은 다른 사람에게 말하지 않는 정보예요."
   },
   {
    "s": 46.64,
    "e": 51.16,
    "en": "Beth, does that mean you're going to tell me all of your secrets?",
-   "ko": ""
+   "ko": "베스, 그럼 저한테 비밀을 다 말해 준다는 거예요?"
   },
   {
    "s": 51.16,
    "e": 56.68,
    "en": "No. Not now. Maybe later.",
-   "ko": ""
+   "ko": "아니요. 지금은 아니에요. 나중에요."
   },
   {
    "s": 56.68,
    "e": 58.0,
    "en": "Ooh... OK.",
-   "ko": ""
+   "ko": "오... 알겠어요."
   },
   {
    "s": 58.0,
    "e": 62.04,
    "en": "So, Georgie, are you good at keeping secrets?",
-   "ko": ""
+   "ko": "그럼 조지, 비밀을 잘 지키는 편이에요?"
   },
   {
    "s": 62.04,
    "e": 65.76,
    "en": "No, I'm definitely not good at keeping secrets.",
-   "ko": ""
+   "ko": "아니요, 저는 확실히 비밀을 잘 못 지켜요."
   },
   {
    "s": 65.76,
    "e": 72.12,
    "en": "I'm a bit of an open book, which means the opposite of someone who is good at keeping secrets.",
-   "ko": ""
+   "ko": "저는 좀 속이 훤히 보이는 사람(an open book)이에요. 비밀을 잘 지키는 사람과 반대라는 뜻이에요."
   },
   {
    "s": 72.12,
    "e": 75.72,
    "en": "You're very honest and share things, maybe too much.",
-   "ko": ""
+   "ko": "아주 솔직하고, 어쩌면 너무 많이 털어놓는 거죠."
   },
   {
    "s": 75.72,
    "e": 78.6,
    "en": "What about you?",
-   "ko": ""
+   "ko": "베스는요?"
   },
   {
    "s": 78.6,
    "e": 84.0,
    "en": "OK. I am probably the same as you.",
-   "ko": ""
+   "ko": "음. 저도 아마 조지랑 비슷할 거예요."
   },
   {
    "s": 84.0,
    "e": 95.04,
    "en": "I think I'm not good at keeping secrets, but if it's a really important secret and I've been told, please don't tell anyone, then I won't tell anyone.",
-   "ko": ""
+   "ko": "비밀을 잘 못 지키는 편인 것 같은데, 정말 중요한 비밀이고 '제발 아무한테도 말하지 마'라는 말을 들었다면 아무한테도 말 안 해요."
   },
   {
    "s": 95.04,
    "e": 100.8,
    "en": "Yes. So, Beth, what is the biggest secret you've had to keep?",
-   "ko": ""
+   "ko": "그렇군요. 그럼 베스, 지금까지 지켜야 했던 가장 큰 비밀은 뭐예요?"
   },
   {
    "s": 103.92,
    "e": 112.12,
    "en": "I flew abroad to surprise... my boyfriend at the time – his dad.",
-   "ko": ""
+   "ko": "깜짝 방문하려고 해외로 날아간 적이 있어요... 그때 남자 친구의, 그러니까 남자 친구 아버지한테요."
   },
   {
    "s": 112.12,
    "e": 114.88,
    "en": "And we had to keep it a secret.",
-   "ko": ""
+   "ko": "그리고 그걸 비밀로 해야 했어요."
   },
   {
    "s": 114.88,
    "e": 124.08,
    "en": "And we even called him in the morning on a video call and pretended we were at home, and we were actually in a different country.",
-   "ko": ""
+   "ko": "심지어 아침에 그분한테 영상 통화를 걸어서 집에 있는 척했는데, 사실은 다른 나라에 있었어요."
   },
   {
    "s": 124.08,
    "e": 125.16,
    "en": "Oh my gosh.",
-   "ko": ""
+   "ko": "세상에."
   },
   {
    "s": 125.16,
    "e": 126.96,
    "en": "So, that was a big secret.",
-   "ko": ""
+   "ko": "그러니까 그게 큰 비밀이었어요."
   },
   {
    "s": 126.96,
    "e": 128.92,
    "en": "So, it went well? Was he surprised?",
-   "ko": ""
+   "ko": "그래서 잘됐어요? 깜짝 놀라셨어요?"
   },
   {
    "s": 128.92,
    "e": 130.72,
    "en": "It did. He was very surprised.",
-   "ko": ""
+   "ko": "잘됐어요. 엄청 놀라셨어요."
   },
   {
    "s": 130.72,
    "e": 133.6,
    "en": "We were very pleased that we kept it a secret.",
-   "ko": ""
+   "ko": "비밀을 지켜서 정말 뿌듯했어요."
   },
   {
    "s": 133.6,
    "e": 134.76,
    "en": "We did well.",
-   "ko": ""
+   "ko": "우리 잘했죠."
   },
   {
    "s": 134.76,
    "e": 136.24,
    "en": "Well done, well done.",
-   "ko": ""
+   "ko": "잘했어요, 잘했어요."
   },
   {
    "s": 136.24,
    "e": 138.84,
    "en": "I've had to keep a big secret.",
-   "ko": ""
+   "ko": "저도 큰 비밀을 지켜야 했던 적이 있어요."
   },
   {
    "s": 138.84,
    "e": 146.0,
    "en": "Last year, my friend told me that she was going to propose to her girlfriend.",
-   "ko": ""
+   "ko": "작년에 친구가 여자 친구한테 청혼할 거라고 말해 줬어요."
   },
   {
    "s": 146.0,
    "e": 148.6,
    "en": "But she told me I had to keep it a secret.",
-   "ko": ""
+   "ko": "그런데 비밀로 해야 한다고 했어요."
   },
   {
    "s": 148.6,
    "e": 149.8,
    "en": "And it's really...",
-   "ko": ""
+   "ko": "그리고 정말..."
   },
   {
    "s": 149.8,
    "e": 157.0,
    "en": "it was really difficult because we have a group of friends, and I really wanted to tell them, but I couldn't.",
-   "ko": ""
+   "ko": "정말 힘들었어요. 친구 무리가 있는데 정말 말하고 싶었지만 그럴 수 없었거든요."
   },
   {
    "s": 157.0,
    "e": 161.64,
    "en": "And I managed to keep it a secret, so I was very proud of myself.",
-   "ko": ""
+   "ko": "그리고 결국 비밀을 지켜 내서 제 자신이 아주 자랑스러웠어요."
   },
   {
    "s": 161.64,
    "e": 163.08,
    "en": "That's good. Well done.",
-   "ko": ""
+   "ko": "잘했네요. 훌륭해요."
   },
   {
    "s": 163.08,
    "e": 167.56,
    "en": "That reminds me, I had a big secret, too.",
-   "ko": ""
+   "ko": "그러고 보니 저도 큰 비밀이 있었어요."
   },
   {
    "s": 167.56,
    "e": 172.04,
    "en": "My friend told me, don't tell anyone and don't tell your mum...",
-   "ko": ""
+   "ko": "친구가 아무한테도 말하지 말고, 엄마한테도 말하지 말라고 했는데..."
   },
   {
    "s": 172.04,
    "e": 174.56,
    "en": "And I told my mum by accident.",
-   "ko": ""
+   "ko": "실수로 엄마한테 말해 버렸어요."
   },
   {
    "s": 174.56,
    "e": 175.4,
    "en": "Oh no!",
-   "ko": ""
+   "ko": "어머나!"
   },
   {
    "s": 175.4,
    "e": 177.2,
    "en": "Can you reveal the secret to us?",
-   "ko": ""
+   "ko": "그 비밀 우리한테 밝혀 줄 수 있어요?"
   },
   {
    "s": 177.2,
    "e": 178.64,
    "en": "Oh, yeah. She was pregnant.",
-   "ko": ""
+   "ko": "아, 네. 친구가 임신했었어요."
   },
   {
    "s": 178.64,
    "e": 179.8,
    "en": "She's now had the baby.",
-   "ko": ""
+   "ko": "지금은 아기를 낳았어요."
   },
   {
    "s": 179.8,
    "e": 180.48,
    "en": "OK.",
-   "ko": ""
+   "ko": "그렇군요."
   },
   {
    "s": 180.48,
    "e": 184.28,
    "en": "But she said, yeah, I'm pregnant, but it's really early, so please don't tell anyone.",
-   "ko": ""
+   "ko": "그런데 친구가 '나 임신했는데 아직 아주 초기니까 아무한테도 말하지 마' 했어요."
   },
   {
    "s": 184.28,
    "e": 186.0,
    "en": "Don't even tell your mum.",
-   "ko": ""
+   "ko": "엄마한테도 말하지 말라고요."
   },
   {
    "s": 186.0,
    "e": 192.88,
    "en": "And then I spoke to my mum a few weeks later and said: You don't know? She's pregnant!",
-   "ko": ""
+   "ko": "그런데 몇 주 뒤에 엄마랑 얘기하다가 '몰라? 걔 임신했잖아!' 했어요."
   },
   {
    "s": 192.88,
    "e": 196.92,
    "en": "And then I realised, oh no! I wasn't supposed to tell you.",
-   "ko": ""
+   "ko": "그리고 깨달았죠. 아 안 돼! 말하면 안 되는 거였는데."
   },
   {
    "s": 196.92,
    "e": 199.04,
    "en": "But that was kind of an accident.",
-   "ko": ""
+   "ko": "그래도 그건 좀 실수였어요."
   },
   {
    "s": 199.04,
    "e": 200.24,
    "en": "It was definitely an accident.",
-   "ko": ""
+   "ko": "확실히 실수였죠."
   },
   {
    "s": 200.24,
    "e": 200.8,
    "en": "Yeah.",
-   "ko": ""
+   "ko": "네."
   },
   {
    "s": 200.8,
    "e": 202.2,
    "en": "But I felt really bad.",
-   "ko": ""
+   "ko": "그래도 정말 미안했어요."
   },
   {
    "s": 202.2,
    "e": 204.76,
    "en": "Well, now she's had the baby. It's OK.",
-   "ko": ""
+   "ko": "뭐, 이제 아기를 낳았으니 괜찮아요."
   },
   {
    "s": 204.76,
    "e": 206.2,
    "en": "It's not a surprise anymore.",
-   "ko": ""
+   "ko": "이제 더는 깜짝 소식이 아니니까요."
   },
   {
    "s": 206.2,
    "e": 206.96,
    "en": "Sorry!",
-   "ko": ""
+   "ko": "미안해!"
   },
   {
    "s": 210.12,
    "e": 215.52,
    "en": "Beth, do you think secrets are a good or a bad thing?",
-   "ko": ""
+   "ko": "베스, 비밀은 좋은 거라고 생각해요, 나쁜 거라고 생각해요?"
   },
   {
    "s": 215.52,
    "e": 219.44,
    "en": "I think it really depends on the secret.",
-   "ko": ""
+   "ko": "비밀에 따라 정말 다른 것 같아요."
   },
   {
    "s": 219.44,
    "e": 224.72,
    "en": "There are good secrets, like proposing or having a baby.",
-   "ko": ""
+   "ko": "청혼이나 아기 소식 같은 좋은 비밀도 있고요."
   },
   {
    "s": 224.72,
    "e": 228.48,
    "en": "And then I guess a bad secret really is a lie.",
-   "ko": ""
+   "ko": "그리고 나쁜 비밀은 사실상 거짓말인 것 같아요."
   },
   {
    "s": 228.48,
    "e": 231.92,
    "en": "If you have to lie, then that's not good.",
-   "ko": ""
+   "ko": "거짓말을 해야 한다면 그건 좋지 않죠."
   },
   {
    "s": 231.92,
    "e": 233.0,
    "en": "Yeah, I agree.",
-   "ko": ""
+   "ko": "네, 동의해요."
   },
   {
    "s": 233.0,
    "e": 234.96,
    "en": "It's... it's not...",
-   "ko": ""
+   "ko": "그건... 그건 좋지..."
   },
   {
    "s": 234.96,
    "e": 236.72,
    "en": "yeah, it's not good to lie.",
-   "ko": ""
+   "ko": "네, 거짓말하는 건 좋지 않아요."
   },
   {
    "s": 236.72,
    "e": 241.04,
    "en": "And I think that's a reason why I'm not very good at keeping secrets.",
-   "ko": ""
+   "ko": "그리고 그게 제가 비밀을 잘 못 지키는 이유인 것 같아요."
   },
   {
    "s": 241.04,
    "e": 244.92,
    "en": "Because I'm a really bad liar.",
-   "ko": ""
+   "ko": "제가 거짓말을 정말 못하거든요."
   },
   {
    "s": 244.92,
    "e": 247.72,
    "en": "You can see it in my face if I'm holding...",
-   "ko": ""
+   "ko": "제가 비밀을 꾹 참고..."
   },
   {
    "s": 247.72,
    "e": 249.2,
    "en": "holding in a secret.",
-   "ko": ""
+   "ko": "숨기고 있으면 얼굴에 다 드러나요."
   },
   {
    "s": 249.2,
    "e": 253.56,
    "en": "Yeah. I think sometimes you can look at someone's face and know what they're thinking.",
-   "ko": ""
+   "ko": "그래요. 가끔은 사람 얼굴만 봐도 무슨 생각을 하는지 알 수 있는 것 같아요."
   },
   {
    "s": 253.56,
    "e": 255.48,
    "en": "I'm definitely like that.",
-   "ko": ""
+   "ko": "저는 확실히 그래요."
   },
   {
    "s": 255.48,
    "e": 260.56,
    "en": "If I'm annoyed or angry or something, you can tell from my face.",
-   "ko": ""
+   "ko": "짜증 나거나 화가 나거나 하면 얼굴에서 다 티가 나요."
   },
   {
    "s": 260.56,
    "e": 266.72,
    "en": "Well, that's good because I'll always know that you're being honest and not keeping any secrets from me.",
-   "ko": ""
+   "ko": "음, 그거 좋네요. 조지가 항상 솔직하고 저한테 아무 비밀도 숨기지 않는다는 걸 알 수 있으니까요."
   },
   {
    "s": 272.28,
    "e": 276.76,
    "en": "Let's recap the vocabulary we heard during the conversation.",
-   "ko": ""
+   "ko": "대화에서 나온 어휘를 정리해 봐요."
   },
   {
    "s": 276.76,
    "e": 283.0,
    "en": "We had a 'secret', which is a piece of information that you can't tell other people.",
-   "ko": ""
+   "ko": "'secret'이 나왔는데, 다른 사람에게 말하면 안 되는 정보예요."
   },
   {
    "s": 283.0,
    "e": 290.12,
    "en": "And we also have the phrase 'keep a secret', which means to not share that piece of information.",
-   "ko": ""
+   "ko": "그리고 'keep a secret'이라는 표현도 있는데, 그 정보를 공유하지 않는다는 뜻이에요."
   },
   {
    "s": 290.12,
    "e": 295.76,
    "en": "If someone is 'an open book', they don't have secrets and they're honest about their life.",
-   "ko": ""
+   "ko": "누군가가 'an open book'이라면 비밀이 없고 자기 삶에 대해 솔직한 사람이에요."
   },
   {
    "s": 295.76,
    "e": 299.64,
    "en": "And if you 'lie', you say something that's not true.",
-   "ko": ""
+   "ko": "그리고 'lie' 하면 사실이 아닌 말을 하는 거예요."
   },
   {
    "s": 299.64,
    "e": 305.88,
    "en": "It's usually seen as negative, but sometimes you have to lie if you want to keep a secret.",
-   "ko": ""
+   "ko": "보통 부정적으로 여겨지지만, 비밀을 지키려면 가끔 거짓말을 해야 할 때도 있어요."
   },
   {
    "s": 305.88,
    "e": 309.32,
    "en": "And we call someone who lies a lot a 'liar'.",
-   "ko": ""
+   "ko": "그리고 거짓말을 많이 하는 사람을 'liar'라고 해요."
   },
   {
    "s": 309.32,
    "e": 313.32,
    "en": "And that's it for this episode of Real Easy English.",
-   "ko": ""
+   "ko": "이번 Real Easy English는 여기까지예요."
   },
   {
    "s": 313.32,
    "e": 322.84,
    "en": "Test what you've learned with the free worksheet on our website, bbclearningenglish.com We'll be back next week with another conversation in easy English.",
-   "ko": ""
+   "ko": "우리 웹사이트 bbclearningenglish.com의 무료 워크시트로 배운 걸 확인해 보세요. 다음 주에 쉬운 영어로 된 또 다른 대화로 돌아올게요."
   },
   {
    "s": 322.84,
    "e": 323.6,
    "en": "Goodbye.",
-   "ko": ""
+   "ko": "안녕."
   },
   {
    "s": 323.6,
    "e": 324.6,
    "en": "Bye!",
-   "ko": ""
+   "ko": "안녕!"
   }
  ]
 }

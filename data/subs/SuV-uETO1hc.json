@@ -3,277 +3,277 @@
  "title": "Up your game: The English We Speak",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 8.04,
    "e": 10.5,
    "en": "Neil: Welcome to The English We Speak. I'm Neil.",
-   "ko": ""
+   "ko": "닐: The English We Speak에 오신 걸 환영해요. 저는 닐이에요."
   },
   {
    "s": 10.51,
    "e": 11.72,
    "en": "Feifei: And I'm Feifei.",
-   "ko": ""
+   "ko": "페이페이: 저는 페이페이예요."
   },
   {
    "s": 11.72,
    "e": 13.86,
    "en": "Neil: Actually, Feifei, can you help me with something?",
-   "ko": ""
+   "ko": "닐: 그런데 페이페이, 뭐 좀 도와줄 수 있어요?"
   },
   {
    "s": 14.16,
    "e": 15.16,
    "en": "Feifei: Go on.",
-   "ko": ""
+   "ko": "페이페이: 말해 봐요."
   },
   {
    "s": 15.16,
    "e": 17.98,
    "en": "Neil: There's this girl I like. I want to ask her for coffee.",
-   "ko": ""
+   "ko": "닐: 제가 좋아하는 여자가 있거든요. 커피 한잔하자고 하고 싶어요."
   },
   {
    "s": 18.12,
    "e": 22.92,
    "en": "But I don't want to seem too serious or creepy or anything. Just friendly.",
-   "ko": ""
+   "ko": "그런데 너무 진지해 보이거나 좀 이상해 보이고 싶진 않아요. 그냥 친근하게요."
   },
   {
    "s": 23.58,
    "e": 27.6,
    "en": "Feifei: And you're writing her a message? OK.",
-   "ko": ""
+   "ko": "페이페이: 그래서 메시지를 쓰고 있는 거예요? 알겠어요."
   },
   {
    "s": 27.8,
    "e": 29.48,
    "en": "Neil: I just can't find the words.",
-   "ko": ""
+   "ko": "닐: 도무지 할 말이 안 떠올라요."
   },
   {
    "s": 29.48,
    "e": 32.6,
    "en": "Feifei: Easy. Stick a couple of emojis on there.",
-   "ko": ""
+   "ko": "페이페이: 쉬워요. 이모티콘 몇 개 붙여요."
   },
   {
    "s": 32.72,
    "e": 33.84,
    "en": "Much less formal!",
-   "ko": ""
+   "ko": "훨씬 덜 딱딱해 보여요!"
   },
   {
    "s": 34.08,
    "e": 36.12,
    "en": "Neil: You mean, like, a smiley face?",
-   "ko": ""
+   "ko": "닐: 그러니까, 웃는 얼굴 같은 거요?"
   },
   {
    "s": 36.4,
    "e": 38.86,
    "en": "Feifei: Yeah, but those are so last year.",
-   "ko": ""
+   "ko": "페이페이: 네, 근데 그건 너무 한물갔어요."
   },
   {
    "s": 39.4,
    "e": 41.22,
    "en": "Neil: Maybe a love heart?",
-   "ko": ""
+   "ko": "닐: 하트는요?"
   },
   {
    "s": 41.22,
    "e": 43.18,
    "en": "Feifei: Seriously? That's a bit too much.",
-   "ko": ""
+   "ko": "페이페이: 진심이에요? 그건 좀 과해요."
   },
   {
    "s": 43.18,
    "e": 45.18,
    "en": "You need to up your emoji game!",
-   "ko": ""
+   "ko": "이모티콘 실력을 좀 키워야겠어요(up your emoji game)!"
   },
   {
    "s": 45.78,
    "e": 50.74,
    "en": "Neil: My emoji game... like an emoji of a video game... or a football?",
-   "ko": ""
+   "ko": "닐: 이모티콘 게임... 비디오 게임 이모티콘이요... 아니면 축구공?"
   },
   {
    "s": 50.9,
    "e": 56.44,
    "en": "Feifei: No. The phrase 'to raise your game', or 'to up your game', means to improve.",
-   "ko": ""
+   "ko": "페이페이: 아니요. 'to raise your game'이나 'to up your game'은 실력을 높인다는 뜻이에요."
   },
   {
    "s": 56.56,
    "e": 58.78,
    "en": "Neil: Yes, it's a good phrase.",
-   "ko": ""
+   "ko": "닐: 네, 좋은 표현이죠."
   },
   {
    "s": 58.78,
    "e": 62.56,
    "en": "Feifei, you're not working hard enough, you need to up your game!",
-   "ko": ""
+   "ko": "페이페이, 일을 충분히 열심히 안 하네요. 분발해야겠어요(up your game)!"
   },
   {
    "s": 62.82,
    "e": 66.16,
    "en": "Feifei: That's not true... but good use of up your game.",
-   "ko": ""
+   "ko": "페이페이: 그건 사실이 아니지만... up your game은 잘 썼네요."
   },
   {
    "s": 66.16,
    "e": 68.62,
    "en": "The phrase has now developed a bit.",
-   "ko": ""
+   "ko": "이 표현은 요즘 조금 발전했어요."
   },
   {
    "s": 68.92,
    "e": 73.2,
    "en": "We often add what we're trying to improve before the word 'game'.",
-   "ko": ""
+   "ko": "'game' 앞에 우리가 향상시키려는 걸 넣어서 쓰는 경우가 많아요."
   },
   {
    "s": 73.32,
    "e": 75.66,
    "en": "Neil: Like this:",
-   "ko": ""
+   "ko": "닐: 이렇게요:"
   },
   {
    "s": 77.7,
    "e": 79.56,
    "en": "Examples: I never finish novels.",
-   "ko": ""
+   "ko": "예문: 난 소설을 끝까지 읽은 적이 없어."
   },
   {
    "s": 79.56,
    "e": 81.68,
    "en": "I need to up my reading game.",
-   "ko": ""
+   "ko": "독서 실력을 좀 키워야겠어."
   },
   {
    "s": 83.34,
    "e": 88.04,
    "en": "I badly need to work on my interview game before my big interview next week.",
-   "ko": ""
+   "ko": "다음 주 중요한 면접 전에 면접 실력을 꼭 키워야 해."
   },
   {
    "s": 89.26,
    "e": 91.62,
    "en": "You could do with a bit more exercise, mate.",
-   "ko": ""
+   "ko": "너 운동 좀 더 해야겠다, 친구."
   },
   {
    "s": 91.62,
    "e": 93.62,
    "en": "You should raise your running game!",
-   "ko": ""
+   "ko": "달리기 실력을 좀 올려야겠어!"
   },
   {
    "s": 97.22,
    "e": 100.14,
    "en": "Feifei: Great. Hope those examples help.",
-   "ko": ""
+   "ko": "페이페이: 좋아요. 예문들이 도움이 됐길 바라요."
   },
   {
    "s": 100.14,
    "e": 102.26,
    "en": "Any progress with that text message?",
-   "ko": ""
+   "ko": "그 문자 메시지는 좀 진척이 있어요?"
   },
   {
    "s": 102.44,
    "e": 108.16,
    "en": "Neil: Here goes: \"Lucy. Please have a coffee with me tomorrow.\" And then some coffee emojis.",
-   "ko": ""
+   "ko": "닐: 자, 들어 봐요. \"루시. 내일 저랑 커피 한잔해요.\" 그리고 커피 이모티콘 몇 개."
   },
   {
    "s": 108.5,
    "e": 115.6,
    "en": "Feifei: Well, it's direct! But I still think we need to up your emoji game. Actually, and your texting game.",
-   "ko": ""
+   "ko": "페이페이: 음, 직설적이네요! 그래도 이모티콘 실력은 키워야겠어요. 사실 문자 실력도요."
   },
   {
    "s": 116.02,
    "e": 117.6,
    "en": "Oh, and your dating game...",
-   "ko": ""
+   "ko": "아, 그리고 연애 실력도..."
   },
   {
    "s": 117.6,
    "e": 119.6,
    "en": "We've got a lot of work to do!",
-   "ko": ""
+   "ko": "할 일이 많네요!"
   },
   {
    "s": 119.68,
    "e": 122.48,
    "en": "Neil: Oh, ok. Well I already sent the message.",
-   "ko": ""
+   "ko": "닐: 아, 그래요. 근데 메시지 벌써 보냈어요."
   },
   {
    "s": 122.74,
    "e": 123.72,
    "en": "Let's hope it works!",
-   "ko": ""
+   "ko": "잘되길 바라야죠!"
   },
   {
    "s": 125.4,
    "e": 127.4,
    "en": "And she's replied already.",
-   "ko": ""
+   "ko": "어, 벌써 답장 왔어요."
   },
   {
    "s": 127.5,
    "e": 129.02,
    "en": "Feifei: No way, what did she say?",
-   "ko": ""
+   "ko": "페이페이: 말도 안 돼, 뭐래요?"
   },
   {
    "s": 129.04,
    "e": 131.94,
    "en": "Neil: \"Neil. I thought you'd never ask!",
-   "ko": ""
+   "ko": "닐: \"닐. 언제 물어보나 했어요!"
   },
   {
    "s": 132.16,
    "e": 134.66,
    "en": "I'd love to have coffee. 3pm?\"",
-   "ko": ""
+   "ko": "커피 좋아요. 3시 어때요?\""
   },
   {
    "s": 135.0,
    "e": 137.14,
    "en": "And then a couple of big smiley emojis.",
-   "ko": ""
+   "ko": "그리고 크게 웃는 이모티콘 두 개."
   },
   {
    "s": 137.5,
    "e": 139.7,
    "en": "Feifei: Wow, congratulations.",
-   "ko": ""
+   "ko": "페이페이: 와, 축하해요."
   },
   {
    "s": 139.9,
    "e": 142.3,
    "en": "Maybe it's me who needs to up my game.",
-   "ko": ""
+   "ko": "분발해야 할 사람은 저인가 봐요."
   },
   {
    "s": 142.36,
    "e": 143.28,
    "en": "Neil: Looks like it!",
-   "ko": ""
+   "ko": "닐: 그런 것 같네요!"
   },
   {
    "s": 143.44,
    "e": 144.5,
    "en": "Neil and Feifei: Bye.",
-   "ko": ""
+   "ko": "닐과 페이페이: 안녕."
   }
  ]
 }

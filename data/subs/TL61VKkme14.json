@@ -3,373 +3,373 @@
  "title": "Talking about meetings 🗓️🤝👔 Real Easy English",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 0.0,
    "e": 8.28,
    "en": "Hello and welcome to Real Easy English In this podcast, we have real conversations in easy English to help you learn.",
-   "ko": ""
+   "ko": "안녕하세요, Real Easy English에 오신 걸 환영해요. 이 팟캐스트에서는 여러분의 공부를 돕기 위해 쉬운 영어로 진짜 대화를 나눠요."
   },
   {
    "s": 8.28,
    "e": 9.4,
    "en": "I'm Georgie.",
-   "ko": ""
+   "ko": "저는 조지예요."
   },
   {
    "s": 9.4,
    "e": 11.04,
    "en": "And I'm Beth.",
-   "ko": ""
+   "ko": "저는 베스예요."
   },
   {
    "s": 11.04,
    "e": 18.92,
    "en": "You can find a video of this podcast and a worksheet to help you learn on our website, bbclearningenglish.com.",
-   "ko": ""
+   "ko": "이 팟캐스트의 영상과 공부에 도움이 되는 워크시트는 우리 웹사이트 bbclearningenglish.com에 있어요."
   },
   {
    "s": 25.68,
    "e": 27.32,
    "en": "Hi Beth. How are you today?",
-   "ko": ""
+   "ko": "안녕 베스. 오늘 어때요?"
   },
   {
    "s": 27.32,
    "e": 28.48,
    "en": "I'm good, thank you.",
-   "ko": ""
+   "ko": "좋아요, 고마워요."
   },
   {
    "s": 28.48,
    "e": 29.68,
    "en": "I am very busy.",
-   "ko": ""
+   "ko": "아주 바빠요."
   },
   {
    "s": 29.68,
    "e": 31.84,
    "en": "I have a lot of meetings.",
-   "ko": ""
+   "ko": "회의가 많거든요."
   },
   {
    "s": 31.84,
    "e": 32.92,
    "en": "How are you?",
-   "ko": ""
+   "ko": "조지는요?"
   },
   {
    "s": 32.92,
    "e": 36.48,
    "en": "I'm OK, thank you, Beth, I don't have many meetings today.",
-   "ko": ""
+   "ko": "괜찮아요, 고마워요, 베스. 저는 오늘 회의가 별로 없어요."
   },
   {
    "s": 36.48,
    "e": 46.4,
    "en": "But today we are talking about meetings – in particular work meetings, where you talk to colleagues and discuss ideas or make decisions.",
-   "ko": ""
+   "ko": "아무튼 오늘은 회의에 대해 이야기해요. 특히 동료들과 이야기하면서 아이디어를 논의하거나 결정을 내리는 직장 회의요."
   },
   {
    "s": 46.4,
    "e": 47.84,
    "en": "That's right. OK.",
-   "ko": ""
+   "ko": "맞아요. 좋아요."
   },
   {
    "s": 47.84,
    "e": 49.12,
    "en": "Shall we get started?",
-   "ko": ""
+   "ko": "시작해 볼까요?"
   },
   {
    "s": 49.12,
    "e": 52.88,
    "en": "Yes. So, Beth, you have a lot of meetings today.",
-   "ko": ""
+   "ko": "네. 베스, 오늘 회의가 많다고 했죠."
   },
   {
    "s": 52.88,
    "e": 57.4,
    "en": "Do you generally have a lot of meetings at work?",
-   "ko": ""
+   "ko": "평소에도 회사에서 회의가 많은 편이에요?"
   },
   {
    "s": 57.4,
    "e": 62.16,
    "en": "It really depends on what I'm working on.",
-   "ko": ""
+   "ko": "무슨 일을 하고 있느냐에 따라 정말 달라요."
   },
   {
    "s": 62.16,
    "e": 71.88,
    "en": "So, if I have a project where I need to meet a lot of people, then I might have quite a few meetings.",
-   "ko": ""
+   "ko": "많은 사람을 만나야 하는 프로젝트가 있으면 회의가 꽤 많을 수도 있어요."
   },
   {
    "s": 71.88,
    "e": 74.2,
    "en": "And that's why I'm busy now.",
-   "ko": ""
+   "ko": "그래서 지금 바쁜 거예요."
   },
   {
    "s": 74.2,
    "e": 77.72,
    "en": "But generally, we have a lot of...",
-   "ko": ""
+   "ko": "그런데 보통은 많이..."
   },
   {
    "s": 77.72,
    "e": 85.32,
    "en": "a few meetings together as a team, but I don't think we have loads of meetings.",
-   "ko": ""
+   "ko": "팀으로 모이는 회의가 몇 개 있긴 한데, 회의가 엄청 많은 것 같지는 않아요."
   },
   {
    "s": 85.32,
    "e": 89.28,
    "en": "Compared to other jobs, I don't think we have many meetings.",
-   "ko": ""
+   "ko": "다른 직업이랑 비교하면 회의가 많지 않은 것 같아요."
   },
   {
    "s": 89.28,
    "e": 95.76,
    "en": "Most of our work is producing things and editing and writing.",
-   "ko": ""
+   "ko": "우리 일은 대부분 뭔가를 만들고, 편집하고, 글을 쓰는 거니까요."
   },
   {
    "s": 95.76,
    "e": 104.32,
    "en": "But you're right. When there are lots of big projects that we need to talk to other people on the project, we have more meetings.",
-   "ko": ""
+   "ko": "그래도 맞아요. 다른 사람들과 같이 이야기해야 하는 큰 프로젝트가 많을 때는 회의가 더 많아요."
   },
   {
    "s": 104.32,
    "e": 106.88,
    "en": "But yeah, like you, it really depends.",
-   "ko": ""
+   "ko": "그래도 네, 조지 말처럼 정말 상황에 따라 달라요."
   },
   {
    "s": 106.88,
    "e": 110.68,
    "en": "So, when do you think meetings are useful?",
-   "ko": ""
+   "ko": "그럼 회의가 언제 유용하다고 생각해요?"
   },
   {
    "s": 110.68,
    "e": 116.88,
    "en": "I think when you need to brainstorm.",
-   "ko": ""
+   "ko": "브레인스토밍해야 할 때인 것 같아요."
   },
   {
    "s": 116.88,
    "e": 123.6,
    "en": "So, a brainstorm is when you have lots of new ideas and you need to talk about them together.",
-   "ko": ""
+   "ko": "브레인스토밍은 새 아이디어가 많이 있어서 함께 이야기해야 할 때 하는 거예요."
   },
   {
    "s": 123.6,
    "e": 137.72,
    "en": "I think then meetings are really useful because you hear lots of new ideas, and when you're in a room with other people, if, for example, I have an idea and you say, that's good,",
-   "ko": ""
+   "ko": "그럴 때 회의가 정말 유용한 것 같아요. 새로운 아이디어를 많이 듣게 되고, 다른 사람들과 한 방에 있으면, 예를 들어 제가 아이디어를 내면 조지가 '좋다'고 하고,"
   },
   {
    "s": 137.72,
    "e": 146.48,
    "en": "and we can also do this and we can all work together, and I think those kind of meetings are really useful.",
-   "ko": ""
+   "ko": "'이것도 할 수 있겠다' 하면서 다 같이 협력할 수 있잖아요. 그런 회의는 정말 유용한 것 같아요."
   },
   {
    "s": 146.48,
    "e": 151.08,
    "en": "Yeah, I think that way of doing it is also more efficient.",
-   "ko": ""
+   "ko": "네, 그렇게 하는 게 더 효율적이기도 한 것 같아요."
   },
   {
    "s": 151.08,
    "e": 159.04,
    "en": "So, sometimes it's better to just have one hour, come up with ideas and decide on the ideas.",
-   "ko": ""
+   "ko": "그러니까 가끔은 그냥 한 시간 동안 아이디어를 내고 그 자리에서 결정하는 게 더 나아요."
   },
   {
    "s": 159.04,
    "e": 160.64,
    "en": "Yeah, definitely.",
-   "ko": ""
+   "ko": "네, 확실히요."
   },
   {
    "s": 160.64,
    "e": 164.6,
    "en": "Do you tend to speak up in meetings?",
-   "ko": ""
+   "ko": "회의에서 의견을 잘 말하는(speak up) 편이에요?"
   },
   {
    "s": 164.6,
    "e": 170.6,
    "en": "So, that means do you ask questions and feel confident to speak?",
-   "ko": ""
+   "ko": "그러니까 질문도 하고 자신 있게 말하는 편이냐는 거예요."
   },
   {
    "s": 170.6,
    "e": 184.2,
    "en": "I think, if the meeting has lots of people, I find it a bit more stressful to speak up because I get a bit nervous to speak in front of lots of people.",
-   "ko": ""
+   "ko": "사람이 많은 회의에서는 의견을 말하는 게 좀 더 스트레스예요. 많은 사람 앞에서 말하려면 좀 긴장되거든요."
   },
   {
    "s": 184.2,
    "e": 195.88,
    "en": "But if it's a meeting with just our team, for example, you guys I like and trust, I... I don't mind speaking up that much.",
-   "ko": ""
+   "ko": "그런데 예를 들어 우리 팀끼리만 하는 회의라면, 제가 좋아하고 믿는 사람들이니까... 말하는 게 그렇게 불편하지 않아요."
   },
   {
    "s": 195.88,
    "e": 200.52,
    "en": "And sometimes we have meetings in person.",
-   "ko": ""
+   "ko": "그리고 가끔은 직접 만나서 회의를 하고,"
   },
   {
    "s": 200.52,
    "e": 203.0,
    "en": "Sometimes you have meetings on a call.",
-   "ko": ""
+   "ko": "가끔은 통화로 회의를 하죠."
   },
   {
    "s": 203.0,
    "e": 210.28,
    "en": "So a video call. Do you prefer meeting in person or having calls?",
-   "ko": ""
+   "ko": "그러니까 영상 통화요. 직접 만나는 회의가 좋아요, 통화가 좋아요?"
   },
   {
    "s": 210.28,
    "e": 221.32,
    "en": "I think I prefer meetings in person because you can... you can kind of see the facial expressions and body language more easily, I think.",
-   "ko": ""
+   "ko": "저는 직접 만나는 회의가 더 좋은 것 같아요. 표정이랑 몸짓을 더 쉽게 볼 수 있거든요."
   },
   {
    "s": 221.32,
    "e": 228.36,
    "en": "And it's easier to know when a person wants to speak – these kinds of things.",
-   "ko": ""
+   "ko": "그리고 상대가 언제 말하고 싶어 하는지 같은 걸 알기도 더 쉽고요."
   },
   {
    "s": 228.36,
    "e": 231.6,
    "en": "Yeah. No, I agree with what you're saying.",
-   "ko": ""
+   "ko": "네. 아니, 그 말에 동의해요."
   },
   {
    "s": 231.6,
    "e": 240.08,
    "en": "A lot of the meetings that I have had recently have been with people in different time zones in different countries.",
-   "ko": ""
+   "ko": "최근에 제가 한 회의는 대부분 다른 나라, 다른 시간대에 있는 사람들과 한 거였어요."
   },
   {
    "s": 240.08,
    "e": 252.64,
    "en": "So, definitely then a call is better because it's the best way to speak without having to go to different countries.",
-   "ko": ""
+   "ko": "그러니까 그럴 땐 확실히 통화가 낫죠. 다른 나라에 가지 않고 이야기할 수 있는 가장 좋은 방법이니까요."
   },
   {
    "s": 252.64,
    "e": 270.04,
    "en": "But I agree, I think it's nice to be able to see body language better in a face-to-face meeting, but meetings on calls now are so normal that there's not loads of difference.",
-   "ko": ""
+   "ko": "그래도 동의해요. 대면 회의에서 몸짓을 더 잘 볼 수 있는 건 좋지만, 이제는 통화 회의가 너무 일상이라 큰 차이는 없는 것 같아요."
   },
   {
    "s": 270.04,
    "e": 275.2,
    "en": "It is also really nice to be able to take calls in your own house.",
-   "ko": ""
+   "ko": "자기 집에서 통화할 수 있는 것도 정말 좋아요."
   },
   {
    "s": 275.2,
    "e": 282.84,
    "en": "So, working from home can be really nice because you can have your snacks and drinks nearby.",
-   "ko": ""
+   "ko": "재택근무는 간식이랑 음료를 옆에 둘 수 있어서 정말 좋을 수 있어요."
   },
   {
    "s": 282.84,
    "e": 285.4,
    "en": "So, yeah, they both have their pros and cons.",
-   "ko": ""
+   "ko": "그러니까 네, 둘 다 장단점이 있어요."
   },
   {
    "s": 285.4,
    "e": 286.6,
    "en": "That's true.",
-   "ko": ""
+   "ko": "맞아요."
   },
   {
    "s": 293.24,
    "e": 304.56,
    "en": "OK. Let's recap the language we heard during the conversation, starting with 'brainstorm', which is when you get together with a group of people to come up with ideas.",
-   "ko": ""
+   "ko": "좋아요. 대화에서 나온 표현을 정리해 봐요. 'brainstorm'부터요. 여러 사람이 모여서 아이디어를 내는 거예요."
   },
   {
    "s": 304.56,
    "e": 311.16,
    "en": "If you 'speak up' in a meeting, you express your opinion using your voice.",
-   "ko": ""
+   "ko": "회의에서 'speak up' 하면 목소리를 내서 의견을 말하는 거예요."
   },
   {
    "s": 311.16,
    "e": 315.96,
    "en": "In an 'in-person' meeting, everyone is in the same physical place.",
-   "ko": ""
+   "ko": "'in-person' 회의에서는 모두가 같은 장소에 실제로 있어요."
   },
   {
    "s": 315.96,
    "e": 319.32,
    "en": "We can also call this a 'face-to-face' meeting.",
-   "ko": ""
+   "ko": "이걸 'face-to-face' 회의라고도 해요."
   },
   {
    "s": 319.32,
    "e": 322.84,
    "en": "And we also talked about 'having a call'.",
-   "ko": ""
+   "ko": "그리고 'having a call'에 대해서도 이야기했어요."
   },
   {
    "s": 322.84,
    "e": 326.08,
    "en": "This could be a phone call or a video call.",
-   "ko": ""
+   "ko": "전화 통화일 수도 있고 영상 통화일 수도 있어요."
   },
   {
    "s": 326.08,
    "e": 330.32,
    "en": "And we can also describe this as a 'remote' meeting.",
-   "ko": ""
+   "ko": "이걸 'remote' 회의, 원격 회의라고도 해요."
   },
   {
    "s": 330.32,
    "e": 333.56,
    "en": "That's it for this episode of Real Easy English.",
-   "ko": ""
+   "ko": "이번 Real Easy English는 여기까지예요."
   },
   {
    "s": 333.56,
    "e": 339.36,
    "en": "Why not test what you've learned using the worksheet on our website, bbclearningenglish.com.",
-   "ko": ""
+   "ko": "우리 웹사이트 bbclearningenglish.com의 워크시트로 배운 걸 확인해 보는 건 어때요?"
   },
   {
    "s": 339.36,
    "e": 343.88,
    "en": "And we'll be back next week with another conversation in easy English.",
-   "ko": ""
+   "ko": "다음 주에 쉬운 영어로 된 또 다른 대화로 돌아올게요."
   },
   {
    "s": 343.88,
    "e": 344.96,
    "en": "See you then.",
-   "ko": ""
+   "ko": "그때 만나요."
   },
   {
    "s": 344.96,
    "e": 345.88,
    "en": "Goodbye!",
-   "ko": ""
+   "ko": "안녕!"
   }
  ]
 }

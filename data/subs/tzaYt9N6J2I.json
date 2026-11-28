@@ -3,187 +3,187 @@
  "title": "The best of both worlds: The English We Speak",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 8.64,
    "e": 12.28,
    "en": "Feifei: Hello and welcome to The English We Speak, with you Rob...",
-   "ko": ""
+   "ko": "페이페이: 안녕하세요, The English We Speak에 오신 걸 환영해요. 롭과 함께..."
   },
   {
    "s": 12.28,
    "e": 13.52,
    "en": "Rob: ...and you, Feifei.",
-   "ko": ""
+   "ko": "롭: ...그리고 페이페이와 함께해요."
   },
   {
    "s": 13.76,
    "e": 17.5,
    "en": "Feifei: Hey Rob, how are you enjoying your new life in the countryside?",
-   "ko": ""
+   "ko": "페이페이: 롭, 시골에서의 새 생활은 어때요?"
   },
   {
    "s": 17.72,
    "e": 24.4,
    "en": "Rob: It's great Feifei. When I get home at night, I get to smell the fresh air and look out on green fields.",
-   "ko": ""
+   "ko": "롭: 아주 좋아요, 페이페이. 밤에 집에 오면 맑은 공기를 마시면서 푸른 들판을 바라볼 수 있어요."
   },
   {
    "s": 24.84,
    "e": 27.24,
    "en": "Yes, the country life is for me.",
-   "ko": ""
+   "ko": "네, 시골 생활이 저한테 딱이에요."
   },
   {
    "s": 27.5,
    "e": 33.04,
    "en": "Feifei: But come on Rob, you must miss the bright lights and the excitement of living in the city?",
-   "ko": ""
+   "ko": "페이페이: 에이, 롭, 도시의 화려한 불빛이랑 도시 생활의 신나는 분위기가 그립지 않아요?"
   },
   {
    "s": 33.24,
    "e": 41.84,
    "en": "Rob: Well, I get that by coming to work right here in the centre of London. I have a great night out and then slip off to the peace and quiet of the country.",
-   "ko": ""
+   "ko": "롭: 음, 그건 여기 런던 중심가로 출근하면서 누려요. 신나게 밤을 즐기고 나서 조용하고 평화로운 시골로 빠져나가는 거죠."
   },
   {
    "s": 42.16,
    "e": 42.94,
    "en": "Perfect!",
-   "ko": ""
+   "ko": "완벽해요!"
   },
   {
    "s": 43.34,
    "e": 47.6,
    "en": "Feifei: Perfect? I don't think so - the countryside is too quiet.",
-   "ko": ""
+   "ko": "페이페이: 완벽하다고요? 전 아닌 것 같은데요. 시골은 너무 조용해요."
   },
   {
    "s": 47.94,
    "e": 50.32,
    "en": "The city is the only place for me.",
-   "ko": ""
+   "ko": "저한텐 도시밖에 없어요."
   },
   {
    "s": 50.48,
    "e": 57.16,
    "en": "Rob: No way. I've got the best of both worlds - excitement in the city, relaxation in the country.",
-   "ko": ""
+   "ko": "롭: 말도 안 돼요. 저는 양쪽의 장점을 다 누리고 있어요(the best of both worlds). 도시에선 신나고, 시골에선 쉬고."
   },
   {
    "s": 57.48,
    "e": 64.28,
    "en": "Feifei: The best of the both worlds - you think you get the advantages of two very different things at the same time.",
-   "ko": ""
+   "ko": "페이페이: the best of both worlds, 즉 아주 다른 두 가지의 장점을 동시에 누린다고 생각하는 거군요."
   },
   {
    "s": 64.48,
    "e": 69.96,
    "en": "Rob: Yes that's right. Let's hear some examples of the phrase 'the best of both worlds' in action...",
-   "ko": ""
+   "ko": "롭: 네, 맞아요. 'the best of both worlds'라는 표현을 실제로 쓰는 예를 들어 볼까요..."
   },
   {
    "s": 72.94,
    "e": 78.36,
    "en": "Examples: Working part-time means I get the best of both worlds: time with the kids and a steady income.",
-   "ko": ""
+   "ko": "예문: 파트타임으로 일하니까 양쪽의 장점을 다 누려요. 아이들과 보낼 시간도 있고 고정 수입도 있거든요."
   },
   {
    "s": 78.74,
    "e": 85.24,
    "en": "Our hotel is by the beach and just a short train ride away from the city, so we get the best of both worlds.",
-   "ko": ""
+   "ko": "우리 호텔은 해변 바로 옆인데 기차로 시내까지도 금방이라 두 가지 장점을 다 누려요."
   },
   {
    "s": 86.02,
    "e": 92.28,
    "en": "We get the best of both worlds with our new car: excellent fuel efficiency and great acceleration and speed.",
-   "ko": ""
+   "ko": "새 차로 두 가지 장점을 다 얻었어요. 연비도 훌륭하고 가속력과 속도도 좋아요."
   },
   {
    "s": 96.28,
    "e": 104.32,
    "en": "Feifei: So the phrase 'the best of both worlds' means you have the benefits of two different things and none of the disadvantages.",
-   "ko": ""
+   "ko": "페이페이: 그러니까 'the best of both worlds'는 서로 다른 두 가지의 이점은 다 누리고 단점은 하나도 없다는 뜻이에요."
   },
   {
    "s": 104.96,
    "e": 109.96,
    "en": "But surely Rob there must be some negative things about living in the country?",
-   "ko": ""
+   "ko": "그래도 롭, 시골 생활에도 분명 안 좋은 점이 좀 있겠죠?"
   },
   {
    "s": 109.96,
    "e": 111.15,
    "en": "Rob: Such as?",
-   "ko": ""
+   "ko": "롭: 예를 들면요?"
   },
   {
    "s": 111.15,
    "e": 115.82,
    "en": "Feifei: No shops, no pubs or clubs, having a long commute to work every day.",
-   "ko": ""
+   "ko": "페이페이: 가게도 없고, 펍이나 클럽도 없고, 매일 출퇴근길이 길잖아요."
   },
   {
    "s": 116.18,
    "e": 123.24,
    "en": "Rob: I can cope - anyway, commuting by train is fine - time to relax and shake off the stress of the city.",
-   "ko": ""
+   "ko": "롭: 견딜 만해요. 어쨌든 기차 통근은 괜찮아요. 쉬면서 도시의 스트레스를 털어 버릴 시간이거든요."
   },
   {
    "s": 123.56,
    "e": 125.42,
    "en": "Feifei: Maybe not today Rob.",
-   "ko": ""
+   "ko": "페이페이: 오늘은 아닐지도 몰라요, 롭."
   },
   {
    "s": 125.76,
    "e": 126.44,
    "en": "Rob: Why?",
-   "ko": ""
+   "ko": "롭: 왜요?"
   },
   {
    "s": 126.66,
    "e": 133.32,
    "en": "Feifei: My news feed says there's been a major signal failure - all trains to your village are cancelled!",
-   "ko": ""
+   "ko": "페이페이: 뉴스 피드를 보니 큰 신호 장애가 났대요. 롭네 마을로 가는 기차가 전부 취소됐어요!"
   },
   {
    "s": 133.64,
    "e": 137.18,
    "en": "Rob: Cancelled? Grrr. So I can't get home!",
-   "ko": ""
+   "ko": "롭: 취소요? 으으. 그럼 집에 못 가잖아요!"
   },
   {
    "s": 137.7,
    "e": 140.98,
    "en": "Err, any chance I could sleep on your sofa tonight?",
-   "ko": ""
+   "ko": "어, 혹시 오늘 밤 페이페이네 소파에서 자도 될까요?"
   },
   {
    "s": 141.32,
    "e": 146.8,
    "en": "Feifei: Ha, so maybe it's not always possible to have the best of BOTH worlds Rob?",
-   "ko": ""
+   "ko": "페이페이: 하, 그러니까 항상 양쪽의 장점을 다 누릴 수 있는 건 아닌가 보네요, 롭?"
   },
   {
    "s": 146.9,
    "e": 147.56,
    "en": "Rob: Maybe!",
-   "ko": ""
+   "ko": "롭: 그런가 봐요!"
   },
   {
    "s": 147.82,
    "e": 148.32,
    "en": "Feifei: Bye.",
-   "ko": ""
+   "ko": "페이페이: 안녕."
   },
   {
    "s": 148.32,
    "e": 148.82,
    "en": "Rob: Bye.",
-   "ko": ""
+   "ko": "롭: 안녕."
   }
  ]
 }

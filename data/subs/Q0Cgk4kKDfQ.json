@@ -3,391 +3,391 @@
  "title": "Is Gen Z getting less intelligent? ⏲️ 6 Minute English",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 0.16,
    "e": 1.48,
    "en": "Hi Phil.",
-   "ko": ""
+   "ko": "안녕, 필."
   },
   {
    "s": 1.48,
    "e": 2.8,
    "en": "Hi Georgie.",
-   "ko": ""
+   "ko": "안녕, 조지."
   },
   {
    "s": 2.8,
    "e": 6.48,
    "en": "Georgie, how do you find tests and exams?",
-   "ko": ""
+   "ko": "조지, 시험 보는 거 어때요?"
   },
   {
    "s": 6.48,
    "e": 14.2,
    "en": "Well, it's been a while since I've taken an exam, but when I was at school I was a bit of a nerd, so I actually quite enjoyed exams.",
-   "ko": ""
+   "ko": "음, 시험을 본 지 꽤 됐는데, 학교 다닐 땐 제가 좀 범생이라서 사실 시험이 꽤 재밌었어요."
   },
   {
    "s": 14.2,
    "e": 16.04,
    "en": "You know what? Me too.",
-   "ko": ""
+   "ko": "그거 알아요? 저도요."
   },
   {
    "s": 16.04,
    "e": 18.48,
    "en": "But let's talk about Gen Z.",
-   "ko": ""
+   "ko": "아무튼 Z세대 얘기를 해 봐요."
   },
   {
    "s": 18.48,
    "e": 23.0,
    "en": "Something is going on with Gen Z's test scores.",
-   "ko": ""
+   "ko": "Z세대의 시험 점수에 무슨 일이 일어나고 있어요."
   },
   {
    "s": 23.0,
    "e": 32.52,
    "en": "Since 2012, when this generation were at school, results of a big international test of 15-year-olds have got worse.",
-   "ko": ""
+   "ko": "이 세대가 학교에 다니던 2012년부터 15세 학생들이 치르는 대규모 국제 시험의 결과가 나빠졌어요."
   },
   {
    "s": 32.52,
    "e": 45.6,
    "en": "Today on 6 Minute English, we'll be hearing about some reasons why test scores are falling and asking, 'Is Gen Z getting less intelligent?'",
-   "ko": ""
+   "ko": "오늘 6 Minute English에서는 시험 점수가 떨어지는 이유들을 듣고, 'Z세대는 덜 똑똑해지고 있을까?'라고 물어볼 거예요."
   },
   {
    "s": 45.6,
    "e": 49.52,
    "en": "Well, speaking of tests, we'll start with our quiz question.",
-   "ko": ""
+   "ko": "음, 시험 얘기가 나왔으니 퀴즈 문제로 시작할게요."
   },
   {
    "s": 49.52,
    "e": 61.68,
    "en": "We're looking at some data from the Programme for International Students Assessment, or PISA, but how many 15-year-olds around the world take this assessment?",
-   "ko": ""
+   "ko": "우리는 국제 학업 성취도 평가, 즉 PISA의 자료를 살펴보고 있는데, 전 세계에서 몇 명의 15세 학생이 이 평가를 치를까요?"
   },
   {
    "s": 61.68,
    "e": 74.0,
    "en": "Is it: a) 250,000, b) 500,000, or c) 750,000?",
-   "ko": ""
+   "ko": "a) 25만 명, b) 50만 명, c) 75만 명 중 무엇일까요?"
   },
   {
    "s": 74.0,
    "e": 77.4,
    "en": "Phil, I'm not feeling too confident about this one. I might fail.",
-   "ko": ""
+   "ko": "필, 이건 별로 자신이 없네요. 낙제할지도 몰라요."
   },
   {
    "s": 77.4,
    "e": 80.0,
    "en": "I'm going to go with b) 500,000.",
-   "ko": ""
+   "ko": "b) 50만 명으로 할게요."
   },
   {
    "s": 80.0,
    "e": 83.44,
    "en": "Well, we'll find out at the end of the programme.",
-   "ko": ""
+   "ko": "음, 프로그램 끝에 알아봐요."
   },
   {
    "s": 83.44,
    "e": 87.64,
    "en": "OK Phil. So, you said that Gen Z's test scores have been falling.",
-   "ko": ""
+   "ko": "좋아요, 필. Z세대의 시험 점수가 떨어지고 있다고 했죠."
   },
   {
    "s": 87.64,
    "e": 89.42,
    "en": "Can you explain a bit more?",
-   "ko": ""
+   "ko": "좀 더 설명해 줄래요?"
   },
   {
    "s": 89.42,
    "e": 98.56,
    "en": "OK. So, every three years, 15-year-olds around the world take tests in reading, maths and science.",
-   "ko": ""
+   "ko": "네. 3년마다 전 세계 15세 학생들이 읽기, 수학, 과학 시험을 봐요."
   },
   {
    "s": 98.56,
    "e": 102.6,
    "en": "And the PISA tests started 25 years ago.",
-   "ko": ""
+   "ko": "PISA 시험은 25년 전에 시작됐어요."
   },
   {
    "s": 102.6,
    "e": 112.72,
    "en": "And if you look at the average scores across the 30 countries that have been doing it since the beginning, they're all going down.",
-   "ko": ""
+   "ko": "그리고 처음부터 참여해 온 30개국의 평균 점수를 보면 모두 떨어지고 있어요."
   },
   {
    "s": 112.72,
    "e": 114.36,
    "en": "OK. So, what is going on?",
-   "ko": ""
+   "ko": "그렇군요. 그럼 무슨 일이 일어나고 있는 거예요?"
   },
   {
    "s": 114.36,
    "e": 116.48,
    "en": "Why are the test scores going down?",
-   "ko": ""
+   "ko": "시험 점수가 왜 떨어지는 거예요?"
   },
   {
    "s": 116.48,
    "e": 125.24,
    "en": "Well, the reasons behind the scores are complicated, but one factor that many experts point to is Covid.",
-   "ko": ""
+   "ko": "음, 점수 뒤에 있는 이유는 복잡한데, 많은 전문가가 지목하는 요인 하나가 코로나예요."
   },
   {
    "s": 125.24,
    "e": 132.42,
    "en": "Professor Amy Orben from the University of Cambridge explained more to the BBC World Service.",
-   "ko": ""
+   "ko": "케임브리지 대학교의 에이미 오번 교수가 BBC 월드 서비스에 더 자세히 설명했어요."
   },
   {
    "s": 132.42,
    "e": 141.58,
    "en": "Covid was a massive disruption in our children's lives, with school closures as well as, just, disruptions in both the family and society.",
-   "ko": ""
+   "ko": "코로나는 아이들의 삶에 엄청난 지장(disruption)이었어요. 학교 휴교뿐 아니라 가정과 사회 전반에도 혼란이 있었죠."
   },
   {
    "s": 141.58,
    "e": 146.1,
    "en": "Amy reminds us that Covid was a big disruption for school children.",
-   "ko": ""
+   "ko": "에이미는 코로나가 학생들에게 큰 지장이었다는 걸 상기시켜 줘요."
   },
   {
    "s": 146.1,
    "e": 150.98,
    "en": "A disruption is something which stops someone from doing what they normally do.",
-   "ko": ""
+   "ko": "disruption은 누군가가 평소에 하던 걸 못 하게 막는 것이에요."
   },
   {
    "s": 150.98,
    "e": 159.5,
    "en": "OK. So, Covid has likely impacted test scores, but you mentioned that the scores have been lower since 2012, several years before Covid.",
-   "ko": ""
+   "ko": "좋아요. 그러니까 코로나가 시험 점수에 영향을 줬을 가능성이 크지만, 점수가 코로나보다 몇 년 앞선 2012년부터 낮아졌다고 했잖아요."
   },
   {
    "s": 159.5,
    "e": 162.94,
    "en": "So, are there any other reasons for the fall in test scores?",
-   "ko": ""
+   "ko": "그럼 시험 점수가 떨어진 다른 이유도 있어요?"
   },
   {
    "s": 162.94,
    "e": 170.98,
    "en": "Well, there's been another big change impacting schoolchildren in that time, and that's the use of technology.",
-   "ko": ""
+   "ko": "음, 그 기간에 학생들에게 영향을 준 또 다른 큰 변화가 있었어요. 바로 기술 사용이에요."
   },
   {
    "s": 170.98,
    "e": 177.7,
    "en": "The theory is that replacing textbooks and notebooks with laptops and tablets in schools...",
-   "ko": ""
+   "ko": "학교에서 교과서와 공책을 노트북과 태블릿으로 바꾼 것이..."
   },
   {
    "s": 177.7,
    "e": 180.5,
    "en": "it can directly affect test scores.",
-   "ko": ""
+   "ko": "시험 점수에 직접 영향을 줄 수 있다는 이론이에요."
   },
   {
    "s": 180.5,
    "e": 189.74,
    "en": "Andreas Schleicher is the head of the PISA study, and he thinks we may be seeing the impact of tech in the test results.",
-   "ko": ""
+   "ko": "안드레아스 슐라이허는 PISA 연구 책임자인데, 시험 결과에서 기술의 영향이 보이는 것일 수도 있다고 생각해요."
   },
   {
    "s": 189.74,
    "e": 192.3,
    "en": "The elephant in the room is technology itself.",
-   "ko": ""
+   "ko": "모두가 알지만 말하지 않는 문제(the elephant in the room)는 바로 기술 그 자체예요."
   },
   {
    "s": 192.3,
    "e": 199.3,
    "en": "If we were to see the same decline in all subject areas, you might say, Well, education is deteriorating, but that's not the case.",
-   "ko": ""
+   "ko": "모든 과목에서 똑같이 하락했다면 '교육 전반이 나빠지고 있다'고 할 수 있겠지만, 그렇지 않아요."
   },
   {
    "s": 199.3,
    "e": 208.06,
    "en": "The steep drop really is in reading, and this steep drop is along those lines that actually, you know, mark the digital world.",
-   "ko": ""
+   "ko": "급격한 하락은 사실 읽기에서 일어났고, 이 급격한 하락은 그러니까 디지털 세계가 시작된 흐름과 맞물려 있어요."
   },
   {
    "s": 208.06,
    "e": 215.3,
    "en": "Andreas calls technology the elephant in the room, meaning the obvious thing that people don't want to talk about.",
-   "ko": ""
+   "ko": "안드레아스는 기술을 the elephant in the room이라고 하는데, 뻔히 보이지만 사람들이 말하기 꺼리는 문제라는 뜻이에요."
   },
   {
    "s": 215.3,
    "e": 223.42,
    "en": "Right. Andreas says that it's not true that all education is deteriorating or getting worse.",
-   "ko": ""
+   "ko": "맞아요. 안드레아스는 교육 전체가 deteriorating, 즉 나빠지고 있는 건 아니라고 말해요."
   },
   {
    "s": 223.42,
    "e": 230.3,
    "en": "Andreas says there has been a steep drop, which means a big fall, in reading test scores in particular.",
-   "ko": ""
+   "ko": "안드레아스는 특히 읽기 시험 점수에서 steep drop, 그러니까 큰 하락이 있었다고 해요."
   },
   {
    "s": 230.3,
    "e": 235.14,
    "en": "And he believes this suggests that learning through screens could be behind the scores.",
-   "ko": ""
+   "ko": "그리고 그는 이것이 화면을 통한 학습이 점수 하락의 원인일 수 있음을 시사한다고 봐요."
   },
   {
    "s": 235.14,
    "e": 240.46,
    "en": "So, Phil, do experts believe that we should stop using technology in schools?",
-   "ko": ""
+   "ko": "그럼 필, 전문가들은 학교에서 기술 사용을 그만둬야 한다고 생각해요?"
   },
   {
    "s": 240.46,
    "e": 242.5,
    "en": "Well, it's complicated.",
-   "ko": ""
+   "ko": "음, 복잡해요."
   },
   {
    "s": 242.5,
    "e": 245.98,
    "en": "Other evidence suggests that screens aren't the problem.",
-   "ko": ""
+   "ko": "다른 증거들은 화면이 문제가 아니라고 말해요."
   },
   {
    "s": 245.98,
    "e": 257.82,
    "en": "If we look at Singapore, students there have some of the best test scores in all subjects, but they also say they use technology in class more than almost anyone else.",
-   "ko": ""
+   "ko": "싱가포르를 보면, 그곳 학생들은 모든 과목에서 최상위권 점수를 받는데, 수업 중에 기술을 거의 누구보다 많이 쓴다고 해요."
   },
   {
    "s": 257.82,
    "e": 262.82,
    "en": "And of course, 15-year-olds don't just use technology in schools.",
-   "ko": ""
+   "ko": "그리고 물론 15세 학생들이 학교에서만 기술을 쓰는 건 아니죠."
   },
   {
    "s": 262.82,
    "e": 268.08,
    "en": "Let's hear from Jade Bowler, an education content creator.",
-   "ko": ""
+   "ko": "교육 콘텐츠 크리에이터 제이드 보울러의 이야기를 들어 봐요."
   },
   {
    "s": 268.08,
    "e": 279.98,
    "en": "Even if you were to just put a blanket ban on technology at schools, they will come home to environments where they can go on their phone for as long as they like, if they want to.",
-   "ko": ""
+   "ko": "학교에서 기술을 전면 금지(blanket ban)한다 해도, 아이들은 원하면 휴대폰을 마음껏 할 수 있는 환경으로 집에 돌아가요."
   },
   {
    "s": 279.98,
    "e": 288.52,
    "en": "You know, they could literally come home after a day of not using tech and scroll for the next eight hours if they wanted to.",
-   "ko": ""
+   "ko": "그러니까 하루 종일 기술을 안 쓰다가 집에 와서 원하면 그다음 8시간 동안 계속 스크롤할 수도 있어요."
   },
   {
    "s": 288.52,
    "e": 294.08,
    "en": "Jade talks about what might happen if there was a blanket ban on technology in schools.",
-   "ko": ""
+   "ko": "제이드는 학교에서 기술을 전면 금지하면 어떤 일이 생길지 이야기해요."
   },
   {
    "s": 294.08,
    "e": 298.26,
    "en": "A blanket ban is completely stopping people from doing something.",
-   "ko": ""
+   "ko": "blanket ban은 사람들이 무언가를 하는 걸 완전히 막는 거예요."
   },
   {
    "s": 298.26,
    "e": 309.94,
    "en": "Yes, and Jade points out that if technology in schools was banned, teenagers could scroll outside school, meaning they could look at the internet with no limits or end.",
-   "ko": ""
+   "ko": "네, 그리고 제이드는 학교에서 기술을 금지해도 10대들은 학교 밖에서 scroll 할 수 있다고 지적해요. 끝도 제한도 없이 인터넷을 본다는 뜻이에요."
   },
   {
    "s": 309.94,
    "e": 314.14,
    "en": "So, are Gen Z getting less intelligent?",
-   "ko": ""
+   "ko": "그래서, Z세대는 덜 똑똑해지고 있을까요?"
   },
   {
    "s": 314.14,
    "e": 324.62,
    "en": "Well, their PISA test scores have got worse, but as we've heard, their education has been impacted by some big changes.",
-   "ko": ""
+   "ko": "음, 그들의 PISA 점수는 나빠졌지만, 들었듯이 그들의 교육은 몇 가지 큰 변화의 영향을 받았어요."
   },
   {
    "s": 324.62,
    "e": 329.7,
    "en": "OK. Phil, I think it's time we revealed whether I have failed this week's quiz question.",
-   "ko": ""
+   "ko": "좋아요. 필, 이번 주 퀴즈 문제에서 제가 낙제했는지 밝힐 때가 된 것 같아요."
   },
   {
    "s": 329.7,
    "e": 344.68,
    "en": "Well, yes. I asked you how many people take the PISA assessment and you said it was b) 500,000, which means you failed because it's c) 750,000.",
-   "ko": ""
+   "ko": "음, 네. PISA 평가를 몇 명이 치르는지 물었는데 b) 50만 명이라고 했죠. 그러니까 낙제예요. 정답은 c) 75만 명이에요."
   },
   {
    "s": 344.68,
    "e": 353.5,
    "en": "OK. It's time to recap the vocabulary we learned in this programme, starting with 'disruption', which means stopping people doing what they normally do.",
-   "ko": ""
+   "ko": "좋아요. 이번 프로그램에서 배운 어휘를 정리할 시간이에요. 'disruption'부터요. 사람들이 평소 하던 걸 못 하게 막는 것이라는 뜻이에요."
   },
   {
    "s": 353.5,
    "e": 361.34,
    "en": "The expression 'the elephant in the room' is used to refer to something that's obvious, but nobody is talking about.",
-   "ko": ""
+   "ko": "'the elephant in the room'이라는 표현은 뻔히 보이지만 아무도 이야기하지 않는 것을 가리킬 때 써요."
   },
   {
    "s": 361.34,
    "e": 364.3,
    "en": "If something deteriorates, it gets worse.",
-   "ko": ""
+   "ko": "뭔가가 deteriorate 하면 더 나빠지는 거예요."
   },
   {
    "s": 364.3,
    "e": 367.22,
    "en": "A 'steep drop' is a big fall.",
-   "ko": ""
+   "ko": "'steep drop'은 큰 하락이에요."
   },
   {
    "s": 367.22,
    "e": 371.74,
    "en": "A 'blanket ban' means completely stopping someone from doing something.",
-   "ko": ""
+   "ko": "'blanket ban'은 누군가가 무언가를 하는 걸 완전히 막는다는 뜻이에요."
   },
   {
    "s": 371.74,
    "e": 377.78,
    "en": "And if someone scrolls, they look at the internet with no limits or end.",
-   "ko": ""
+   "ko": "그리고 누군가가 scroll 하면 끝도 제한도 없이 인터넷을 보는 거예요."
   },
   {
    "s": 377.78,
    "e": 379.7,
    "en": "Once again, our six minutes are up.",
-   "ko": ""
+   "ko": "이번에도 6분이 다 됐네요."
   },
   {
    "s": 379.7,
    "e": 381.68,
    "en": "Thanks for joining us and goodbye.",
-   "ko": ""
+   "ko": "함께해 주셔서 고마워요, 안녕."
   },
   {
    "s": 381.68,
    "e": 383.16,
    "en": "Goodbye!",
-   "ko": ""
+   "ko": "안녕!"
   }
  ]
 }

@@ -3,463 +3,463 @@
  "title": "Talking about lunch 🥪🍴🥗 Real Easy English",
  "channel": "BBC Learning English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 0.04,
    "e": 9.44,
    "en": "Hello and welcome to Real Easy English, the podcast where we have real conversations in easy English to help you learn.",
-   "ko": ""
+   "ko": "안녕하세요, Real Easy English에 오신 걸 환영해요. 쉬운 영어로 진짜 대화를 나누며 공부를 돕는 팟캐스트예요."
   },
   {
    "s": 9.44,
    "e": 10.2,
    "en": "I'm Beth.",
-   "ko": ""
+   "ko": "저는 베스예요."
   },
   {
    "s": 10.2,
    "e": 11.32,
    "en": "And I'm Neil.",
-   "ko": ""
+   "ko": "저는 닐이에요."
   },
   {
    "s": 11.32,
    "e": 19.92,
    "en": "There is a video version of this podcast on our website, where you can also find a worksheet and transcript to help you learn.",
-   "ko": ""
+   "ko": "우리 웹사이트에 이 팟캐스트의 영상 버전이 있고, 공부에 도움이 되는 워크시트와 대본도 있어요."
   },
   {
    "s": 19.92,
    "e": 22.84,
    "en": "It's at bbclearningenglish.com.",
-   "ko": ""
+   "ko": "bbclearningenglish.com이에요."
   },
   {
    "s": 29.36,
    "e": 31.12,
    "en": "Hi, Neil. How are you?",
-   "ko": ""
+   "ko": "안녕, 닐. 잘 지내요?"
   },
   {
    "s": 31.12,
    "e": 32.08,
    "en": "I'm hungry.",
-   "ko": ""
+   "ko": "배고파요."
   },
   {
    "s": 32.08,
    "e": 35.56,
    "en": "Me too. I'm starving.",
-   "ko": ""
+   "ko": "저도요. 배고파 죽겠어요."
   },
   {
    "s": 35.56,
    "e": 40.4,
    "en": "Well, that's good, because we're talking about lunch today.",
-   "ko": ""
+   "ko": "음, 잘됐네요, 오늘 점심에 대해 이야기하거든요."
   },
   {
    "s": 40.4,
    "e": 46.48,
    "en": "We're recording this just before lunch, so it's no wonder that we're both very hungry.",
-   "ko": ""
+   "ko": "점심 직전에 녹음하고 있으니 둘 다 엄청 배고픈 게 당연하죠."
   },
   {
    "s": 46.48,
    "e": 52.48,
    "en": "You might be able to hear our tummies rumble because we're hungry.",
-   "ko": ""
+   "ko": "배고파서 배에서 꼬르륵 소리가 들릴지도 몰라요."
   },
   {
    "s": 52.48,
    "e": 54.56,
    "en": "OK. So, shall we begin?",
-   "ko": ""
+   "ko": "좋아요. 그럼 시작할까요?"
   },
   {
    "s": 54.56,
    "e": 55.76,
    "en": "Yes. Let's do it.",
-   "ko": ""
+   "ko": "네. 해 봐요."
   },
   {
    "s": 55.76,
    "e": 58.12,
    "en": "What have you got for lunch today?",
-   "ko": ""
+   "ko": "오늘 점심은 뭐예요?"
   },
   {
    "s": 58.12,
    "e": 68.6,
    "en": "Today for my lunch, I have chicken with potatoes and vegetables in a harissa paste.",
-   "ko": ""
+   "ko": "오늘 점심은 하리사 소스에 버무린 닭고기, 감자, 채소예요."
   },
   {
    "s": 68.6,
    "e": 71.0,
    "en": "Oh, that sounds really nice.",
-   "ko": ""
+   "ko": "오, 정말 맛있겠네요."
   },
   {
    "s": 71.0,
    "e": 77.56,
    "en": "Yeah, it's leftovers actually, which I have heated up and brought in, in a little flask.",
-   "ko": ""
+   "ko": "네, 사실 남은 음식(leftovers)인데 데워서 작은 보온병에 담아 왔어요."
   },
   {
    "s": 77.56,
    "e": 79.44,
    "en": "What are leftovers?",
-   "ko": ""
+   "ko": "leftovers가 뭐예요?"
   },
   {
    "s": 79.44,
    "e": 80.96,
    "en": "Good question. Leftovers.",
-   "ko": ""
+   "ko": "좋은 질문이에요. Leftovers."
   },
   {
    "s": 80.96,
    "e": 88.56,
    "en": "That's food from a meal that you've already had that you didn't finish and you can heat it up and eat it again.",
-   "ko": ""
+   "ko": "이미 먹은 식사에서 다 먹지 못하고 남은 음식인데, 데워서 다시 먹을 수 있어요."
   },
   {
    "s": 88.56,
    "e": 92.56,
    "en": "Yes. I also have leftovers for my lunch today.",
-   "ko": ""
+   "ko": "네. 저도 오늘 점심은 남은 음식이에요."
   },
   {
    "s": 92.56,
    "e": 103.4,
    "en": "So, yesterday I made a pasta for lunch with vegetables in it and I have that.",
-   "ko": ""
+   "ko": "어제 점심으로 채소를 넣은 파스타를 만들었는데 그걸 가져왔어요."
   },
   {
    "s": 103.4,
    "e": 106.56,
    "en": "So, Beth, what do you usually have for lunch?",
-   "ko": ""
+   "ko": "그럼 베스, 점심은 보통 뭘 먹어요?"
   },
   {
    "s": 106.56,
    "e": 110.04,
    "en": "Is it usually leftovers or something else?",
-   "ko": ""
+   "ko": "보통 남은 음식이에요, 아니면 다른 거예요?"
   },
   {
    "s": 110.04,
    "e": 119.24,
    "en": "It's usually leftovers when I come into work because it's easier, and then I don't need to buy lunch.",
-   "ko": ""
+   "ko": "출근할 때는 보통 남은 음식이에요. 더 간편하고 점심을 안 사도 되니까요."
   },
   {
    "s": 119.24,
    "e": 128.88,
    "en": "But if I go out and buy food, then I would usually go for something like sushi or ramen.",
-   "ko": ""
+   "ko": "그런데 나가서 사 먹으면 보통 초밥이나 라멘 같은 걸 골라요."
   },
   {
    "s": 128.88,
    "e": 133.8,
    "en": "What about you? What do you usually have for lunch?",
-   "ko": ""
+   "ko": "닐은요? 점심 보통 뭐 먹어요?"
   },
   {
    "s": 133.8,
    "e": 136.96,
    "en": "Yeah. Sometimes I have leftovers that I bring in.",
-   "ko": ""
+   "ko": "네. 가끔은 남은 음식을 가져와요."
   },
   {
    "s": 136.96,
    "e": 140.48,
    "en": "Sometimes I buy a sandwich, for example.",
-   "ko": ""
+   "ko": "가끔은 예를 들어 샌드위치를 사고요."
   },
   {
    "s": 140.48,
    "e": 144.28,
    "en": "What's your favourite kind of sandwich?",
-   "ko": ""
+   "ko": "제일 좋아하는 샌드위치는 뭐예요?"
   },
   {
    "s": 144.28,
    "e": 145.64,
    "en": "If I have a sandwich...",
-   "ko": ""
+   "ko": "샌드위치를 먹는다면..."
   },
   {
    "s": 145.64,
    "e": 152.12,
    "en": "if I buy a sandwich for lunch, I like to get things like smoked salmon.",
-   "ko": ""
+   "ko": "점심으로 샌드위치를 산다면 훈제 연어 같은 게 좋아요."
   },
   {
    "s": 152.12,
    "e": 154.56,
    "en": "Nice, with pickles maybe.",
-   "ko": ""
+   "ko": "좋네요, 피클이랑 같이요."
   },
   {
    "s": 154.56,
    "e": 156.12,
    "en": "Yeah.",
-   "ko": ""
+   "ko": "네."
   },
   {
    "s": 156.12,
    "e": 164.28,
    "en": "There's a really good baguette I like actually that has smoked salmon and egg mayonnaise in it.",
-   "ko": ""
+   "ko": "사실 제가 좋아하는 정말 맛있는 바게트가 있는데, 훈제 연어랑 달걀 마요네즈가 들어 있어요."
   },
   {
    "s": 164.28,
    "e": 165.52,
    "en": "Oh, it's so nice.",
-   "ko": ""
+   "ko": "아, 진짜 맛있겠다."
   },
   {
    "s": 165.52,
    "e": 166.12,
    "en": "Stop it.",
-   "ko": ""
+   "ko": "그만해요."
   },
   {
    "s": 166.12,
    "e": 166.64,
    "en": "Sorry.",
-   "ko": ""
+   "ko": "미안해요."
   },
   {
    "s": 166.64,
    "e": 167.6,
    "en": "I'm so hungry.",
-   "ko": ""
+   "ko": "너무 배고파요."
   },
   {
    "s": 167.6,
    "e": 171.28,
    "en": "Me too. Neil, do you ever skip lunch?",
-   "ko": ""
+   "ko": "저도요. 닐, 점심을 거른(skip) 적 있어요?"
   },
   {
    "s": 171.28,
    "e": 173.32,
    "en": "No. No way!",
-   "ko": ""
+   "ko": "아니요. 절대 안 돼요!"
   },
   {
    "s": 173.32,
    "e": 177.96,
    "en": "I would be in a horrible mood if I skipped lunch.",
-   "ko": ""
+   "ko": "점심을 거르면 기분이 엄청 나빠질 거예요."
   },
   {
    "s": 177.96,
    "e": 182.52,
    "en": "I don't understand how anyone can skip any meal.",
-   "ko": ""
+   "ko": "어떻게 끼니를 거를 수 있는지 이해가 안 돼요."
   },
   {
    "s": 182.52,
    "e": 185.48,
    "en": "I need to eat all my meals.",
-   "ko": ""
+   "ko": "저는 끼니를 다 챙겨 먹어야 해요."
   },
   {
    "s": 185.48,
    "e": 187.92,
    "en": "Yeah. Otherwise, you get hangry.",
-   "ko": ""
+   "ko": "그래요. 안 그러면 hangry해지죠."
   },
   {
    "s": 187.92,
    "e": 191.96,
    "en": "Exactly. 'Hangry' is hungry and angry.",
-   "ko": ""
+   "ko": "맞아요. 'Hangry'는 배고파서(hungry) 화난(angry) 거예요."
   },
   {
    "s": 191.96,
    "e": 196.84,
    "en": "I'm on the... I'm almost getting hangry now.",
-   "ko": ""
+   "ko": "저 지금... 거의 배고파서 화나기 직전이에요."
   },
   {
    "s": 196.84,
    "e": 199.72,
    "en": "What's your favourite meal? Is it lunch?",
-   "ko": ""
+   "ko": "제일 좋아하는 끼니는 뭐예요? 점심이요?"
   },
   {
    "s": 199.72,
    "e": 202.88,
    "en": "Breakfast? Dinner?",
-   "ko": ""
+   "ko": "아침이요? 저녁이요?"
   },
   {
    "s": 202.88,
    "e": 218.04,
    "en": "I think the evening meal is probably my favourite because we sit at the table and chat and it's the biggest, nicest meal of the day and you don't really have to do anything after so you can relax.",
-   "ko": ""
+   "ko": "아마 저녁이 제일 좋은 것 같아요. 식탁에 앉아서 이야기도 하고, 하루 중 가장 푸짐하고 좋은 식사고, 그다음엔 딱히 할 일도 없어서 쉴 수 있으니까요."
   },
   {
    "s": 218.04,
    "e": 219.6,
    "en": "Mmm. Yeah, that's good.",
-   "ko": ""
+   "ko": "음. 네, 좋네요."
   },
   {
    "s": 219.6,
    "e": 226.64,
    "en": "I really like brunch, which is that sort of in between breakfast and lunch – maybe 10:00.",
-   "ko": ""
+   "ko": "저는 브런치를 정말 좋아해요. 아침과 점심 사이, 한 10시쯤 먹는 거요."
   },
   {
    "s": 226.64,
    "e": 237.44,
    "en": "And I might have eggs and bacon and hash browns and avocado, a big meal full of lots of good food. I like a brunch.",
-   "ko": ""
+   "ko": "달걀이랑 베이컨, 해시브라운, 아보카도를 먹을 수도 있고요. 좋은 음식이 가득한 푸짐한 식사요. 브런치 좋아해요."
   },
   {
    "s": 237.44,
    "e": 240.8,
    "en": "Do you ever have a working lunch?",
-   "ko": ""
+   "ko": "일하면서 점심 먹은(working lunch) 적 있어요?"
   },
   {
    "s": 240.8,
    "e": 246.72,
    "en": "I do occasionally if I'm working from home.",
-   "ko": ""
+   "ko": "재택근무할 때 가끔 해요."
   },
   {
    "s": 246.72,
    "e": 250.92,
    "en": "because I can carry on working and eat quickly.",
-   "ko": ""
+   "ko": "일을 계속하면서 빨리 먹을 수 있으니까요."
   },
   {
    "s": 250.92,
    "e": 260.36,
    "en": "And then in my actual lunch break, I might have a nice long walk or something like that, but when I'm in the office, I don't want to eat at my desk.",
-   "ko": ""
+   "ko": "그리고 실제 점심시간에는 길게 산책하거나 그런 걸 할 수도 있고요. 그런데 사무실에 있을 때는 책상에서 먹고 싶지 않아요."
   },
   {
    "s": 260.36,
    "e": 261.56,
    "en": "No. Me neither.",
-   "ko": ""
+   "ko": "맞아요. 저도요."
   },
   {
    "s": 261.56,
    "e": 264.52,
    "en": "I don't really like working lunches.",
-   "ko": ""
+   "ko": "저는 일하면서 먹는 점심은 별로예요."
   },
   {
    "s": 264.52,
    "e": 269.08,
    "en": "I would rather eat my lunch without working.",
-   "ko": ""
+   "ko": "일 안 하면서 점심을 먹는 게 차라리 나아요(would rather)."
   },
   {
    "s": 269.08,
    "e": 272.68,
    "en": "Yeah, I'd prefer the same, really.",
-   "ko": ""
+   "ko": "네, 저도 사실 그게 더 좋아요."
   },
   {
    "s": 277.76,
    "e": 281.72,
    "en": "Let's recap the language we heard during the conversation.",
-   "ko": ""
+   "ko": "대화에서 나온 표현을 정리해 봐요."
   },
   {
    "s": 281.72,
    "e": 285.92,
    "en": "We had 'skip', which means not have or do.",
-   "ko": ""
+   "ko": "'skip'이 나왔는데, 하지 않거나 먹지 않는다는 뜻이에요."
   },
   {
    "s": 285.92,
    "e": 289.6,
    "en": "For example, I never skip lunch.",
-   "ko": ""
+   "ko": "예를 들어, 저는 절대 점심을 거르지 않아요."
   },
   {
    "s": 289.6,
    "e": 295.52,
    "en": "We heard 'working lunch', which is when you eat your lunch while you're working.",
-   "ko": ""
+   "ko": "'working lunch'가 나왔는데, 일하면서 점심을 먹는 거예요."
   },
   {
    "s": 295.52,
    "e": 303.8,
    "en": "We also had 'leftovers', which is when you don't finish a meal so you have more of it at a different time, like the next day.",
-   "ko": ""
+   "ko": "'leftovers'도 나왔는데, 식사를 다 먹지 못해서 다음 날처럼 다른 때 더 먹는 음식이에요."
   },
   {
    "s": 303.8,
    "e": 307.32,
    "en": "And we talked about which meals and food we 'prefer'.",
-   "ko": ""
+   "ko": "그리고 어떤 끼니와 음식을 더 좋아하는지(prefer) 이야기했어요."
   },
   {
    "s": 307.32,
    "e": 311.36,
    "en": "If you prefer something, you like it better than something else.",
-   "ko": ""
+   "ko": "뭔가를 prefer 하면 다른 것보다 그걸 더 좋아하는 거예요."
   },
   {
    "s": 311.36,
    "e": 316.0,
    "en": "Yes. And another phrase we can use to say this is 'would rather'.",
-   "ko": ""
+   "ko": "네. 그리고 이걸 말할 때 쓸 수 있는 또 다른 표현이 'would rather'예요."
   },
   {
    "s": 316.0,
    "e": 320.8,
    "en": "For example, I'd rather have sushi than a sandwich for lunch.",
-   "ko": ""
+   "ko": "예를 들어, 저는 점심으로 샌드위치보다 초밥을 먹을래요."
   },
   {
    "s": 320.8,
    "e": 323.4,
    "en": "That's it for this episode of Real Easy English.",
-   "ko": ""
+   "ko": "이번 Real Easy English는 여기까지예요."
   },
   {
    "s": 323.4,
    "e": 328.48,
    "en": "Test what you've learned with a worksheet on our website, bbclearningenglish.com.",
-   "ko": ""
+   "ko": "우리 웹사이트 bbclearningenglish.com의 워크시트로 배운 걸 확인해 보세요."
   },
   {
    "s": 328.48,
    "e": 333.56,
    "en": "And make sure you join us again for another easy English conversation.",
-   "ko": ""
+   "ko": "그리고 다음 쉬운 영어 대화에도 꼭 함께해 주세요."
   },
   {
    "s": 333.56,
    "e": 334.96,
    "en": "We'll be back next week.",
-   "ko": ""
+   "ko": "다음 주에 돌아올게요."
   },
   {
    "s": 334.96,
    "e": 336.16,
    "en": "See you soon.",
-   "ko": ""
+   "ko": "곧 만나요."
   },
   {
    "s": 336.16,
    "e": 337.2,
    "en": "Goodbye!",
-   "ko": ""
+   "ko": "안녕!"
   }
  ]
 }
