@@ -871,6 +871,77 @@
      "ko": "claude"
     }
    ]
+  },
+  {
+   "id": "pop-songs",
+   "title": "팝송 · 비욘세 & 아델",
+   "type": "song",
+   "lessons": [
+    {
+     "videoId": "bnVUHWCynig",
+     "title": "Beyoncé - Halo",
+     "channel": "BeyoncéVEVO",
+     "duration": null,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "YQHsXMglC9A",
+     "title": "Adele - Hello",
+     "channel": "Adele",
+     "duration": null,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "hLQl3WQQoQ0",
+     "title": "Adele - Someone Like You",
+     "channel": "Adele",
+     "duration": null,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "rYEDA3JcQqw",
+     "title": "Adele - Rolling in the Deep",
+     "channel": "Adele",
+     "duration": null,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "U3ASj1L6_sY",
+     "title": "Adele - Easy On Me",
+     "channel": "AdeleVEVO",
+     "duration": null,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "DDWKuo3gXMQ",
+     "title": "Adele - When We Were Young",
+     "channel": "Adele",
+     "duration": null,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "DeumyOzKqgI",
+     "title": "Adele - Skyfall",
+     "channel": "AdeleVEVO",
+     "duration": null,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "fk4BbF7B29w",
+     "title": "Adele - Send My Love (To Your New Lover)",
+     "channel": "Adele",
+     "duration": null,
+     "sentences": 0,
+     "ko": "song"
+    }
+   ]
   }
  ]
 }

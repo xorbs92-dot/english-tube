@@ -233,3 +233,12 @@ button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
   .tabs button { padding: 5px 9px; }
   .vw-filter { top: 0; }
 }
+
+/* ---------- 팝송 코스 (가사 없이 표현·단어만) ---------- */
+.song #tabs button:not([data-tab=vocab]), .song #vocab-btn, .song .current, .song .ctrl-bar,
+.song #modes, .song #follow-wrap, .song .keys { display: none !important; }
+.song .lesson { padding-bottom: 0; }
+.song-about { padding: 14px 16px !important; background: var(--accent-soft); }
+.song-about p { margin: 6px 0 0; line-height: 1.6; }
+.song-note { font-size: 13px; color: var(--sub); }
+@media (max-width: 900px) { .lesson.song { padding-bottom: 0; } }

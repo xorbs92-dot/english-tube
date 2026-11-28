@@ -1,0 +1,262 @@
+{
+ "videoId": "hLQl3WQQoQ0",
+ "about": "아델의 2011년 곡이에요. 헤어진 옛 연인이 다른 사람과 결혼해 행복하게 산다는 소식을 듣고 찾아가, 아쉬움과 축복이 섞인 마음으로 '너 같은 사람을 찾을 거야'라고 말하는 노래예요. 피아노 한 대와 목소리만으로 된 이별 노래의 대표곡이에요.",
+ "words": [
+  {
+   "w": "settle down",
+   "ipa": "/ˈsetəl daʊn/",
+   "pos": "핵심 표현",
+   "ko": "(결혼해서) 정착하다",
+   "ex": [
+    "He finally settled down and got married.",
+    "그는 마침내 정착해서 결혼했어요."
+   ],
+   "a": "3bde31a7094c.m4a",
+   "xa": "0cff482db9c2.m4a",
+   "ab": "4ccea8128fcb.m4a",
+   "xab": "9632e299ba54.m4a"
+  },
+  {
+   "w": "dreams came true",
+   "ipa": "/driːmz keɪm truː/",
+   "pos": "핵심 표현",
+   "ko": "꿈이 이루어졌다",
+   "ex": [
+    "All her dreams came true.",
+    "그녀의 꿈이 다 이루어졌어요."
+   ],
+   "find": "dreams? (came|come) true",
+   "a": "5ed17d9d7670.m4a",
+   "xa": "c8803a144f7f.m4a",
+   "ab": "8361f3b7af5c.m4a",
+   "xab": "a2922fdafc55.m4a"
+  },
+  {
+   "w": "out of the blue",
+   "ipa": "/aʊt əv ðə bluː/",
+   "pos": "핵심 표현",
+   "ko": "갑자기, 난데없이",
+   "ex": [
+    "He called me out of the blue after ten years.",
+    "그가 10년 만에 갑자기 전화했어요."
+   ],
+   "a": "e4f2dd51f859.m4a",
+   "xa": "9389a981c049.m4a",
+   "ab": "8f56f9a74b13.m4a",
+   "xab": "b40c178e48a4.m4a"
+  },
+  {
+   "w": "uninvited",
+   "ipa": "/ˌʌnɪnˈvaɪtɪd/",
+   "pos": "핵심 표현",
+   "ko": "초대받지 않은, 불청객으로",
+   "ex": [
+    "He showed up at the party uninvited.",
+    "그는 초대도 안 받고 파티에 나타났어요."
+   ],
+   "a": "8b733b9c667d.m4a",
+   "xa": "bc85624657f2.m4a",
+   "ab": "387ac9e39e19.m4a",
+   "xab": "12d04f4df70c.m4a"
+  },
+  {
+   "w": "stay away",
+   "ipa": "/steɪ əˈweɪ/",
+   "pos": "핵심 표현",
+   "ko": "멀리하다, 가까이 가지 않다",
+   "ex": [
+    "I couldn't stay away from the cake.",
+    "케이크를 도저히 멀리할 수 없었어요."
+   ],
+   "a": "d13cc622f775.m4a",
+   "xa": "f6b2982ba207.m4a",
+   "ab": "63b1e06df85e.m4a",
+   "xab": "d05747d70da2.m4a"
+  },
+  {
+   "w": "Never mind.",
+   "ipa": "/ˈnevər maɪnd/",
+   "pos": "핵심 표현",
+   "ko": "신경 쓰지 마, 괜찮아",
+   "ex": [
+    "Never mind. It's not important.",
+    "신경 쓰지 마. 중요한 거 아니야."
+   ],
+   "a": "3296c49523bc.m4a",
+   "xa": "d47fce4ab431.m4a",
+   "ab": "715c2d3e03d9.m4a",
+   "xab": "6cdac20423b9.m4a"
+  },
+  {
+   "w": "someone like you",
+   "ipa": "/ˈsʌmwʌn laɪk juː/",
+   "pos": "핵심 표현",
+   "ko": "너 같은 사람",
+   "ex": [
+    "I hope I find someone like you.",
+    "너 같은 사람을 만나면 좋겠어."
+   ],
+   "a": "835895550e49.m4a",
+   "xa": "87336513ca4b.m4a",
+   "ab": "83229218ddfd.m4a",
+   "xab": "fa1e5063aaea.m4a"
+  },
+  {
+   "w": "wish someone the best",
+   "ipa": "/wɪʃ ðə best/",
+   "pos": "핵심 표현",
+   "ko": "~가 잘되길 빌다",
+   "ex": [
+    "I wish you nothing but the best.",
+    "네가 잘되기만을 바랄게."
+   ],
+   "a": "28dc9573199a.m4a",
+   "xa": "a096f56f925a.m4a",
+   "ab": "64e0e332db7c.m4a",
+   "xab": "97d95942a03c.m4a"
+  },
+  {
+   "w": "It lasts.",
+   "ipa": "/ɪt læsts/",
+   "pos": "핵심 표현",
+   "ko": "(사랑 등이) 오래가다",
+   "ex": [
+    "Some friendships last forever.",
+    "어떤 우정은 영원히 가요."
+   ],
+   "find": "lasts?",
+   "a": "2a44b3860af0.m4a",
+   "xa": "d78eb2a59def.m4a",
+   "ab": "1670b1c0ad1e.m4a",
+   "xab": "f7c558b0dc1d.m4a"
+  },
+  {
+   "w": "hurt instead",
+   "ipa": "/hɜːrt ɪnˈsted/",
+   "pos": "핵심 표현",
+   "ko": "대신 아프다",
+   "ex": [
+    "Sometimes love hurts instead of healing.",
+    "가끔 사랑은 치유 대신 상처를 줘요."
+   ],
+   "find": "hurts? instead",
+   "a": "55558aac5b48.m4a",
+   "xa": "f3f26cde873b.m4a",
+   "ab": "7045cb97d208.m4a",
+   "xab": "a31da0a668ec.m4a"
+  },
+  {
+   "w": "Who would have known?",
+   "ipa": "/huː wʊd həv noʊn/",
+   "pos": "핵심 표현",
+   "ko": "누가 알았겠어?",
+   "ex": [
+    "Who would have known it would end like this?",
+    "이렇게 끝날 줄 누가 알았겠어?"
+   ],
+   "a": "1fb80c9a633f.m4a",
+   "xa": "96d4458710f0.m4a",
+   "ab": "27617551ce0a.m4a",
+   "xab": "a8e19a3d7487.m4a"
+  },
+  {
+   "w": "bittersweet",
+   "ipa": "/ˌbɪtərˈswiːt/",
+   "pos": "형용사",
+   "ko": "씁쓸하면서도 달콤한",
+   "ex": [
+    "Graduation is a bittersweet moment.",
+    "졸업은 씁쓸하면서도 달콤한 순간이에요."
+   ],
+   "a": "e87f854908ac.m4a",
+   "xa": "9a5a8cb65fe6.m4a",
+   "ab": "c053a2f694d7.m4a",
+   "xab": "fdf9e0fb5b09.m4a"
+  },
+  {
+   "w": "glory days",
+   "ipa": "/ˈɡlɔːri deɪz/",
+   "pos": "명사",
+   "ko": "황금기, 전성기",
+   "ex": [
+    "He always talks about his glory days in football.",
+    "그는 늘 축구 하던 전성기 얘기를 해요."
+   ],
+   "a": "d02dc5ec9dff.m4a",
+   "xa": "5485078f24bc.m4a",
+   "ab": "f03ef6734b70.m4a",
+   "xab": "2c737b36c255.m4a"
+  },
+  {
+   "w": "bound by",
+   "ipa": "/baʊnd baɪ/",
+   "pos": "핵심 표현",
+   "ko": "~으로 묶인",
+   "ex": [
+    "We're bound by the same memories.",
+    "우리는 같은 추억으로 묶여 있어요."
+   ],
+   "a": "8c09895628d4.m4a",
+   "xa": "4010c01ee862.m4a",
+   "ab": "d1fd970b8215.m4a",
+   "xab": "b24c2697453c.m4a"
+  },
+  {
+   "w": "regret",
+   "ipa": "/rɪˈɡret/",
+   "pos": "명사",
+   "ko": "후회",
+   "ex": [
+    "I have no regrets.",
+    "후회는 없어요."
+   ],
+   "find": "regrets?",
+   "a": "3e7770867837.m4a",
+   "xa": "5ca178b7f545.m4a",
+   "ab": "12a063720891.m4a",
+   "xab": "763701d5e5d6.m4a"
+  },
+  {
+   "w": "memories",
+   "ipa": "/ˈmeməriz/",
+   "pos": "명사",
+   "ko": "추억",
+   "ex": [
+    "We made so many memories together.",
+    "우리는 함께 많은 추억을 만들었어요."
+   ],
+   "a": "d688240dbef3.m4a",
+   "xa": "34628782add7.m4a",
+   "ab": "99c3f6f96db5.m4a",
+   "xab": "837eb2534c20.m4a"
+  },
+  {
+   "w": "turn up",
+   "ipa": "/tɜːrn ʌp/",
+   "pos": "동사구",
+   "ko": "(갑자기) 나타나다",
+   "ex": [
+    "I hate to turn up without calling first.",
+    "미리 전화도 안 하고 나타나는 건 싫어요."
+   ],
+   "a": "4d6dcc2d4584.m4a",
+   "xa": "eb0a292959c8.m4a",
+   "ab": "0fd6af040432.m4a",
+   "xab": "c74c2bca1aa5.m4a"
+  },
+  {
+   "w": "hesitate",
+   "ipa": "/ˈhezɪteɪt/",
+   "pos": "동사",
+   "ko": "망설이다",
+   "ex": [
+    "Don't hesitate to ask me for help.",
+    "망설이지 말고 도움을 청해."
+   ],
+   "a": "1ca5a4679957.m4a",
+   "xa": "a99f519a7608.m4a",
+   "ab": "d1f33df09de8.m4a",
+   "xab": "d9c01c1cabb1.m4a"
+  }
+ ]
+}

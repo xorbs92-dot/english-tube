@@ -1,0 +1,236 @@
+{
+ "videoId": "U3ASj1L6_sY",
+ "about": "아델의 2021년 곡이에요. 이혼을 겪은 아델이 '최선을 다했지만 안 됐다, 그러니 나를 너무 모질게 대하지 말아 달라(go easy on me)'고 부탁하는 노래예요. 특히 이 결정으로 상처받았을 아들에게 하는 말로도 알려져 있어요.",
+ "words": [
+  {
+   "w": "go easy on me",
+   "ipa": "/ɡoʊ ˈiːzi ɑːn miː/",
+   "pos": "핵심 표현",
+   "ko": "나한테 너무 모질게 하지 마, 살살 해 줘",
+   "ex": [
+    "It's my first day, so go easy on me.",
+    "첫날이니까 살살 해 줘."
+   ],
+   "a": "c0029692bc5d.m4a",
+   "xa": "49b30c4c9655.m4a",
+   "ab": "6ba30f8a8ccd.m4a",
+   "xab": "1e3c29a2f9c4.m4a"
+  },
+  {
+   "w": "There's no gold in this river.",
+   "ipa": "/ðerz noʊ ɡoʊld ɪn ðɪs ˈrɪvər/",
+   "pos": "핵심 표현",
+   "ko": "여기엔 더 얻을 게 없다(비유)",
+   "ex": [
+    "I've tried everything. There's no gold in this river.",
+    "다 해 봤어. 여기엔 더 얻을 게 없어."
+   ],
+   "find": "no gold in this river",
+   "a": "2904909978d6.m4a",
+   "xa": "f3b7d4167acd.m4a",
+   "ab": "24288cf569aa.m4a",
+   "xab": "2e1d86eff49e.m4a"
+  },
+  {
+   "w": "wash my hands of",
+   "ipa": "/wɑːʃ maɪ hændz əv/",
+   "pos": "핵심 표현",
+   "ko": "~에서 손을 떼다",
+   "ex": [
+    "I've washed my hands of the whole thing.",
+    "그 일에서 완전히 손 뗐어요."
+   ],
+   "find": "wash my hands",
+   "a": "a40cbb6ce7dd.m4a",
+   "xa": "238018e5b90e.m4a",
+   "ab": "459e2a49f8cc.m4a",
+   "xab": "4912ebfc80f6.m4a"
+  },
+  {
+   "w": "give up",
+   "ipa": "/ɡɪv ʌp/",
+   "pos": "핵심 표현",
+   "ko": "포기하다",
+   "ex": [
+    "I'll never give up on my dream.",
+    "절대 꿈을 포기하지 않을 거야."
+   ],
+   "a": "a6376ced005e.m4a",
+   "xa": "3445f9073b5d.m4a",
+   "ab": "71e94c46b9b4.m4a",
+   "xab": "766148eca695.m4a"
+  },
+  {
+   "w": "I had no time to choose",
+   "ipa": "/aɪ hæd noʊ taɪm tə tʃuːz/",
+   "pos": "핵심 표현",
+   "ko": "고를 시간이 없었다",
+   "ex": [
+    "Everything happened so fast. I had no time to choose.",
+    "모든 게 너무 빨리 일어났어. 선택할 시간이 없었어."
+   ],
+   "find": "no time to choose",
+   "a": "82fe7a3c46ac.m4a",
+   "xa": "deb91207fb26.m4a",
+   "ab": "25fcc273bdf5.m4a",
+   "xab": "b3624a506232.m4a"
+  },
+  {
+   "w": "I was still a child",
+   "ipa": "/aɪ wəz stɪl ə tʃaɪld/",
+   "pos": "핵심 표현",
+   "ko": "나는 아직 어렸다",
+   "ex": [
+    "When my parents divorced, I was still a child.",
+    "부모님이 이혼하셨을 때 나는 아직 어렸어요."
+   ],
+   "a": "b88613c3d154.m4a",
+   "xa": "6dc65ee61d2d.m4a",
+   "ab": "21c31c65a020.m4a",
+   "xab": "0e1bb3d2f280.m4a"
+  },
+  {
+   "w": "get the chance to",
+   "ipa": "/ɡet ðə tʃæns tə/",
+   "pos": "핵심 표현",
+   "ko": "~할 기회를 얻다",
+   "ex": [
+    "I never got the chance to thank her.",
+    "그녀에게 고맙다고 할 기회가 없었어요."
+   ],
+   "find": "(get|got) the chance to",
+   "a": "5a550cf79f1e.m4a",
+   "xa": "a20a7cb73c69.m4a",
+   "ab": "29b2805b66a1.m4a",
+   "xab": "a8db3bcd167d.m4a"
+  },
+  {
+   "w": "put someone first",
+   "ipa": "/pʊt ˈsʌmwʌn fɜːrst/",
+   "pos": "핵심 표현",
+   "ko": "~를 최우선으로 하다",
+   "ex": [
+    "Good parents put their children first.",
+    "좋은 부모는 아이를 최우선으로 해요."
+   ],
+   "find": "put (you|someone|them|their children) (both )?first",
+   "a": "462d617ca39e.m4a",
+   "xa": "635205ee3d9a.m4a",
+   "ab": "bb84748eb6be.m4a",
+   "xab": "71c0123ad4d9.m4a"
+  },
+  {
+   "w": "deny",
+   "ipa": "/dɪˈnaɪ/",
+   "pos": "동사",
+   "ko": "부인하다",
+   "ex": [
+    "You can't deny how hard I've tried.",
+    "내가 얼마나 노력했는지 부인할 순 없어."
+   ],
+   "a": "88b0f5517ba0.m4a",
+   "xa": "4ad1c25505c9.m4a",
+   "ab": "74f80f627c4f.m4a",
+   "xab": "0615817769f6.m4a"
+  },
+  {
+   "w": "intentions",
+   "ipa": "/ɪnˈtenʃənz/",
+   "pos": "명사",
+   "ko": "의도",
+   "ex": [
+    "My intentions were good.",
+    "제 의도는 좋았어요."
+   ],
+   "a": "b3c272c90a6b.m4a",
+   "xa": "3652bcf89184.m4a",
+   "ab": "dcc0ecc53a9d.m4a",
+   "xab": "c6ed62f44f1a.m4a"
+  },
+  {
+   "w": "pure",
+   "ipa": "/pjʊr/",
+   "pos": "형용사",
+   "ko": "순수한",
+   "ex": [
+    "She has a pure heart.",
+    "그녀는 마음이 순수해요."
+   ],
+   "a": "20de74bbf7a5.m4a",
+   "xa": "c4a71c14dc72.m4a",
+   "ab": "b6c766caa7e8.m4a",
+   "xab": "4b2d5fe105c6.m4a"
+  },
+  {
+   "w": "drown",
+   "ipa": "/draʊn/",
+   "pos": "동사",
+   "ko": "물에 빠지다, (감정에) 잠기다",
+   "ex": [
+    "I felt like I was drowning in work.",
+    "일에 파묻혀 숨이 막히는 기분이었어요."
+   ],
+   "a": "c80185b301c0.m4a",
+   "xa": "f5fe2e023bb1.m4a",
+   "ab": "f98b1417729e.m4a",
+   "xab": "33e2752d496e.m4a"
+  },
+  {
+   "w": "divorce",
+   "ipa": "/dɪˈvɔːrs/",
+   "pos": "명사·동사",
+   "ko": "이혼(하다)",
+   "ex": [
+    "The song is about her divorce.",
+    "그 노래는 그녀의 이혼에 관한 거예요."
+   ],
+   "a": "6ff044a8d087.m4a",
+   "xa": "ff0ba2031c62.m4a",
+   "ab": "ea214bd720fd.m4a",
+   "xab": "683819e0ea6c.m4a"
+  },
+  {
+   "w": "try hard",
+   "ipa": "/traɪ hɑːrd/",
+   "pos": "핵심 표현",
+   "ko": "열심히 노력하다",
+   "ex": [
+    "I tried so hard to make it work.",
+    "잘해 보려고 정말 노력했어요."
+   ],
+   "find": "tried (so )?hard",
+   "a": "3972c4df3bfd.m4a",
+   "xa": "59127a692597.m4a",
+   "ab": "a900b296126c.m4a",
+   "xab": "396d5c0d935b.m4a"
+  },
+  {
+   "w": "forgive",
+   "ipa": "/fərˈɡɪv/",
+   "pos": "동사",
+   "ko": "용서하다",
+   "ex": [
+    "I hope one day you can forgive me.",
+    "언젠가 날 용서해 주길 바라."
+   ],
+   "a": "d7ce28e51d8f.m4a",
+   "xa": "0eda5f5f00a1.m4a",
+   "ab": "66e30e94d2e4.m4a",
+   "xab": "bdf684a3cd49.m4a"
+  },
+  {
+   "w": "understand",
+   "ipa": "/ˌʌndərˈstænd/",
+   "pos": "동사",
+   "ko": "이해하다",
+   "ex": [
+    "One day you'll understand why I did it.",
+    "언젠가 내가 왜 그랬는지 이해하게 될 거야."
+   ],
+   "a": "1cbe77b22cb0.m4a",
+   "xa": "c2282ab86711.m4a",
+   "ab": "17f838d22658.m4a",
+   "xab": "fc29dc0de1e3.m4a"
+  }
+ ]
+}

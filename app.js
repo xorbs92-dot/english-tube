@@ -86,7 +86,7 @@ function showHome() {
       <details ${c.lessons.length <= 12 ? "open" : ""}><summary style="cursor:pointer;color:var(--sub);font-size:14px">레슨 목록</summary>
       <ul class="lessons">${c.lessons.map((l, i) => {
         const p = progress[l.videoId];
-        const meta = [l.channel, l.duration ? fmt(l.duration) : "", l.ko === "none" ? "영어 자막만" : ""].filter(Boolean).join(" · ");
+        const meta = [l.channel, l.duration ? fmt(l.duration) : "", c.type === "song" ? "노래 · 핵심 표현" : l.ko === "none" ? "영어 자막만" : ""].filter(Boolean).join(" · ");
         return `<li class="${p?.done ? "done" : ""}"><a href="#/c/${encodeURIComponent(c.id)}/${i}">
           <span class="n">${i + 1}</span><span class="t">${esc(l.title)}</span><span class="m">${esc(meta)}</span></a></li>`;
       }).join("")}</ul></details></div>`;
@@ -172,15 +172,18 @@ async function showLesson(course, idx, tab0 = "script") {
   curLesson = { key: `${course.id}/${idx}`, setTab: () => {} };
 
   $("#lb-title").textContent = `${idx + 1}강 · ${lesson.title}`;
+  // 팝송 코스: 가사(저작권)는 싣지 않고, 공식 뮤직비디오 + 핵심 표현·단어만 보여 준다
+  const isSong = course.type === "song";
+  if (isSong) { root.classList.add("song"); tab0 = "vocab"; }
   const [subs, vocab] = await Promise.all([
-    fetch(`data/subs/${vid}.json`, { cache: "no-store" }).then((r) => r.json()),
+    isSong ? Promise.resolve({ sentences: [] }) : fetch(`data/subs/${vid}.json`, { cache: "no-store" }).then((r) => r.json()),
     fetch(`data/vocab/${vid}.json`, { cache: "no-store" }).then((r) => (r.ok ? r.json() : null)).catch(() => null),
   ]);
   const S = subs.sentences;
   const W = vocab?.words || [];
   const RX = W.map(entryRx);
   $("#script-title").textContent = `스크립트 ${S.length}`;
-  $("#vocab-title").textContent = W.length ? `단어 ${W.length}` : "단어";
+  $("#vocab-title").textContent = W.length ? `${isSong ? "표현·단어" : "단어"} ${W.length}` : "단어";
 
   // 문장 안의 단어장 항목 위치 (겹치면 긴 것 우선)
   const hitsOf = (text) => {
@@ -264,9 +267,10 @@ async function showLesson(course, idx, tab0 = "script") {
   // ---- 탭 5: 단어장 ----
   const vlist = $("#vocab");
   const nPh = W.filter(isPhrase).length;
-  vlist.innerHTML = W.length ? `<li class="vw-filter"><button data-f="all" class="on">전체 ${W.length}</button><button data-f="word">단어 ${W.length - nPh}</button><button data-f="phrase">숙어·표현 ${nPh}</button></li>` +
+  vlist.innerHTML = (isSong && vocab?.about ? `<li class="song-about"><b>곡 이야기</b><p>${esc(vocab.about)}</p><p class="song-note">가사는 저작권 때문에 싣지 않았어요. 영상의 CC(자막) 버튼으로 유튜브 공식 자막을 켤 수 있어요.</p></li>` : "") +
+    (W.length ? `<li class="vw-filter"><button data-f="all" class="on">전체 ${W.length}</button><button data-f="word">단어 ${W.length - nPh}</button><button data-f="phrase">숙어·표현 ${nPh}</button></li>` +
     W.map((w, k) => `<li data-k="${k}" class="vw-item ${isPhrase(w) ? "is-phrase" : "is-word"}">${cardHTML(w, k)}</li>`).join("")
-    : `<li class="vw-empty">이 강의는 아직 단어 정리가 없어요.</li>`;
+    : `<li class="vw-empty">이 강의는 아직 단어 정리가 없어요.</li>`);
   vlist.querySelector(".vw-filter")?.addEventListener("click", (e) => {
     const f = e.target.dataset.f; if (!f) return;
     vlist.querySelectorAll(".vw-filter button").forEach((b) => b.classList.toggle("on", b.dataset.f === f));
@@ -290,6 +294,7 @@ async function showLesson(course, idx, tab0 = "script") {
   const scrollPos = {};
   const paneTop = () => $(".right").getBoundingClientRect().top + window.scrollY - (isPhone() ? $(".stick").offsetHeight : 70);
   const setTab = (t) => {
+    if (isSong) t = "vocab";
     if (t === tab) return;
     if (tab) scrollPos[tab] = isPhone() ? window.scrollY : views[tab].el.scrollTop;
     tab = t;
@@ -470,7 +475,7 @@ async function showLesson(course, idx, tab0 = "script") {
   setTab(tab0);
   player = new YT.Player("player", {
     videoId: vid,
-    playerVars: { start: Math.floor(Math.max(0, resumeAt - 1)), rel: 0, modestbranding: 1, playsinline: 1, cc_load_policy: 0, iv_load_policy: 3 },
+    playerVars: { start: Math.floor(Math.max(0, resumeAt - 1)), rel: 0, modestbranding: 1, playsinline: 1, iv_load_policy: 3, ...(isSong ? { cc_load_policy: 1, cc_lang_pref: "ko", hl: "ko" } : { cc_load_policy: 0 }) },
     events: {
       onReady: () => {
         setRate(settings.rate); show(findIdx(resumeAt));
@@ -478,7 +483,7 @@ async function showLesson(course, idx, tab0 = "script") {
       },
       onStateChange: (e) => {
         // 유튜브 기본 자막은 끈다 (앱 자막과 겹치지 않게)
-        if (e.data === YT.PlayerState.PLAYING) { try { player.unloadModule("captions"); player.unloadModule("cc"); } catch {} }
+        if (e.data === YT.PlayerState.PLAYING && !isSong) { try { player.unloadModule("captions"); player.unloadModule("cc"); } catch {} }
         setPlayBtn(e.data === YT.PlayerState.PLAYING || e.data === YT.PlayerState.BUFFERING);
         if (e.data === YT.PlayerState.ENDED) markDone(false);
       },

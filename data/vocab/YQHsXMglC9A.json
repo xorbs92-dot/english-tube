@@ -1,0 +1,259 @@
+{
+ "videoId": "YQHsXMglC9A",
+ "about": "아델의 2015년 곡이에요. 오랜 시간이 지난 뒤 헤어진 옛 연인에게 전화를 걸어, 그때 상처 준 것을 사과하고 싶다고 말하는 노래예요. 상대는 전화를 받지 않고, 화자는 시간이 지나도 다 낫지 않은 마음을 털어놓아요. 첫마디 'Hello, it's me'는 전화할 때 쓰는 일상 표현이에요.",
+ "words": [
+  {
+   "w": "Hello, it's me.",
+   "ipa": "/həˈloʊ ɪts miː/",
+   "pos": "핵심 표현",
+   "ko": "여보세요, 나야(전화할 때)",
+   "ex": [
+    "Hello, it's me. Do you have a minute?",
+    "여보세요, 나야. 잠깐 시간 돼?"
+   ],
+   "find": "it's me",
+   "a": "80849f3dd368.m4a",
+   "xa": "0539d6558268.m4a",
+   "ab": "cba1a99bdcb7.m4a",
+   "xab": "1ae69bc730f7.m4a"
+  },
+  {
+   "w": "I was wondering if",
+   "ipa": "/aɪ wəz ˈwʌndərɪŋ ɪf/",
+   "pos": "핵심 표현",
+   "ko": "혹시 ~할까 해서요(공손한 부탁·질문)",
+   "ex": [
+    "I was wondering if you could help me.",
+    "혹시 좀 도와줄 수 있을까 해서요."
+   ],
+   "a": "d8db4984c500.m4a",
+   "xa": "661859ca5902.m4a",
+   "ab": "bf32061b9b1b.m4a",
+   "xab": "ef316c22e3ad.m4a"
+  },
+  {
+   "w": "after all these years",
+   "ipa": "/ˈæftər ɔːl ðiːz jɪrz/",
+   "pos": "핵심 표현",
+   "ko": "이렇게 오랜 세월이 지났는데도",
+   "ex": [
+    "After all these years, she still remembers my birthday.",
+    "이렇게 오랜 세월이 지났는데도 그녀는 아직 내 생일을 기억해요."
+   ],
+   "a": "ae0ce9d0fb19.m4a",
+   "xa": "87c8a9d3eb69.m4a",
+   "ab": "bb7d2621b7bc.m4a",
+   "xab": "c0020131867d.m4a"
+  },
+  {
+   "w": "go over",
+   "ipa": "/ɡoʊ ˈoʊvər/",
+   "pos": "핵심 표현",
+   "ko": "되짚어 보다, 검토하다",
+   "ex": [
+    "Let's go over the plan one more time.",
+    "계획을 한 번 더 짚어 보자."
+   ],
+   "a": "14095be6ec80.m4a",
+   "xa": "cdb7dd6eb722.m4a",
+   "ab": "3047c680393f.m4a",
+   "xab": "3a1fb7838510.m4a"
+  },
+  {
+   "w": "Time heals.",
+   "ipa": "/taɪm hiːlz/",
+   "pos": "핵심 표현",
+   "ko": "시간이 약이다",
+   "ex": [
+    "It hurts now, but time heals.",
+    "지금은 아프겠지만 시간이 약이야."
+   ],
+   "a": "9be70190bde7.m4a",
+   "xa": "777bd72e9fdf.m4a",
+   "ab": "b70f551e3e6d.m4a",
+   "xab": "27b883cf6511.m4a"
+  },
+  {
+   "w": "ain't",
+   "ipa": "/eɪnt/",
+   "pos": "축약",
+   "ko": "(구어) am not / isn't / haven't",
+   "ex": [
+    "I ain't got time for this.",
+    "이럴 시간 없어."
+   ],
+   "a": "1b24562859d4.m4a",
+   "xa": "91673dce0749.m4a",
+   "ab": "7154f83fba6a.m4a",
+   "xab": "70b885437e1f.m4a"
+  },
+  {
+   "w": "must have + p.p.",
+   "ipa": "/mʌst həv/",
+   "pos": "문법",
+   "ko": "~했음이 틀림없다",
+   "ex": [
+    "I must have called you ten times.",
+    "너한테 열 번은 전화했을 거야."
+   ],
+   "a": "9d82f3194418.m4a",
+   "xa": "5736ef729fc4.m4a",
+   "ab": "bd2110430d65.m4a",
+   "xab": "379cec7420c7.m4a"
+  },
+  {
+   "w": "tear apart",
+   "ipa": "/ter əˈpɑːrt/",
+   "pos": "핵심 표현",
+   "ko": "갈기갈기 찢다, 산산조각 내다",
+   "ex": [
+    "The war tore the family apart.",
+    "전쟁이 그 가족을 갈라놓았어요."
+   ],
+   "a": "470f8b1b94a8.m4a",
+   "xa": "8564e55be43d.m4a",
+   "ab": "1b374c9136e7.m4a",
+   "xab": "02cc5c1eac50.m4a"
+  },
+  {
+   "w": "from the other side",
+   "ipa": "/frəm ði ˈʌðər saɪd/",
+   "pos": "핵심 표현",
+   "ko": "저 건너편에서, 다른 쪽에서",
+   "ex": [
+    "I can hear music from the other side of the wall.",
+    "벽 너머에서 음악이 들려요."
+   ],
+   "a": "49e743e516b3.m4a",
+   "xa": "65c4a4e66872.m4a",
+   "ab": "b61c5880fc0d.m4a",
+   "xab": "8943b003e77b.m4a"
+  },
+  {
+   "w": "at least",
+   "ipa": "/æt liːst/",
+   "pos": "핵심 표현",
+   "ko": "적어도",
+   "ex": [
+    "At least I tried.",
+    "적어도 나는 시도했어."
+   ],
+   "a": "bb1cd0e1ebec.m4a",
+   "xa": "4d7a0da167b8.m4a",
+   "ab": "211c2114c6df.m4a",
+   "xab": "a5db98826244.m4a"
+  },
+  {
+   "w": "break someone's heart",
+   "ipa": "/breɪk ˈsʌmwʌnz hɑːrt/",
+   "pos": "핵심 표현",
+   "ko": "~의 마음을 아프게 하다",
+   "ex": [
+    "I'm sorry I broke your heart.",
+    "네 마음을 아프게 해서 미안해."
+   ],
+   "a": "fe4f8bf97523.m4a",
+   "xa": "3ee0718bd03a.m4a",
+   "ab": "58e3ab8460aa.m4a",
+   "xab": "626ff9b6e339.m4a"
+  },
+  {
+   "w": "It's no secret",
+   "ipa": "/ɪts noʊ ˈsiːkrət/",
+   "pos": "핵심 표현",
+   "ko": "다 아는 사실이다",
+   "ex": [
+    "It's no secret that he wants your job.",
+    "그가 네 자리를 노리는 건 다 아는 사실이야."
+   ],
+   "a": "dc228ba403f3.m4a",
+   "xa": "d098667df7d7.m4a",
+   "ab": "43b6bb1132e6.m4a",
+   "xab": "05c5a6c8b507.m4a"
+  },
+  {
+   "w": "run out of time",
+   "ipa": "/rʌn aʊt əv taɪm/",
+   "pos": "핵심 표현",
+   "ko": "시간이 다 되어 가다",
+   "ex": [
+    "Hurry up, we're running out of time.",
+    "서둘러, 시간이 얼마 없어."
+   ],
+   "a": "e19c4bc3dde9.m4a",
+   "xa": "6b594704804d.m4a",
+   "ab": "4db0e0394e9e.m4a",
+   "xab": "f800b5102bed.m4a"
+  },
+  {
+   "w": "It doesn't matter.",
+   "ipa": "/ɪt ˈdʌzənt ˈmætər/",
+   "pos": "핵심 표현",
+   "ko": "상관없어",
+   "ex": [
+    "It doesn't matter what they think.",
+    "그들이 어떻게 생각하든 상관없어."
+   ],
+   "a": "2e443c0511a8.m4a",
+   "xa": "2b40f7d7ec28.m4a",
+   "ab": "1b0215224e87.m4a",
+   "xab": "652aa5c58b1f.m4a"
+  },
+  {
+   "w": "apologize",
+   "ipa": "/əˈpɑːlədʒaɪz/",
+   "pos": "동사",
+   "ko": "사과하다",
+   "ex": [
+    "I want to apologize for what I said.",
+    "내가 한 말에 대해 사과하고 싶어요."
+   ],
+   "a": "f6677af2aafa.m4a",
+   "xa": "4d60d8882ed8.m4a",
+   "ab": "e09e16d23cac.m4a",
+   "xab": "37e927f5d8ed.m4a"
+  },
+  {
+   "w": "heal",
+   "ipa": "/hiːl/",
+   "pos": "동사",
+   "ko": "(상처가) 낫다, 치유되다",
+   "ex": [
+    "The cut on my hand healed quickly.",
+    "손에 난 상처가 금방 나았어요."
+   ],
+   "a": "d97830d86996.m4a",
+   "xa": "eefdeafcca22.m4a",
+   "ab": "0a72839ad69c.m4a",
+   "xab": "3e7dd5b7ca2a.m4a"
+  },
+  {
+   "w": "clearly",
+   "ipa": "/ˈklɪrli/",
+   "pos": "부사",
+   "ko": "분명히",
+   "ex": [
+    "Clearly, she didn't want to talk.",
+    "분명히 그녀는 이야기하고 싶지 않았어요."
+   ],
+   "a": "116682884bac.m4a",
+   "xa": "3c6b452a6a37.m4a",
+   "ab": "7ce8510944fc.m4a",
+   "xab": "aa4af670ed48.m4a"
+  },
+  {
+   "w": "outside",
+   "ipa": "/ˌaʊtˈsaɪd/",
+   "pos": "부사",
+   "ko": "밖에",
+   "ex": [
+    "I'm waiting outside your house.",
+    "너희 집 밖에서 기다리고 있어."
+   ],
+   "a": "c7f9c4eb073b.m4a",
+   "xa": "adac730fc526.m4a",
+   "ab": "6153792efbe7.m4a",
+   "xab": "489028e2eaa9.m4a"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "videoId": "fk4BbF7B29w",
+ "about": "아델의 2016년 곡이에요. 헤어진 옛 연인에게 '새 연인한테 내 안부 전해 줘, 그녀한테는 더 잘해 줘'라고 말하며, 이제는 미련 없이 떠나보낸다는 밝은 분위기의 이별 노래예요.",
+ "words": [
+  {
+   "w": "send my love to",
+   "ipa": "/send maɪ lʌv tə/",
+   "pos": "핵심 표현",
+   "ko": "~에게 안부 전해 줘",
+   "ex": [
+    "Send my love to your parents.",
+    "부모님께 안부 전해 줘."
+   ],
+   "a": "1b99bf17b3db.m4a",
+   "xa": "a2bb74e8cd3e.m4a",
+   "ab": "e7a045e6123b.m4a",
+   "xab": "f19503275c02.m4a"
+  },
+  {
+   "w": "treat someone better",
+   "ipa": "/triːt ˈbetər/",
+   "pos": "핵심 표현",
+   "ko": "~를 더 잘 대해 주다",
+   "ex": [
+    "Treat her better than you treated me.",
+    "나한테 한 것보다 그녀한테는 더 잘해 줘."
+   ],
+   "find": "treat her better",
+   "a": "002275e8da65.m4a",
+   "xa": "d493e75a09f1.m4a",
+   "ab": "64a8385a0b62.m4a",
+   "xab": "9760f3faec8a.m4a"
+  },
+  {
+   "w": "let go of",
+   "ipa": "/let ɡoʊ əv/",
+   "pos": "핵심 표현",
+   "ko": "~을 놓아주다, 떨쳐 내다",
+   "ex": [
+    "You need to let go of the past.",
+    "과거는 놓아줘야 해."
+   ],
+   "a": "1a8f5bd21257.m4a",
+   "xa": "b65a2c4f2fb5.m4a",
+   "ab": "7df82b1c24cf.m4a",
+   "xab": "181019589ae0.m4a"
+  },
+  {
+   "w": "ghosts",
+   "ipa": "/ɡoʊsts/",
+   "pos": "명사",
+   "ko": "유령; (비유) 지난 상처, 과거의 기억",
+   "ex": [
+    "We have to let go of all our ghosts.",
+    "지난 상처를 모두 떨쳐 내야 해."
+   ],
+   "a": "ecae94f65336.m4a",
+   "xa": "aceef77206b4.m4a",
+   "ab": "0ce7e2dfaee0.m4a",
+   "xab": "12a19eb242bb.m4a"
+  },
+  {
+   "w": "move on",
+   "ipa": "/muːv ɑːn/",
+   "pos": "핵심 표현",
+   "ko": "(이별 후) 잊고 나아가다",
+   "ex": [
+    "It's time to move on.",
+    "이제 잊고 나아갈 때야."
+   ],
+   "a": "f4e9babb36da.m4a",
+   "xa": "786c011cc66b.m4a",
+   "ab": "361c08b0fd85.m4a",
+   "xab": "6c8527e58f85.m4a"
+  },
+  {
+   "w": "I was too strong",
+   "ipa": "/aɪ wəz tuː strɔːŋ/",
+   "pos": "핵심 표현",
+   "ko": "내가 너무 강했어",
+   "ex": [
+    "Maybe I was too strong for you.",
+    "아마 내가 너한테 너무 강했나 봐."
+   ],
+   "a": "ae35983de31b.m4a",
+   "xa": "70264b800d7d.m4a",
+   "ab": "0f77eeb6e824.m4a",
+   "xab": "4885b42d1958.m4a"
+  },
+  {
+   "w": "tremble",
+   "ipa": "/ˈtrembəl/",
+   "pos": "동사",
+   "ko": "떨다",
+   "ex": [
+    "Her hands were trembling.",
+    "그녀의 손이 떨리고 있었어요."
+   ],
+   "find": "trembl(e|ing)",
+   "a": "7ef315be362d.m4a",
+   "xa": "47568ab4ba6b.m4a",
+   "ab": "5068e5418677.m4a",
+   "xab": "4367006412eb.m4a"
+  },
+  {
+   "w": "be ready for",
+   "ipa": "/bi ˈredi fɔːr/",
+   "pos": "핵심 표현",
+   "ko": "~할 준비가 되다",
+   "ex": [
+    "Are you ready for this?",
+    "이거 할 준비 됐어?"
+   ],
+   "find": "ready for (this|it)",
+   "a": "a244af33d65f.m4a",
+   "xa": "45b5db434587.m4a",
+   "ab": "79a5a57a18cb.m4a",
+   "xab": "e0bc8666679f.m4a"
+  },
+  {
+   "w": "give someone up",
+   "ipa": "/ɡɪv ʌp/",
+   "pos": "핵심 표현",
+   "ko": "~를 포기하다, 떠나보내다",
+   "ex": [
+    "I'm giving you up.",
+    "이제 너를 떠나보낼게."
+   ],
+   "find": "giving you up",
+   "a": "c84dd9829b5f.m4a",
+   "xa": "7746924ac043.m4a",
+   "ab": "a1a0367ae617.m4a",
+   "xab": "540e78a4f247.m4a"
+  },
+  {
+   "w": "forgive",
+   "ipa": "/fərˈɡɪv/",
+   "pos": "동사",
+   "ko": "용서하다",
+   "ex": [
+    "I've forgiven it all.",
+    "다 용서했어."
+   ],
+   "find": "forgiven?",
+   "a": "d7ce28e51d8f.m4a",
+   "xa": "7de7442585be.m4a",
+   "ab": "66e30e94d2e4.m4a",
+   "xab": "88ababe9547b.m4a"
+  },
+  {
+   "w": "set someone free",
+   "ipa": "/set friː/",
+   "pos": "핵심 표현",
+   "ko": "~를 자유롭게 놓아주다",
+   "ex": [
+    "If you love someone, set them free.",
+    "누군가를 사랑한다면 놓아줘."
+   ],
+   "find": "set (me|you|them|someone) free",
+   "a": "7bc3c45ef3b3.m4a",
+   "xa": "adb01131c157.m4a",
+   "ab": "e1f9552533a3.m4a",
+   "xab": "18155f5ab19a.m4a"
+  },
+  {
+   "w": "the last time",
+   "ipa": "/ðə læst taɪm/",
+   "pos": "핵심 표현",
+   "ko": "마지막",
+   "ex": [
+    "This is the last time I'll say it.",
+    "이게 내가 이 말 하는 마지막이야."
+   ],
+   "a": "b489024d209c.m4a",
+   "xa": "c62fe5e2e21f.m4a",
+   "ab": "3c76124cb6cf.m4a",
+   "xab": "bec3bea15529.m4a"
+  },
+  {
+   "w": "upbeat",
+   "ipa": "/ˈʌpbiːt/",
+   "pos": "형용사",
+   "ko": "경쾌한, 밝은",
+   "ex": [
+    "It's a sad story in an upbeat song.",
+    "밝은 노래에 담긴 슬픈 이야기예요."
+   ],
+   "a": "f4445ddd11af.m4a",
+   "xa": "c9bb793a6851.m4a",
+   "ab": "d73a9262f100.m4a",
+   "xab": "ce87732a7213.m4a"
+  },
+  {
+   "w": "ex",
+   "ipa": "/eks/",
+   "pos": "명사",
+   "ko": "전 애인",
+   "ex": [
+    "She's still friends with her ex.",
+    "그녀는 아직 전 애인과 친구예요."
+   ],
+   "a": "5c925c6508b5.m4a",
+   "xa": "7ab40c426852.m4a",
+   "ab": "1c2b28952c21.m4a",
+   "xab": "d28296a31464.m4a"
+  },
+  {
+   "w": "new lover",
+   "ipa": "/nuː ˈlʌvər/",
+   "pos": "명사",
+   "ko": "새 연인",
+   "ex": [
+    "He already has a new lover.",
+    "그는 벌써 새 연인이 생겼어요."
+   ],
+   "a": "0bacc896b66b.m4a",
+   "xa": "548644dbd6ae.m4a",
+   "ab": "35c91e72d799.m4a",
+   "xab": "5762e39d0d0b.m4a"
+  }
+ ]
+}
