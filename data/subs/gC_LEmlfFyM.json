@@ -1,0 +1,567 @@
+{
+ "videoId": "gC_LEmlfFyM",
+ "title": "New Yorkers vs Bostonians Street Interviews - Learn Real English",
+ "channel": "English with Jeff",
+ "enSource": "auto",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 0.1,
+   "e": 6.9,
+   "en": "English with Jeff here and today we are in the great American city of Boston, Massachusetts, known as the birthplace",
+   "ko": "English with Jeff예요. 오늘은 미국의 멋진 도시, 매사추세츠주 보스턴에 와 있어요. 미국 독립의"
+  },
+  {
+   "s": 6.9,
+   "e": 14.8,
+   "en": "of American Independence. Modern day Boston known for its sports fans, universities, and most notably nowadays",
+   "ko": "발상지로 알려진 곳이죠. 오늘날 보스턴은 스포츠 팬, 대학교, 그리고 요즘 가장 유명한 건"
+  },
+  {
+   "s": 14.8,
+   "e": 20.1,
+   "en": "its distinct accent. So let's go interview some people. Come on.",
+   "ko": "독특한 억양으로 알려져 있어요. 그럼 사람들을 인터뷰하러 가 봐요. 가요."
+  },
+  {
+   "s": 30.5,
+   "e": 31.1,
+   "en": "What's your name?",
+   "ko": "이름이 뭐예요?"
+  },
+  {
+   "s": 31.1,
+   "e": 31.9,
+   "en": "Isabelle.",
+   "ko": "이저벨이요."
+  },
+  {
+   "s": 31.9,
+   "e": 34.7,
+   "en": "Isabelle, what do you think about New York?",
+   "ko": "이저벨, 뉴욕에 대해 어떻게 생각해요?"
+  },
+  {
+   "s": 34.7,
+   "e": 39.9,
+   "en": "I like New York. I like the city. I like the shows, the food. It's good.",
+   "ko": "뉴욕 좋아요. 도시가 좋아요. 공연이랑 음식도 좋고요. 좋아요."
+  },
+  {
+   "s": 39.9,
+   "e": 41.0,
+   "en": "People are a little crazy.",
+   "ko": "사람들이 좀 별나요."
+  },
+  {
+   "s": 41.0,
+   "e": 44.5,
+   "en": "Yeah, that's that's what I was going to ask you next. What do you think about the people?",
+   "ko": "네, 그게 바로 다음에 물어보려던 거예요. 사람들에 대해선 어떻게 생각해요?"
+  },
+  {
+   "s": 44.5,
+   "e": 52.6,
+   "en": "Um so last time I went to New York I saw a guy with like fish nets and like a ripped shirt and like a big mohawk all painted.",
+   "ko": "음, 지난번에 뉴욕에 갔을 때 망사 스타킹에 찢어진 셔츠를 입고 큰 모히칸 머리를 온통 칠한 남자를 봤어요."
+  },
+  {
+   "s": 52.6,
+   "e": 58.6,
+   "en": "Um yeah, I think they're they could be a little aggressive. They're they're fun though. They're a good time.",
+   "ko": "음, 네, 좀 공격적일 수도 있는 것 같아요. 그래도 재밌어요. 같이 있으면 즐거워요."
+  },
+  {
+   "s": 58.6,
+   "e": 59.1,
+   "en": "Yeah.",
+   "ko": "네."
+  },
+  {
+   "s": 58.9,
+   "e": 59.8,
+   "en": "Yeah, they're a good time.",
+   "ko": "네, 즐거운 사람들이에요."
+  },
+  {
+   "s": 59.8,
+   "e": 61.6,
+   "en": "That is a great answer. Thank you so much.",
+   "ko": "정말 좋은 대답이에요. 정말 고마워요."
+  },
+  {
+   "s": 61.6,
+   "e": 62.1,
+   "en": "Thank you.",
+   "ko": "고마워요."
+  },
+  {
+   "s": 61.8,
+   "e": 68.8,
+   "en": "It seems cool to me. I like people from New York City. They've never given me any trouble and I have a good time whenever I go to New York City.",
+   "ko": "저한텐 멋져 보여요. 뉴욕 사람들 좋아해요. 저한테 문제 일으킨 적도 없고 뉴욕에 갈 때마다 즐거워요."
+  },
+  {
+   "s": 68.8,
+   "e": 71.7,
+   "en": "Right on. And uh the people?",
+   "ko": "좋네요. 그리고 어, 사람들은요?"
+  },
+  {
+   "s": 71.7,
+   "e": 76.2,
+   "en": "They've always been good, friendly. And uh the cab drivers drive fast.",
+   "ko": "항상 좋았어요, 친절하고요. 그리고 어, 택시 기사들이 운전을 빨리 해요."
+  },
+  {
+   "s": 76.2,
+   "e": 77.3,
+   "en": "Right on.",
+   "ko": "좋네요."
+  },
+  {
+   "s": 77.3,
+   "e": 78.4,
+   "en": "All right, and you're from Boston?",
+   "ko": "좋아요, 보스턴 출신이에요?"
+  },
+  {
+   "s": 78.4,
+   "e": 80.0,
+   "en": "No, I'm from Oakland, California.",
+   "ko": "아뇨, 캘리포니아 오클랜드 출신이에요."
+  },
+  {
+   "s": 80.0,
+   "e": 85.4,
+   "en": "Oakland, California. Wow. Okay, so if you had to choose Boston between Boston and New York, what would you choose?",
+   "ko": "캘리포니아 오클랜드요. 와. 그럼 보스턴과 뉴욕 중에 골라야 한다면 뭘 고르겠어요?"
+  },
+  {
+   "s": 85.4,
+   "e": 93.4,
+   "en": "Um to live or to uh visit? I like to visit I like to visit New York City, live in Boston.",
+   "ko": "음, 사는 거요, 아니면 어, 방문하는 거요? 방문은 뉴욕이 좋고, 사는 건 보스턴이요."
+  },
+  {
+   "s": 93.4,
+   "e": 101.2,
+   "en": "Rachel, and the question today is what do you think of the city of New York and then what do you think of New Yorkers in general?",
+   "ko": "레이철, 오늘의 질문은 뉴욕이라는 도시를 어떻게 생각하는지, 그리고 뉴요커들은 대체로 어떻게 생각하는지예요."
+  },
+  {
+   "s": 101.2,
+   "e": 104.5,
+   "en": "Okay, I think that New York as a city is very dirty compared to Boston.",
+   "ko": "네, 뉴욕은 도시로서 보스턴에 비해 아주 더러운 것 같아요."
+  },
+  {
+   "s": 104.5,
+   "e": 105.0,
+   "en": "Uh-huh.",
+   "ko": "그렇군요."
+  },
+  {
+   "s": 105.0,
+   "e": 107.2,
+   "en": "Um very crowded.",
+   "ko": "음, 아주 붐비고요."
+  },
+  {
+   "s": 107.2,
+   "e": 115.8,
+   "en": "Um and New Yorkers I don't really have an impression of New Yorkers. Um I think yeah, find the right people and I'm sure",
+   "ko": "음, 뉴요커들은 딱히 인상이 없어요. 음, 네, 맞는 사람들을 찾으면 분명"
+  },
+  {
+   "s": 115.8,
+   "e": 117.1,
+   "en": "there's great people there.",
+   "ko": "좋은 사람들이 있을 거예요."
+  },
+  {
+   "s": 117.1,
+   "e": 118.5,
+   "en": "Cool. Cool.",
+   "ko": "좋아요. 좋아요."
+  },
+  {
+   "s": 118.5,
+   "e": 120.99,
+   "en": "Um and where are you Boston?",
+   "ko": "음, 그럼 보스턴 출신이에요?"
+  },
+  {
+   "s": 120.99,
+   "e": 121.99,
+   "en": "I'm from Pennsylvania.",
+   "ko": "펜실베이니아 출신이에요."
+  },
+  {
+   "s": 121.99,
+   "e": 124.79,
+   "en": "Pennsylvania? So you like Boston better?",
+   "ko": "펜실베이니아요? 그럼 보스턴이 더 좋아요?"
+  },
+  {
+   "s": 124.79,
+   "e": 128.09,
+   "en": "Yeah, I think Boston's a much more navigable city.",
+   "ko": "네, 보스턴이 훨씬 다니기 쉬운(navigable) 도시인 것 같아요."
+  },
+  {
+   "s": 128.09,
+   "e": 129.09,
+   "en": "Um yeah.",
+   "ko": "음, 네."
+  },
+  {
+   "s": 129.09,
+   "e": 134.59,
+   "en": "It's been rated least friendly city, which is what I heard recently, but that hasn't been my experience. So.",
+   "ko": "최근에 들었는데 가장 불친절한 도시로 뽑혔대요. 그런데 제 경험은 그렇지 않았어요. 그래서요."
+  },
+  {
+   "s": 134.59,
+   "e": 136.89,
+   "en": "Cool. Thank you so much. And what's your name?",
+   "ko": "좋네요. 정말 고마워요. 그리고 이름이 뭐예요?"
+  },
+  {
+   "s": 136.89,
+   "e": 139.09,
+   "en": "Get the Schmic she get the shoes. Joe.",
+   "ko": "저 신발 좀 봐. 조예요."
+  },
+  {
+   "s": 139.09,
+   "e": 142.69,
+   "en": "Get those shoes. And Joe, uh where are you from?",
+   "ko": "신발 멋지네요. 조, 어, 어디 출신이에요?"
+  },
+  {
+   "s": 142.69,
+   "e": 144.19,
+   "en": "Uh New York. New York, New York.",
+   "ko": "어, 뉴욕이요. 뉴욕주 뉴욕시요."
+  },
+  {
+   "s": 144.19,
+   "e": 144.89,
+   "en": "You're from New York.",
+   "ko": "뉴욕 출신이군요."
+  },
+  {
+   "s": 144.89,
+   "e": 147.19,
+   "en": "I'm originally from Marlboro, Massachusetts.",
+   "ko": "원래는 매사추세츠 말버러 출신이에요."
+  },
+  {
+   "s": 147.19,
+   "e": 151.29,
+   "en": "Okay. And uh what do you think of the city of Boston, Massachusetts?",
+   "ko": "그렇군요. 그럼 어, 매사추세츠 보스턴이라는 도시는 어떻게 생각해요?"
+  },
+  {
+   "s": 151.29,
+   "e": 153.79,
+   "en": "Beautiful city, very historic. It's great.",
+   "ko": "아름다운 도시고 역사가 깊어요. 훌륭해요."
+  },
+  {
+   "s": 153.79,
+   "e": 154.29,
+   "en": "Uh-huh.",
+   "ko": "그렇군요."
+  },
+  {
+   "s": 154.19,
+   "e": 161.99,
+   "en": "Well, I mean, you know, you got the Freedom Trail, you got the Hancock Tower, you got Fenway. I mean, it's a great",
+   "ko": "그러니까, 프리덤 트레일도 있고, 핸콕 타워도 있고, 펜웨이 파크도 있잖아요. 정말"
+  },
+  {
+   "s": 161.99,
+   "e": 163.89,
+   "en": "great place. Beautiful.",
+   "ko": "훌륭한 곳이에요. 아름다워요."
+  },
+  {
+   "s": 163.89,
+   "e": 166.79,
+   "en": "And what do you think about the people?",
+   "ko": "사람들은 어떻게 생각해요?"
+  },
+  {
+   "s": 166.79,
+   "e": 168.29,
+   "en": "In all honesty.",
+   "ko": "솔직히 말해서요."
+  },
+  {
+   "s": 168.29,
+   "e": 174.19,
+   "en": "People are people are all right. You know, they're nice. I mean, I don't know.",
+   "ko": "사람들은 괜찮아요. 그러니까 친절해요. 모르겠어요."
+  },
+  {
+   "s": 174.19,
+   "e": 176.79,
+   "en": "What do you I don't know what to say, guys.",
+   "ko": "뭐라고 해야 할지 모르겠네요, 여러분."
+  },
+  {
+   "s": 176.79,
+   "e": 180.19,
+   "en": "That's all you have to say. Now, what's your name?",
+   "ko": "그거면 충분해요. 이제, 이름이 뭐예요?"
+  },
+  {
+   "s": 180.19,
+   "e": 182.59,
+   "en": "Oh, uh my name's Susan.",
+   "ko": "아, 어, 제 이름은 수전이에요."
+  },
+  {
+   "s": 182.59,
+   "e": 185.99,
+   "en": "Okay, nice to meet you. And uh yeah, what do you think of New York?",
+   "ko": "네, 반가워요. 그럼 어, 뉴욕은 어떻게 생각해요?"
+  },
+  {
+   "s": 185.99,
+   "e": 194.69,
+   "en": "Um I like the city of New York. Um I think it's big and has a lot of culture and opportunities for growth. Um and New",
+   "ko": "음, 뉴욕이라는 도시 좋아요. 음, 크고 문화도 많고 성장할 기회도 많은 것 같아요. 음, 그리고"
+  },
+  {
+   "s": 194.69,
+   "e": 195.99,
+   "en": "Yorkers.",
+   "ko": "뉴요커들은요."
+  },
+  {
+   "s": 195.99,
+   "e": 201.69,
+   "en": "Um I think that I I I don't know any New Yorkers, so I'm sure they're great people.",
+   "ko": "음, 저는 뉴요커를 아무도 몰라서요. 분명 좋은 사람들일 거예요."
+  },
+  {
+   "s": 201.69,
+   "e": 202.99,
+   "en": "Cool. Uh what's your name?",
+   "ko": "좋아요. 어, 이름이 뭐예요?"
+  },
+  {
+   "s": 202.99,
+   "e": 203.79,
+   "en": "Ryan.",
+   "ko": "라이언이요."
+  },
+  {
+   "s": 203.79,
+   "e": 209.49,
+   "en": "And Ryan, the question of the day is what do you think of about the city of New York and what do you think about New Yorkers?",
+   "ko": "라이언, 오늘의 질문은 뉴욕이라는 도시를 어떻게 생각하는지, 그리고 뉴요커들은 어떻게 생각하는지예요."
+  },
+  {
+   "s": 209.49,
+   "e": 216.99,
+   "en": "Oh man, New Yorkers are the best. They they're just I don't know another type of",
+   "ko": "와, 뉴요커들이 최고죠. 그들은 그냥, 다른 어떤 유형의"
+  },
+  {
+   "s": 216.99,
+   "e": 223.09,
+   "en": "person that uh just can hit all top 10 qualities of a You know, I'm a New Yorker by the way.",
+   "ko": "사람도 상위 10개 장점을 다 갖추진 못해요. 아, 참고로 저 뉴요커예요."
+  },
+  {
+   "s": 223.09,
+   "e": 223.59,
+   "en": "So.",
+   "ko": "그래서요."
+  },
+  {
+   "s": 223.29,
+   "e": 224.99,
+   "en": "Okay.",
+   "ko": "그렇군요."
+  },
+  {
+   "s": 224.99,
+   "e": 229.59,
+   "en": "Okay. All right. Because my next question was going to be what do you think about the people?",
+   "ko": "그렇군요. 좋아요. 다음 질문이 사람들에 대해 어떻게 생각하냐는 거였거든요."
+  },
+  {
+   "s": 229.59,
+   "e": 232.09,
+   "en": "Um yeah, I think I'm pretty great. No.",
+   "ko": "음, 네, 저는 꽤 괜찮은 것 같아요. 농담이에요."
+  },
+  {
+   "s": 232.09,
+   "e": 237.19,
+   "en": "I think New Yorkers really good. Um I definitely recommend going there one day if you haven't been there. So yeah.",
+   "ko": "뉴요커들 정말 좋다고 생각해요. 음, 안 가 봤다면 언젠가 꼭 가 보길 추천해요. 그래서 네."
+  },
+  {
+   "s": 237.19,
+   "e": 238.89,
+   "en": "Cool. And And why Boston?",
+   "ko": "좋네요. 그럼 왜 보스턴이에요?"
+  },
+  {
+   "s": 238.89,
+   "e": 241.29,
+   "en": "Uh it's the first time actually ever in Boston.",
+   "ko": "어, 사실 보스턴은 처음 와 봤어요."
+  },
+  {
+   "s": 241.29,
+   "e": 242.69,
+   "en": "What What is your name?",
+   "ko": "이름이 뭐예요?"
+  },
+  {
+   "s": 242.69,
+   "e": 244.09,
+   "en": "My name is Nabiha.",
+   "ko": "제 이름은 나비하예요."
+  },
+  {
+   "s": 244.09,
+   "e": 248.09,
+   "en": "And Nabiha, what do you think of New York? And what do you think of the people?",
+   "ko": "나비하, 뉴욕은 어떻게 생각해요? 그리고 사람들은요?"
+  },
+  {
+   "s": 248.09,
+   "e": 256.39,
+   "en": "Um, yeah, I think New York is like very, like, it's like it's a center of a lot of businesses and there's a lot of",
+   "ko": "음, 네, 뉴욕은 그러니까 많은 사업의 중심지고, 아주 다양한"
+  },
+  {
+   "s": 256.39,
+   "e": 264.29,
+   "en": "different, like, for certain industries, like it's kind of the only place where you can go, like, to have a career, like journalism, a lot of certain finance",
+   "ko": "특정 산업에서는 커리어를 쌓으려면 거의 거기밖에 갈 데가 없어요. 저널리즘이나 금융 같은"
+  },
+  {
+   "s": 264.29,
+   "e": 269.89,
+   "en": "industries. So I understand why people want to move there or live there. New Yorkers, Uh-huh.",
+   "ko": "산업이요. 그래서 사람들이 왜 거기로 이사 가거나 살고 싶어 하는지 이해해요. 뉴요커들은, 네."
+  },
+  {
+   "s": 269.89,
+   "e": 275.19,
+   "en": "I honestly have not been to New York City in a long time, so I don't really remember.",
+   "ko": "솔직히 뉴욕시에 오랫동안 안 가 봐서 잘 기억이 안 나요."
+  },
+  {
+   "s": 275.19,
+   "e": 275.69,
+   "en": "Okay.",
+   "ko": "그렇군요."
+  },
+  {
+   "s": 275.49,
+   "e": 282.49,
+   "en": "Um, I would say they're definitely more like brusque and abrupt people, but also you kind of have to I feel like if in a",
+   "ko": "음, 확실히 좀 더 퉁명스럽고(brusque) 무뚝뚝한 사람들이라고 하겠어요. 그런데 그런"
+  },
+  {
+   "s": 282.49,
+   "e": 287.19,
+   "en": "city like that you have to be like you have places to go. So I kind of get that mentality.",
+   "ko": "도시에서는 갈 데가 있으니 바쁘게 다녀야 하잖아요. 그래서 그 사고방식은 좀 이해해요."
+  },
+  {
+   "s": 287.19,
+   "e": 288.79,
+   "en": "And what's your name, sir?",
+   "ko": "선생님, 이름이 뭐예요?"
+  },
+  {
+   "s": 288.79,
+   "e": 289.79,
+   "en": "Don.",
+   "ko": "돈이요."
+  },
+  {
+   "s": 289.79,
+   "e": 292.49,
+   "en": "Don. And yeah, go ahead.",
+   "ko": "돈. 네, 말씀하세요."
+  },
+  {
+   "s": 292.49,
+   "e": 299.19,
+   "en": "Um, I've only been to New York about seven times.",
+   "ko": "음, 뉴욕엔 일곱 번 정도밖에 안 가 봤어요."
+  },
+  {
+   "s": 299.19,
+   "e": 305.89,
+   "en": "Stayed there once maybe at a friend's condominium.",
+   "ko": "한 번은 친구 콘도에서 묵었던 것 같아요."
+  },
+  {
+   "s": 306.09,
+   "e": 307.49,
+   "en": "New York's all right.",
+   "ko": "뉴욕은 괜찮아요."
+  },
+  {
+   "s": 307.49,
+   "e": 308.09,
+   "en": "Yeah.",
+   "ko": "네."
+  },
+  {
+   "s": 308.09,
+   "e": 316.89,
+   "en": "Everybody talks about you know how the night doesn't end and that's true, but",
+   "ko": "다들 밤이 끝나지 않는다고 하잖아요. 그건 사실이에요. 그런데"
+  },
+  {
+   "s": 316.89,
+   "e": 321.39,
+   "en": "um People wise, who do you think has nicer people?",
+   "ko": "음, 사람으로 보면 어느 쪽 사람들이 더 친절하다고 생각해요?"
+  },
+  {
+   "s": 321.39,
+   "e": 324.59,
+   "en": "Well, I'd be prejudiced not, but I'd say definitely Boston.",
+   "ko": "음, 편견일 수도 있지만 확실히 보스턴이라고 하겠어요."
+  },
+  {
+   "s": 324.59,
+   "e": 326.09,
+   "en": "Okay. Cool.",
+   "ko": "그렇군요. 좋아요."
+  },
+  {
+   "s": 326.09,
+   "e": 330.39,
+   "en": "Cool. Any any final comments about New York?",
+   "ko": "좋아요. 뉴욕에 대해 마지막으로 하실 말씀 있어요?"
+  },
+  {
+   "s": 330.39,
+   "e": 331.29,
+   "en": "No.",
+   "ko": "아뇨."
+  },
+  {
+   "s": 331.29,
+   "e": 333.49,
+   "en": "Awesome,",
+   "ko": "좋아요."
+  }
+ ]
+}

@@ -1,0 +1,220 @@
+{
+ "videoId": "a862EGN1whw",
+ "words": [
+  {
+   "w": "millionaire",
+   "ipa": "/ˌmɪljəˈner/",
+   "pos": "명사",
+   "ko": "백만장자",
+   "ex": [
+    "Are you a millionaire?",
+    "백만장자세요?"
+   ],
+   "i": 0,
+   "a": "e331369a0fd5.m4a",
+   "xa": "fc37a793e7ff.m4a",
+   "ab": "0d1acf73d52a.m4a",
+   "xab": "fd0ebe9b68ef.m4a"
+  },
+  {
+   "w": "real estate developer",
+   "ipa": "/riːl ɪˈsteɪt dɪˈveləpər/",
+   "pos": "명사",
+   "ko": "부동산 개발업자",
+   "ex": [
+    "Real estate developer.",
+    "부동산 개발업자요."
+   ],
+   "find": "real estate developer",
+   "i": 5,
+   "a": "68c8d42d2be7.m4a",
+   "xa": "66abe29462a1.m4a",
+   "ab": "f74f34fdc75e.m4a",
+   "xab": "87dc43efc226.m4a"
+  },
+  {
+   "w": "dropout",
+   "ipa": "/ˈdrɑːpaʊt/",
+   "pos": "명사",
+   "ko": "중퇴자",
+   "ex": [
+    "High school dropout.",
+    "고등학교 중퇴자예요."
+   ],
+   "i": 7,
+   "a": "bb41148079cf.m4a",
+   "xa": "8324ca1bcc43.m4a",
+   "ab": "5fa766e806ec.m4a",
+   "xab": "ec0b36d394ff.m4a"
+  },
+  {
+   "w": "dealership",
+   "ipa": "/ˈdiːlərʃɪp/",
+   "pos": "명사",
+   "ko": "(자동차) 대리점",
+   "ex": [
+    "I own a car dealership.",
+    "자동차 대리점을 운영해요."
+   ],
+   "i": 11,
+   "a": "1952db0b0896.m4a",
+   "xa": "ab9537522347.m4a",
+   "ab": "1a892a33ff3d.m4a",
+   "xab": "84d44d5234ff.m4a"
+  },
+  {
+   "w": "by accident",
+   "ipa": "/baɪ ˈæksɪdənt/",
+   "pos": "숙어",
+   "ko": "우연히",
+   "ex": [
+    "By accident.",
+    "우연히요."
+   ],
+   "find": "by\\s+accident|then by$",
+   "i": 14,
+   "a": "fe51e01c96d4.m4a",
+   "xa": "65fb89072aa4.m4a",
+   "ab": "8f0b23b0cfd1.m4a",
+   "xab": "dbce3031d183.m4a"
+  },
+  {
+   "w": "residency",
+   "ipa": "/ˈrezɪdənsi/",
+   "pos": "명사",
+   "ko": "(의사) 레지던트 과정",
+   "ex": [
+    "And then residencies five.",
+    "그다음 레지던트 과정 5년이요."
+   ],
+   "find": "residenc(y|ies)",
+   "i": 25,
+   "a": "26b2f74e8cc3.m4a",
+   "xa": "15b77b44444a.m4a",
+   "ab": "70182e011a1d.m4a",
+   "xab": "76a29c049409.m4a"
+  },
+  {
+   "w": "venture capital",
+   "ipa": "/ˈventʃər ˈkæpɪtəl/",
+   "pos": "명사",
+   "ko": "벤처 캐피털",
+   "ex": [
+    "What you have to understand about venture capital is sometimes I get it right.",
+    "벤처 캐피털에 대해 알아야 할 건, 가끔은 제가 맞힌다는 거예요."
+   ],
+   "find": "venture capital",
+   "i": 35,
+   "a": "ac07d2b12f88.m4a",
+   "xa": "e73467a23910.m4a",
+   "ab": "19c07966247d.m4a",
+   "xab": "49c0e1aa29de.m4a"
+  },
+  {
+   "w": "diversification",
+   "ipa": "/daɪˌvɜːrsɪfɪˈkeɪʃən/",
+   "pos": "명사",
+   "ko": "분산 투자",
+   "ex": [
+    "Diversification is the only free lunch in investing.",
+    "분산 투자는 투자에서 유일한 공짜 점심이에요."
+   ],
+   "i": 38,
+   "a": "f3cc8d711f6c.m4a",
+   "xa": "ef4bd9420184.m4a",
+   "ab": "4b306b7c3b6a.m4a",
+   "xab": "90ad39b09def.m4a"
+  },
+  {
+   "w": "portfolio",
+   "ipa": "/pɔːrtˈfoʊlioʊ/",
+   "pos": "명사",
+   "ko": "투자 포트폴리오",
+   "ex": [
+    "Make sure you have a diversified portfolio.",
+    "포트폴리오를 꼭 분산해 두세요."
+   ],
+   "i": 40,
+   "a": "bf34076af3a0.m4a",
+   "xa": "a0e7788fbdcc.m4a",
+   "ab": "85f4e018764d.m4a",
+   "xab": "5dc8b5b249c2.m4a"
+  },
+  {
+   "w": "pursuit",
+   "ipa": "/pərˈsuːt/",
+   "pos": "명사",
+   "ko": "추구",
+   "ex": [
+    "It's the pursuit of personal freedom.",
+    "개인의 자유를 추구하는 거예요."
+   ],
+   "i": 46,
+   "a": "ae98db5ff948.m4a",
+   "xa": "d97d4f8e0e5d.m4a",
+   "ab": "e3febcc1966c.m4a",
+   "xab": "3091e406db8b.m4a"
+  },
+  {
+   "w": "milestone",
+   "ipa": "/ˈmaɪlstoʊn/",
+   "pos": "명사",
+   "ko": "이정표, 중요한 단계",
+   "ex": [
+    "It's a milestone in my life.",
+    "제 인생의 이정표예요."
+   ],
+   "i": 50,
+   "a": "0f412e6696c0.m4a",
+   "xa": "58ec879f1c4a.m4a",
+   "ab": "ba990e3f2958.m4a",
+   "xab": "196c9f006653.m4a"
+  },
+  {
+   "w": "borrow",
+   "ipa": "/ˈbɑːroʊ/",
+   "pos": "동사",
+   "ko": "빌리다",
+   "ex": [
+    "Never ever borrow money to buy a watch.",
+    "시계를 사려고 절대 돈을 빌리지 마세요."
+   ],
+   "i": 50,
+   "a": "caf376ccabf0.m4a",
+   "xa": "7864fd241450.m4a",
+   "ab": "a92fe7dc733b.m4a",
+   "xab": "4c81d3e5f725.m4a"
+  },
+  {
+   "w": "abandon",
+   "ipa": "/əˈbændən/",
+   "pos": "동사",
+   "ko": "버리다",
+   "ex": [
+    "Abandon all fear, abandon all doubt.",
+    "모든 두려움을 버리고, 모든 의심을 버리세요."
+   ],
+   "i": 65,
+   "a": "0e2abee38050.m4a",
+   "xa": "e45df383f8be.m4a",
+   "ab": "e5b464292062.m4a",
+   "xab": "d4feb9ba8107.m4a"
+  },
+  {
+   "w": "low key",
+   "ipa": "/ˌloʊ ˈkiː/",
+   "pos": "형용사",
+   "ko": "드러내지 않는, 조용한",
+   "ex": [
+    "We keep it low key.",
+    "우리는 조용히 드러내지 않아요."
+   ],
+   "find": "low\\s?key",
+   "i": 79,
+   "a": "41081602e3f9.m4a",
+   "xa": "89265b22fabd.m4a",
+   "ab": "3f79885c4b0c.m4a",
+   "xab": "b4e763d83f20.m4a"
+  }
+ ]
+}

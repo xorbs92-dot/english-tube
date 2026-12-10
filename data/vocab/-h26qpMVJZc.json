@@ -1,0 +1,178 @@
+{
+ "videoId": "-h26qpMVJZc",
+ "words": [
+  {
+   "w": "cherished",
+   "ipa": "/ˈtʃerɪʃt/",
+   "pos": "형용사",
+   "ko": "소중한",
+   "ex": [
+    "Do you have any cherished memories from a vacation?",
+    "휴가 때의 소중한 추억이 있어요?"
+   ],
+   "i": 3,
+   "a": "d5b76787b963.m4a",
+   "xa": "4b2caed93ca5.m4a",
+   "ab": "74293172c989.m4a",
+   "xab": "2713fcdb23c2.m4a"
+  },
+  {
+   "w": "cabin",
+   "ipa": "/ˈkæbɪn/",
+   "pos": "명사",
+   "ko": "(자연 속) 오두막 별장",
+   "ex": [
+    "I went north to my cabin a bunch.",
+    "북쪽에 있는 별장에 여러 번 갔어요."
+   ],
+   "i": 6,
+   "a": "86c693e750d4.m4a",
+   "xa": "4af31bcc849d.m4a",
+   "ab": "b75c92ed1c9b.m4a",
+   "xab": "43233132a005.m4a"
+  },
+  {
+   "w": "a bunch",
+   "ipa": "/ə bʌntʃ/",
+   "pos": "숙어",
+   "ko": "(구어) 많이, 여러 번",
+   "ex": [
+    "I went north to my cabin a bunch.",
+    "북쪽 별장에 여러 번 갔어요."
+   ],
+   "find": "a bunch\\b",
+   "i": 6,
+   "a": "0f840f7a900d.m4a",
+   "xa": "4af31bcc849d.m4a",
+   "ab": "f94283b10b84.m4a",
+   "xab": "43233132a005.m4a"
+  },
+  {
+   "w": "vacation spot",
+   "ipa": "/veɪˈkeɪʃən spɑːt/",
+   "pos": "명사",
+   "ko": "휴양지",
+   "ex": [
+    "That was my main summer vacation spot.",
+    "거기가 제 주된 여름 휴양지였어요."
+   ],
+   "find": "vacation spot",
+   "i": 6,
+   "a": "bba7b92b3b83.m4a",
+   "xa": "445a6e42cf33.m4a",
+   "ab": "5c27cd39159e.m4a",
+   "xab": "4072ee57c231.m4a"
+  },
+  {
+   "w": "go hiking",
+   "ipa": "/ɡoʊ ˈhaɪkɪŋ/",
+   "pos": "숙어",
+   "ko": "등산하러 가다",
+   "ex": [
+    "Somewhere in the mountains to go hiking.",
+    "등산하러 갈 수 있는 산 어딘가요."
+   ],
+   "find": "go hiking",
+   "i": 8,
+   "a": "f429abe3dafb.m4a",
+   "xa": "7db8ac4962c8.m4a",
+   "ab": "408c20167844.m4a",
+   "xab": "2edcc2644131.m4a"
+  },
+  {
+   "w": "and whatnot",
+   "ipa": "/ænd ˈwʌtnɑːt/",
+   "pos": "숙어",
+   "ko": "기타 등등",
+   "ex": [
+    "We go fishing and whatnot.",
+    "낚시 같은 걸 하러 가요."
+   ],
+   "find": "and whatnot",
+   "i": 11,
+   "a": "7b24c7cbdcb0.m4a",
+   "xa": "4933b87a8887.m4a",
+   "ab": "e9051edd1078.m4a",
+   "xab": "8f4306cf82c6.m4a"
+  },
+  {
+   "w": "landmark",
+   "ipa": "/ˈlændmɑːrk/",
+   "pos": "명사",
+   "ko": "랜드마크, 명소",
+   "ex": [
+    "Are there any specific landmarks you'd like to see?",
+    "꼭 보고 싶은 명소가 있어요?"
+   ],
+   "find": "landmarks?",
+   "i": 17,
+   "a": "6e492248685f.m4a",
+   "xa": "28e827b46d66.m4a",
+   "ab": "7b8857cb0739.m4a",
+   "xab": "cc02f15ddd36.m4a"
+  },
+  {
+   "w": "accent",
+   "ipa": "/ˈæksent/",
+   "pos": "명사",
+   "ko": "억양, 사투리",
+   "ex": [
+    "This man has a strong southern accent.",
+    "이분은 남부 억양이 강해요."
+   ],
+   "i": 20,
+   "a": "1e8e16adbfa0.m4a",
+   "xa": "0711e1362322.m4a",
+   "ab": "c984c86e3fca.m4a",
+   "xab": "7c0afe62ba8c.m4a"
+  },
+  {
+   "w": "defer to",
+   "ipa": "/dɪˈfɜːr tə/",
+   "pos": "구동사",
+   "ko": "(결정을) ~에게 맡기다",
+   "ex": [
+    "My family would probably choose the beach, so I'll defer to them.",
+    "가족은 아마 바다를 고를 테니 가족 뜻에 따를게요."
+   ],
+   "find": "defer to",
+   "i": 29,
+   "a": "a0cb2d4ef6c5.m4a",
+   "xa": "d14152531704.m4a",
+   "ab": "738e12964fd9.m4a",
+   "xab": "c8382b734803.m4a"
+  },
+  {
+   "w": "end up",
+   "ipa": "/end ʌp/",
+   "pos": "구동사",
+   "ko": "결국 ~하게 되다",
+   "ex": [
+    "We ended up on Virginia Beach.",
+    "결국 버지니아 비치에 가게 됐어요."
+   ],
+   "find": "ended up",
+   "i": 30,
+   "a": "21d7e2e462af.m4a",
+   "xa": "d966c2c10b47.m4a",
+   "ab": "9f1acf584a43.m4a",
+   "xab": "e47ace869390.m4a"
+  },
+  {
+   "w": "stand out",
+   "ipa": "/stænd aʊt/",
+   "pos": "구동사",
+   "ko": "눈에 띄다, 두드러지다",
+   "ex": [
+    "That one seems to stand out.",
+    "그 여행이 유독 기억에 남아요."
+   ],
+   "find": "stand out",
+   "i": 30,
+   "a": "e8c2bf15a5a3.m4a",
+   "xa": "6de7e518f535.m4a",
+   "ab": "924da1e37a1f.m4a",
+   "xab": "3f4dc1a01620.m4a"
+  }
+ ]
+}

@@ -1,0 +1,239 @@
+{
+ "videoId": "f3dN9ypiFLY",
+ "words": [
+  {
+   "w": "list",
+   "ipa": "/lɪst/",
+   "pos": "동사",
+   "ko": "(매물로) 내놓다",
+   "ex": [
+    "The most expensive home in the country that was just listed for 250 million dollars.",
+    "2억 5천만 달러에 막 매물로 나온, 이 나라에서 가장 비싼 집이요."
+   ],
+   "find": "listed",
+   "i": 0,
+   "a": "94b8ee27f5b4.m4a",
+   "xa": "2f2cdc133c35.m4a",
+   "ab": "02d579e30fbd.m4a",
+   "xab": "220f667bf8fc.m4a"
+  },
+  {
+   "w": "afford",
+   "ipa": "/əˈfɔːrd/",
+   "pos": "동사",
+   "ko": "(~할) 여유가 있다",
+   "ex": [
+    "Trying to see how they could afford living here.",
+    "어떻게 여기 살 여유가 있는지 알아보려고요."
+   ],
+   "i": 1,
+   "a": "3f420c29c570.m4a",
+   "xa": "1e5a103983e1.m4a",
+   "ab": "9a0a5258f567.m4a",
+   "xab": "add1fe5c27c2.m4a"
+  },
+  {
+   "w": "for a living",
+   "ipa": "/fər ə ˈlɪvɪŋ/",
+   "pos": "숙어",
+   "ko": "생계 수단으로",
+   "ex": [
+    "What do you do for a living?",
+    "무슨 일 하세요?"
+   ],
+   "find": "for a living",
+   "i": 1,
+   "a": "fd135d2a5de9.m4a",
+   "xa": "2d3cc6101b8e.m4a",
+   "ab": "6e80ae5b5597.m4a",
+   "xab": "1146d12121ae.m4a"
+  },
+  {
+   "w": "hustle",
+   "ipa": "/ˈhʌsəl/",
+   "pos": "동사",
+   "ko": "(돈 벌려고) 열심히 뛰다",
+   "ex": [
+    "You can make between 50 and 100K if you're hustling a little bit.",
+    "조금만 열심히 뛰면 5만에서 10만 달러를 벌 수 있어요."
+   ],
+   "find": "hustl(e|ing)",
+   "i": 2,
+   "a": "ceb2c7d62221.m4a",
+   "xa": "130cb2ff6234.m4a",
+   "ab": "d2f14c99bb5c.m4a",
+   "xab": "0a8aa4404b2a.m4a"
+  },
+  {
+   "w": "salary",
+   "ipa": "/ˈsæləri/",
+   "pos": "명사",
+   "ko": "연봉, 급여",
+   "ex": [
+    "What's the range of salary that someone can make?",
+    "사람들이 벌 수 있는 연봉 범위는 얼마예요?"
+   ],
+   "i": 2,
+   "a": "6d0cf6158d1a.m4a",
+   "xa": "5b91cdc3fa5c.m4a",
+   "ab": "a0dc559b7a0d.m4a",
+   "xab": "e6cbcfc9a59d.m4a"
+  },
+  {
+   "w": "expense",
+   "ipa": "/ɪkˈspens/",
+   "pos": "명사",
+   "ko": "지출, 비용",
+   "ex": [
+    "What's your biggest expense for living here?",
+    "여기 사는 데 가장 큰 지출은 뭐예요?"
+   ],
+   "i": 13,
+   "a": "74fa180b5585.m4a",
+   "xa": "88cce76b8d28.m4a",
+   "ab": "5e4468b69788.m4a",
+   "xab": "a01f6fc8bb93.m4a"
+  },
+  {
+   "w": "work one's way up",
+   "ipa": "/wɜːrk wʌnz weɪ ʌp/",
+   "pos": "숙어",
+   "ko": "밑바닥부터 올라가다",
+   "ex": [
+    "I worked my way up to a server position.",
+    "저는 서빙 직원 자리까지 차근차근 올라갔어요."
+   ],
+   "find": "worked my way up",
+   "i": 19,
+   "a": "c9cb1129012f.m4a",
+   "xa": "e9baca3f5a7c.m4a",
+   "ab": "634dc9c0fb36.m4a",
+   "xab": "28e469d67d1f.m4a"
+  },
+  {
+   "w": "six figures",
+   "ipa": "/sɪks ˈfɪɡjərz/",
+   "pos": "명사",
+   "ko": "여섯 자리 수입(10만 달러 이상)",
+   "ex": [
+    "I made just about six figures there.",
+    "거기서 거의 10만 달러를 벌었어요."
+   ],
+   "find": "six figures?",
+   "i": 19,
+   "a": "f2b757b5f6c8.m4a",
+   "xa": "921ae4217b15.m4a",
+   "ab": "51fa326545cd.m4a",
+   "xab": "02ccf317e366.m4a"
+  },
+  {
+   "w": "drop out of",
+   "ipa": "/drɑːp aʊt əv/",
+   "pos": "구동사",
+   "ko": "중퇴하다",
+   "ex": [
+    "I dropped out of high school.",
+    "저는 고등학교를 중퇴했어요."
+   ],
+   "find": "dropped out of",
+   "i": 21,
+   "a": "666cf0dd9106.m4a",
+   "xa": "e76f323b897f.m4a",
+   "ab": "e02e8e57e649.m4a",
+   "xab": "b06ddf25126c.m4a"
+  },
+  {
+   "w": "confidential",
+   "ipa": "/ˌkɑːnfɪˈdenʃəl/",
+   "pos": "형용사",
+   "ko": "기밀의",
+   "ex": [
+    "Those are confidential.",
+    "그건 기밀이에요."
+   ],
+   "i": 23,
+   "a": "c05f659e914e.m4a",
+   "xa": "2f9bbdab4ddf.m4a",
+   "ab": "0c5bbdf0acb8.m4a",
+   "xab": "5214400d70c5.m4a"
+  },
+  {
+   "w": "roommate",
+   "ipa": "/ˈruːmmeɪt/",
+   "pos": "명사",
+   "ko": "룸메이트",
+   "ex": [
+    "Gotta have roommates.",
+    "룸메이트가 있어야 해요."
+   ],
+   "find": "roommates?",
+   "i": 35,
+   "a": "03820f55ede7.m4a",
+   "xa": "9ce5bf86f64c.m4a",
+   "ab": "422134d36df2.m4a",
+   "xab": "c7545b19afa8.m4a"
+  },
+  {
+   "w": "ego",
+   "ipa": "/ˈiːɡoʊ/",
+   "pos": "명사",
+   "ko": "자존심, 자아",
+   "ex": [
+    "If you learn how to manage other people's egos, you get very far in life.",
+    "다른 사람의 자존심을 다루는 법을 배우면 인생에서 크게 성공해요."
+   ],
+   "find": "egos?",
+   "i": 41,
+   "a": "2baf0a4de60e.m4a",
+   "xa": "98c1f764b6f8.m4a",
+   "ab": "2c6775608a30.m4a",
+   "xab": "fd13400cfefb.m4a"
+  },
+  {
+   "w": "follow the money trail",
+   "ipa": "/ˈfɑːloʊ ðə ˈmʌni treɪl/",
+   "pos": "숙어",
+   "ko": "돈을 좇다",
+   "ex": [
+    "Follow the money trail.",
+    "돈을 좇으세요."
+   ],
+   "find": "follow the money trail",
+   "i": 56,
+   "a": "61159f3178d6.m4a",
+   "xa": "7c3ed6e73bb5.m4a",
+   "ab": "24560e0f06bc.m4a",
+   "xab": "ea6917d41a96.m4a"
+  },
+  {
+   "w": "fulfill",
+   "ipa": "/fʊlˈfɪl/",
+   "pos": "동사",
+   "ko": "이루다, 실현하다",
+   "ex": [
+    "To eventually fulfill your passion.",
+    "결국 열정을 실현하기 위해서요."
+   ],
+   "i": 58,
+   "a": "5024a3980da3.m4a",
+   "xa": "725dc3f3762b.m4a",
+   "ab": "b3d51db559f2.m4a",
+   "xab": "e10e227d8891.m4a"
+  },
+  {
+   "w": "overtime",
+   "ipa": "/ˈoʊvərtaɪm/",
+   "pos": "명사",
+   "ko": "초과 근무",
+   "ex": [
+    "You can make more than six figures if you do overtime.",
+    "초과 근무를 하면 10만 달러 넘게 벌 수 있어요."
+   ],
+   "i": 61,
+   "a": "617dcbd38f52.m4a",
+   "xa": "2cd3c42e7ed4.m4a",
+   "ab": "38e05bc03288.m4a",
+   "xab": "6434d7de0ffd.m4a"
+  }
+ ]
+}

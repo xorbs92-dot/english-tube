@@ -1,0 +1,194 @@
+{
+ "videoId": "Cv9YQXCjulg",
+ "words": [
+  {
+   "w": "mutual friend",
+   "ipa": "/ˈmjuːtʃuəl frend/",
+   "pos": "명사",
+   "ko": "공통의 친구",
+   "ex": [
+    "A mutual friend is a friend of both you and someone else.",
+    "공통의 친구란 당신과 다른 사람 둘 다의 친구예요."
+   ],
+   "find": "mutual friend",
+   "i": 10,
+   "a": "1d270fdc0464.m4a",
+   "xa": "a10fa3adbd5d.m4a",
+   "ab": "803c50eeced2.m4a",
+   "xab": "fc85ed00d367.m4a"
+  },
+  {
+   "w": "aurora borealis",
+   "ipa": "/əˈrɔːrə ˌbɔːriˈælɪs/",
+   "pos": "명사",
+   "ko": "북극광, 오로라",
+   "ex": [
+    "Iceland, to see the aurora borealis, the Northern Lights.",
+    "아이슬란드요. 오로라, 북극광을 보러요."
+   ],
+   "find": "aurora borealis",
+   "i": 10,
+   "a": "9cd0da59f051.m4a",
+   "xa": "beb1fb6111bb.m4a",
+   "ab": "240a8e5e53fc.m4a",
+   "xab": "33d28acee43c.m4a"
+  },
+  {
+   "w": "adventurous",
+   "ipa": "/ədˈventʃərəs/",
+   "pos": "형용사",
+   "ko": "모험적인",
+   "ex": [
+    "Mountains is more of an adventurous vacation.",
+    "산은 좀 더 모험적인 휴가예요."
+   ],
+   "i": 11,
+   "a": "1e07cdb49368.m4a",
+   "xa": "7c5e217ffbd4.m4a",
+   "ab": "a1265577664c.m4a",
+   "xab": "b615c0d84de4.m4a"
+  },
+  {
+   "w": "road trip",
+   "ipa": "/roʊd trɪp/",
+   "pos": "명사",
+   "ko": "자동차 여행",
+   "ex": [
+    "It was just a classic American road trip.",
+    "전형적인 미국식 자동차 여행이었어요."
+   ],
+   "find": "road trip",
+   "i": 30,
+   "a": "cabd8aaf9bd4.m4a",
+   "xa": "67ecb67a6668.m4a",
+   "ab": "d4b53c2a0bcc.m4a",
+   "xab": "f89590b26cfc.m4a"
+  },
+  {
+   "w": "through and through",
+   "ipa": "/θruː ænd θruː/",
+   "pos": "숙어",
+   "ko": "완전히, 철두철미하게",
+   "ex": [
+    "A classic American road trip through and through.",
+    "완전히 전형적인 미국식 자동차 여행이요."
+   ],
+   "find": "through and through",
+   "i": 30,
+   "a": "58f5098d5b26.m4a",
+   "xa": "f514278b5678.m4a",
+   "ab": "85c7d5e43652.m4a",
+   "xab": "2d6fbb3188be.m4a"
+  },
+  {
+   "w": "meander",
+   "ipa": "/miˈændər/",
+   "pos": "동사",
+   "ko": "정처 없이 돌아다니다",
+   "ex": [
+    "We kind of just meandered.",
+    "그냥 이리저리 돌아다녔어요."
+   ],
+   "find": "meander(ed)?",
+   "i": 31,
+   "a": "a1fef89dc822.m4a",
+   "xa": "0096fc5ffeb6.m4a",
+   "ab": "5e984aadc84e.m4a",
+   "xab": "cc660de2ca5c.m4a"
+  },
+  {
+   "w": "book",
+   "ipa": "/bʊk/",
+   "pos": "동사",
+   "ko": "예약하다",
+   "ex": [
+    "We booked hotels the day of.",
+    "호텔은 당일에 예약했어요."
+   ],
+   "find": "booked",
+   "i": 33,
+   "a": "35cdbcbaecfb.m4a",
+   "xa": "5d3fffaf5156.m4a",
+   "ab": "84aeaa677966.m4a",
+   "xab": "1f0fdaed3f82.m4a"
+  },
+  {
+   "w": "spooky",
+   "ipa": "/ˈspuːki/",
+   "pos": "형용사",
+   "ko": "으스스한",
+   "ex": [
+    "We had a lot of spooky jazzy stuff for New Orleans.",
+    "뉴올리언스용으로 으스스한 재즈풍 노래를 많이 들었어요."
+   ],
+   "i": 34,
+   "a": "acdbf19953e3.m4a",
+   "xa": "eeacd0a6aaf2.m4a",
+   "ab": "f10b52cddf45.m4a",
+   "xab": "3d52db18abd3.m4a"
+  },
+  {
+   "w": "top priority",
+   "ipa": "/tɑːp praɪˈɔːrəti/",
+   "pos": "명사",
+   "ko": "최우선 순위",
+   "ex": [
+    "Cities wouldn't be my top priority.",
+    "도시는 제 최우선 순위가 아니에요."
+   ],
+   "find": "top priority",
+   "i": 38,
+   "a": "baa5f2a3f004.m4a",
+   "xa": "882e106cc814.m4a",
+   "ab": "5ba2eb50654b.m4a",
+   "xab": "15cceea6b1cd.m4a"
+  },
+  {
+   "w": "price tag",
+   "ipa": "/praɪs tæɡ/",
+   "pos": "명사",
+   "ko": "가격(표)",
+   "ex": [
+    "Not quite the price tag attached to Hawaii.",
+    "하와이만큼 비싸지는 않고요."
+   ],
+   "find": "price tag",
+   "i": 39,
+   "a": "a6bc43ad361a.m4a",
+   "xa": "2168c80a25fb.m4a",
+   "ab": "3a7a982cad5a.m4a",
+   "xab": "99bcd50bbfbe.m4a"
+  },
+  {
+   "w": "swim like a stone",
+   "ipa": "/swɪm laɪk ə stoʊn/",
+   "pos": "숙어",
+   "ko": "수영을 전혀 못 하다",
+   "ex": [
+    "I swim like a stone.",
+    "저는 수영을 전혀 못 해요."
+   ],
+   "find": "swims? like a stone",
+   "i": 42,
+   "a": "24c1a991b6b0.m4a",
+   "xa": "33c8edb29a56.m4a",
+   "ab": "0bc4b48713ae.m4a",
+   "xab": "da2646b9c4d1.m4a"
+  },
+  {
+   "w": "stink",
+   "ipa": "/stɪŋk/",
+   "pos": "동사",
+   "ko": "악취가 나다",
+   "ex": [
+    "Your feet don't stink.",
+    "발에서 냄새가 안 나요."
+   ],
+   "i": 43,
+   "a": "91423e9fcc3d.m4a",
+   "xa": "6d0a5232bd26.m4a",
+   "ab": "d49970be25d9.m4a",
+   "xab": "32580de4cb16.m4a"
+  }
+ ]
+}

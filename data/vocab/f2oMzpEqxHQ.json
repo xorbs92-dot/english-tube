@@ -1,0 +1,192 @@
+{
+ "videoId": "f2oMzpEqxHQ",
+ "words": [
+  {
+   "w": "motivation",
+   "ipa": "/ˌmoʊtɪˈveɪʃən/",
+   "pos": "명사",
+   "ko": "동기, 의욕",
+   "ex": [
+    "What's your main motivation and strategy?",
+    "당신의 주된 동기와 전략은 뭐예요?"
+   ],
+   "i": 2,
+   "a": "370c9ed45959.m4a",
+   "xa": "196f90a53471.m4a",
+   "ab": "a524c5038a1a.m4a",
+   "xab": "b90ccfedf91a.m4a"
+  },
+  {
+   "w": "fluently",
+   "ipa": "/ˈfluːəntli/",
+   "pos": "부사",
+   "ko": "유창하게",
+   "ex": [
+    "I speak English fluently.",
+    "저는 영어를 유창하게 해요."
+   ],
+   "i": 3,
+   "a": "4becd7d6f761.m4a",
+   "xa": "f1facf4585ba.m4a",
+   "ab": "2c7faefb44cf.m4a",
+   "xab": "c3c65e1e88ab.m4a"
+  },
+  {
+   "w": "intermediate",
+   "ipa": "/ˌɪntərˈmiːdiət/",
+   "pos": "형용사",
+   "ko": "중급의",
+   "ex": [
+    "Chinese at like an intermediate level.",
+    "중국어는 중급 정도요."
+   ],
+   "i": 3,
+   "a": "516b4086319b.m4a",
+   "xa": "696fafe18f2f.m4a",
+   "ab": "c0584e17341f.m4a",
+   "xab": "deff4a618ff1.m4a"
+  },
+  {
+   "w": "major",
+   "ipa": "/ˈmeɪdʒər/",
+   "pos": "명사",
+   "ko": "전공자",
+   "ex": [
+    "I'm a math major.",
+    "저는 수학 전공이에요."
+   ],
+   "i": 5,
+   "a": "9424d18a812a.m4a",
+   "xa": "23f14f8816b0.m4a",
+   "ab": "997f0c37308d.m4a",
+   "xab": "a80846920d7a.m4a"
+  },
+  {
+   "w": "native speaker",
+   "ipa": "/ˈneɪtɪv ˈspiːkər/",
+   "pos": "명사",
+   "ko": "원어민",
+   "ex": [
+    "It's hard as a native speaker.",
+    "원어민으로서는 어려워요."
+   ],
+   "find": "native\\s+speaker|as a native$",
+   "i": 9,
+   "a": "62ddabdc7815.m4a",
+   "xa": "8d54cf512184.m4a",
+   "ab": "9f379093b03d.m4a",
+   "xab": "d12a470f98e0.m4a"
+  },
+  {
+   "w": "pretend",
+   "ipa": "/prɪˈtend/",
+   "pos": "동사",
+   "ko": "~인 척하다",
+   "ex": [
+    "English is like six different languages pretending to be one.",
+    "영어는 여섯 개 언어가 하나인 척하는 것 같아요."
+   ],
+   "find": "pretending",
+   "i": 10,
+   "a": "c2313f07e371.m4a",
+   "xa": "5551870321b4.m4a",
+   "ab": "16c9a23ac019.m4a",
+   "xab": "d04a93583fbd.m4a"
+  },
+  {
+   "w": "worth it",
+   "ipa": "/wɜːrθ ɪt/",
+   "pos": "숙어",
+   "ko": "그럴 가치가 있는",
+   "ex": [
+    "But it's worth it, I guess.",
+    "그래도 그럴 가치는 있는 것 같아요."
+   ],
+   "find": "worth it",
+   "i": 11,
+   "a": "cdecb5645b7f.m4a",
+   "xa": "ec6d9897d75d.m4a",
+   "ab": "23b567082561.m4a",
+   "xab": "b91a3e2d9f74.m4a"
+  },
+  {
+   "w": "drive",
+   "ipa": "/draɪv/",
+   "pos": "동사",
+   "ko": "(~하도록) 이끌다",
+   "ex": [
+    "What drove you to Japanese and Spanish?",
+    "무엇이 당신을 일본어와 스페인어로 이끌었어요?"
+   ],
+   "find": "drove",
+   "i": 13,
+   "a": "0828966a958f.m4a",
+   "xa": "203caa2bed36.m4a",
+   "ab": "6c54fcc13f0f.m4a",
+   "xab": "3048bb6cda26.m4a"
+  },
+  {
+   "w": "force",
+   "ipa": "/fɔːrs/",
+   "pos": "동사",
+   "ko": "억지로 ~하게 하다",
+   "ex": [
+    "Put yourself in situations where you're forced to do it.",
+    "어쩔 수 없이 해야 하는 상황에 자신을 두세요."
+   ],
+   "find": "forced",
+   "i": 21,
+   "a": "7086300f43a6.m4a",
+   "xa": "8053cef5126e.m4a",
+   "ab": "19d434570f27.m4a",
+   "xab": "3a3b3ca59ded.m4a"
+  },
+  {
+   "w": "stick with",
+   "ipa": "/stɪk wɪð/",
+   "pos": "구동사",
+   "ko": "꾸준히 계속하다",
+   "ex": [
+    "If I started earlier, maybe I would have stuck with it.",
+    "더 일찍 시작했다면 꾸준히 했을지도 몰라요."
+   ],
+   "find": "stuck with",
+   "i": 25,
+   "a": "328e383895fc.m4a",
+   "xa": "1b5a79cbb3ad.m4a",
+   "ab": "83292667d849.m4a",
+   "xab": "2e9ab0a4a4db.m4a"
+  },
+  {
+   "w": "useless",
+   "ipa": "/ˈjuːsləs/",
+   "pos": "형용사",
+   "ko": "쓸모없는",
+   "ex": [
+    "Do you think it's useless because everyone speaks English?",
+    "모두가 영어를 하니까 쓸모없다고 생각해요?"
+   ],
+   "i": 34,
+   "a": "bfea88a9f258.m4a",
+   "xa": "4580b69cc793.m4a",
+   "ab": "ab8ea0f990f7.m4a",
+   "xab": "0798ca8af998.m4a"
+  },
+  {
+   "w": "open up your mind",
+   "ipa": "/ˈoʊpən ʌp jʊr maɪnd/",
+   "pos": "숙어",
+   "ko": "생각의 폭을 넓히다",
+   "ex": [
+    "It opens up your mind.",
+    "생각의 폭을 넓혀 줘요."
+   ],
+   "find": "opens up your mind",
+   "i": 35,
+   "a": "fca9acbf99d9.m4a",
+   "xa": "45cd5b0a112c.m4a",
+   "ab": "d0b455a8f240.m4a",
+   "xab": "28fb160e851a.m4a"
+  }
+ ]
+}

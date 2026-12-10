@@ -1,0 +1,192 @@
+{
+ "videoId": "6xl8PD9gbF8",
+ "words": [
+  {
+   "w": "homesickness",
+   "ipa": "/ˈhoʊmsɪknəs/",
+   "pos": "명사",
+   "ko": "향수병",
+   "ex": [
+    "What they think about home and homesickness.",
+    "집과 향수병에 대해 어떻게 생각하는지요."
+   ],
+   "i": 0,
+   "a": "c64896de550d.m4a",
+   "xa": "6f1c6edb87b4.m4a",
+   "ab": "72736d0761cb.m4a",
+   "xab": "e7a19fffd45c.m4a"
+  },
+  {
+   "w": "abroad",
+   "ipa": "/əˈbrɔːd/",
+   "pos": "부사",
+   "ko": "해외에서",
+   "ex": [
+    "I've traveled abroad, but I've never lived abroad.",
+    "해외여행은 해 봤지만 해외에서 살아 본 적은 없어요."
+   ],
+   "i": 4,
+   "a": "5f7e89cbeb2f.m4a",
+   "xa": "96a83b9833b0.m4a",
+   "ab": "6bc069a84b49.m4a",
+   "xab": "12840b8f4881.m4a"
+  },
+  {
+   "w": "be raised",
+   "ipa": "/bi reɪzd/",
+   "pos": "동사",
+   "ko": "자라다, 양육되다",
+   "ex": [
+    "I was raised there until I was 11.",
+    "열한 살까지 거기서 자랐어요."
+   ],
+   "find": "raised",
+   "i": 4,
+   "a": "66fa36f463a3.m4a",
+   "xa": "f3afe63ff96f.m4a",
+   "ab": "44a0e191d4d2.m4a",
+   "xab": "8835fb46527b.m4a"
+  },
+  {
+   "w": "get used to",
+   "ipa": "/ɡet juːst tə/",
+   "pos": "숙어",
+   "ko": "~에 익숙해지다",
+   "ex": [
+    "What do you think would be the hardest things to get used to?",
+    "익숙해지기 가장 힘든 건 뭘 것 같아요?"
+   ],
+   "find": "get used to",
+   "i": 8,
+   "a": "283a059c24c9.m4a",
+   "xa": "6dc85677c8c8.m4a",
+   "ab": "7335c0cb2ea2.m4a",
+   "xab": "cd7bcf4acb34.m4a"
+  },
+  {
+   "w": "suck",
+   "ipa": "/sʌk/",
+   "pos": "동사",
+   "ko": "(구어) 별로다, 최악이다",
+   "ex": [
+    "The weather sucks.",
+    "날씨가 최악이에요."
+   ],
+   "find": "sucks",
+   "i": 11,
+   "a": "971b00393fe1.m4a",
+   "xa": "bacdaf1fc141.m4a",
+   "ab": "bee8e5558377.m4a",
+   "xab": "337200d5290f.m4a"
+  },
+  {
+   "w": "homesick",
+   "ipa": "/ˈhoʊmsɪk/",
+   "pos": "형용사",
+   "ko": "향수병에 걸린",
+   "ex": [
+    "I was very homesick.",
+    "향수병이 아주 심했어요."
+   ],
+   "find": "homesick\\b",
+   "i": 12,
+   "a": "465129ae393c.m4a",
+   "xa": "b378d258b0ec.m4a",
+   "ab": "2c09aa7914f1.m4a",
+   "xab": "81bae5f9f162.m4a"
+  },
+  {
+   "w": "rural",
+   "ipa": "/ˈrʊrəl/",
+   "pos": "형용사",
+   "ko": "시골의",
+   "ex": [
+    "I'm from a kind of rural town.",
+    "저는 시골 마을 출신이에요."
+   ],
+   "i": 12,
+   "a": "3146f7e3e684.m4a",
+   "xa": "f1c84886b6ff.m4a",
+   "ab": "816ed8c1e2b5.m4a",
+   "xab": "bdacf57bf15f.m4a"
+  },
+  {
+   "w": "priority",
+   "ipa": "/praɪˈɔːrəti/",
+   "pos": "명사",
+   "ko": "우선순위",
+   "ex": [
+    "It's just not my priority.",
+    "그냥 저에겐 우선순위가 아니에요."
+   ],
+   "i": 15,
+   "a": "25a34e9ae843.m4a",
+   "xa": "23be77f409f5.m4a",
+   "ab": "7351563222cf.m4a",
+   "xab": "0582f38de0c2.m4a"
+  },
+  {
+   "w": "sense of community",
+   "ipa": "/sens əv kəˈmjuːnəti/",
+   "pos": "명사",
+   "ko": "공동체 의식",
+   "ex": [
+    "I guess a sense of community.",
+    "아마 공동체 의식이요."
+   ],
+   "find": "sense of community",
+   "i": 17,
+   "a": "df8a74ecee82.m4a",
+   "xa": "1310fa7f08be.m4a",
+   "ab": "179bbfcca892.m4a",
+   "xab": "e2177efed1d5.m4a"
+  },
+  {
+   "w": "accepting",
+   "ipa": "/əkˈseptɪŋ/",
+   "pos": "형용사",
+   "ko": "포용적인",
+   "ex": [
+    "We're very accepting.",
+    "우리는 아주 포용적이에요."
+   ],
+   "i": 18,
+   "a": "95c6afd0d939.m4a",
+   "xa": "bcdfdf69402b.m4a",
+   "ab": "acdf70893a3a.m4a",
+   "xab": "94d6adb6979d.m4a"
+  },
+  {
+   "w": "as opposed to",
+   "ipa": "/æz əˈpoʊzd tə/",
+   "pos": "숙어",
+   "ko": "~와는 대조적으로",
+   "ex": [
+    "Where my family's there, as opposed to a specific place.",
+    "특정 장소가 아니라 가족이 있는 곳이요."
+   ],
+   "find": "as opposed to",
+   "i": 24,
+   "a": "f3e5a6c864f2.m4a",
+   "xa": "f7c17f1491e6.m4a",
+   "ab": "1321efb98fdd.m4a",
+   "xab": "1557f4b154a7.m4a"
+  },
+  {
+   "w": "overcome",
+   "ipa": "/ˌoʊvərˈkʌm/",
+   "pos": "동사",
+   "ko": "극복하다",
+   "ex": [
+    "Their advice for overcoming homesickness.",
+    "향수병을 극복하는 그들의 조언이요."
+   ],
+   "find": "overcoming",
+   "i": 30,
+   "a": "f5acaa80e779.m4a",
+   "xa": "1a3786092841.m4a",
+   "ab": "491466cd48be.m4a",
+   "xab": "bb5050f10fd2.m4a"
+  }
+ ]
+}

@@ -1,0 +1,224 @@
+{
+ "videoId": "Ybvf_UknHEg",
+ "words": [
+  {
+   "w": "studio apartment",
+   "ipa": "/ˈstuːdioʊ əˈpɑːrtmənt/",
+   "pos": "명사",
+   "ko": "원룸",
+   "ex": [
+    "Some people pay more than $3,500 for a studio apartment.",
+    "어떤 사람들은 원룸에 3,500달러 넘게 내요."
+   ],
+   "find": "studio apartment",
+   "i": 0,
+   "a": "44db5de60ec7.m4a",
+   "xa": "951c2d495a41.m4a",
+   "ab": "94ce848fdc25.m4a",
+   "xab": "ae490e329348.m4a"
+  },
+  {
+   "w": "comfortably",
+   "ipa": "/ˈkʌmftərbli/",
+   "pos": "부사",
+   "ko": "넉넉하게, 편안하게",
+   "ex": [
+    "If you and I can live comfortably just like them.",
+    "우리도 그들처럼 넉넉하게 살 수 있는지요."
+   ],
+   "i": 1,
+   "a": "a7e0f003c959.m4a",
+   "xa": "d9cb88f4222d.m4a",
+   "ab": "f835d9d0c412.m4a",
+   "xab": "4ad15f0573f1.m4a"
+  },
+  {
+   "w": "major in",
+   "ipa": "/ˈmeɪdʒər ɪn/",
+   "pos": "구동사",
+   "ko": "~을 전공하다",
+   "ex": [
+    "I majored in computer science.",
+    "컴퓨터 공학을 전공했어요."
+   ],
+   "find": "majored in",
+   "i": 4,
+   "a": "24a1cc4ec38b.m4a",
+   "xa": "dc6f1cf33115.m4a",
+   "ab": "a0d403be4d43.m4a",
+   "xab": "e01a2ebcf171.m4a"
+  },
+  {
+   "w": "frugal",
+   "ipa": "/ˈfruːɡəl/",
+   "pos": "형용사",
+   "ko": "검소한, 알뜰한",
+   "ex": [
+    "I grew up very frugal.",
+    "저는 아주 검소하게 자랐어요."
+   ],
+   "i": 7,
+   "a": "655d6ea0dfe9.m4a",
+   "xa": "27886051d7fb.m4a",
+   "ab": "1df9b5a8bd7f.m4a",
+   "xab": "1247726ee319.m4a"
+  },
+  {
+   "w": "get by",
+   "ipa": "/ɡet baɪ/",
+   "pos": "구동사",
+   "ko": "그럭저럭 살아가다",
+   "ex": [
+    "You can definitely get by on like 40K.",
+    "4만 달러 정도로도 충분히 살 수 있어요."
+   ],
+   "find": "get by",
+   "i": 9,
+   "a": "c8982ef29a16.m4a",
+   "xa": "754a8b976c88.m4a",
+   "ab": "b526d8b0ebf9.m4a",
+   "xab": "fb74e997d7b1.m4a"
+  },
+  {
+   "w": "double income",
+   "ipa": "/ˈdʌbəl ˈɪnkʌm/",
+   "pos": "명사",
+   "ko": "맞벌이 수입",
+   "ex": [
+    "In New York City you need a double income.",
+    "뉴욕에서는 맞벌이가 필요해요."
+   ],
+   "find": "double income",
+   "i": 12,
+   "a": "9a8d3841e9d2.m4a",
+   "xa": "04dcd3aa3a1d.m4a",
+   "ab": "8f6301bc5a42.m4a",
+   "xab": "ea6b9187f31e.m4a"
+  },
+  {
+   "w": "accolade",
+   "ipa": "/ˈækəleɪd/",
+   "pos": "명사",
+   "ko": "칭찬, 찬사",
+   "ex": [
+    "If you're doing it for just the accolades, you're bound to be unhappy.",
+    "찬사만 바라고 한다면 불행해질 수밖에 없어요."
+   ],
+   "find": "accolades?",
+   "i": 17,
+   "a": "cb197243a3ce.m4a",
+   "xa": "3b66195a4ae1.m4a",
+   "ab": "4667757ccec5.m4a",
+   "xab": "4e3bf97c4a5b.m4a"
+  },
+  {
+   "w": "be bound to",
+   "ipa": "/bi baʊnd tə/",
+   "pos": "숙어",
+   "ko": "틀림없이 ~하게 되다",
+   "ex": [
+    "Then you're bound to be unhappy.",
+    "그러면 틀림없이 불행해져요."
+   ],
+   "find": "bound to",
+   "i": 17,
+   "a": "3474703b83ac.m4a",
+   "xa": "a827b780936a.m4a",
+   "ab": "7f4db62a5919.m4a",
+   "xab": "929b594f422f.m4a"
+  },
+  {
+   "w": "ballpark",
+   "ipa": "/ˈbɔːlpɑːrk/",
+   "pos": "명사",
+   "ko": "대략의 수치",
+   "ex": [
+    "Could you give us a ballpark?",
+    "대략적인 수치를 알려 줄 수 있어요?"
+   ],
+   "find": "ballpark|ballp\\b",
+   "i": 29,
+   "a": "8dcb34488f71.m4a",
+   "xa": "c13075741094.m4a",
+   "ab": "f4bc2eee79a4.m4a",
+   "xab": "7a5876ef930c.m4a"
+  },
+  {
+   "w": "immigrant",
+   "ipa": "/ˈɪmɪɡrənt/",
+   "pos": "명사",
+   "ko": "이민자",
+   "ex": [
+    "My dad is an immigrant from England.",
+    "우리 아빠는 영국에서 온 이민자예요."
+   ],
+   "i": 38,
+   "a": "f78cf8cd96c7.m4a",
+   "xa": "f3bf6feca69f.m4a",
+   "ab": "2dacd5364191.m4a",
+   "xab": "3d6b72a58d10.m4a"
+  },
+  {
+   "w": "commission",
+   "ipa": "/kəˈmɪʃən/",
+   "pos": "명사",
+   "ko": "수수료, 커미션",
+   "ex": [
+    "What you do is work on commission.",
+    "커미션을 받고 일하는 거예요."
+   ],
+   "i": 47,
+   "a": "96a04b391644.m4a",
+   "xa": "032a011534a6.m4a",
+   "ab": "53f7632acd33.m4a",
+   "xab": "e2f0483d5523.m4a"
+  },
+  {
+   "w": "odd job",
+   "ipa": "/ɑːd dʒɑːb/",
+   "pos": "명사",
+   "ko": "임시직, 잡일",
+   "ex": [
+    "You may have to take some odd jobs here and there.",
+    "여기저기서 임시직을 해야 할 수도 있어요."
+   ],
+   "find": "odd jobs?",
+   "i": 51,
+   "a": "2e902cfc9924.m4a",
+   "xa": "d5809ac6017d.m4a",
+   "ab": "3fb7fbd5c87c.m4a",
+   "xab": "fe23ac3f3e92.m4a"
+  },
+  {
+   "w": "cumbersome",
+   "ipa": "/ˈkʌmbərsəm/",
+   "pos": "형용사",
+   "ko": "번거롭고 힘든",
+   "ex": [
+    "Know that it's going to be very cumbersome.",
+    "아주 번거롭고 힘들 거라는 걸 알아 두세요."
+   ],
+   "i": 51,
+   "a": "d21ab30f2c0b.m4a",
+   "xa": "137b7706191d.m4a",
+   "ab": "3f818d543562.m4a",
+   "xab": "4641f46fc83f.m4a"
+  },
+  {
+   "w": "off the grid",
+   "ipa": "/ɔːf ðə ɡrɪd/",
+   "pos": "숙어",
+   "ko": "세상과 동떨어져, 온라인에 없는",
+   "ex": [
+    "I'm a bit off the grid.",
+    "저는 좀 세상과 떨어져 살아요."
+   ],
+   "find": "off the grid",
+   "i": 59,
+   "a": "bebe132a410e.m4a",
+   "xa": "8fc2dfc7b9a9.m4a",
+   "ab": "ef71b0c36f5a.m4a",
+   "xab": "8c6e64cc3a46.m4a"
+  }
+ ]
+}
