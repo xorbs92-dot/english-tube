@@ -3,415 +3,415 @@
  "title": "Speaking English: How to Talk to Strangers",
  "channel": "Rachel's English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 0.56,
    "e": 11.32,
    "en": "Sometimes you just have to talk to strangers, even if you’re an introvert and you hate talking to strangers. For example: Hi, I think you’re in my seat.",
-   "ko": ""
+   "ko": "가끔은 내성적이고 모르는 사람과 말하는 게 싫어도 낯선 사람에게 말을 걸어야 할 때가 있어요. 예를 들면: 안녕하세요, 제 자리에 앉으신 것 같아요."
   },
   {
    "s": 11.32,
    "e": 22.87,
    "en": "Today we’ll go over 6 mini conversations where you might need to approach a stranger, or a stranger might approach you, to study appropriate phrases and responses in English.",
-   "ko": ""
+   "ko": "오늘은 낯선 사람에게 다가가거나 낯선 사람이 다가올 수 있는 6가지 짧은 대화를 보면서 영어로 적절한 표현과 대답을 공부할게요."
   },
   {
    "s": 22.87,
    "e": 39.88,
    "en": "I’m Rachel and I’ve been teaching English and the American accent on YouTube for over 15 years. Check out RachelsEnglish.com/free to get my free course, The Top 3 Ways to Master the American Accent. It will change the way you speak and hear English.",
-   "ko": ""
+   "ko": "저는 레이첼이고 15년 넘게 유튜브에서 영어와 미국식 억양을 가르치고 있어요. RachelsEnglish.com/free에서 제 무료 강좌 '미국식 억양을 마스터하는 3가지 방법'을 받아 보세요. 영어로 말하고 듣는 방식이 바뀔 거예요."
   },
   {
    "s": 39.88,
    "e": 53.28,
    "en": "First, let’s look at that awkward moment where you've gotten to the plane, you find your seat, and someone is in it: Hi, I think you’re in my seat. Oh, 30E?",
-   "ko": ""
+   "ko": "먼저 비행기에 타서 자리를 찾았는데 누가 앉아 있는 어색한 순간을 볼게요. 안녕하세요, 제 자리에 앉으신 것 같아요. 아, 30E요?"
   },
   {
    "s": 53.28,
    "e": 56.84,
    "en": "You’re in 31E. Oh I’m so sorry.",
-   "ko": ""
+   "ko": "31E세요. 아, 정말 죄송해요."
   },
   {
    "s": 56.84,
    "e": 64.76,
    "en": "It’s not a problem. I can just sit in 30E since you’re already settled in and I’m travelling alone. Oh, are you sure?",
-   "ko": ""
+   "ko": "괜찮아요. 이미 자리 잡으셨고 저는 혼자 여행하니까 제가 그냥 30E에 앉을게요. 아, 정말 괜찮으세요?"
   },
   {
    "s": 64.76,
    "e": 69.08,
    "en": "Yeah, it’s all the same to me. Okay, thank you. Sorry about that.",
-   "ko": ""
+   "ko": "네, 저는 어디든 상관없어요. 알겠어요, 감사합니다. 죄송해요."
   },
   {
    "s": 69.08,
    "e": 72.92,
    "en": "Has this ever happened to you? One time I was in the wrong seat.",
-   "ko": ""
+   "ko": "이런 일 겪어 본 적 있나요? 저는 한 번 자리를 잘못 앉은 적이 있어요."
   },
   {
    "s": 72.92,
    "e": 84.36,
    "en": "I was in 7D even though my seat was completely different, something like 32 F, because the gate was D7 and I got mixed up.",
-   "ko": ""
+   "ko": "제 자리는 32F 같은 완전히 다른 자리였는데 7D에 앉았어요. 탑승구가 D7이라 헷갈렸거든요."
   },
   {
    "s": 84.36,
    "e": 88.36,
    "en": "In this conversation, I started with the word ‘hi’.",
-   "ko": ""
+   "ko": "이 대화에서 저는 'hi'로 시작했어요."
   },
   {
    "s": 88.36,
    "e": 102.68,
    "en": "Hi. If you need to get someone’s attention, a great way to do that is with the phrase ‘excuse me’. Excuse me, I think you’re in my seat. Even if you know someone is in your seat, it’s still polite to say ‘think’.",
-   "ko": ""
+   "ko": "Hi. 누군가의 주의를 끌어야 한다면 'excuse me'라는 표현이 아주 좋아요. Excuse me, I think you're in my seat. 누가 내 자리에 앉은 걸 확실히 알아도 'think'라고 하는 게 예의예요."
   },
   {
    "s": 102.68,
    "e": 104.56,
    "en": "I think you’re in my seat.",
-   "ko": ""
+   "ko": "I think you're in my seat."
   },
   {
    "s": 104.56,
    "e": 119.68,
    "en": "I think you’re in my seat. Notice I used the phrase ‘settled in’ It’s not a problem. I can just sit in 30E since you’re already settled in and I’m travelling alone. I use that when traveling, when I get to a hotel,",
-   "ko": ""
+   "ko": "I think you're in my seat. 제가 'settled in'이라는 표현을 쓴 걸 보세요. 괜찮아요. 이미 자리 잡으셨고 저는 혼자 여행하니까 제가 그냥 30E에 앉을게요. 저는 여행할 때 이 표현을 써요. 호텔에 도착하면"
   },
   {
    "s": 119.68,
    "e": 136.32,
    "en": "I settle in by unpacking some of my things. On a plane it means, this person already put all their things away. Maybe they have gotten out their book, maybe put on their headphones. They’ve settled in. If they were going to move it would take some time and be a little bit of a hassle",
-   "ko": ""
+   "ko": "짐을 좀 풀면서 자리를 잡아요(settle in). 비행기에서는 그 사람이 이미 짐을 다 정리했다는 뜻이에요. 책을 꺼냈거나 헤드폰을 썼을 수도 있죠. 자리를 잡은 거예요. 옮기려면 시간이 좀 걸리고 짐을 다 챙겨서"
   },
   {
    "s": 136.32,
    "e": 145.72,
    "en": "to gather everything up and move up a row. It’s not a problem. I can just sit in 30E since you’re already settled in and I’m travelling alone.",
-   "ko": ""
+   "ko": "한 줄 앞으로 가는 게 좀 번거로울 거예요. 괜찮아요. 이미 자리 잡으셨고 저는 혼자 여행하니까 제가 그냥 30E에 앉을게요."
   },
   {
    "s": 145.72,
    "e": 149.4,
    "en": "Oh, are you sure? Yeah, it’s all the same to me.",
-   "ko": ""
+   "ko": "아, 정말 괜찮으세요? 네, 저는 어디든 상관없어요."
   },
   {
    "s": 149.4,
    "e": 163.48,
    "en": "All the same to me is a phrase that means I don’t care one way or another. I don’t care if I sit in 30E or 31E, there is no difference in my experience, it’s all the same to me.",
-   "ko": ""
+   "ko": "'All the same to me'는 이러든 저러든 상관없다는 뜻의 표현이에요. 30E에 앉든 31E에 앉든 상관없고 제 경험엔 아무 차이가 없어요. 다 똑같아요."
   },
   {
    "s": 163.48,
    "e": 167.24,
    "en": "Oh, are you sure? Yeah, it’s all the same to me.",
-   "ko": ""
+   "ko": "아, 정말 괜찮으세요? 네, 저는 어디든 상관없어요."
   },
   {
    "s": 167.24,
    "e": 180.04,
    "en": "Okay, thank you. Sorry about that. Here’s another conversation you might have with a stranger, this time in an airport. Excuse me, hi, I missed the announcement. What did they say? They said the flight’s delayed.",
-   "ko": ""
+   "ko": "알겠어요, 감사합니다. 죄송해요. 이번엔 공항에서 낯선 사람과 나눌 수 있는 또 다른 대화예요. 실례합니다, 안녕하세요, 방송을 못 들었어요. 뭐라고 했나요? 비행기가 지연된대요."
   },
   {
    "s": 180.04,
    "e": 189.24,
    "en": "Oh really? Okay. Did they say how long? No, they said they need to get a couple more crew lined up, so they don’t know how long it will take.",
-   "ko": ""
+   "ko": "아, 정말요? 알겠어요. 얼마나 걸린다고 했나요? 아니요, 승무원이 몇 명 더 와야 해서 얼마나 걸릴지 모른대요."
   },
   {
    "s": 189.24,
    "e": 192.68,
    "en": "Ugh! Okay. So we’re just supposed to sit here at the gate?",
-   "ko": ""
+   "ko": "으! 알겠어요. 그럼 그냥 탑승구에 앉아 있어야 하는 거예요?"
   },
   {
    "s": 192.68,
    "e": 195.44,
    "en": "I guess. Okay, thanks!",
-   "ko": ""
+   "ko": "그런 것 같아요. 알겠어요, 고마워요!"
   },
   {
    "s": 195.44,
    "e": 200.68,
    "en": "To get someone’s attention, starting with excuse me and hi.",
-   "ko": ""
+   "ko": "누군가의 주의를 끌 때는 excuse me와 hi로 시작해요."
   },
   {
    "s": 200.68,
    "e": 204.6,
    "en": "Excuse me, hi, I missed the announcement. What did they say?",
-   "ko": ""
+   "ko": "Excuse me, hi, I missed the announcement. What did they say?"
   },
   {
    "s": 204.6,
    "e": 207.45,
    "en": "Notice the intonation of the questions.",
-   "ko": ""
+   "ko": "질문의 억양을 보세요."
   },
   {
    "s": 207.45,
    "e": 219.4,
    "en": "If it’s a yes/no question, the intonation will almost always go up. That’s polite. Did they say how long?",
-   "ko": ""
+   "ko": "예/아니요 질문이면 억양은 거의 항상 올라가요. 그게 예의 바른 거예요. Did they say how long?"
   },
   {
    "s": 219.4,
    "e": 223.88,
    "en": "Long, going up. There’s a second example of this.",
-   "ko": ""
+   "ko": "Long, 올라가요. 두 번째 예도 있어요."
   },
   {
    "s": 223.88,
    "e": 227.56,
    "en": "Ugh! Okay. So we’re just supposed to sit here at the gate?",
-   "ko": ""
+   "ko": "으! 알겠어요. So we're just supposed to sit here at the gate?"
   },
   {
    "s": 227.56,
    "e": 242.48,
    "en": "Gate, going up. If you make your intonation go down for yes/no questions, it sounds like you’re annoyed and could be considered a little rude. So we’re just supposed to stay here at the gate.",
-   "ko": ""
+   "ko": "Gate, 올라가요. 예/아니요 질문에서 억양을 내리면 짜증 난 것처럼 들리고 좀 무례하게 여겨질 수 있어요. So we're just supposed to stay here at the gate."
   },
   {
    "s": 242.48,
    "e": 257.76,
    "en": "So we’re just supposed to stay here at the gate? Intonation going up, a little bit more of a friendly attitude. Let’s look at another situation where you might have a conversation with a stranger. This happened to me recently on the subway in NYC.",
-   "ko": ""
+   "ko": "So we're just supposed to stay here at the gate? 억양이 올라가면 좀 더 친근한 태도로 들려요. 낯선 사람과 대화할 수 있는 다른 상황을 볼게요. 이건 최근 뉴욕 지하철에서 저한테 실제로 있었던 일이에요."
   },
   {
    "s": 257.76,
    "e": 261.72,
    "en": "Excuse me, do you know where I should get off for Nassau street?",
-   "ko": ""
+   "ko": "실례합니다, 나소 스트리트에 가려면 어디서 내려야 하는지 아세요?"
   },
   {
    "s": 261.72,
    "e": 267.22,
    "en": "Um, no sorry I’m not very familiar with Lower Manhattan, but I can look it up on my phone if you want.",
-   "ko": ""
+   "ko": "음, 아니요 죄송해요. 로어 맨해튼은 잘 몰라서요. 원하시면 휴대폰으로 찾아봐 드릴게요."
   },
   {
    "s": 267.22,
    "e": 270.32,
    "en": "All I know is that I’m looking for Nassau street.",
-   "ko": ""
+   "ko": "제가 아는 건 나소 스트리트를 찾는다는 것뿐이에요."
   },
   {
    "s": 270.32,
    "e": 279.92,
    "en": "Okay, that looks like it runs north-south just south of City Hall Park. So, I would get off at City Hall. And just walk south on it until you find what you’re looking for.",
-   "ko": ""
+   "ko": "좋아요, 시청 공원 바로 남쪽에서 남북으로 뻗어 있는 것 같네요. 그러니까 저라면 시티 홀에서 내릴 거예요. 그리고 찾는 곳이 나올 때까지 그 길을 따라 남쪽으로 걸으세요."
   },
   {
    "s": 279.92,
    "e": 283.36,
    "en": "It looks like it just to the east, at the bottom of the park.",
-   "ko": ""
+   "ko": "공원 아래쪽, 바로 동쪽에 있는 것 같아요."
   },
   {
    "s": 283.36,
    "e": 287.48,
    "en": "Okay. Do you know how many stops that is? Yeah, it’s in three stops.",
-   "ko": ""
+   "ko": "알겠어요. 몇 정거장인지 아세요? 네, 세 정거장이에요."
   },
   {
    "s": 287.48,
    "e": 290.56,
    "en": "Thank you so much! You’re welcome!",
-   "ko": ""
+   "ko": "정말 고마워요! 천만에요!"
   },
   {
    "s": 290.56,
    "e": 304.72,
    "en": "Directions. A common conversation you might have to have with a stranger, even in the days of smartphones. North, south, these directions can be tricky ending in the TH. Remember to let",
-   "ko": ""
+   "ko": "길 안내. 스마트폰 시대에도 낯선 사람과 흔히 나누게 되는 대화예요. North, south, 이런 방향은 TH로 끝나서 까다로울 수 있어요."
   },
   {
    "s": 304.72,
    "e": 308.06,
    "en": "your tongue come through your teeth, just the tip.",
-   "ko": ""
+   "ko": "혀끝만 이 사이로 살짝 나오게 하는 걸 기억하세요."
   },
   {
    "s": 309.3,
    "e": 314.85,
    "en": "It might take some practice for that movement to become natural, so just practice a lot.",
-   "ko": ""
+   "ko": "그 움직임이 자연스러워지려면 연습이 좀 필요할 수 있으니 많이 연습하세요."
   },
   {
    "s": 314.85,
    "e": 327.4,
    "en": "North, th, th, th, south, th, th, th. A little slow, repetitive practice with tricky words will make them so much easier to pronounce.",
-   "ko": ""
+   "ko": "North, th, th, th, south, th, th, th. 까다로운 단어를 조금 천천히 반복 연습하면 훨씬 쉽게 발음할 수 있어요."
   },
   {
    "s": 327.4,
    "e": 338.92,
    "en": "Have you ever been somewhere and seen a stranger with something you really liked or wanted? Like, on a hot day. They have the best-looking ice cream cone.",
-   "ko": ""
+   "ko": "어딘가에서 낯선 사람이 정말 좋아 보이거나 갖고 싶은 걸 들고 있는 걸 본 적 있나요? 예를 들어 더운 날 엄청 맛있어 보이는 아이스크림콘을 들고 있다든가요."
   },
   {
    "s": 338.92,
    "e": 342.14,
    "en": "Excuse me! Where did you get that ice cream?",
-   "ko": ""
+   "ko": "실례합니다! 그 아이스크림 어디서 사셨어요?"
   },
   {
    "s": 342.14,
    "e": 345.36,
    "en": "Oh! Just down in the next block at Weckerly’s.",
-   "ko": ""
+   "ko": "아! 바로 다음 블록에 있는 웨컬리스요."
   },
   {
    "s": 345.36,
    "e": 349.68,
    "en": "There is a really long line though. Oh really? Like how long?",
-   "ko": ""
+   "ko": "그런데 줄이 정말 길어요. 아 정말요? 얼마나요?"
   },
   {
    "s": 349.68,
    "e": 357.52,
    "en": "It’s like 10 people long but there’s only one person working and she’s new, so it’s king of slow. Oh, okay. How good is it?",
-   "ko": ""
+   "ko": "한 10명 정도인데 직원이 한 명뿐이고 새로 온 분이라 좀 느려요. 아, 그렇군요. 얼마나 맛있어요?"
   },
   {
    "s": 357.52,
    "e": 365.08,
    "en": "Is it worth it? Honestly, yeah! If you’ve got time to wait, it’s worth it. Okay, thanks!",
-   "ko": ""
+   "ko": "기다릴 만해요(worth it)? 솔직히, 네! 기다릴 시간이 있다면 그럴 만해요. 알겠어요, 고마워요!"
   },
   {
    "s": 365.08,
    "e": 382.2,
    "en": "Is it worth it? Worth, just like north and south, ending with that TH which can be tricky so just practice it. Worth, th, th, th. We use worth with value. For example, my grandmother’s ring is worth",
-   "ko": ""
+   "ko": "Is it worth it? Worth는 north, south처럼 까다로운 TH로 끝나니까 연습하세요. Worth, th, th, th. worth는 가치를 말할 때 써요. 예를 들어 우리 할머니 반지는"
   },
   {
    "s": 382.2,
    "e": 396.88,
    "en": "2,000 dollars. But we also use it with time and effort. Is something worth the time and effort it will take to get it? Is this ice cream good enough to wait in a long line for? Is it worth it?",
-   "ko": ""
+   "ko": "2,000달러짜리예요. 그런데 시간과 노력에도 써요. 그걸 얻는 데 드는 시간과 노력만큼 가치가 있나? 이 아이스크림이 긴 줄을 설 만큼 맛있나? 그럴 만한가?"
   },
   {
    "s": 396.88,
    "e": 412.76,
    "en": "How good is it? Is it worth it? Honestly? Yeah. If you’ve got time to wait, it’s worth it. Now, let’s say you're somewhere, and you see someone get hurt. You really hate talking to strangers, but you can’t just ignore this.",
-   "ko": ""
+   "ko": "How good is it? Is it worth it? 솔직히요? 네. 기다릴 시간이 있다면 그럴 만해요. 이제 어딘가에서 누가 다치는 걸 봤다고 해 봐요. 낯선 사람과 말하는 게 정말 싫어도 그냥 모른 척할 순 없죠."
   },
   {
    "s": 413.96,
    "e": 418.52,
    "en": "Oh my gosh, are you okay? Yeah, I think I’m alright.",
-   "ko": ""
+   "ko": "세상에, 괜찮으세요? 네, 괜찮은 것 같아요."
   },
   {
    "s": 418.52,
    "e": 424.24,
    "en": "Honestly, I almost slipped there too, they’ve got to put some kind of better grip on this floor.",
-   "ko": ""
+   "ko": "솔직히 저도 저기서 미끄러질 뻔했어요. 바닥에 미끄럼 방지 같은 걸 좀 해야겠어요."
   },
   {
    "s": 424.24,
    "e": 430.28,
    "en": "Yeah, seriously. I didn’t even feel myself slip, I was just on the ground before I knew it.",
-   "ko": ""
+   "ko": "네, 진짜요. 미끄러지는 느낌도 없었는데 정신 차려 보니 바닥에 있었어요."
   },
   {
    "s": 430.28,
    "e": 434.92,
    "en": "Someone could really get hurt. Yeah, well I’m glad you weren’t.",
-   "ko": ""
+   "ko": "누가 정말 다칠 수도 있겠어요. 네, 그래도 안 다치셔서 다행이에요."
   },
   {
    "s": 434.92,
    "e": 440.08,
    "en": "Thanks, have a good day! Are you okay? Are you alright?",
-   "ko": ""
+   "ko": "고마워요, 좋은 하루 보내세요! Are you okay? Are you alright?"
   },
   {
    "s": 440.08,
    "e": 449.12,
    "en": "This is what you can ask when someone may have gotten hurt. In this conversation, luckily, the person was fine. What happens if they’re not?",
-   "ko": ""
+   "ko": "누가 다쳤을 수도 있을 때 이렇게 물어볼 수 있어요. 이 대화에서는 다행히 그 사람이 괜찮았어요. 괜찮지 않다면 어떨까요?"
   },
   {
    "s": 451.2,
    "e": 457.24,
    "en": "Are you alright? Oh my God! No, I think I’m really hurt. My ankle.",
-   "ko": ""
+   "ko": "괜찮으세요? 세상에! 아니요, 정말 다친 것 같아요. 발목이요."
   },
   {
    "s": 457.24,
    "e": 460.56,
    "en": "Let me help you to get a place to sit. Thank you!",
-   "ko": ""
+   "ko": "앉을 곳으로 가게 도와드릴게요. 고마워요!"
   },
   {
    "s": 460.56,
    "e": 464.56,
    "en": "Do you want me to call an ambulance? Or is there someone I can call for you?",
-   "ko": ""
+   "ko": "구급차 불러 드릴까요? 아니면 대신 연락해 드릴 사람이 있나요?"
   },
   {
    "s": 464.56,
    "e": 469.16,
    "en": "That’s okay, thank you. I can call my husband at home and he can come pick me up.",
-   "ko": ""
+   "ko": "괜찮아요, 고마워요. 집에 있는 남편한테 전화하면 데리러 올 거예요."
   },
   {
    "s": 469.16,
    "e": 472.0,
    "en": "Okay, I’ll just wait with you until he gets here.",
-   "ko": ""
+   "ko": "알겠어요, 남편분 오실 때까지 같이 기다릴게요."
   },
   {
    "s": 472.0,
    "e": 483.2,
    "en": "Thank you, that’s so kind. Depending on the emergency, you’ll know what to do. Have you ever been in public and seen someone get hurt? How did you help them?",
-   "ko": ""
+   "ko": "고마워요, 정말 친절하시네요. 응급 상황에 따라 뭘 해야 할지 알게 될 거예요. 사람들 앞에서 누가 다치는 걸 본 적 있나요? 어떻게 도와줬나요?"
   },
   {
    "s": 483.2,
    "e": 488.4,
    "en": "One time I was running on a trail and someone needed CPR, so I gave it to him.",
-   "ko": ""
+   "ko": "한번은 산책로를 달리고 있었는데 누가 심폐소생술이 필요해서 제가 해 줬어요."
   },
   {
    "s": 488.4,
    "e": 497.84,
    "en": "It was pretty scary and intense. What are other scenarios you can imagine when you might have to have a short conversation with a stranger in English?",
-   "ko": ""
+   "ko": "꽤 무섭고 긴박했어요. 영어로 낯선 사람과 짧은 대화를 나눠야 할 만한 다른 상황엔 뭐가 있을까요?"
   },
   {
    "s": 497.84,
    "e": 501.56,
    "en": "Let me know in the comments so I can make another video for you.",
-   "ko": ""
+   "ko": "댓글로 알려 주시면 그걸로 영상을 또 만들게요."
   },
   {
    "s": 501.56,
    "e": 517.88,
    "en": "Don’t forget to visit RachelsEnglish.com/free for my free course on the American accent that will give you some real training to sound more natural speaking American English. Keep your learning going now with this video and don’t forget to subscribe with notifications on,",
-   "ko": ""
+   "ko": "RachelsEnglish.com/free에서 미국식 억양 무료 강좌를 받는 거 잊지 마세요. 미국 영어를 더 자연스럽게 말하도록 제대로 훈련해 줄 거예요. 이 영상으로 계속 공부하시고, 알림 설정과 함께 구독도 잊지 마세요."
   },
   {
    "s": 517.88,
    "e": 519.78,
    "en": "I love being your English teacher.",
-   "ko": ""
+   "ko": "여러분의 영어 선생님이 되는 게 정말 좋아요."
   },
   {
    "s": 519.78,
    "e": 523.6,
    "en": "That’s it and thanks so much for using Rachel’s English.",
-   "ko": ""
+   "ko": "여기까지예요. 레이첼스 잉글리시를 이용해 주셔서 정말 고마워요."
   }
  ]
 }

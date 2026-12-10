@@ -1335,7 +1335,7 @@
      "channel": "Rachel's English",
      "duration": null,
      "sentences": 179,
-     "ko": "none"
+     "ko": "claude"
     },
     {
      "videoId": "m3g51xfopIE",
@@ -1359,7 +1359,7 @@
      "channel": "Rachel's English",
      "duration": null,
      "sentences": 118,
-     "ko": "none"
+     "ko": "claude"
     },
     {
      "videoId": "-i7-DDAW-ok",
@@ -1391,7 +1391,7 @@
      "channel": "Rachel's English",
      "duration": null,
      "sentences": 68,
-     "ko": "none"
+     "ko": "claude"
     },
     {
      "videoId": "9h4tbY4pnrI",
@@ -1407,7 +1407,7 @@
      "channel": "Rachel's English",
      "duration": null,
      "sentences": 66,
-     "ko": "none"
+     "ko": "claude"
     },
     {
      "videoId": "b0oxCf178HI",
@@ -1415,7 +1415,7 @@
      "channel": "Rachel's English",
      "duration": null,
      "sentences": 65,
-     "ko": "none"
+     "ko": "claude"
     }
    ]
   }
