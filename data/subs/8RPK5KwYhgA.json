@@ -1,0 +1,243 @@
+{
+ "videoId": "8RPK5KwYhgA",
+ "title": "What if you didn’t brush your teeth for a year? - Justin Merritt",
+ "channel": "TED-Ed",
+ "enSource": "manual",
+ "koSource": "youtube-ko",
+ "sentences": [
+  {
+   "s": 6.88,
+   "e": 13.05,
+   "en": "10 out of 10 dentists agree that you should brush twice and floss once every day.",
+   "ko": "치과의사는 열이면 열 모두가 하루에 두 번 양치하고 치실을 한 번 사용하라고 권합니다."
+  },
+  {
+   "s": 13.13,
+   "e": 15.05,
+   "en": "But what if you just... didn’t?",
+   "ko": "그런데 하지 않는다면 어떨까요?"
+  },
+  {
+   "s": 15.34,
+   "e": 18.89,
+   "en": "What would happen if you stopped doing any oral hygiene?",
+   "ko": "구강 관리를 아예 중단하면 어떻게 될까요?"
+  },
+  {
+   "s": 18.89,
+   "e": 21.85,
+   "en": "And how long would it take for your mouth to get messy?",
+   "ko": "또 입안 상태가 나빠지기까지는 얼마나 걸릴까요?"
+  },
+  {
+   "s": 22.18,
+   "e": 25.4,
+   "en": "Let’s start with the last day you do brush and floss.",
+   "ko": "양치와 치실을 그만둔 날부터 살펴보죠."
+  },
+  {
+   "s": 25.61,
+   "e": 29.15,
+   "en": "This routine doesn't actually clean your mouth completely.",
+   "ko": "사실 이렇게 관리해도 입안이 완전히 깨끗해지는 건 아닙니다."
+  },
+  {
+   "s": 29.27,
+   "e": 34.49,
+   "en": "Rather, you’re maintaining a delicate balance between hundreds of microbial species.",
+   "ko": "그보다는 미생물 수백 종 사이에서 미묘한 균형을 유지하고 있죠."
+  },
+  {
+   "s": 34.61,
+   "e": 42.33,
+   "en": "At any given time, most of these microorganisms fit into one of two groups: commensals and pathobionts.",
+   "ko": "어느 시점이든 이 미생물은 대부분 두 부류로 나뉩니다. 바로 공생균과 잠재적 유해균이죠."
+  },
+  {
+   "s": 42.66,
+   "e": 46.08,
+   "en": "High quantities of commensals are good for oral health.",
+   "ko": "공생균이 풍부하면 구강 건강에 좋습니다."
+  },
+  {
+   "s": 46.29,
+   "e": 55.47,
+   "en": "They minimize inflammation, protect our mouths from harmful foreign microbes, and produce ammonia, which neutralizes tooth-decaying acids.",
+   "ko": "염증을 줄이고 해로운 외부 미생물로부터 입안을 보호하며 암모니아를 생성하여 치아를 부식하는 산을 중화합니다."
+  },
+  {
+   "s": 55.93,
+   "e": 60.77,
+   "en": "Meanwhile, an abundance of pathobionts is bad for oral health.",
+   "ko": "반면 잠재적 유해균이 많아지면 구강 건강에 좋지 않죠."
+  },
+  {
+   "s": 60.97,
+   "e": 70.82,
+   "en": "Sugar-eating varieties produce acid that damages the mouths’ tissues, and meat-eating varieties thrive on the debris inflammation creates.",
+   "ko": "당분을 먹고 사는 균은 입안 조직을 손상하는 산을 만들고 육류를 먹고 사는 균은 염증 잔해를 먹이 삼아 번성합니다."
+  },
+  {
+   "s": 71.15,
+   "e": 80.41,
+   "en": "Thorough brushing and flossing remove members of both groups, but commensals can proliferate faster, so they tend to bounce back quicker.",
+   "ko": "꼼꼼하게 양치하고 치실을 사용하면 양쪽 부류의 균이 제거되지만 공생균의 증식 속도가 더 빨라서 대체로 더 빠르게 이전 수준으로 돌아가죠."
+  },
+  {
+   "s": 80.66,
+   "e": 87.21,
+   "en": "This means daily oral hygiene keeps your commensal population higher than your pathobiont population.",
+   "ko": "즉 매일 구강 관리를 하면 공생균이 잠재적 유해균보다 많아집니다."
+  },
+  {
+   "s": 87.46,
+   "e": 96.05,
+   "en": "Most oral disease is the result of this balance being disrupted, and that happens pretty quickly once you stop brushing and flossing.",
+   "ko": "구강 질환 대부분은 이러한 균형이 깨져서 생기며 양치와 치실 사용을 중단하면 이런 변화가 꽤 빠르게 일어납니다."
+  },
+  {
+   "s": 96.55,
+   "e": 101.64,
+   "en": "For the first 72 hours, the most notable side effect is supremely bad breath.",
+   "ko": "처음 사흘 동안 가장 두드러지는 증상은 지독한 입냄새입니다."
+  },
+  {
+   "s": 101.72,
+   "e": 109.31,
+   "en": "But by day four, hordes of pathobionts have coated most of your teeth in a sticky film called dental plaque.",
+   "ko": "그런데 나흘째가 되면 잠재적 유해균이 치아 대부분을 치태라는 끈적한 막으로 뒤덮죠."
+  },
+  {
+   "s": 109.48,
+   "e": 119.99,
+   "en": "Over the following days, the plaque triggers an immune response that causes your gums to bleed and inflame— an uncomfortable condition known as gingivitis.",
+   "ko": "그 후 며칠 동안 치태가 면역 반응을 일으켜 잇몸에서 피가 나고 염증이 생깁니다. 이처럼 불편한 상태를 치은염이라고 하죠."
+  },
+  {
+   "s": 120.24,
+   "e": 130.92,
+   "en": "After a month, your booming pathobiont population may be releasing enough acid byproducts to break down enamel and begin causing cavities.",
+   "ko": "한 달쯤 지나면 잠재적 유해균이 크게 늘어나 법랑질을 손상하고 충치를 일으킬 만큼 많은 산성 부산물을 내뿜을 수 있습니다."
+  },
+  {
+   "s": 131.59,
+   "e": 136.55,
+   "en": "But the bigger problem is that your pathobionts far outnumber your commensals.",
+   "ko": "하지만 더 큰 문제는 잠재적 유해균이 공생균보다 훨씬 많다는 것이죠."
+  },
+  {
+   "s": 136.76,
+   "e": 146.18,
+   "en": "Since both microbe communities grow at an exponential rate, even if you started brushing again, pathobionts would always have a numerical advantage.",
+   "ko": "두 미생물 집단 모두 기하급수적으로 증식하기 때문에 양치를 다시 시작하더라도 잠재적 유해균이 여전히 우세합니다."
+  },
+  {
+   "s": 146.35,
+   "e": 158.2,
+   "en": "Researchers are investigating ways to add commensals back into the microbiome, but currently there’s no way to remodel a mouth that’s been overcome by pathobionts.",
+   "ko": "연구자들이 구강 미생물군에 공생균을 다시 보충할 방법을 찾고 있지만 잠재적 유해균이 장악한 구강 환경을 바꿀 방법은 아직 없습니다."
+  },
+  {
+   "s": 158.49,
+   "e": 162.41,
+   "en": "In this new world order, pathobionts divide and conquer.",
+   "ko": "이 새로운 환경에서 잠재적 유해균은 세력을 넓힙니다."
+  },
+  {
+   "s": 162.49,
+   "e": 171.08,
+   "en": "Some pump out acids that dissolve the minerals in your teeth and drive dental decay, making them sensitive to pressure and temperature.",
+   "ko": "일부는 산을 분비하는데 치아의 무기질을 녹이고 충치를 유발합니다. 그 결과 치아가 압력이나 온도 변화에 민감해지죠."
+  },
+  {
+   "s": 171.5,
+   "e": 178.67,
+   "en": "Others lead the gums to swell and recede, creating gaps that get colonized by yet more plaque.",
+   "ko": "다른 균은 잇몸에 염증을 일으켜 붓고 내려앉게 하며 그렇게 생긴 틈에 치태가 더 많이 쌓입니다."
+  },
+  {
+   "s": 178.84,
+   "e": 190.6,
+   "en": "Over the following months, this cycle breaks down the gum’s soft tissues, advancing your gingivitis into first stage periodontitis— a painful infection of the gums.",
+   "ko": "그 후 몇 달 동안 이런 악순환이 잇몸의 연조직을 손상하고 치은염을 초기 치주염으로 악화시킵니다. 잇몸 통증을 유발하는 감염성 질환이죠."
+  },
+  {
+   "s": 191.02,
+   "e": 197.74,
+   "en": "This loose gum tissue feeds the meat-eating pathobionts, perpetuating their cycle of destruction.",
+   "ko": "손상된 잇몸 조직은 육류를 먹는 잠재적 유해균의 먹이가 되어 파괴적인 악순환을 지속시킵니다."
+  },
+  {
+   "s": 197.74,
+   "e": 202.07,
+   "en": "But the food you add to this environment also has a huge impact.",
+   "ko": "그런데 어떤 음식을 먹느냐도 구강 환경에 큰 영향을 미칩니다."
+  },
+  {
+   "s": 202.24,
+   "e": 213.71,
+   "en": "The more sugar a diet contains, the more acid-producing pathobionts it supports— all of which release destructive waste that further inhibits the growth of commensals.",
+   "ko": "식단에 당분이 많을수록 산을 생성하는 잠재적 유해균이 늘어나고 이 모든 균이 해로운 부산물을 방출해 공생균의 증식을 더욱 억제합니다."
+  },
+  {
+   "s": 214.04,
+   "e": 223.55,
+   "en": "After roughly a year without brushing, your gums have been inflamed so long that the body’s immune response starts impacting the underlying bone.",
+   "ko": "양치를 하지 않은 지 약 1년이 지나면 잇몸 염증이 너무 오래 지속되어 면역 반응이 잇몸 아래 뼈에도 영향을 주죠."
+  },
+  {
+   "s": 223.76,
+   "e": 234.31,
+   "en": "This process, called alveolar bone resorption, makes the jawbone recede and weakens the scaffolding holding your teeth, leaving them to wobble and fall out.",
+   "ko": "이러한 과정을 치조골 흡수라고 하는데 잇몸뼈가 줄면서 치아 지지 구조가 약해져 치아가 흔들리고 빠지게 됩니다."
+  },
+  {
+   "s": 234.52,
+   "e": 241.4,
+   "en": "This kind of tooth and bone damage is permanent, but tooth loss isn't the end of this unhygienic journey.",
+   "ko": "이런 치아와 뼈의 손상은 영구적이죠. 하지만 치아를 잃는 것으로 위생 문제가 끝나는 건 아닙니다."
+  },
+  {
+   "s": 241.95,
+   "e": 252.12,
+   "en": "In this advanced stage of periodontitis, areas of injured tissue have formed below the gum line that give pathobionts access to your bloodstream.",
+   "ko": "치주염이 이 단계까지 진행되면 잇몸 아래에 손상된 조직이 생겨 잠재적 유해균이 혈류로 침투할 수 있게 되죠."
+  },
+  {
+   "s": 252.58,
+   "e": 262.68,
+   "en": "From here, these bacteria can worsen health conditions throughout the body, including cardiovascular disease, kidney disease, diabetes, and arthritis.",
+   "ko": "이를 통해 세균이 전신 건강을 악화시켜 심혈관 질환, 신장 질환, 당뇨병, 관절염으로 이어질 수 있습니다."
+  },
+  {
+   "s": 262.88,
+   "e": 272.02,
+   "en": "In some cases, they can even exacerbate neurodegenerative diseases like Alzheimer’s and accelerate the growth of malignant tumors.",
+   "ko": "때에 따라서는 알츠하이머 병 같은 신경퇴행성 질환까지 악화시키고 악성 종양의 성장을 촉진할 수도 있죠."
+  },
+  {
+   "s": 272.31,
+   "e": 275.94,
+   "en": "Thankfully, there’s a simple way to avoid this grim outcome.",
+   "ko": "다행히 이런 끔찍한 결말을 피할 쉬운 방법이 있습니다."
+  },
+  {
+   "s": 276.19,
+   "e": 289.16,
+   "en": "If you picked up these tools 2 or 3 weeks into our unhygienic experiment, you could have fully reversed the early stages of gingivitis and tooth decay and avoided all the permanent damage that followed.",
+   "ko": "실험을 시작한 지 2~3주쯤 됐을 때 다시 양치를 하고 치실을 사용했다면 초기 치은염과 충치를 완전히 되돌리고 앞으로 생길 영구적인 손상을 모두 막을 수 있었을 겁니다."
+  },
+  {
+   "s": 289.54,
+   "e": 302.84,
+   "en": "Better yet, brushing with even coverage for two minutes at a time will help your teeth make the most of your toothpaste’s fluoride, which replaces some of your exposed enamel with acid-resistant fluorine atoms.",
+   "ko": "더 좋은 방법은 한 번에 2분씩 치아 전체를 골고루 닦는 것입니다. 그러면 치약의 불소가 치아에 더 잘 작용해 노출된 법랑질 일부를 산에 강한 불소 원자로 대체해 주죠."
+  },
+  {
+   "s": 303.17,
+   "e": 309.56,
+   "en": "So remember, brushing for two minutes twice a day will keep the pathobionts at bay.",
+   "ko": "그러니 하루 두 번 2분씩 양치하여 잠재적 유해균이 증식하지 못하게 하세요."
+  }
+ ]
+}

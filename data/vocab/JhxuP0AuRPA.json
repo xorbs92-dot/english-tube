@@ -1,0 +1,207 @@
+{
+ "videoId": "JhxuP0AuRPA",
+ "words": [
+  {
+   "w": "loophole",
+   "ipa": "/ˈluːphoʊl/",
+   "pos": "명사",
+   "ko": "(법의) 허점",
+   "ex": [
+    "He found a loophole in the rules.",
+    "그는 규정의 허점을 찾아냈어요."
+   ],
+   "i": 2,
+   "a": "95ff6d15dfd1.m4a",
+   "xa": "6a505543af36.m4a",
+   "ab": "a93b19d51ac9.m4a",
+   "xab": "cd2baf6f484c.m4a"
+  },
+  {
+   "w": "forged",
+   "ipa": "/fɔːrdʒd/",
+   "pos": "형용사",
+   "ko": "위조된",
+   "ex": [
+    "He was caught with a forged passport.",
+    "그는 위조 여권을 갖고 있다가 잡혔어요."
+   ],
+   "i": 2,
+   "a": "a2ec33811c8b.m4a",
+   "xa": "cae0591b94db.m4a",
+   "ab": "d3d38ea9aa8d.m4a",
+   "xab": "b00f96c60fa2.m4a"
+  },
+  {
+   "w": "smuggle",
+   "ipa": "/ˈsmʌɡəl/",
+   "pos": "동사",
+   "ko": "밀수하다, 몰래 들여보내다",
+   "ex": [
+    "They smuggled letters into the prison.",
+    "그들은 감옥에 편지를 몰래 들여보냈어요."
+   ],
+   "find": "smuggl(e|ing)",
+   "i": 2,
+   "a": "fb54d1ccbd6b.m4a",
+   "xa": "04c1d13cabf7.m4a",
+   "ab": "7d1b269f80eb.m4a",
+   "xab": "50133eef793a.m4a"
+  },
+  {
+   "w": "the difference between life and death",
+   "ipa": "/ðə ˈdɪfrəns bɪˈtwiːn laɪf ən deθ/",
+   "pos": "숙어",
+   "ko": "생사를 가르는 것",
+   "ex": [
+    "Wearing a seatbelt can mean the difference between life and death.",
+    "안전벨트는 생사를 가를 수 있어요."
+   ],
+   "find": "difference between life and death",
+   "i": 3,
+   "a": "8b9be1108028.m4a",
+   "xa": "4679f3bf2cc6.m4a",
+   "ab": "8b157255d3a5.m4a",
+   "xab": "aafc987f7c87.m4a"
+  },
+  {
+   "w": "relatively",
+   "ipa": "/ˈrelətɪvli/",
+   "pos": "부사",
+   "ko": "비교적",
+   "ex": [
+    "The test was relatively easy.",
+    "시험이 비교적 쉬웠어요."
+   ],
+   "i": 4,
+   "a": "63df1f7575cf.m4a",
+   "xa": "d9faa55f34f8.m4a",
+   "ab": "5a5b6bd67a87.m4a",
+   "xab": "3bdacfbbf79a.m4a"
+  },
+  {
+   "w": "border",
+   "ipa": "/ˈbɔːrdər/",
+   "pos": "명사",
+   "ko": "국경",
+   "ex": [
+    "We crossed the border into Canada.",
+    "우리는 국경을 넘어 캐나다로 갔어요."
+   ],
+   "find": "borders?",
+   "i": 7,
+   "a": "18602ce0c52f.m4a",
+   "xa": "f46db8b8e5e3.m4a",
+   "ab": "e2c382897054.m4a",
+   "xab": "c4156706f5ee.m4a"
+  },
+  {
+   "w": "break out",
+   "ipa": "/breɪk aʊt/",
+   "pos": "동사구",
+   "ko": "(전쟁 등이) 발발하다",
+   "ex": [
+    "War broke out in 1914.",
+    "1914년에 전쟁이 일어났어요."
+   ],
+   "find": "broke out",
+   "i": 8,
+   "a": "28b698ba7f41.m4a",
+   "xa": "bc879631e02c.m4a",
+   "ab": "848453b2d2fe.m4a",
+   "xab": "8267cbf426d2.m4a"
+  },
+  {
+   "w": "deter",
+   "ipa": "/dɪˈtɜːr/",
+   "pos": "동사",
+   "ko": "막다, 단념시키다",
+   "ex": [
+    "Cameras deter thieves.",
+    "카메라는 도둑을 막아요."
+   ],
+   "i": 10,
+   "a": "00a74f0bc3cc.m4a",
+   "xa": "fc147c8994bd.m4a",
+   "ab": "fa9f9eb51289.m4a",
+   "xab": "df7e9a48ab9d.m4a"
+  },
+  {
+   "w": "checkpoint",
+   "ipa": "/ˈtʃekpɔɪnt/",
+   "pos": "명사",
+   "ko": "검문소",
+   "ex": [
+    "We stopped at a police checkpoint.",
+    "경찰 검문소에서 멈췄어요."
+   ],
+   "find": "checkpoints?",
+   "i": 10,
+   "a": "f8fe06cb93f1.m4a",
+   "xa": "4a19ddda9668.m4a",
+   "ab": "d0329d0dc871.m4a",
+   "xab": "0c98349da11c.m4a"
+  },
+  {
+   "w": "nationality",
+   "ipa": "/ˌnæʃəˈnæləti/",
+   "pos": "명사",
+   "ko": "국적",
+   "ex": [
+    "What's your nationality?",
+    "국적이 어떻게 되세요?"
+   ],
+   "find": "nationalit(y|ies)",
+   "i": 10,
+   "a": "4682bde7b5f3.m4a",
+   "xa": "36e1f5e18e0c.m4a",
+   "ab": "84d9116aa13a.m4a",
+   "xab": "0fda14086fbe.m4a"
+  },
+  {
+   "w": "in light of",
+   "ipa": "/ɪn laɪt əv/",
+   "pos": "숙어",
+   "ko": "~을 고려하여",
+   "ex": [
+    "In light of the weather, the game was cancelled.",
+    "날씨를 고려해 경기가 취소됐어요."
+   ],
+   "i": 13,
+   "a": "7e23a7381a8e.m4a",
+   "xa": "bab1b251dd1f.m4a",
+   "ab": "5b7e37945e7c.m4a",
+   "xab": "20d9c34e26a7.m4a"
+  },
+  {
+   "w": "visa",
+   "ipa": "/ˈviːzə/",
+   "pos": "명사",
+   "ko": "비자",
+   "ex": [
+    "Do I need a visa to visit Japan?",
+    "일본에 가려면 비자가 필요해요?"
+   ],
+   "find": "visas?",
+   "i": 17,
+   "a": "3c412b26c3f7.m4a",
+   "xa": "e39a80fb1354.m4a",
+   "ab": "a3894ba9e421.m4a",
+   "xab": "5a47862fb05a.m4a"
+  },
+  {
+   "w": "standardize",
+   "ipa": "/ˈstændərdaɪz/",
+   "pos": "동사",
+   "ko": "표준화하다",
+   "ex": [
+    "Passports were standardized after the war.",
+    "여권은 전쟁 후에 표준화됐어요."
+   ],
+   "find": "standardiz(e|ed)",
+   "a": "f10295fee5c4.m4a",
+   "xa": "2a4d9f752c1c.m4a",
+   "ab": "9e2fcd7a8b5b.m4a",
+   "xab": "e33893e7f392.m4a"
+  }
+ ]
+}

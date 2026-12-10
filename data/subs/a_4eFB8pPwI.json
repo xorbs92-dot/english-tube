@@ -1,0 +1,267 @@
+{
+ "videoId": "a_4eFB8pPwI",
+ "title": "5 sneaky ways stores get you to spend more",
+ "channel": "TED-Ed",
+ "enSource": "manual",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 6.88,
+   "e": 12.26,
+   "en": "You're about to buy some bargain bin headphones when you spot a real bargain.",
+   "ko": "싸구려 할인 코너 헤드폰을 사려던 참에 진짜 '득템'이 눈에 띄어요."
+  },
+  {
+   "s": 12.47,
+   "e": 17.85,
+   "en": "This pair is more expensive, but it's selling for half its usual price.",
+   "ko": "이 헤드폰은 더 비싸지만 평소 가격의 반값에 팔리고 있어요."
+  },
+  {
+   "s": 18.01,
+   "e": 21.1,
+   "en": "Surely this is the better buy, right?",
+   "ko": "당연히 이게 더 나은 선택이겠죠?"
+  },
+  {
+   "s": 21.48,
+   "e": 22.52,
+   "en": "It’s possible!",
+   "ko": "그럴 수도 있어요!"
+  },
+  {
+   "s": 22.68,
+   "e": 33.57,
+   "en": "However, it’s also possible you’re falling for a psychological trick retailers use to influence what you buy and what you’re willing to pay.",
+   "ko": "하지만 판매자가 여러분이 무엇을 사고 얼마를 낼지 좌우하려고 쓰는 심리 전략에 넘어가고 있는 걸 수도 있어요."
+  },
+  {
+   "s": 34.49,
+   "e": 44.33,
+   "en": "From the late 1800s, economic theory often assumed that consumers were rational actors who pursued the optimal financial choice.",
+   "ko": "1800년대 후반부터 경제 이론은 흔히 소비자가 최적의 금전적 선택을 추구하는 합리적인 존재라고 가정했어요."
+  },
+  {
+   "s": 44.62,
+   "e": 58.8,
+   "en": "But while consumers are reasonably rational on average, they’re also vulnerable to impulse purchases, savvy salespeople, and other external factors that make them, well, irrational.",
+   "ko": "하지만 소비자는 평균적으로 꽤 합리적이긴 해도, 충동구매나 수완 좋은 판매원, 그리고 사람을 비합리적으로 만드는 여러 외부 요인에 약하기도 해요."
+  },
+  {
+   "s": 59.22,
+   "e": 68.4,
+   "en": "20th century psychologists investigating these factors learned that human decision making is rarely perfectly logical.",
+   "ko": "20세기에 이런 요인을 연구한 심리학자들은 인간의 의사결정이 완벽하게 논리적인 경우가 드물다는 걸 알게 됐어요."
+  },
+  {
+   "s": 68.69,
+   "e": 80.95,
+   "en": "And by the 1970s, this research informed the birth of behavioral economics, a new field exploring the intersection of economics and psychology.",
+   "ko": "그리고 1970년대에 이 연구는 경제학과 심리학이 만나는 새로운 분야인 행동경제학의 탄생으로 이어졌어요."
+  },
+  {
+   "s": 81.66,
+   "e": 90.09,
+   "en": "Behavioral economics operated off a new assumption, introduced by economic sciences laureate Herbert Simon.",
+   "ko": "행동경제학은 노벨 경제학상 수상자 허버트 사이먼이 제시한 새로운 가정에서 출발했어요."
+  },
+  {
+   "s": 90.5,
+   "e": 106.98,
+   "en": "His model, called “bounded rationality,” argued that consumers have limited information, limited time, and various psychological constraints that lead them not to the optimal financial choice, but simply one they feel good about.",
+   "ko": "'제한된 합리성'이라 불리는 그의 모델은, 소비자는 정보도 시간도 한정돼 있고 여러 심리적 제약이 있어서 최적의 선택이 아니라 그냥 마음에 드는 선택을 한다고 주장했어요."
+  },
+  {
+   "s": 107.73,
+   "e": 110.44,
+   "en": "So how do we decide what's good enough?",
+   "ko": "그럼 우리는 무엇이 '이 정도면 됐다'인지 어떻게 정할까요?"
+  },
+  {
+   "s": 110.73,
+   "e": 121.62,
+   "en": "Rather than using logic, behavioral economists say we fall back on heuristics— mental shortcuts for making decisions easier and faster.",
+   "ko": "행동경제학자들은 우리가 논리 대신 휴리스틱, 즉 결정을 더 쉽고 빠르게 해 주는 정신적 지름길에 의존한다고 말해요."
+  },
+  {
+   "s": 121.83,
+   "e": 131.46,
+   "en": "For example, the anchoring heuristic suggests that the first piece of information you get becomes your baseline for future decision making.",
+   "ko": "예를 들어 '기준점 휴리스틱'은 처음 얻은 정보가 이후 결정의 기준이 된다는 거예요."
+  },
+  {
+   "s": 131.54,
+   "e": 139.22,
+   "en": "So if a menu's first item costs $50, you'll compare other prices against that reference point.",
+   "ko": "그래서 메뉴의 첫 번째 메뉴가 50달러라면 다른 가격을 그 기준과 비교하게 되죠."
+  },
+  {
+   "s": 139.59,
+   "e": 149.69,
+   "en": "Psychologists like Daniel Kahneman thought heuristics predict many consumer choices— which means they can be manipulated to control them.",
+   "ko": "대니얼 카너먼 같은 심리학자들은 휴리스틱으로 많은 소비 선택을 예측할 수 있다고 봤어요. 그 말은 휴리스틱을 이용해 선택을 조종할 수도 있다는 뜻이죠."
+  },
+  {
+   "s": 149.98,
+   "e": 160.16,
+   "en": "Case in point, while those discounted headphones might be 50% off, it’s also possible the original price was inflated to begin with.",
+   "ko": "바로 그 예로, 할인된 헤드폰이 50% 할인이라 해도 원래 가격이 애초에 부풀려져 있었을 수도 있어요."
+  },
+  {
+   "s": 160.74,
+   "e": 165.54,
+   "en": "Anchoring is just one of many heuristics retailers exploit.",
+   "ko": "기준점 효과는 판매자가 이용하는 수많은 휴리스틱 중 하나일 뿐이에요."
+  },
+  {
+   "s": 165.66,
+   "e": 169.96,
+   "en": "Consider this: which of these cleaning products would you buy?",
+   "ko": "생각해 보세요. 이 세정제 중 어떤 걸 사시겠어요?"
+  },
+  {
+   "s": 170.42,
+   "e": 171.88,
+   "en": "How about now?",
+   "ko": "이번엔 어때요?"
+  },
+  {
+   "s": 172.17,
+   "e": 180.68,
+   "en": "Both are equally effective and basically cost the same, but careful language and pricing makes one more appealing.",
+   "ko": "둘 다 효과도 똑같고 가격도 거의 같지만, 신중하게 고른 문구와 가격 표시 때문에 하나가 더 끌려 보여요."
+  },
+  {
+   "s": 180.97,
+   "e": 190.1,
+   "en": "This is the framing effect, and it’s one of several psychological phenomena that short circuit our ability to assign value.",
+   "ko": "이게 '프레이밍 효과'인데, 우리가 가치를 매기는 능력을 흐트러뜨리는 여러 심리 현상 중 하나예요."
+  },
+  {
+   "s": 190.6,
+   "e": 201.28,
+   "en": "Here’s an example of another: some American grocery stores tried encouraging customers to bring reusable shopping bags by offering a 5 cent credit.",
+   "ko": "또 다른 예가 있어요. 미국의 어떤 슈퍼마켓들은 장바구니를 가져오는 손님에게 5센트를 적립해 줘서 재사용 장바구니 사용을 늘리려 했어요."
+  },
+  {
+   "s": 201.53,
+   "e": 208.16,
+   "en": "But this proved less effective than charging a 5 cent fee for using disposable bags.",
+   "ko": "그런데 이 방법은 일회용 봉투를 쓰면 5센트를 받는 것보다 효과가 적었어요."
+  },
+  {
+   "s": 208.5,
+   "e": 215.75,
+   "en": "In other words, the desire to avoid losing 5 cents was more motivating than gaining 5 cents.",
+   "ko": "다시 말해 5센트를 잃지 않으려는 마음이 5센트를 얻으려는 마음보다 더 강한 동기가 됐던 거죠."
+  },
+  {
+   "s": 216.17,
+   "e": 226.6,
+   "en": "This is called loss aversion, and retailers trigger this fear of losing value by emphasizing a sale’s scarcity or looming deadline.",
+   "ko": "이걸 '손실 회피'라고 하는데, 판매자는 할인 수량이 적다거나 마감이 다가온다고 강조해서 가치를 잃을까 봐 두려워하게 만들어요."
+  },
+  {
+   "s": 227.31,
+   "e": 235.73,
+   "en": "All these tactics suggest our perception of value is more important than what something is actually worth.",
+   "ko": "이런 전략들은 모두 물건의 실제 가치보다 우리가 느끼는 가치가 더 중요하다는 걸 보여 줘요."
+  },
+  {
+   "s": 236.27,
+   "e": 239.44,
+   "en": "And that effect goes deeper than you might think.",
+   "ko": "그리고 그 효과는 생각보다 더 깊어요."
+  },
+  {
+   "s": 239.69,
+   "e": 250.2,
+   "en": "In a 2008 study, subjects were put into MRI machines and treated to samples from five bottles of increasingly expensive wine.",
+   "ko": "2008년의 한 연구에서 참가자들은 MRI 기계에 들어가 점점 더 비싼 와인 다섯 병을 맛봤어요."
+  },
+  {
+   "s": 250.58,
+   "e": 257.63,
+   "en": "Participants reported preferring the expensive samples, and MRI images confirmed this claim.",
+   "ko": "참가자들은 비싼 와인이 더 좋다고 했고, MRI 영상도 그 말을 뒷받침했어요."
+  },
+  {
+   "s": 258.0,
+   "e": 267.76,
+   "en": "But in reality they only tasted three bottles, with the two cheapest pulling double duty as the two priciest.",
+   "ko": "하지만 실제로 맛본 건 세 병뿐이었어요. 가장 싼 두 병이 가장 비싼 두 병 역할까지 한 거죠."
+  },
+  {
+   "s": 267.97,
+   "e": 275.19,
+   "en": "Of course, retailers don’t just manipulate your perception, they control the spaces you shop.",
+   "ko": "물론 판매자는 우리의 인식만 조종하는 게 아니라 우리가 쇼핑하는 공간도 통제해요."
+  },
+  {
+   "s": 275.73,
+   "e": 283.74,
+   "en": "Supermarkets often place high-margin items at eye level and design stores to guide you past them.",
+   "ko": "슈퍼마켓은 마진이 큰 상품을 눈높이에 두고, 그 앞을 지나가도록 매장을 설계하는 경우가 많아요."
+  },
+  {
+   "s": 284.15,
+   "e": 295.42,
+   "en": "Behavioral economist Richard Thaler and legal scholar Cass Sunstein call this subtle product placement “nudge theory,” and it works online as well.",
+   "ko": "행동경제학자 리처드 탈러와 법학자 캐스 선스타인은 이런 은근한 상품 배치를 '넛지 이론'이라 부르는데, 온라인에서도 통해요."
+  },
+  {
+   "s": 295.92,
+   "e": 303.09,
+   "en": "Sites might nudge you by suggesting related items to purchase or by pre-selecting add-ons.",
+   "ko": "사이트는 관련 상품을 추천하거나 추가 옵션을 미리 선택해 두는 식으로 슬쩍 유도할 수 있어요."
+  },
+  {
+   "s": 303.42,
+   "e": 307.68,
+   "en": "So if retailers are boxing you in, what can you do about it?",
+   "ko": "그럼 판매자가 우리를 이렇게 몰아넣는다면 어떻게 해야 할까요?"
+  },
+  {
+   "s": 307.85,
+   "e": 310.1,
+   "en": "First, shop slower.",
+   "ko": "첫째, 천천히 쇼핑하세요."
+  },
+  {
+   "s": 310.47,
+   "e": 320.98,
+   "en": "Heuristic-based decision making is quick and instinctive, so slowing down to run the numbers can pull back the curtain on a flashy deal.",
+   "ko": "휴리스틱에 기댄 결정은 빠르고 본능적이라서, 천천히 계산해 보면 번지르르한 할인의 실체가 드러날 수 있어요."
+  },
+  {
+   "s": 321.61,
+   "e": 327.95,
+   "en": "Deciding what a product is worth to you before shopping can help set your own anchors.",
+   "ko": "쇼핑하기 전에 그 물건이 나에게 얼마의 가치가 있는지 정해 두면 나만의 기준점을 세울 수 있어요."
+  },
+  {
+   "s": 328.78,
+   "e": 332.16,
+   "en": "And always ask yourself why you want this deal.",
+   "ko": "그리고 왜 이 할인 상품을 원하는지 늘 스스로에게 물어보세요."
+  },
+  {
+   "s": 332.45,
+   "e": 339.29,
+   "en": "Buying something just because it’s a bargain means you might not be in control of your choice.",
+   "ko": "싸다는 이유만으로 뭔가를 산다면 그 선택의 주인이 내가 아닐 수도 있어요."
+  },
+  {
+   "s": 340.0,
+   "e": 347.8,
+   "en": "Above all, remember that retailers and advertisers aren’t just selling products— they’re designing your choices.",
+   "ko": "무엇보다 판매자와 광고주는 상품만 파는 게 아니라 여러분의 선택을 설계하고 있다는 걸 기억하세요."
+  },
+  {
+   "s": 347.88,
+   "e": 359.19,
+   "en": "And once you understand the psychology behind their designs, you might gain something even more valuable than a discount: the ability to choose on your own terms.",
+   "ko": "그리고 그 설계 뒤의 심리를 이해하면 할인보다 더 값진 걸 얻을 수 있을지도 몰라요. 바로 내 방식대로 선택하는 능력이요."
+  }
+ ]
+}

@@ -1,0 +1,206 @@
+{
+ "videoId": "-61qDRPG3to",
+ "words": [
+  {
+   "w": "red-eye flight",
+   "ipa": "/ˈred aɪ flaɪt/",
+   "pos": "명사",
+   "ko": "야간 비행편",
+   "ex": [
+    "I took a red-eye flight to New York.",
+    "뉴욕행 야간 비행기를 탔어요."
+   ],
+   "find": "red-eye flight",
+   "i": 0,
+   "a": "e3d0503576b2.m4a",
+   "xa": "d060b8cf4259.m4a",
+   "ab": "6dbc8776e5a8.m4a",
+   "xab": "39eb100635c0.m4a"
+  },
+  {
+   "w": "within reach",
+   "ipa": "/wɪˈðɪn riːtʃ/",
+   "pos": "숙어",
+   "ko": "손에 닿을 듯한, 곧 이룰 수 있는",
+   "ex": [
+    "Victory is within reach.",
+    "승리가 눈앞이에요."
+   ],
+   "i": 0,
+   "a": "f92c9e260ea1.m4a",
+   "xa": "215cf11e4e7b.m4a",
+   "ab": "5d5be8bed002.m4a",
+   "xab": "d06b995fb918.m4a"
+  },
+  {
+   "w": "boarding",
+   "ipa": "/ˈbɔːrdɪŋ/",
+   "pos": "명사",
+   "ko": "탑승",
+   "ex": [
+    "Boarding starts at 9 a.m.",
+    "탑승은 오전 9시에 시작해요."
+   ],
+   "i": 0,
+   "a": "58e864f2a7f1.m4a",
+   "xa": "4b49ea8bbcd5.m4a",
+   "ab": "d3b67469ea34.m4a",
+   "xab": "68791a90975e.m4a"
+  },
+  {
+   "w": "grind to a halt",
+   "ipa": "/ɡraɪnd tə ə hɔːlt/",
+   "pos": "숙어",
+   "ko": "서서히 멈추다",
+   "ex": [
+    "Traffic ground to a halt.",
+    "차량 흐름이 완전히 멈췄어요."
+   ],
+   "find": "grinds to a halt",
+   "i": 1,
+   "a": "5b6888e10769.m4a",
+   "xa": "8b830f6708e2.m4a",
+   "ab": "a1eb3cdde3e5.m4a",
+   "xab": "870bea69c2f5.m4a"
+  },
+  {
+   "w": "bottleneck",
+   "ipa": "/ˈbɑːtəlnek/",
+   "pos": "명사",
+   "ko": "병목, 정체 지점",
+   "ex": [
+    "The narrow bridge is a bottleneck.",
+    "그 좁은 다리가 병목 지점이에요."
+   ],
+   "find": "bottlenecks?",
+   "i": 4,
+   "a": "df5c7d9eb0ad.m4a",
+   "xa": "1222575d2af2.m4a",
+   "ab": "a55f8400b76d.m4a",
+   "xab": "3d67f639bfad.m4a"
+  },
+  {
+   "w": "aisle",
+   "ipa": "/aɪl/",
+   "pos": "명사",
+   "ko": "통로",
+   "ex": [
+    "Would you like a window or aisle seat?",
+    "창가석과 통로석 중 어디로 하시겠어요?"
+   ],
+   "i": 6,
+   "a": "248a79d75f7d.m4a",
+   "xa": "ac98e216ba3d.m4a",
+   "ab": "5b1b3cf3ce95.m4a",
+   "xab": "09b202df9e54.m4a"
+  },
+  {
+   "w": "stow",
+   "ipa": "/stoʊ/",
+   "pos": "동사",
+   "ko": "(짐을) 넣어 두다",
+   "ex": [
+    "Please stow your bags in the overhead bin.",
+    "가방은 머리 위 짐칸에 넣어 주세요."
+   ],
+   "find": "stow(ing)?",
+   "i": 6,
+   "a": "c1ca1bc7bf2f.m4a",
+   "xa": "5b0d162a4ff0.m4a",
+   "ab": "c925219ed7c8.m4a",
+   "xab": "4a965bf636aa.m4a"
+  },
+  {
+   "w": "carry-on",
+   "ipa": "/ˈkæri ɑːn/",
+   "pos": "명사",
+   "ko": "기내 휴대 수하물",
+   "ex": [
+    "You can bring one carry-on.",
+    "기내 수하물은 하나만 가져갈 수 있어요."
+   ],
+   "i": 9,
+   "a": "382cf34cb503.m4a",
+   "xa": "522581324f74.m4a",
+   "ab": "60146f7abd16.m4a",
+   "xab": "e5efa80857bb.m4a"
+  },
+  {
+   "w": "outperform",
+   "ipa": "/ˌaʊtpərˈfɔːrm/",
+   "pos": "동사",
+   "ko": "능가하다",
+   "ex": [
+    "Our team outperformed the others.",
+    "우리 팀이 다른 팀들을 능가했어요."
+   ],
+   "find": "outperforms?",
+   "i": 10,
+   "a": "7eca9a72583a.m4a",
+   "xa": "58b2c81c1662.m4a",
+   "ab": "6820dabbf720.m4a",
+   "xab": "0dae84bc450f.m4a"
+  },
+  {
+   "w": "ditch",
+   "ipa": "/dɪtʃ/",
+   "pos": "동사",
+   "ko": "버리다, 그만두다",
+   "ex": [
+    "Let's ditch the plan and go to the beach.",
+    "계획은 접고 해변 가자."
+   ],
+   "find": "ditching|ditch",
+   "i": 11,
+   "a": "215447429f2a.m4a",
+   "xa": "5d3b6e60a602.m4a",
+   "ab": "c7d2421a143e.m4a",
+   "xab": "4f6c10f03efb.m4a"
+  },
+  {
+   "w": "shave off",
+   "ipa": "/ʃeɪv ɔːf/",
+   "pos": "동사구",
+   "ko": "(시간을) 조금 줄이다",
+   "ex": [
+    "The new road shaves ten minutes off the trip.",
+    "새 도로 덕분에 이동 시간이 10분 줄었어요."
+   ],
+   "find": "shaves .* off|shave off",
+   "i": 12,
+   "a": "fe368b170fdd.m4a",
+   "xa": "f2a57b326e17.m4a",
+   "ab": "b5cf4a345320.m4a",
+   "xab": "b3bdfeb670d6.m4a"
+  },
+  {
+   "w": "toddler",
+   "ipa": "/ˈtɑːdlər/",
+   "pos": "명사",
+   "ko": "걸음마하는 아기",
+   "ex": [
+    "The toddler fell asleep on the plane.",
+    "아기가 비행기에서 잠들었어요."
+   ],
+   "i": 14,
+   "a": "e500469210d8.m4a",
+   "xa": "c39f07a787f0.m4a",
+   "ab": "24f6c80ed29d.m4a",
+   "xab": "4ab4214d58e3.m4a"
+  },
+  {
+   "w": "can't help but",
+   "ipa": "/kænt help bʌt/",
+   "pos": "숙어",
+   "ko": "~하지 않을 수 없다",
+   "ex": [
+    "I can't help but laugh at his jokes.",
+    "그의 농담엔 웃지 않을 수 없어요."
+   ],
+   "a": "43f6f1784df5.m4a",
+   "xa": "5d9818bd0b87.m4a",
+   "ab": "7ad0f6ebd450.m4a",
+   "xab": "c53623c918f7.m4a"
+  }
+ ]
+}

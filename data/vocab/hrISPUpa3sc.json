@@ -1,0 +1,221 @@
+{
+ "videoId": "hrISPUpa3sc",
+ "words": [
+  {
+   "w": "flock",
+   "ipa": "/flɑːk/",
+   "pos": "동사",
+   "ko": "떼 지어 모이다",
+   "ex": [
+    "Tourists flock to the beach every summer.",
+    "매년 여름 관광객들이 해변으로 몰려들어요."
+   ],
+   "find": "flock(ed)?",
+   "i": 0,
+   "a": "d1b04c2a7499.m4a",
+   "xa": "c2248a449a67.m4a",
+   "ab": "a712ee52b0d7.m4a",
+   "xab": "80281f00a154.m4a"
+  },
+  {
+   "w": "The twist?",
+   "ipa": "/ðə twɪst/",
+   "pos": "표현",
+   "ko": "반전은?",
+   "ex": [
+    "The twist? He was the thief all along.",
+    "반전은? 그가 처음부터 도둑이었다는 거예요."
+   ],
+   "i": 2,
+   "a": "c08571153d28.m4a",
+   "xa": "accc65199460.m4a",
+   "ab": "22552c963a47.m4a",
+   "xab": "4ccae8409c22.m4a"
+  },
+  {
+   "w": "evolve into",
+   "ipa": "/ɪˈvɑːlv ˈɪntuː/",
+   "pos": "동사구",
+   "ko": "~으로 발전하다",
+   "ex": [
+    "The small shop evolved into a big company.",
+    "작은 가게가 큰 회사로 발전했어요."
+   ],
+   "i": 4,
+   "a": "60de535f30d4.m4a",
+   "xa": "4a47201cb455.m4a",
+   "ab": "082ce0561ab0.m4a",
+   "xab": "d23315b733fb.m4a"
+  },
+  {
+   "w": "hone",
+   "ipa": "/hoʊn/",
+   "pos": "동사",
+   "ko": "갈고닦다",
+   "ex": [
+    "She honed her skills for years.",
+    "그녀는 수년간 실력을 갈고닦았어요."
+   ],
+   "find": "hon(e|ed)",
+   "i": 5,
+   "a": "83de045c553f.m4a",
+   "xa": "85da44ff5b60.m4a",
+   "ab": "4d3e6db704aa.m4a",
+   "xab": "45b4f6416705.m4a"
+  },
+  {
+   "w": "stride",
+   "ipa": "/straɪd/",
+   "pos": "명사",
+   "ko": "보폭, 걸음",
+   "ex": [
+    "He has a long, confident stride.",
+    "그는 성큼성큼 자신감 있게 걸어요."
+   ],
+   "i": 6,
+   "a": "3a8e3c857ef2.m4a",
+   "xa": "fd59f3f31852.m4a",
+   "ab": "5bfbe6d2ba22.m4a",
+   "xab": "767cd99bf726.m4a"
+  },
+  {
+   "w": "seamless",
+   "ipa": "/ˈsiːmləs/",
+   "pos": "형용사",
+   "ko": "매끄러운",
+   "ex": [
+    "The handover was seamless.",
+    "인수인계가 매끄러웠어요."
+   ],
+   "i": 8,
+   "a": "d131425d71b8.m4a",
+   "xa": "a41e265ba6c9.m4a",
+   "ab": "2207e10213ec.m4a",
+   "xab": "9913a77b0ec7.m4a"
+  },
+  {
+   "w": "break it down",
+   "ipa": "/breɪk ɪt daʊn/",
+   "pos": "숙어",
+   "ko": "나눠서 분석하다, 쉽게 풀다",
+   "ex": [
+    "Let me break it down for you.",
+    "쉽게 풀어서 설명해 줄게요."
+   ],
+   "find": "break (it )?down",
+   "i": 9,
+   "a": "7cd69e741f8c.m4a",
+   "xa": "e069fc758482.m4a",
+   "ab": "5cee4493e765.m4a",
+   "xab": "d0b8e6bf51c0.m4a"
+  },
+  {
+   "w": "heel",
+   "ipa": "/hiːl/",
+   "pos": "명사",
+   "ko": "발뒤꿈치",
+   "ex": [
+    "My new shoes hurt my heels.",
+    "새 신발 때문에 뒤꿈치가 아파요."
+   ],
+   "i": 11,
+   "a": "ac6db198ff68.m4a",
+   "xa": "3e0e08608c59.m4a",
+   "ab": "b183eab75650.m4a",
+   "xab": "064ed06117d4.m4a"
+  },
+  {
+   "w": "one size fits all",
+   "ipa": "/wʌn saɪz fɪts ɔːl/",
+   "pos": "숙어",
+   "ko": "모두에게 똑같이 맞는",
+   "ex": [
+    "There's no one-size-fits-all diet.",
+    "모두에게 맞는 다이어트는 없어요."
+   ],
+   "find": "one[- ]size[- ]fits[- ]all",
+   "i": 17,
+   "a": "4267f30de14b.m4a",
+   "xa": "81d5d5fc6382.m4a",
+   "ab": "84992c054006.m4a",
+   "xab": "eb0c51412323.m4a"
+  },
+  {
+   "w": "throw off",
+   "ipa": "/θroʊ ɔːf/",
+   "pos": "동사구",
+   "ko": "흐트러뜨리다",
+   "ex": [
+    "The noise threw off my concentration.",
+    "소음 때문에 집중이 흐트러졌어요."
+   ],
+   "i": 19,
+   "a": "c1658b65867c.m4a",
+   "xa": "5de94d753ad2.m4a",
+   "ab": "1ba248b4a205.m4a",
+   "xab": "e30950e1e9fc.m4a"
+  },
+  {
+   "w": "compensate",
+   "ipa": "/ˈkɑːmpənseɪt/",
+   "pos": "동사",
+   "ko": "보완하다, 메우다",
+   "ex": [
+    "He works harder to compensate for his lack of experience.",
+    "그는 경험 부족을 메우려고 더 열심히 일해요."
+   ],
+   "find": "compensates?",
+   "i": 25,
+   "a": "15bc4f2c1ab4.m4a",
+   "xa": "ac6f28bc939a.m4a",
+   "ab": "34e11ec21738.m4a",
+   "xab": "0d99c9f5dbf9.m4a"
+  },
+  {
+   "w": "worn-out",
+   "ipa": "/ˌwɔːrn ˈaʊt/",
+   "pos": "형용사",
+   "ko": "낡은, 닳은",
+   "ex": [
+    "Throw away those worn-out shoes.",
+    "그 낡은 신발은 버려."
+   ],
+   "i": 32,
+   "a": "d79fd1b36c74.m4a",
+   "xa": "0cfa1cae5861.m4a",
+   "ab": "f509235ca10e.m4a",
+   "xab": "2c5f898fb76d.m4a"
+  },
+  {
+   "w": "blister",
+   "ipa": "/ˈblɪstər/",
+   "pos": "명사",
+   "ko": "물집",
+   "ex": [
+    "I got a blister from walking all day.",
+    "하루 종일 걸어서 물집이 생겼어요."
+   ],
+   "find": "blisters?",
+   "i": 39,
+   "a": "02d7b4239523.m4a",
+   "xa": "dc37d18ec7fb.m4a",
+   "ab": "f5476773df28.m4a",
+   "xab": "7d080ae0dc93.m4a"
+  },
+  {
+   "w": "go the distance",
+   "ipa": "/ɡoʊ ðə ˈdɪstəns/",
+   "pos": "숙어",
+   "ko": "끝까지 해내다",
+   "ex": [
+    "I'm sure she'll go the distance.",
+    "그녀는 분명 끝까지 해낼 거예요."
+   ],
+   "i": 40,
+   "a": "dbb43d09193a.m4a",
+   "xa": "828ab5393b4c.m4a",
+   "ab": "741161f34692.m4a",
+   "xab": "106973175328.m4a"
+  }
+ ]
+}

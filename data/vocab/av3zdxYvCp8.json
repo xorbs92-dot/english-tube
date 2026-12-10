@@ -1,0 +1,220 @@
+{
+ "videoId": "av3zdxYvCp8",
+ "words": [
+  {
+   "w": "What began as",
+   "ipa": "/wʌt bɪˈɡæn æz/",
+   "pos": "표현",
+   "ko": "~로 시작된 것이",
+   "ex": [
+    "What began as a hobby became a business.",
+    "취미로 시작한 게 사업이 됐어요."
+   ],
+   "find": "what began as",
+   "i": 1,
+   "a": "7d17d80de3a6.m4a",
+   "xa": "3e57cefd73ed.m4a",
+   "ab": "15af1d8a1e65.m4a",
+   "xab": "3a071dc4e1ec.m4a"
+  },
+  {
+   "w": "credit score",
+   "ipa": "/ˈkredɪt skɔːr/",
+   "pos": "명사",
+   "ko": "신용 점수",
+   "ex": [
+    "Paying on time improves your credit score.",
+    "제때 갚으면 신용 점수가 올라요."
+   ],
+   "find": "credit scores?",
+   "i": 3,
+   "a": "098899a710c0.m4a",
+   "xa": "c814393ed95a.m4a",
+   "ab": "e3dca2ab9c41.m4a",
+   "xab": "6d88ec47cec2.m4a"
+  },
+  {
+   "w": "overspending",
+   "ipa": "/ˌoʊvərˈspendɪŋ/",
+   "pos": "명사",
+   "ko": "과소비",
+   "ex": [
+    "Credit cards can lead to overspending.",
+    "신용카드는 과소비로 이어질 수 있어요."
+   ],
+   "i": 3,
+   "a": "4b4990134cf1.m4a",
+   "xa": "87cf459d8738.m4a",
+   "ab": "b8ed57520dc4.m4a",
+   "xab": "2e492d3bdbe7.m4a"
+  },
+  {
+   "w": "outstanding debt",
+   "ipa": "/aʊtˈstændɪŋ det/",
+   "pos": "명사",
+   "ko": "미결제 부채",
+   "ex": [
+    "I still have some outstanding debt.",
+    "아직 갚지 않은 빚이 좀 있어요."
+   ],
+   "find": "outstanding (credit card )?debt",
+   "i": 4,
+   "a": "d47b73cec5dc.m4a",
+   "xa": "545a505b4028.m4a",
+   "ab": "220460a0575c.m4a",
+   "xab": "41481ceeb46d.m4a"
+  },
+  {
+   "w": "lock you into",
+   "ipa": "/lɑːk juː ˈɪntuː/",
+   "pos": "숙어",
+   "ko": "~에 묶어 두다",
+   "ex": [
+    "The contract locks you into two years.",
+    "그 계약은 2년 동안 묶어 둬요."
+   ],
+   "find": "lock you into",
+   "i": 6,
+   "a": "a0cb578a4c90.m4a",
+   "xa": "3f16b072df7d.m4a",
+   "ab": "f38a13b5fcfa.m4a",
+   "xab": "cfd2643307f2.m4a"
+  },
+  {
+   "w": "interest",
+   "ipa": "/ˈɪntrəst/",
+   "pos": "명사",
+   "ko": "이자",
+   "ex": [
+    "The loan has a high interest rate.",
+    "그 대출은 이자율이 높아요."
+   ],
+   "i": 6,
+   "a": "d14a64438c26.m4a",
+   "xa": "47dae285510d.m4a",
+   "ab": "fb2ed0b7f687.m4a",
+   "xab": "ae31a7a423a9.m4a"
+  },
+  {
+   "w": "perks",
+   "ipa": "/pɜːrks/",
+   "pos": "명사",
+   "ko": "혜택, 특전",
+   "ex": [
+    "Free coffee is one of the perks of the job.",
+    "공짜 커피는 그 직장의 혜택 중 하나예요."
+   ],
+   "i": 9,
+   "a": "70178ba98063.m4a",
+   "xa": "5ee17259260a.m4a",
+   "ab": "b4beca727f2b.m4a",
+   "xab": "590e00075a5e.m4a"
+  },
+  {
+   "w": "cash back",
+   "ipa": "/kæʃ bæk/",
+   "pos": "명사",
+   "ko": "캐시백, 현금 환급",
+   "ex": [
+    "This card gives 2% cash back.",
+    "이 카드는 2% 캐시백을 줘요."
+   ],
+   "i": 9,
+   "a": "7f7215c891e8.m4a",
+   "xa": "4a59395dedb5.m4a",
+   "ab": "d2bdb02093b4.m4a",
+   "xab": "d58d1706e57f.m4a"
+  },
+  {
+   "w": "pay off",
+   "ipa": "/peɪ ɔːf/",
+   "pos": "동사구",
+   "ko": "(빚을) 다 갚다",
+   "ex": [
+    "I paid off my car loan.",
+    "자동차 대출을 다 갚았어요."
+   ],
+   "find": "pay off",
+   "i": 11,
+   "a": "4c697e7ba475.m4a",
+   "xa": "96c889619f1d.m4a",
+   "ab": "f0009592ab3d.m4a",
+   "xab": "b6303745ea70.m4a"
+  },
+  {
+   "w": "balance",
+   "ipa": "/ˈbæləns/",
+   "pos": "명사",
+   "ko": "잔액",
+   "ex": [
+    "Check your account balance.",
+    "계좌 잔액을 확인하세요."
+   ],
+   "i": 11,
+   "a": "33ebc9fefe43.m4a",
+   "xa": "cf2e05963707.m4a",
+   "ab": "5a1ed8846080.m4a",
+   "xab": "6baa2074c13e.m4a"
+  },
+  {
+   "w": "kick in",
+   "ipa": "/kɪk ɪn/",
+   "pos": "동사구",
+   "ko": "시작되다, 효과가 나타나다",
+   "ex": [
+    "Interest kicks in after the due date.",
+    "마감일이 지나면 이자가 붙기 시작해요."
+   ],
+   "i": 16,
+   "a": "d12db442f332.m4a",
+   "xa": "5ac8f905cdea.m4a",
+   "ab": "4b36891f1e35.m4a",
+   "xab": "153d4267712a.m4a"
+  },
+  {
+   "w": "due date",
+   "ipa": "/duː deɪt/",
+   "pos": "명사",
+   "ko": "마감일, 납부일",
+   "ex": [
+    "The due date for the bill is Friday.",
+    "청구서 납부일은 금요일이에요."
+   ],
+   "i": 16,
+   "a": "96a497b30283.m4a",
+   "xa": "a18ddf0c6a38.m4a",
+   "ab": "466013dd6c17.m4a",
+   "xab": "5e202ff26dde.m4a"
+  },
+  {
+   "w": "add up",
+   "ipa": "/æd ʌp/",
+   "pos": "동사구",
+   "ko": "(조금씩) 쌓이다",
+   "ex": [
+    "Small costs add up over time.",
+    "작은 비용이 시간이 지나며 쌓여요."
+   ],
+   "i": 21,
+   "a": "4fc5d743df5a.m4a",
+   "xa": "64f9dc2b7b3f.m4a",
+   "ab": "9f4f7c9e2390.m4a",
+   "xab": "a1a4ee54b37e.m4a"
+  },
+  {
+   "w": "annual fee",
+   "ipa": "/ˈænjuəl fiː/",
+   "pos": "명사",
+   "ko": "연회비",
+   "ex": [
+    "This card has no annual fee.",
+    "이 카드는 연회비가 없어요."
+   ],
+   "find": "annual fees?",
+   "a": "2d41410296e8.m4a",
+   "xa": "5f0f869892b7.m4a",
+   "ab": "71ecc28d5fb0.m4a",
+   "xab": "0bf36e54802c.m4a"
+  }
+ ]
+}

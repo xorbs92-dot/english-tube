@@ -1,0 +1,218 @@
+{
+ "videoId": "8RPK5KwYhgA",
+ "words": [
+  {
+   "w": "floss",
+   "ipa": "/flɔːs/",
+   "pos": "동사",
+   "ko": "치실질하다",
+   "ex": [
+    "You should floss every day.",
+    "매일 치실질을 해야 해요."
+   ],
+   "i": 0,
+   "a": "5908c5d72c55.m4a",
+   "xa": "7b2c9793dec3.m4a",
+   "ab": "863d78f1d9d6.m4a",
+   "xab": "b6a0d46f9227.m4a"
+  },
+  {
+   "w": "oral hygiene",
+   "ipa": "/ˈɔːrəl ˈhaɪdʒiːn/",
+   "pos": "명사",
+   "ko": "구강 위생",
+   "ex": [
+    "Good oral hygiene prevents cavities.",
+    "구강 위생을 잘하면 충치를 막을 수 있어요."
+   ],
+   "i": 2,
+   "a": "b2004907b427.m4a",
+   "xa": "81d0d986dee5.m4a",
+   "ab": "fb5e7352979a.m4a",
+   "xab": "0a2aeef24e8e.m4a"
+  },
+  {
+   "w": "get messy",
+   "ipa": "/ɡet ˈmesi/",
+   "pos": "표현",
+   "ko": "엉망이 되다",
+   "ex": [
+    "Things can get messy quickly.",
+    "상황이 금방 엉망이 될 수 있어요."
+   ],
+   "i": 3,
+   "a": "fa47cfd1c8e8.m4a",
+   "xa": "f32e1d51f249.m4a",
+   "ab": "47e95bd80cf5.m4a",
+   "xab": "b6f47e4f1b5d.m4a"
+  },
+  {
+   "w": "delicate balance",
+   "ipa": "/ˈdelɪkət ˈbæləns/",
+   "pos": "명사",
+   "ko": "미묘한 균형",
+   "ex": [
+    "Nature depends on a delicate balance.",
+    "자연은 미묘한 균형에 달려 있어요."
+   ],
+   "i": 6,
+   "a": "5146bd56f6ec.m4a",
+   "xa": "c44e493d26f4.m4a",
+   "ab": "5fa36115ef11.m4a",
+   "xab": "9c95448fbf4e.m4a"
+  },
+  {
+   "w": "at any given time",
+   "ipa": "/æt ˈeni ˈɡɪvən taɪm/",
+   "pos": "숙어",
+   "ko": "언제든, 어느 때든",
+   "ex": [
+    "At any given time, ten people are waiting.",
+    "언제든 열 명은 기다리고 있어요."
+   ],
+   "i": 7,
+   "a": "2ce6b5be8cac.m4a",
+   "xa": "2ae7bcf52ee5.m4a",
+   "ab": "497f48331759.m4a",
+   "xab": "f7a31147d329.m4a"
+  },
+  {
+   "w": "inflammation",
+   "ipa": "/ˌɪnfləˈmeɪʃən/",
+   "pos": "명사",
+   "ko": "염증",
+   "ex": [
+    "Ice can reduce inflammation.",
+    "얼음은 염증을 줄일 수 있어요."
+   ],
+   "i": 9,
+   "a": "56ac3b6de0c9.m4a",
+   "xa": "f41bb8eae471.m4a",
+   "ab": "443c76a523e4.m4a",
+   "xab": "789e43a93efe.m4a"
+  },
+  {
+   "w": "tooth decay",
+   "ipa": "/tuːθ dɪˈkeɪ/",
+   "pos": "명사",
+   "ko": "충치",
+   "ex": [
+    "Sugar causes tooth decay.",
+    "설탕은 충치를 일으켜요."
+   ],
+   "find": "tooth-decaying|tooth decay",
+   "i": 9,
+   "a": "963302f9f5de.m4a",
+   "xa": "a4d7dc28dd40.m4a",
+   "ab": "f4fcbcbb517d.m4a",
+   "xab": "9940aa262439.m4a"
+  },
+  {
+   "w": "thrive on",
+   "ipa": "/θraɪv ɑːn/",
+   "pos": "동사구",
+   "ko": "~을 먹고 번성하다, ~에서 힘을 얻다",
+   "ex": [
+    "Some people thrive on stress.",
+    "어떤 사람들은 스트레스를 받으면 더 잘해요."
+   ],
+   "find": "thrive on",
+   "i": 11,
+   "a": "8cef7511e50f.m4a",
+   "xa": "4ccdebb1ac92.m4a",
+   "ab": "6a46b6b3f454.m4a",
+   "xab": "8e42d782cd3b.m4a"
+  },
+  {
+   "w": "bounce back",
+   "ipa": "/baʊns bæk/",
+   "pos": "동사구",
+   "ko": "다시 회복하다",
+   "ex": [
+    "She bounced back quickly after the flu.",
+    "그녀는 독감에서 빨리 회복했어요."
+   ],
+   "i": 12,
+   "a": "1a6b31ba3dab.m4a",
+   "xa": "5965f5a4caeb.m4a",
+   "ab": "ccb1917a62e6.m4a",
+   "xab": "bb00397ac56c.m4a"
+  },
+  {
+   "w": "bad breath",
+   "ipa": "/bæd breθ/",
+   "pos": "명사",
+   "ko": "입 냄새",
+   "ex": [
+    "Garlic gives me bad breath.",
+    "마늘을 먹으면 입 냄새가 나요."
+   ],
+   "i": 15,
+   "a": "4edcb9ef0a27.m4a",
+   "xa": "1ef0c7c3aa69.m4a",
+   "ab": "b815da7eab13.m4a",
+   "xab": "e23cab572b5d.m4a"
+  },
+  {
+   "w": "plaque",
+   "ipa": "/plæk/",
+   "pos": "명사",
+   "ko": "치석, 치태",
+   "ex": [
+    "Brushing removes plaque.",
+    "양치질하면 치태가 제거돼요."
+   ],
+   "i": 16,
+   "a": "16bd71a5e031.m4a",
+   "xa": "80c7a4389cca.m4a",
+   "ab": "a024aa97133a.m4a",
+   "xab": "378d0a05dddb.m4a"
+  },
+  {
+   "w": "gums",
+   "ipa": "/ɡʌmz/",
+   "pos": "명사",
+   "ko": "잇몸",
+   "ex": [
+    "My gums bleed when I brush.",
+    "양치할 때 잇몸에서 피가 나요."
+   ],
+   "i": 17,
+   "a": "ce5897b70fb6.m4a",
+   "xa": "186f2bc5b282.m4a",
+   "ab": "10c2a70c30e1.m4a",
+   "xab": "d1364ad5f8d5.m4a"
+  },
+  {
+   "w": "cavity",
+   "ipa": "/ˈkævəti/",
+   "pos": "명사",
+   "ko": "충치 구멍",
+   "ex": [
+    "The dentist found two cavities.",
+    "치과 의사가 충치 두 개를 찾았어요."
+   ],
+   "find": "cavities",
+   "i": 18,
+   "a": "97a8946c54d3.m4a",
+   "xa": "8f322da2990d.m4a",
+   "ab": "b247cf5c4c6f.m4a",
+   "xab": "fc0569c69c68.m4a"
+  },
+  {
+   "w": "outnumber",
+   "ipa": "/aʊtˈnʌmbər/",
+   "pos": "동사",
+   "ko": "수가 더 많다",
+   "ex": [
+    "Women outnumber men in this class.",
+    "이 반은 여자가 남자보다 많아요."
+   ],
+   "i": 19,
+   "a": "5652c3c1038c.m4a",
+   "xa": "be6a228bcb91.m4a",
+   "ab": "72ce0b25f073.m4a",
+   "xab": "c27bd404149e.m4a"
+  }
+ ]
+}

@@ -1,0 +1,222 @@
+{
+ "videoId": "nBVuemyrMgE",
+ "words": [
+  {
+   "w": "invasive",
+   "ipa": "/ɪnˈveɪsɪv/",
+   "pos": "형용사",
+   "ko": "(생물이) 침입성의, 외래의",
+   "ex": [
+    "Invasive plants can harm local wildlife.",
+    "외래 식물은 토종 생물에 해를 줄 수 있어요."
+   ],
+   "i": 1,
+   "a": "2c563f9edf64.m4a",
+   "xa": "385d2f6c60a1.m4a",
+   "ab": "19da1ca856c6.m4a",
+   "xab": "a18f2d000f66.m4a"
+  },
+  {
+   "w": "charge at",
+   "ipa": "/tʃɑːrdʒ æt/",
+   "pos": "동사구",
+   "ko": "~에게 돌진하다",
+   "ex": [
+    "The bull charged at the man.",
+    "황소가 그 남자에게 돌진했어요."
+   ],
+   "find": "charging at",
+   "i": 1,
+   "a": "17c4898b7e33.m4a",
+   "xa": "de3231dbaf35.m4a",
+   "ab": "210cf0c5ccea.m4a",
+   "xab": "be4ccb546d95.m4a"
+  },
+  {
+   "w": "trample",
+   "ipa": "/ˈtræmpəl/",
+   "pos": "동사",
+   "ko": "짓밟다",
+   "ex": [
+    "Don't trample the flowers.",
+    "꽃을 짓밟지 마세요."
+   ],
+   "find": "trampl(e|ing)",
+   "i": 1,
+   "a": "14d5c9c9704c.m4a",
+   "xa": "06a7d9a881bd.m4a",
+   "ab": "2e216de4d20f.m4a",
+   "xab": "4cd28eb7a67b.m4a"
+  },
+  {
+   "w": "work up a sweat",
+   "ipa": "/wɜːrk ʌp ə swet/",
+   "pos": "숙어",
+   "ko": "땀이 날 정도로 움직이다",
+   "ex": [
+    "I worked up a sweat cleaning the house.",
+    "집 청소하느라 땀이 났어요."
+   ],
+   "find": "worked up a sweat",
+   "i": 3,
+   "a": "b5a2971607fe.m4a",
+   "xa": "da528a787c6a.m4a",
+   "ab": "8c3fb75dc3f8.m4a",
+   "xab": "0af3e9e7a768.m4a"
+  },
+  {
+   "w": "irresistible",
+   "ipa": "/ˌɪrɪˈzɪstəbəl/",
+   "pos": "형용사",
+   "ko": "거부할 수 없는",
+   "ex": [
+    "The smell of fresh bread is irresistible.",
+    "갓 구운 빵 냄새는 거부할 수 없어요."
+   ],
+   "i": 3,
+   "a": "3325aa458778.m4a",
+   "xa": "c0336c51bc44.m4a",
+   "ab": "3761e22d8a39.m4a",
+   "xab": "3c2bf28da496.m4a"
+  },
+  {
+   "w": "go to great lengths",
+   "ipa": "/ɡoʊ tə ɡreɪt leŋθs/",
+   "pos": "숙어",
+   "ko": "무슨 짓이든 하다, 갖은 애를 쓰다",
+   "ex": [
+    "He went to great lengths to find the book.",
+    "그는 그 책을 찾으려고 갖은 애를 썼어요."
+   ],
+   "find": "great lengths",
+   "i": 8,
+   "a": "166c0acdd6a1.m4a",
+   "xa": "dbf6e277a256.m4a",
+   "ab": "450e52290616.m4a",
+   "xab": "8d91d4cdd2c5.m4a"
+  },
+  {
+   "w": "fix",
+   "ipa": "/fɪks/",
+   "pos": "명사",
+   "ko": "(중독된 것의) 한 번 분량, 갈망 채우기",
+   "ex": [
+    "I need my daily coffee fix.",
+    "매일 마시는 커피가 필요해요."
+   ],
+   "find": "fix(es)?",
+   "i": 8,
+   "a": "821b103222b3.m4a",
+   "xa": "bb6ba5e8834b.m4a",
+   "ab": "5fe77c0bc47d.m4a",
+   "xab": "0fa71cb8719a.m4a"
+  },
+  {
+   "w": "flourish",
+   "ipa": "/ˈflɜːrɪʃ/",
+   "pos": "동사",
+   "ko": "번성하다",
+   "ex": [
+    "Trade flourished in the city.",
+    "그 도시에서 무역이 번성했어요."
+   ],
+   "find": "flourish(ed)?",
+   "i": 10,
+   "a": "659beed6a049.m4a",
+   "xa": "79628d996641.m4a",
+   "ab": "248d90b294c8.m4a",
+   "xab": "cca16a5ddac2.m4a"
+  },
+  {
+   "w": "evaporate",
+   "ipa": "/ɪˈvæpəreɪt/",
+   "pos": "동사",
+   "ko": "증발하다",
+   "ex": [
+    "The water evaporated in the sun.",
+    "물이 햇볕에 증발했어요."
+   ],
+   "i": 11,
+   "a": "899d1ae733cd.m4a",
+   "xa": "2eb33a006622.m4a",
+   "ab": "6676336b5014.m4a",
+   "xab": "08a40e0cfa08.m4a"
+  },
+  {
+   "w": "preserve",
+   "ipa": "/prɪˈzɜːrv/",
+   "pos": "동사",
+   "ko": "보존하다",
+   "ex": [
+    "Salt helps preserve meat.",
+    "소금은 고기를 보존하는 데 도움이 돼요."
+   ],
+   "i": 14,
+   "a": "bb782fbb2309.m4a",
+   "xa": "75b46188aeab.m4a",
+   "ab": "c62d8884d011.m4a",
+   "xab": "1715750cdaae.m4a"
+  },
+  {
+   "w": "spoil",
+   "ipa": "/spɔɪl/",
+   "pos": "동사",
+   "ko": "상하다, 상하게 하다",
+   "ex": [
+    "Milk spoils quickly in summer.",
+    "여름엔 우유가 빨리 상해요."
+   ],
+   "i": 15,
+   "a": "4726fdb16bd3.m4a",
+   "xa": "3856bf58addb.m4a",
+   "ab": "b8aa47a6d5e9.m4a",
+   "xab": "94495780f010.m4a"
+  },
+  {
+   "w": "a pinch of",
+   "ipa": "/ə pɪntʃ əv/",
+   "pos": "표현",
+   "ko": "한 꼬집",
+   "ex": [
+    "Add a pinch of salt.",
+    "소금 한 꼬집 넣으세요."
+   ],
+   "find": "a pinch",
+   "i": 17,
+   "a": "c0d8e6a79874.m4a",
+   "xa": "cb7f5c9dbfe9.m4a",
+   "ab": "8315173b314f.m4a",
+   "xab": "d3f7062ecbdb.m4a"
+  },
+  {
+   "w": "bring out",
+   "ipa": "/brɪŋ aʊt/",
+   "pos": "동사구",
+   "ko": "(맛·특징을) 끌어내다",
+   "ex": [
+    "Salt brings out the sweetness of fruit.",
+    "소금은 과일의 단맛을 끌어내요."
+   ],
+   "i": 17,
+   "a": "4275f21d2da6.m4a",
+   "xa": "53e453e1076d.m4a",
+   "ab": "57ce8c1b4edd.m4a",
+   "xab": "c2eb78f94923.m4a"
+  },
+  {
+   "w": "plentiful",
+   "ipa": "/ˈplentɪfəl/",
+   "pos": "형용사",
+   "ko": "풍부한",
+   "ex": [
+    "Fish were plentiful in the river.",
+    "그 강엔 물고기가 풍부했어요."
+   ],
+   "i": 20,
+   "a": "d075aa4d4221.m4a",
+   "xa": "dff06f3cea68.m4a",
+   "ab": "8bedfa5f8952.m4a",
+   "xab": "e3b4aa6b6fc2.m4a"
+  }
+ ]
+}

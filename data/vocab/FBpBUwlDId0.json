@@ -1,0 +1,218 @@
+{
+ "videoId": "FBpBUwlDId0",
+ "words": [
+  {
+   "w": "widowed",
+   "ipa": "/ˈwɪdoʊd/",
+   "pos": "형용사",
+   "ko": "배우자를 잃은",
+   "ex": [
+    "She was widowed at forty.",
+    "그녀는 마흔에 남편을 잃었어요."
+   ],
+   "i": 0,
+   "a": "a843a47e21b4.m4a",
+   "xa": "0c28e4df531b.m4a",
+   "ab": "ad837b622107.m4a",
+   "xab": "2c2fbc077986.m4a"
+  },
+  {
+   "w": "mounting debts",
+   "ipa": "/ˈmaʊntɪŋ dets/",
+   "pos": "명사",
+   "ko": "늘어나는 빚",
+   "ex": [
+    "He struggled with mounting debts.",
+    "그는 늘어나는 빚에 시달렸어요."
+   ],
+   "i": 0,
+   "a": "fe2dff7d60da.m4a",
+   "xa": "7bedf45fa360.m4a",
+   "ab": "e662dd7d7973.m4a",
+   "xab": "cdef5a5f7085.m4a"
+  },
+  {
+   "w": "turn around",
+   "ipa": "/tɜːrn əˈraʊnd/",
+   "pos": "동사구",
+   "ko": "(상황을) 반전시키다",
+   "ex": [
+    "The new manager turned the company around.",
+    "새 관리자가 회사를 다시 일으켰어요."
+   ],
+   "find": "turn her fortunes around|turn around",
+   "i": 1,
+   "a": "673dbac3ff3f.m4a",
+   "xa": "e46261ed823c.m4a",
+   "ab": "9cba69946aa0.m4a",
+   "xab": "458de9aa3015.m4a"
+  },
+  {
+   "w": "lavish",
+   "ipa": "/ˈlævɪʃ/",
+   "pos": "형용사",
+   "ko": "호화로운",
+   "ex": [
+    "They threw a lavish party.",
+    "그들은 호화로운 파티를 열었어요."
+   ],
+   "i": 2,
+   "a": "524d6a6c405b.m4a",
+   "xa": "a643d1f85b11.m4a",
+   "ab": "1b2b1a452235.m4a",
+   "xab": "abb54eda939e.m4a"
+  },
+  {
+   "w": "chipped",
+   "ipa": "/tʃɪpt/",
+   "pos": "형용사",
+   "ko": "이가 나간",
+   "ex": [
+    "This plate is chipped.",
+    "이 접시는 이가 나갔어요."
+   ],
+   "i": 2,
+   "a": "8263176be2a5.m4a",
+   "xa": "e900c82dc3ab.m4a",
+   "ab": "5c9b1f810975.m4a",
+   "xab": "baa4b6a14660.m4a"
+  },
+  {
+   "w": "prototype",
+   "ipa": "/ˈproʊtətaɪp/",
+   "pos": "명사",
+   "ko": "시제품, 원형",
+   "ex": [
+    "They built a prototype of the new car.",
+    "그들은 새 차의 시제품을 만들었어요."
+   ],
+   "i": 3,
+   "a": "26fc9c4f05ef.m4a",
+   "xa": "6ea411a45be0.m4a",
+   "ab": "0a255e55b216.m4a",
+   "xab": "e35062cf66e4.m4a"
+  },
+  {
+   "w": "contraption",
+   "ipa": "/kənˈtræpʃən/",
+   "pos": "명사",
+   "ko": "기묘한 기계 장치",
+   "ex": [
+    "He built a strange contraption in his garage.",
+    "그는 차고에 이상한 기계를 만들었어요."
+   ],
+   "i": 3,
+   "a": "22e652e57935.m4a",
+   "xa": "424888884ce8.m4a",
+   "ab": "10b94727d3ae.m4a",
+   "xab": "0da3fe08d8b0.m4a"
+  },
+  {
+   "w": "remarkably",
+   "ipa": "/rɪˈmɑːrkəbli/",
+   "pos": "부사",
+   "ko": "놀랍도록",
+   "ex": [
+    "The twins look remarkably alike.",
+    "쌍둥이는 놀랍도록 닮았어요."
+   ],
+   "i": 4,
+   "a": "ce4aa2b76558.m4a",
+   "xa": "fa11cd9028ce.m4a",
+   "ab": "6315fa00422d.m4a",
+   "xab": "b396a6984e35.m4a"
+  },
+  {
+   "w": "detergent",
+   "ipa": "/dɪˈtɜːrdʒənt/",
+   "pos": "명사",
+   "ko": "세제",
+   "ex": [
+    "Don't use too much detergent.",
+    "세제를 너무 많이 쓰지 마세요."
+   ],
+   "i": 10,
+   "a": "6d7c11ccf3ba.m4a",
+   "xa": "2496eaae7a00.m4a",
+   "ab": "6cc57344b97c.m4a",
+   "xab": "39dc7a17d89c.m4a"
+  },
+  {
+   "w": "rinse",
+   "ipa": "/rɪns/",
+   "pos": "동사·명사",
+   "ko": "헹구다; 헹굼",
+   "ex": [
+    "Rinse the vegetables before cooking.",
+    "요리하기 전에 채소를 헹구세요."
+   ],
+   "i": 11,
+   "a": "f17bf0ef8328.m4a",
+   "xa": "3162e58abde3.m4a",
+   "ab": "7dce706b5cd6.m4a",
+   "xab": "5536ed0b53fb.m4a"
+  },
+  {
+   "w": "drain",
+   "ipa": "/dreɪn/",
+   "pos": "동사",
+   "ko": "(물이) 빠지다",
+   "ex": [
+    "The water drains slowly.",
+    "물이 천천히 빠져요."
+   ],
+   "find": "drains?",
+   "i": 11,
+   "a": "9bccd7053a83.m4a",
+   "xa": "28fddd6b5b74.m4a",
+   "ab": "104b1accd677.m4a",
+   "xab": "43ec1036469f.m4a"
+  },
+  {
+   "w": "eliminate",
+   "ipa": "/ɪˈlɪmɪneɪt/",
+   "pos": "동사",
+   "ko": "제거하다, 없애다",
+   "ex": [
+    "Hot water eliminates most bacteria.",
+    "뜨거운 물은 대부분의 세균을 없애요."
+   ],
+   "i": 12,
+   "a": "5a17ecf98d9c.m4a",
+   "xa": "a5e30ea60372.m4a",
+   "ab": "cbb3733b285e.m4a",
+   "xab": "d17ead2f548c.m4a"
+  },
+  {
+   "w": "pod",
+   "ipa": "/pɑːd/",
+   "pos": "명사",
+   "ko": "(세제) 캡슐",
+   "ex": [
+    "I use dishwasher pods.",
+    "저는 식기세척기 캡슐 세제를 써요."
+   ],
+   "find": "pods?",
+   "i": 15,
+   "a": "9b452aa7ca9b.m4a",
+   "xa": "8b2cc40a0d9b.m4a",
+   "ab": "7063d329524e.m4a",
+   "xab": "116d4ce7faf3.m4a"
+  },
+  {
+   "w": "waste water",
+   "ipa": "/weɪst ˈwɔːtər/",
+   "pos": "표현",
+   "ko": "물을 낭비하다",
+   "ex": [
+    "Pre-rinsing dishes wastes water.",
+    "접시를 미리 헹구면 물이 낭비돼요."
+   ],
+   "find": "wast(e|es|ing) (water|.* of water)",
+   "a": "6c5aaa8bfe39.m4a",
+   "xa": "1a08f7435894.m4a",
+   "ab": "903c49253102.m4a",
+   "xab": "f1b863c0cd94.m4a"
+  }
+ ]
+}

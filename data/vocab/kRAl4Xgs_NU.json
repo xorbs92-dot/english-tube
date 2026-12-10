@@ -1,0 +1,201 @@
+{
+ "videoId": "kRAl4Xgs_NU",
+ "words": [
+  {
+   "w": "scrap",
+   "ipa": "/skræp/",
+   "pos": "명사",
+   "ko": "폐품, 조각",
+   "ex": [
+    "They built a robot from scrap metal.",
+    "그들은 고철로 로봇을 만들었어요."
+   ],
+   "i": 1,
+   "a": "ee3010f4641d.m4a",
+   "xa": "320e8c4b242d.m4a",
+   "ab": "6c2a2452929f.m4a",
+   "xab": "8fb422e22876.m4a"
+  },
+  {
+   "w": "abandoned",
+   "ipa": "/əˈbændənd/",
+   "pos": "형용사",
+   "ko": "버려진",
+   "ex": [
+    "Kids played in the abandoned house.",
+    "아이들이 버려진 집에서 놀았어요."
+   ],
+   "i": 1,
+   "a": "7f37454a1f29.m4a",
+   "xa": "14da12eb95a0.m4a",
+   "ab": "a0b26388a3b3.m4a",
+   "xab": "89e92c2b8351.m4a"
+  },
+  {
+   "w": "junk",
+   "ipa": "/dʒʌŋk/",
+   "pos": "명사",
+   "ko": "잡동사니",
+   "ex": [
+    "The garage is full of junk.",
+    "차고가 잡동사니로 가득해요."
+   ],
+   "i": 1,
+   "a": "c3ffda1fd7cf.m4a",
+   "xa": "27c64edeed10.m4a",
+   "ab": "13f56a9431d5.m4a",
+   "xab": "44a8eb22df57.m4a"
+  },
+  {
+   "w": "anxious about",
+   "ipa": "/ˈæŋkʃəs əˈbaʊt/",
+   "pos": "숙어",
+   "ko": "~을 걱정하는",
+   "ex": [
+    "Parents are anxious about safety.",
+    "부모들은 안전을 걱정해요."
+   ],
+   "i": 3,
+   "a": "876d726ea65a.m4a",
+   "xa": "be10c4090016.m4a",
+   "ab": "bfdc4c55c7fc.m4a",
+   "xab": "ce06859809f2.m4a"
+  },
+  {
+   "w": "seemingly",
+   "ipa": "/ˈsiːmɪŋli/",
+   "pos": "부사",
+   "ko": "겉보기에는",
+   "ex": [
+    "It was a seemingly simple question.",
+    "겉보기엔 간단한 질문이었어요."
+   ],
+   "i": 4,
+   "a": "00de9dcd29e7.m4a",
+   "xa": "d37a1d8edcdb.m4a",
+   "ab": "e1064c68263b.m4a",
+   "xab": "3c9b62057f92.m4a"
+  },
+  {
+   "w": "problem solving",
+   "ipa": "/ˈprɑːbləm ˈsɑːlvɪŋ/",
+   "pos": "명사",
+   "ko": "문제 해결",
+   "ex": [
+    "Games help teach problem solving.",
+    "게임은 문제 해결력을 길러 줘요."
+   ],
+   "i": 6,
+   "a": "24e2292cb0c7.m4a",
+   "xa": "9ce71488e61d.m4a",
+   "ab": "16a6a4fec3f9.m4a",
+   "xab": "fb7718014c49.m4a"
+  },
+  {
+   "w": "come naturally",
+   "ipa": "/kʌm ˈnætʃərəli/",
+   "pos": "숙어",
+   "ko": "타고나다, 자연스럽게 되다",
+   "ex": [
+    "Singing comes naturally to her.",
+    "그녀는 노래를 타고났어요."
+   ],
+   "find": "comes naturally",
+   "i": 9,
+   "a": "d6e9dd98fff0.m4a",
+   "xa": "04250fba4b76.m4a",
+   "ab": "b4d892d5e275.m4a",
+   "xab": "96c10aaf1e0a.m4a"
+  },
+  {
+   "w": "get in the way",
+   "ipa": "/ɡet ɪn ðə weɪ/",
+   "pos": "숙어",
+   "ko": "방해가 되다",
+   "ex": [
+    "Don't let fear get in the way.",
+    "두려움이 방해되게 하지 마."
+   ],
+   "find": "getting in the way|get in the way",
+   "i": 12,
+   "a": "16e717ab9e46.m4a",
+   "xa": "6a69c6af7855.m4a",
+   "ab": "c75fd836fadb.m4a",
+   "xab": "893fd5e00fd9.m4a"
+  },
+  {
+   "w": "novelty",
+   "ipa": "/ˈnɑːvəlti/",
+   "pos": "명사",
+   "ko": "새로움",
+   "ex": [
+    "Kids love novelty.",
+    "아이들은 새로운 걸 좋아해요."
+   ],
+   "i": 13,
+   "a": "2436f4f88221.m4a",
+   "xa": "497e188d78d0.m4a",
+   "ab": "1b34fd8db01f.m4a",
+   "xab": "007608e1cc36.m4a"
+  },
+  {
+   "w": "see something through",
+   "ipa": "/siː θruː/",
+   "pos": "숙어",
+   "ko": "끝까지 해내다",
+   "ex": [
+    "I always see my projects through.",
+    "저는 늘 프로젝트를 끝까지 해내요."
+   ],
+   "find": "see their plans through|see .* through",
+   "i": 14,
+   "a": "f2e29cff0a57.m4a",
+   "xa": "f23d199980e2.m4a",
+   "ab": "a8d6096c3dc4.m4a",
+   "xab": "dced9f37ba81.m4a"
+  },
+  {
+   "w": "take risks",
+   "ipa": "/teɪk rɪsks/",
+   "pos": "숙어",
+   "ko": "위험을 감수하다",
+   "ex": [
+    "You have to take risks to succeed.",
+    "성공하려면 위험을 감수해야 해요."
+   ],
+   "a": "7b0986b5e06b.m4a",
+   "xa": "e06cdcd73c89.m4a",
+   "ab": "9f1f9ede8401.m4a",
+   "xab": "17635e5d1f33.m4a"
+  },
+  {
+   "w": "resilience",
+   "ipa": "/rɪˈzɪliəns/",
+   "pos": "명사",
+   "ko": "회복력",
+   "ex": [
+    "Risky play builds resilience.",
+    "위험한 놀이는 회복력을 길러 줘요."
+   ],
+   "a": "6ab999e2975d.m4a",
+   "xa": "c252ccd825ec.m4a",
+   "ab": "9756e95221cf.m4a",
+   "xab": "5074ab9ecf7f.m4a"
+  },
+  {
+   "w": "overprotective",
+   "ipa": "/ˌoʊvərprəˈtektɪv/",
+   "pos": "형용사",
+   "ko": "과잉보호하는",
+   "ex": [
+    "Her parents are a bit overprotective.",
+    "그녀의 부모님은 좀 과잉보호해요."
+   ],
+   "find": "overprotect|protect",
+   "a": "8f20a8c5d44c.m4a",
+   "xa": "41699a532725.m4a",
+   "ab": "5873585f36b1.m4a",
+   "xab": "ac8629e23bf2.m4a"
+  }
+ ]
+}

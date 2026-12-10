@@ -1,0 +1,221 @@
+{
+ "videoId": "a_4eFB8pPwI",
+ "words": [
+  {
+   "w": "bargain",
+   "ipa": "/ˈbɑːrɡən/",
+   "pos": "명사",
+   "ko": "싸게 산 물건, 특가품",
+   "ex": [
+    "This jacket was a real bargain.",
+    "이 재킷 진짜 싸게 샀어요."
+   ],
+   "i": 0,
+   "a": "f33ac93a108c.m4a",
+   "xa": "c84ed6179ace.m4a",
+   "ab": "f2061a18a039.m4a",
+   "xab": "610c095fba71.m4a"
+  },
+  {
+   "w": "fall for",
+   "ipa": "/fɔːl fɔːr/",
+   "pos": "동사구",
+   "ko": "(속임수에) 넘어가다",
+   "ex": [
+    "Don't fall for that old trick.",
+    "그런 뻔한 수법에 넘어가지 마."
+   ],
+   "find": "falling for|fall for",
+   "i": 4,
+   "a": "d99a1722b567.m4a",
+   "xa": "0ada870de3db.m4a",
+   "ab": "79cf737c2ef4.m4a",
+   "xab": "88807050bc17.m4a"
+  },
+  {
+   "w": "retailer",
+   "ipa": "/ˈriːteɪlər/",
+   "pos": "명사",
+   "ko": "소매업체, 판매자",
+   "ex": [
+    "Online retailers offer free delivery.",
+    "온라인 판매업체들은 무료 배송을 해 줘요."
+   ],
+   "find": "retailers?",
+   "i": 4,
+   "a": "1969a7aa53a5.m4a",
+   "xa": "9194970bd4d9.m4a",
+   "ab": "bce089a41b59.m4a",
+   "xab": "a74110fb870a.m4a"
+  },
+  {
+   "w": "impulse purchase",
+   "ipa": "/ˈɪmpʌls ˈpɜːrtʃəs/",
+   "pos": "명사",
+   "ko": "충동구매",
+   "ex": [
+    "That dress was an impulse purchase.",
+    "그 원피스는 충동구매였어요."
+   ],
+   "find": "impulse purchases?",
+   "i": 6,
+   "a": "31dc2eecad0b.m4a",
+   "xa": "b51c71e58007.m4a",
+   "ab": "17102cc34fe9.m4a",
+   "xab": "895ff850d3bf.m4a"
+  },
+  {
+   "w": "savvy",
+   "ipa": "/ˈsævi/",
+   "pos": "형용사",
+   "ko": "요령 있는, 영리한",
+   "ex": [
+    "She's a savvy shopper.",
+    "그녀는 요령 있는 쇼핑객이에요."
+   ],
+   "i": 6,
+   "a": "01b19ee2200b.m4a",
+   "xa": "f6371122effb.m4a",
+   "ab": "b683f48496f0.m4a",
+   "xab": "b34a1e96f30f.m4a"
+  },
+  {
+   "w": "fall back on",
+   "ipa": "/fɔːl bæk ɑːn/",
+   "pos": "동사구",
+   "ko": "(어려울 때) ~에 의지하다",
+   "ex": [
+    "We can fall back on our savings.",
+    "우리는 저축에 기댈 수 있어요."
+   ],
+   "i": 12,
+   "a": "4da8399adba1.m4a",
+   "xa": "8f25512d2ede.m4a",
+   "ab": "14a9a6cb32c6.m4a",
+   "xab": "bdfd84bd43b9.m4a"
+  },
+  {
+   "w": "mental shortcut",
+   "ipa": "/ˈmentəl ˈʃɔːrtkʌt/",
+   "pos": "명사",
+   "ko": "정신적 지름길",
+   "ex": [
+    "Brand names act as mental shortcuts.",
+    "브랜드 이름은 판단의 지름길 역할을 해요."
+   ],
+   "find": "mental shortcuts?",
+   "i": 12,
+   "a": "fb2daf0de795.m4a",
+   "xa": "5006aa130457.m4a",
+   "ab": "86c3370caf20.m4a",
+   "xab": "f3307a882a56.m4a"
+  },
+  {
+   "w": "Case in point",
+   "ipa": "/keɪs ɪn pɔɪnt/",
+   "pos": "숙어",
+   "ko": "바로 그 예로",
+   "ex": [
+    "Prices keep rising. Case in point: coffee.",
+    "물가가 계속 올라요. 바로 커피가 그 예예요."
+   ],
+   "find": "case in point",
+   "i": 16,
+   "a": "69e2da67728c.m4a",
+   "xa": "643958218c77.m4a",
+   "ab": "f131c1e2d121.m4a",
+   "xab": "1024ee8a9e97.m4a"
+  },
+  {
+   "w": "exploit",
+   "ipa": "/ɪkˈsplɔɪt/",
+   "pos": "동사",
+   "ko": "이용하다, 악용하다",
+   "ex": [
+    "Some companies exploit our fears.",
+    "어떤 회사들은 우리의 두려움을 이용해요."
+   ],
+   "i": 17,
+   "a": "7832c2820027.m4a",
+   "xa": "e849db0f543e.m4a",
+   "ab": "8377b9706000.m4a",
+   "xab": "80ecac90006b.m4a"
+  },
+  {
+   "w": "loss aversion",
+   "ipa": "/lɔːs əˈvɜːrʒən/",
+   "pos": "명사",
+   "ko": "손실 회피",
+   "ex": [
+    "Loss aversion makes us hate losing money.",
+    "손실 회피 때문에 우리는 돈 잃는 걸 싫어해요."
+   ],
+   "i": 25,
+   "a": "3c31e5cbd7bc.m4a",
+   "xa": "06853c66a6c1.m4a",
+   "ab": "b21fa4f0efbd.m4a",
+   "xab": "b5c2d5f2f568.m4a"
+  },
+  {
+   "w": "looming deadline",
+   "ipa": "/ˈluːmɪŋ ˈdedlaɪn/",
+   "pos": "명사",
+   "ko": "다가오는 마감",
+   "ex": [
+    "I'm stressed about a looming deadline.",
+    "다가오는 마감 때문에 스트레스받아요."
+   ],
+   "find": "looming deadline",
+   "i": 25,
+   "a": "2b319fb63bb2.m4a",
+   "xa": "c1da07e6fb59.m4a",
+   "ab": "41fe5e7c5239.m4a",
+   "xab": "00fda1741cb4.m4a"
+  },
+  {
+   "w": "eye level",
+   "ipa": "/aɪ ˈlevəl/",
+   "pos": "명사",
+   "ko": "눈높이",
+   "ex": [
+    "Expensive items are placed at eye level.",
+    "비싼 상품은 눈높이에 놓여요."
+   ],
+   "i": 32,
+   "a": "441a9ee43314.m4a",
+   "xa": "e195251c8ed5.m4a",
+   "ab": "980792415a8f.m4a",
+   "xab": "211d5f15047a.m4a"
+  },
+  {
+   "w": "pull back the curtain",
+   "ipa": "/pʊl bæk ðə ˈkɜːrtən/",
+   "pos": "숙어",
+   "ko": "실체를 드러내다",
+   "ex": [
+    "This book pulls back the curtain on the fashion industry.",
+    "이 책은 패션 업계의 실체를 드러내요."
+   ],
+   "i": 37,
+   "a": "875fb5518100.m4a",
+   "xa": "778d0821adca.m4a",
+   "ab": "f9bc0a4a5635.m4a",
+   "xab": "50b1c0d286cc.m4a"
+  },
+  {
+   "w": "on your own terms",
+   "ipa": "/ɑːn jər oʊn tɜːrmz/",
+   "pos": "숙어",
+   "ko": "자기 방식대로",
+   "ex": [
+    "I want to live on my own terms.",
+    "내 방식대로 살고 싶어요."
+   ],
+   "i": 42,
+   "a": "6284eb4ce274.m4a",
+   "xa": "644ef6c3095a.m4a",
+   "ab": "f77442b19202.m4a",
+   "xab": "bd4babf050cd.m4a"
+  }
+ ]
+}

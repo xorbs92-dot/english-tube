@@ -1,0 +1,261 @@
+{
+ "videoId": "BSdEiOYvKpE",
+ "title": "What are tariffs, and how do they work?",
+ "channel": "TED-Ed",
+ "enSource": "manual",
+ "koSource": "youtube-ko",
+ "sentences": [
+  {
+   "s": 6.84,
+   "e": 15.09,
+   "en": "In 1930, as the Great Depression ravaged the United States, President Herbert Hoover made a bold economic decision.",
+   "ko": "1930년, 대공황이 미국을 초토로 만들었던 시기에 허버트 후버 대통령은 대담한 경제적 결정을 내렸습니다."
+  },
+  {
+   "s": 15.43,
+   "e": 25.9,
+   "en": "With the goal of supporting American farmers and manufacturers, he approved a sweeping 20% tax on all imported agricultural and industrial goods.",
+   "ko": "미국 농민과 제조업체를 지원하는 것을 목표로 해서 모든 수입 농산물 및 공산품에 세금 20%를 부과하는 것을 승인했습니다."
+  },
+  {
+   "s": 26.31,
+   "e": 36.32,
+   "en": "He believed making foreign goods more expensive would encourage consumers to buy domestic, thus funneling cash into American businesses and creating more jobs.",
+   "ko": "그는 외국 상품을 더 비싸게 만든다면 소비자들이 국내산 상품을 사도록 유도될 것이고, 미국 기업에 돈이 흘러들어 더 많은 직업을 창출할 것이라고 믿었습니다."
+  },
+  {
+   "s": 36.82,
+   "e": 39.33,
+   "en": "But Hoover's plan completely backfired.",
+   "ko": "하지만 후버의 계획은 완전히 역효과를 불러일으켰습니다."
+  },
+  {
+   "s": 39.62,
+   "e": 46.92,
+   "en": "Other countries retaliated by taxing American goods, leading exports to fall and global trade to decline.",
+   "ko": "다른 국가들은 미국 상품에 세금을 부과하여 보복했고, 이로 인해 수출은 줄고 세계 무역은 감소했습니다."
+  },
+  {
+   "s": 47.38,
+   "e": 53.8,
+   "en": "In the end, this policy led American prices to spike and caused even more unemployment.",
+   "ko": "결국, 이 정책으로 인해 미국 물가는 급등하고 실업자는 훨씬 더 늘어났습니다."
+  },
+  {
+   "s": 54.38,
+   "e": 63.64,
+   "en": "These disastrous outcomes of the Smoot-Hawley Tariff Act were no surprise to the over 1,000 economists who publicly condemned the bill.",
+   "ko": "스무트-홀리 관세법의 이런 참담한 결과는 이 법안을 공개적으로 비난했던 천 명이 넘는 경제학자들에게는 놀라운 일이 아니었습니다."
+  },
+  {
+   "s": 63.85,
+   "e": 68.52,
+   "en": "But this wouldn’t be the last time a world leader was shocked by a tariff's consequences.",
+   "ko": "하지만 세계 정상이 관세의 결과로 충격을 받는 일은 이것이 마지막이 아니었습니다."
+  },
+  {
+   "s": 69.31,
+   "e": 71.9,
+   "en": "So, what exactly is a tariff?",
+   "ko": "그러면, 관세란 정확히 무엇일까요?"
+  },
+  {
+   "s": 72.28,
+   "e": 77.57,
+   "en": "A tariff is a tax an importer pays to bring foreign goods into a country.",
+   "ko": "관세는 수입자가 외국 상품을 국내로 들여올 때 지불하는 세금입니다."
+  },
+  {
+   "s": 77.95,
+   "e": 89.04,
+   "en": "For example, if they import $1,000 worth of goods at a 10% tariff rate, they'll pay $100 to the government in addition to $1,000 to the seller.",
+   "ko": "예를 들어 10% 관세율로 1,000달러 상당 상품을 수입한다면 판매자에게 내는 1,000달러 외에 정부에 100달러를 지불하게 됩니다."
+  },
+  {
+   "s": 89.5,
+   "e": 95.67,
+   "en": "Foreign exporters could respond to a tariff by reducing their product’s price to keep an importer’s business.",
+   "ko": "외국 수출업자들은 이에 대응하여 제품 가격을 인하하여 수입업자와의 거래가 유지될 수 있도록 할 수 있습니다."
+  },
+  {
+   "s": 95.88,
+   "e": 102.89,
+   "en": "But if they don’t, importers bear this cost and then increase their prices so consumers will make up the difference.",
+   "ko": "그런데 그렇게 하지 않는다면 수입업자가 이 비용을 부담하고 소비자들이 그 차액을 지불하도록 가격을 인상할 것입니다."
+  },
+  {
+   "s": 103.22,
+   "e": 109.31,
+   "en": "This may sound straightforward, but enacting a tariff kicks off a complicated economic chain reaction.",
+   "ko": "간단하게 들릴 수도 있지만, 관세 부과는 복잡한 경제적 연쇄 반응을 촉발합니다."
+  },
+  {
+   "s": 109.56,
+   "e": 119.24,
+   "en": "So to keep things simple, let's look at some examples from just one country to explore some of the factors that make a tariff’s outcomes tricky to predict.",
+   "ko": "이해하기 쉽도록 한 국가의 사례를 몇 가지 살펴보면서 관세 결과를 예측하기 어렵게 만드는 몇 가지 요인을 살펴보겠습니다."
+  },
+  {
+   "s": 119.99,
+   "e": 124.25,
+   "en": "First, tariffs can be applied to different countries at different rates.",
+   "ko": "첫째, 관세는 국가마다 다른 세율로 적용될 수 있습니다."
+  },
+  {
+   "s": 124.45,
+   "e": 131.54,
+   "en": "For example, in 2024, America had a 6% tariff on all wool entering the country.",
+   "ko": "예를 들어, 2024년에 미국은 자국으로 들어오는 모든 양모에 대해 6% 관세를 부과했습니다."
+  },
+  {
+   "s": 131.84,
+   "e": 138.3,
+   "en": "However, if that wool came from Mexico or South Korea, it would be tariff-free due to trade agreements.",
+   "ko": "하지만 양모가 멕시코나 한국에서 들어온 것이라면 무역 협정으로 인해 관세가 면제되었습니다."
+  },
+  {
+   "s": 138.68,
+   "e": 145.47,
+   "en": "Meanwhile, importers getting wool from Russia could face a hefty 55.5% tariff.",
+   "ko": "한편 러시아 산 양모를 수입한 업자는 55.5%라는 고율 관세를 물 수 있었습니다."
+  },
+  {
+   "s": 145.72,
+   "e": 153.73,
+   "en": "Policies like these might help domestic wool producers, or they might just encourage importers to buy from specific foreign producers.",
+   "ko": "이러한 정책은 국내 양모 생산자에게 도움이 될 수도 있지만, 수입업자가 특정 외국 생산자로부터 구매하도록 유도할 뿐일 수도 있습니다."
+  },
+  {
+   "s": 154.44,
+   "e": 158.95,
+   "en": "Things get even trickier when trying to predict how tariffs impact jobs.",
+   "ko": "관세가 일자리에 미치는 영향을 예측하려 하면 훨씬 더 까다로워집니다."
+  },
+  {
+   "s": 159.53,
+   "e": 163.16,
+   "en": "Sometimes the jobs they create come at a high cost.",
+   "ko": "때때로 관세가 창출하는 일자리에는 많은 비용이 듭니다."
+  },
+  {
+   "s": 163.7,
+   "e": 174.96,
+   "en": "In 2018, the US imposed a tariff on washing machines that created 1,800 jobs and raised roughly $82 million in government revenue.",
+   "ko": "2018년 미국은 세탁기에 관세를 부과하여 일자리 1,800개를 창출하고 정부 세수 약 8,200만 달러를 올렸습니다."
+  },
+  {
+   "s": 175.42,
+   "e": 185.26,
+   "en": "However, it also increased the average price of washing machines by $86, costing consumers roughly $1.5 billion.",
+   "ko": "하지만 이로 인해 세탁기 평균 가격도 86달러 인상되어 소비자들은 약 15억 달러를 비용으로 부담했습니다."
+  },
+  {
+   "s": 185.72,
+   "e": 192.4,
+   "en": "This means consumers paid roughly $817,000 to create each of those jobs.",
+   "ko": "즉, 소비자들은 일자리 하나를 창출하기 위해 약 81만 7000달러를 지불했다는 의미입니다."
+  },
+  {
+   "s": 193.19,
+   "e": 198.4,
+   "en": "In other cases, the jobs tariffs create come at the cost of existing jobs.",
+   "ko": "다른 경우에는 관세가 만든 일자리가 기존 일자리를 대가로 생기기도 합니다."
+  },
+  {
+   "s": 198.65,
+   "e": 205.33,
+   "en": "In 2002, the Bush administration imposed tariffs as high as 30% on imported steel.",
+   "ko": "2002년 부시 행정부는 수입 철강에 30% 관세를 부과했습니다."
+  },
+  {
+   "s": 205.53,
+   "e": 215.88,
+   "en": "Employment in US steel production had been decaying for decades, so by making foreign steel more expensive, the tariff sought to create new jobs for US steel manufacturers.",
+   "ko": "미국 철강 생산 분야 고용은 수십 년 동안 감소해 왔고, 그래서 외국산 철강을 더 비싸게 만들어 미국 철강 제조업체에 새 일자리를 창출하고자 한 것이죠."
+  },
+  {
+   "s": 216.34,
+   "e": 219.51,
+   "en": "Initially, the policy did slow down job loss.",
+   "ko": "처음에는 이 정책이 일자리 감소 속도를 늦추었습니다."
+  },
+  {
+   "s": 219.76,
+   "e": 228.18,
+   "en": "But since US steel still cost more than pre-tariff foreign steel, domestic industries that used this material had to increase their prices.",
+   "ko": "하지만 미국 철강은 여전히 관세 부과 전 외국산 철강보다 비싸서, 철강을 사용하는 국내 산업들은 가격을 올려야 했습니다."
+  },
+  {
+   "s": 228.56,
+   "e": 234.98,
+   "en": "This made their products less competitive internationally, where foreign manufacturers were still using cheap steel.",
+   "ko": "이로 인해 이들 산업의 제품은 국제적으로 경쟁력이 떨어졌습니다. 외국 제조업체들은 여전히 저렴한 철강을 쓰고 있었기 떄문입니다."
+  },
+  {
+   "s": 235.31,
+   "e": 244.57,
+   "en": "Within a year of enacting the tariff, the US lost far more jobs in steel-related industries than they gained in steel-producing industries.",
+   "ko": "관세를 부과한 지 1년 이내에 미국은 철강 생산 산업에서 얻은 일자리보다 철강 관련 산업에서 훨씬 더 많은 일자리를 잃었습니다."
+  },
+  {
+   "s": 245.12,
+   "e": 251.33,
+   "en": "Clearly, how other countries respond to tariffs is another big part of the ripple effect these policies have.",
+   "ko": "분명히, 다른 국가들이 관세에 어떻게 대응하는지도 이러한 정책이 미치는 파급 효과의 또 다른 큰 부분을 차지합니다."
+  },
+  {
+   "s": 251.71,
+   "e": 259.09,
+   "en": "One clear example comes from 2018, when the US attempted to address its trade deficit with China by taxing Chinese goods.",
+   "ko": "한 가지 분명한 예는 2018년의 일입니다. 당시 미국은 중국과의 무역 적자를 해소하려고 중국산 상품에 세금을 부과했습니다."
+  },
+  {
+   "s": 259.38,
+   "e": 265.51,
+   "en": "While these tariffs protected domestic businesses and raised government revenue, they also set off a trade war.",
+   "ko": "이러한 관세는 국내 기업을 보호하고 정부 세수를 늘렸지만, 무역 전쟁을 촉발하기도 했습니다."
+  },
+  {
+   "s": 265.85,
+   "e": 273.39,
+   "en": "China retaliated by raising tariffs on US exporters, including farmers relying on Chinese markets for soybean sales.",
+   "ko": "중국은 미국 수출업자에 대한 관세를 인상해 보복했습니다. 여기에는 대두 판매를 중국 시장에 의존하던 농민들도 포함됐습니다."
+  },
+  {
+   "s": 273.81,
+   "e": 280.44,
+   "en": "In the end, this led to higher prices for US consumers and a slight drop in America's GDP.",
+   "ko": "결국 이로 인해 미국 소비자 물가는 상승하고, 미국 GDP는 소폭 하락했습니다."
+  },
+  {
+   "s": 281.07,
+   "e": 282.61,
+   "en": "Trade wars aren’t new.",
+   "ko": "무역 전쟁은 새로운 것이 아닙니다."
+  },
+  {
+   "s": 282.94,
+   "e": 293.29,
+   "en": "And even in the 18th and early 19th centuries, when certain tariffs did help struggling industries find their domestic footing, they were mostly used to raise government funds.",
+   "ko": "18세기와 19세기 초반에 조차도, 특정 관세가 어려움을 겪던 산업이 국내 기반을 마련하는 데 도움이 됐지만, 관세는 대부분 정부가 자금을 조달하는 데에 사용되었습니다."
+  },
+  {
+   "s": 293.46,
+   "e": 299.34,
+   "en": "But over the last 200 years, our global economy has become far more interdependent.",
+   "ko": "하지만 지난 200년 동안 세계 경제는 상호 의존도가 훨씬 더 높아졌습니다."
+  },
+  {
+   "s": 299.63,
+   "e": 308.26,
+   "en": "Today, there are more manufacturing components being imported than ever before, many of which are used to make a wide variety of consumer goods.",
+   "ko": "오늘날에는 제조 부품이 그 어느 때보다 많이 수입되고 있으며, 그중 다수는 다양한 소비재를 만드는 데 사용됩니다."
+  },
+  {
+   "s": 308.6,
+   "e": 319.23,
+   "en": "This complexity means that even a seemingly simple tariff can trigger a global chain reaction, creating more consequences than anyone can plan for.",
+   "ko": "이러한 복잡성은 겉보기에 단순해 보이는 관세조차도 전 세계적인 연쇄 반응을 촉발해서 누구도 대비할 수 없을 만큼 큰 결과를 초래할 수 있다는 뜻입니다."
+  }
+ ]
+}

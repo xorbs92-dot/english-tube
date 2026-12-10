@@ -1,0 +1,203 @@
+{
+ "videoId": "DbEZmLoGDbk",
+ "words": [
+  {
+   "w": "loved one",
+   "ipa": "/lʌvd wʌn/",
+   "pos": "명사",
+   "ko": "사랑하는 사람(가족 등)",
+   "ex": [
+    "Losing a loved one is hard.",
+    "사랑하는 사람을 잃는 건 힘들어요."
+   ],
+   "i": 0,
+   "a": "d57e2890b452.m4a",
+   "xa": "9eaa6d29eb00.m4a",
+   "ab": "268b16ac6023.m4a",
+   "xab": "f61a7d7c53f3.m4a"
+  },
+  {
+   "w": "grief",
+   "ipa": "/ɡriːf/",
+   "pos": "명사",
+   "ko": "슬픔, 비탄",
+   "ex": [
+    "She was overcome with grief.",
+    "그녀는 슬픔에 압도됐어요."
+   ],
+   "i": 1,
+   "a": "a8fe02429f3b.m4a",
+   "xa": "0f69735ce8ec.m4a",
+   "ab": "0d4fa0cb3848.m4a",
+   "xab": "7cf8175fdbb8.m4a"
+  },
+  {
+   "w": "a whole host of",
+   "ipa": "/ə hoʊl hoʊst əv/",
+   "pos": "숙어",
+   "ko": "아주 많은",
+   "ex": [
+    "There's a whole host of reasons.",
+    "이유가 아주 많아요."
+   ],
+   "i": 1,
+   "a": "2c18f24ea352.m4a",
+   "xa": "9957f98a5ef0.m4a",
+   "ab": "6afebaa04843.m4a",
+   "xab": "c6f12a523522.m4a"
+  },
+  {
+   "w": "endanger",
+   "ipa": "/ɪnˈdeɪndʒər/",
+   "pos": "동사",
+   "ko": "위험에 빠뜨리다",
+   "ex": [
+    "Smoking endangers your health.",
+    "흡연은 건강을 위험에 빠뜨려요."
+   ],
+   "i": 2,
+   "a": "bfe08742c3d3.m4a",
+   "xa": "292e853becee.m4a",
+   "ab": "60dcc827f02b.m4a",
+   "xab": "6aef79249f41.m4a"
+  },
+  {
+   "w": "heartbreak",
+   "ipa": "/ˈhɑːrtbreɪk/",
+   "pos": "명사",
+   "ko": "비통함",
+   "ex": [
+    "Time heals heartbreak.",
+    "시간이 비통함을 치유해요."
+   ],
+   "find": "broken heart|heartbreak",
+   "i": 3,
+   "a": "ec03d650ae15.m4a",
+   "xa": "3b3c0cb55dca.m4a",
+   "ab": "64a2a54f2518.m4a",
+   "xab": "378e5c2712c0.m4a"
+  },
+  {
+   "w": "spouse",
+   "ipa": "/spaʊs/",
+   "pos": "명사",
+   "ko": "배우자",
+   "ex": [
+    "You can bring your spouse to the party.",
+    "파티에 배우자를 데려와도 돼요."
+   ],
+   "i": 5,
+   "a": "a71a287caa1e.m4a",
+   "xa": "089d0a70255f.m4a",
+   "ab": "d07299042abd.m4a",
+   "xab": "2adaa5e229b3.m4a"
+  },
+  {
+   "w": "pass away",
+   "ipa": "/pæs əˈweɪ/",
+   "pos": "동사구",
+   "ko": "돌아가시다",
+   "ex": [
+    "My grandfather passed away last year.",
+    "할아버지가 작년에 돌아가셨어요."
+   ],
+   "i": 5,
+   "a": "f22caf38c5a2.m4a",
+   "xa": "d68e5c6998ca.m4a",
+   "ab": "866d2cf162c8.m4a",
+   "xab": "c837e5667345.m4a"
+  },
+  {
+   "w": "keep up with",
+   "ipa": "/kiːp ʌp wɪð/",
+   "pos": "동사구",
+   "ko": "~을 따라가다, 챙기다",
+   "ex": [
+    "It's hard to keep up with all my emails.",
+    "이메일을 다 챙기기 힘들어요."
+   ],
+   "i": 9,
+   "a": "784c83f71d18.m4a",
+   "xa": "21dfb44325ea.m4a",
+   "ab": "eaaba507caae.m4a",
+   "xab": "b2e85a0c1291.m4a"
+  },
+  {
+   "w": "life expectancy",
+   "ipa": "/laɪf ɪkˈspektənsi/",
+   "pos": "명사",
+   "ko": "기대 수명",
+   "ex": [
+    "Life expectancy is rising.",
+    "기대 수명이 늘고 있어요."
+   ],
+   "i": 11,
+   "a": "fd0568ff4091.m4a",
+   "xa": "b07f0b7c17c4.m4a",
+   "ab": "0c3fecbe0c51.m4a",
+   "xab": "79b47cfbdd57.m4a"
+  },
+  {
+   "w": "chamber",
+   "ipa": "/ˈtʃeɪmbər/",
+   "pos": "명사",
+   "ko": "(심장의) 방",
+   "ex": [
+    "The heart has four chambers.",
+    "심장에는 방이 네 개 있어요."
+   ],
+   "find": "chambers?",
+   "i": 13,
+   "a": "248f405f11f2.m4a",
+   "xa": "c5c88a117533.m4a",
+   "ab": "b5cad33c3d01.m4a",
+   "xab": "cae6d69b13aa.m4a"
+  },
+  {
+   "w": "recover",
+   "ipa": "/rɪˈkʌvər/",
+   "pos": "동사",
+   "ko": "회복하다",
+   "ex": [
+    "Most patients recover within weeks.",
+    "대부분의 환자는 몇 주 안에 회복해요."
+   ],
+   "i": 14,
+   "a": "d2379bcede1f.m4a",
+   "xa": "8fd2253eeab3.m4a",
+   "ab": "174515c993c5.m4a",
+   "xab": "7532c7ea6a4d.m4a"
+  },
+  {
+   "w": "symptom",
+   "ipa": "/ˈsɪmptəm/",
+   "pos": "명사",
+   "ko": "증상",
+   "ex": [
+    "Chest pain is a common symptom.",
+    "가슴 통증은 흔한 증상이에요."
+   ],
+   "find": "symptoms?",
+   "i": 26,
+   "a": "c1caa9fece63.m4a",
+   "xa": "ed718c448785.m4a",
+   "ab": "084e08da30d2.m4a",
+   "xab": "1c36312c421d.m4a"
+  },
+  {
+   "w": "seek help",
+   "ipa": "/siːk help/",
+   "pos": "숙어",
+   "ko": "도움을 구하다",
+   "ex": [
+    "Don't be afraid to seek help.",
+    "도움을 구하는 걸 두려워하지 마세요."
+   ],
+   "find": "seek (medical )?help",
+   "a": "1668ec4ca2ac.m4a",
+   "xa": "d1eea1787ce5.m4a",
+   "ab": "27eb253a77fd.m4a",
+   "xab": "cf7c8947493d.m4a"
+  }
+ ]
+}

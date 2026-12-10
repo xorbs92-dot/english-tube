@@ -1,0 +1,303 @@
+{
+ "videoId": "h6CmKF-mN2U",
+ "title": "Which is better: Buying or renting a home? - Ella Feldman",
+ "channel": "TED-Ed",
+ "enSource": "manual",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 7.0,
+   "e": 11.63,
+   "en": "Morgan and her twin sister Lisa have been inseparable since birth.",
+   "ko": "모건과 쌍둥이 언니 리사는 태어날 때부터 떨어질 수 없는 사이였어요."
+  },
+  {
+   "s": 11.8,
+   "e": 17.89,
+   "en": "So nobody was surprised when they moved into identical houses right next to each other.",
+   "ko": "그래서 둘이 바로 옆에 붙은 똑같은 집으로 이사했을 때 아무도 놀라지 않았죠."
+  },
+  {
+   "s": 18.18,
+   "e": 19.52,
+   "en": "The only difference?",
+   "ko": "딱 하나 다른 점은요?"
+  },
+  {
+   "s": 19.56,
+   "e": 23.69,
+   "en": "Morgan bought her house, while Lisa is renting hers.",
+   "ko": "모건은 집을 샀고, 리사는 집을 빌렸다는 거예요."
+  },
+  {
+   "s": 24.06,
+   "e": 30.61,
+   "en": "For generations, conventional wisdom has been that home ownership is financially better than renting.",
+   "ko": "여러 세대에 걸쳐 일반적인 통념은 집을 사는 게 빌리는 것보다 경제적으로 낫다는 거였어요."
+  },
+  {
+   "s": 30.86,
+   "e": 38.49,
+   "en": "But let’s follow the twins and see how things play out over the years, based on historical trends in the US.",
+   "ko": "하지만 미국의 과거 추세를 바탕으로 쌍둥이를 따라가며 세월이 지나 어떻게 되는지 봐요."
+  },
+  {
+   "s": 39.79,
+   "e": 46.63,
+   "en": "As Morgan and Lisa move into their two-bedroom houses, their upfront costs look a little different.",
+   "ko": "모건과 리사가 방 두 개짜리 집으로 이사할 때 처음 드는 비용은 좀 달라요."
+  },
+  {
+   "s": 46.88,
+   "e": 50.46,
+   "en": "Morgan buys her house for $400,000.",
+   "ko": "모건은 40만 달러에 집을 사요."
+  },
+  {
+   "s": 50.67,
+   "e": 58.8,
+   "en": "Like most buyers, she takes out a mortgage— a loan that she'll pay back to a lender over time with interest.",
+   "ko": "대부분의 구매자처럼 그녀는 주택 담보 대출을 받아요. 대출 기관에 이자와 함께 오랫동안 갚아 나가는 돈이죠."
+  },
+  {
+   "s": 59.14,
+   "e": 65.89,
+   "en": "For this, she needs to make a down payment— a lump sum that’s some percentage of the total home price.",
+   "ko": "이를 위해 계약금을 내야 해요. 전체 집값의 일정 비율을 한 번에 내는 돈이에요."
+  },
+  {
+   "s": 66.06,
+   "e": 75.49,
+   "en": "Between Morgan’s 10% down payment and a few extra fees, known as closing costs, Morgan spends a total of $50,000.",
+   "ko": "10% 계약금과 '부대 비용'이라고 하는 몇 가지 추가 수수료까지 합쳐 모건은 총 5만 달러를 써요."
+  },
+  {
+   "s": 75.61,
+   "e": 82.91,
+   "en": "Next door, Lisa signs a 12-month lease to rent her house for $1,800 a month.",
+   "ko": "옆집에서 리사는 월 1,800달러에 12개월 임대 계약을 해요."
+  },
+  {
+   "s": 83.0,
+   "e": 93.21,
+   "en": "To get her keys, she’ll also pay a security deposit, bringing her total to $3,600— just a fraction of Morgan’s payment.",
+   "ko": "열쇠를 받으려면 보증금도 내야 해서 총 3,600달러가 들어요. 모건이 낸 돈의 일부에 불과하죠."
+  },
+  {
+   "s": 93.63,
+   "e": 98.97,
+   "en": "Five years in, Morgan and Lisa have added a few more members to the family.",
+   "ko": "5년이 지나 모건과 리사는 가족이 몇 명 더 늘었어요."
+  },
+  {
+   "s": 99.14,
+   "e": 103.77,
+   "en": "Lisa’s rent has been steadily climbing, about 2% every year.",
+   "ko": "리사의 월세는 매년 2%씩 꾸준히 올랐어요."
+  },
+  {
+   "s": 104.1,
+   "e": 109.19,
+   "en": "Her monthly rent is now over $2,000, including a new pet fee.",
+   "ko": "새로 생긴 반려동물 비용까지 포함해 월세가 이제 2,000달러가 넘어요."
+  },
+  {
+   "s": 109.56,
+   "e": 114.73,
+   "en": "This brings her five year total to around $112,000.",
+   "ko": "그래서 5년 동안 총 11만 2천 달러쯤 썼어요."
+  },
+  {
+   "s": 115.19,
+   "e": 122.62,
+   "en": "Meanwhile, Morgan’s still paying off her mortgage, a 30-year loan with a fixed interest rate of 6%.",
+   "ko": "한편 모건은 아직 대출을 갚고 있어요. 6% 고정 금리의 30년 만기 대출이에요."
+  },
+  {
+   "s": 123.12,
+   "e": 134.21,
+   "en": "This type of long-term fixed-rate loan is common in the US, though loans with adjustable rates over shorter periods are much more typical in the rest of the world.",
+   "ko": "이런 장기 고정 금리 대출은 미국에서는 흔하지만, 다른 나라에서는 더 짧은 기간의 변동 금리 대출이 훨씬 일반적이에요."
+  },
+  {
+   "s": 134.8,
+   "e": 140.68,
+   "en": "Longer mortgages lower monthly payments by spreading them over an extended period.",
+   "ko": "대출 기간이 길면 상환 기간을 길게 늘려서 매달 내는 돈이 줄어들어요."
+  },
+  {
+   "s": 140.93,
+   "e": 147.52,
+   "en": "Morgan's monthly total, including taxes and insurance, is around $2,500 per month.",
+   "ko": "세금과 보험까지 합쳐 모건이 매달 내는 돈은 약 2,500달러예요."
+  },
+  {
+   "s": 147.85,
+   "e": 152.77,
+   "en": "But a large fraction of early payments goes towards interest.",
+   "ko": "하지만 초기 상환금의 상당 부분은 이자로 나가요."
+  },
+  {
+   "s": 152.9,
+   "e": 160.82,
+   "en": "So five years in, she’s spent $150,000 on her property— $38,000 more than Lisa.",
+   "ko": "그래서 5년 동안 그녀는 집에 15만 달러를 썼어요. 리사보다 3만 8천 달러 더 많아요."
+  },
+  {
+   "s": 161.2,
+   "e": 166.91,
+   "en": "Despite this, she's only chipped about $25,000 off her mortgage.",
+   "ko": "그런데도 대출 원금은 2만 5천 달러 정도밖에 줄지 않았어요."
+  },
+  {
+   "s": 167.96,
+   "e": 175.92,
+   "en": "The good news for Morgan is that the market has changed and interest rates have dropped, allowing her to refinance.",
+   "ko": "모건에게 좋은 소식은 시장이 바뀌어 금리가 내려가서 대출을 갈아탈 수 있게 됐다는 거예요."
+  },
+  {
+   "s": 176.21,
+   "e": 182.43,
+   "en": "Basically, she takes out a new mortgage at the lower interest rate to replace her old one.",
+   "ko": "기본적으로 더 낮은 금리로 새 대출을 받아 기존 대출을 대신하는 거죠."
+  },
+  {
+   "s": 182.68,
+   "e": 190.14,
+   "en": "Her new rate is 5%, bringing her total monthly cost down to around $2,300.",
+   "ko": "새 금리는 5%라서 매달 내는 총비용이 약 2,300달러로 줄었어요."
+  },
+  {
+   "s": 190.69,
+   "e": 196.19,
+   "en": "15 years in, Lisa’s rent now exceeds Morgan’s monthly payments.",
+   "ko": "15년이 지나자 리사의 월세가 모건의 월 상환금을 넘어섰어요."
+  },
+  {
+   "s": 196.32,
+   "e": 199.11,
+   "en": "But this isn’t the only cost to consider.",
+   "ko": "하지만 고려해야 할 비용이 이것만은 아니에요."
+  },
+  {
+   "s": 199.44,
+   "e": 203.87,
+   "en": "During an intense storm season, flash floods hit their neighborhood.",
+   "ko": "폭풍이 심한 계절에 갑작스러운 홍수가 동네를 덮쳤어요."
+  },
+  {
+   "s": 204.03,
+   "e": 210.25,
+   "en": "As a homeowner, Morgan pays for repairs, while Lisa lets her landlord handle everything.",
+   "ko": "집주인인 모건은 수리비를 내지만, 리사는 모든 걸 집주인에게 맡겨요."
+  },
+  {
+   "s": 210.62,
+   "e": 219.67,
+   "en": "At this point, Morgan has spent over $500,000 on her house, while Lisa has paid around $380,000.",
+   "ko": "이 시점에 모건은 집에 50만 달러 넘게 썼고, 리사는 약 38만 달러를 냈어요."
+  },
+  {
+   "s": 220.17,
+   "e": 225.26,
+   "en": "After 30 years, Morgan is finally done paying off her mortgage.",
+   "ko": "30년 뒤 모건은 마침내 대출을 다 갚았어요."
+  },
+  {
+   "s": 225.47,
+   "e": 234.19,
+   "en": "To get there, she spent about $1 million, including the price of the house, interest, taxes, and insurance.",
+   "ko": "그러기까지 집값, 이자, 세금, 보험을 포함해 약 100만 달러를 썼어요."
+  },
+  {
+   "s": 234.44,
+   "e": 241.61,
+   "en": "But she's also had to pay for repairs and upkeep, bringing her total to $1.4 million.",
+   "ko": "하지만 수리비와 유지비도 내야 해서 총 140만 달러가 들었어요."
+  },
+  {
+   "s": 241.9,
+   "e": 250.66,
+   "en": "Meanwhile, Lisa’s rent is now $3,300 a month, and she's spent around $900,000 in rent.",
+   "ko": "한편 리사의 월세는 이제 3,300달러이고, 월세로 약 90만 달러를 썼어요."
+  },
+  {
+   "s": 251.0,
+   "e": 257.71,
+   "en": "But before we calculate final tallies, there’s one more cost to consider: opportunity cost.",
+   "ko": "하지만 최종 계산을 하기 전에 고려할 비용이 하나 더 있어요. 바로 기회비용이에요."
+  },
+  {
+   "s": 258.05,
+   "e": 268.14,
+   "en": "When Morgan chose to spend $40,000 on a down payment, she missed out on putting that $40,000 into a stable, diversified retirement account.",
+   "ko": "모건이 계약금으로 4만 달러를 쓰기로 했을 때, 그 4만 달러를 안정적이고 분산된 퇴직 연금 계좌에 넣을 기회를 놓친 거예요."
+  },
+  {
+   "s": 268.56,
+   "e": 272.98,
+   "en": "That’s what Lisa did, and it’s grown into $500,000.",
+   "ko": "리사는 그렇게 했고, 그 돈은 50만 달러로 불어났어요."
+  },
+  {
+   "s": 273.44,
+   "e": 281.69,
+   "en": "Morgan’s not sweating it, because her home turned out to be a pretty good investment, as it's now worth $1.3 million.",
+   "ko": "모건은 걱정하지 않아요. 집이 꽤 좋은 투자로 판명돼서 지금 130만 달러의 가치가 있거든요."
+  },
+  {
+   "s": 282.53,
+   "e": 292.41,
+   "en": "In the end, Morgan spent $1.4 million on a $1.3 million house, putting her at a loss of $100,000.",
+   "ko": "결국 모건은 130만 달러짜리 집에 140만 달러를 써서 10만 달러 손해를 봤어요."
+  },
+  {
+   "s": 292.87,
+   "e": 305.18,
+   "en": "Lisa spent $900,000 in rent, but made $460,000 in investments, putting her at a total loss of $440,000.",
+   "ko": "리사는 월세로 90만 달러를 썼지만 투자로 46만 달러를 벌어서 총 44만 달러 손해를 봤어요."
+  },
+  {
+   "s": 306.05,
+   "e": 309.22,
+   "en": "In this situation, Morgan came out on top.",
+   "ko": "이 경우에는 모건이 이긴 셈이에요."
+  },
+  {
+   "s": 309.47,
+   "e": 317.19,
+   "en": "Plus, she’s paid off her mortgage, so she only needs to pay taxes, insurance, and maintenance costs going forward.",
+   "ko": "게다가 대출을 다 갚았으니 앞으로는 세금, 보험, 유지비만 내면 돼요."
+  },
+  {
+   "s": 317.44,
+   "e": 319.94,
+   "en": "But Lisa won out in other ways.",
+   "ko": "하지만 리사는 다른 면에서 이겼어요."
+  },
+  {
+   "s": 320.02,
+   "e": 326.28,
+   "en": "She had lower monthly expenses for over 10 years, which allowed her to spend on hobbies and travel.",
+   "ko": "10년 넘게 매달 나가는 돈이 적어서 취미와 여행에 돈을 쓸 수 있었거든요."
+  },
+  {
+   "s": 326.7,
+   "e": 333.7,
+   "en": "In another scenario, she might have put that extra cash into retirement or investments and allowed it to grow.",
+   "ko": "다른 시나리오라면 그 여윳돈을 퇴직 연금이나 투자에 넣어 불릴 수도 있었겠죠."
+  },
+  {
+   "s": 334.12,
+   "e": 336.79,
+   "en": "And Lisa wasn't tied to one location.",
+   "ko": "그리고 리사는 한곳에 묶여 있지 않았어요."
+  },
+  {
+   "s": 336.92,
+   "e": 343.25,
+   "en": "In fact, she just got a job opportunity in a new city and is finally feeling ready to branch out.",
+   "ko": "사실 그녀는 방금 새로운 도시에서 일자리 기회를 얻었고, 드디어 새로운 곳으로 뻗어 나갈 준비가 됐다고 느껴요."
+  }
+ ]
+}

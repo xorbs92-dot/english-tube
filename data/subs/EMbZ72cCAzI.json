@@ -1,0 +1,525 @@
+{
+ "videoId": "EMbZ72cCAzI",
+ "title": "How to explain something complicated",
+ "channel": "TED-Ed",
+ "enSource": "manual",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 7.0,
+   "e": 11.59,
+   "en": "What if you need someone to understand an idea that's difficult to explain?",
+   "ko": "설명하기 어려운 아이디어를 누군가에게 이해시켜야 한다면 어떻게 할까요?"
+  },
+  {
+   "s": 12.01,
+   "e": 18.77,
+   "en": "Explaining a complicated idea so that someone can understand it is one of the ways society moves forward.",
+   "ko": "복잡한 아이디어를 남이 이해할 수 있게 설명하는 것은 사회가 앞으로 나아가는 방법 중 하나예요."
+  },
+  {
+   "s": 19.27,
+   "e": 23.52,
+   "en": "Harvard psychologist Dan Gilbert came to TED with a difficult task.",
+   "ko": "하버드 심리학자 댄 길버트는 어려운 과제를 안고 TED에 왔어요."
+  },
+  {
+   "s": 23.69,
+   "e": 36.28,
+   "en": "In just a single short talk, he planned to explain a complicated concept called “Synthesized Happiness,” and why it leads us to make incorrect predictions about our own futures.",
+   "ko": "짧은 강연 하나로 '합성된 행복'이라는 복잡한 개념과, 그것 때문에 우리가 자신의 미래를 잘못 예측하게 되는 이유를 설명하려 했죠."
+  },
+  {
+   "s": 36.62,
+   "e": 39.08,
+   "en": "Let's see how he goes about his task.",
+   "ko": "그가 이 과제를 어떻게 풀어 가는지 봐요."
+  },
+  {
+   "s": 39.33,
+   "e": 44.0,
+   "en": "When you have 21 minutes to speak, 2 million years seems like a really long time.",
+   "ko": "21분 동안 말해야 할 때 200만 년은 정말 긴 시간처럼 느껴지죠."
+  },
+  {
+   "s": 44.25,
+   "e": 46.79,
+   "en": "But evolutionarily, 2 million years is nothing.",
+   "ko": "하지만 진화적으로 보면 200만 년은 아무것도 아니에요."
+  },
+  {
+   "s": 46.79,
+   "e": 61.89,
+   "en": "And yet in 2 million years, the human brain has nearly tripled in mass; going from the one and a quarter pound brain of our ancestor here, Habilis, to the almost 3 pound meatloaf that everybody here has between their ears.",
+   "ko": "그런데도 200만 년 동안 인간의 뇌는 질량이 거의 세 배로 늘었어요. 여기 우리 조상 하빌리스의 1.25파운드짜리 뇌에서, 여기 계신 모두의 귀 사이에 있는 거의 3파운드짜리 미트로프 같은 뇌로요."
+  },
+  {
+   "s": 62.23,
+   "e": 69.06,
+   "en": "What is it about a big brain that nature was so eager for every one of us to have one?",
+   "ko": "큰 뇌의 무엇이 그렇게 좋아서 자연은 우리 모두가 하나씩 갖길 그토록 바랐을까요?"
+  },
+  {
+   "s": 69.69,
+   "e": 72.94,
+   "en": "Do you feel a little spark of curiosity?",
+   "ko": "호기심이 조금 생기나요?"
+  },
+  {
+   "s": 73.61,
+   "e": 77.07,
+   "en": "That's the first step to a successful explanation.",
+   "ko": "그게 성공적인 설명의 첫 단계예요."
+  },
+  {
+   "s": 77.66,
+   "e": 80.7,
+   "en": "Once a mind is curious, it opens up.",
+   "ko": "일단 호기심이 생기면 마음이 열려요."
+  },
+  {
+   "s": 80.99,
+   "e": 83.45,
+   "en": "Gilbert continues to spark our curiosity.",
+   "ko": "길버트는 계속 호기심을 불러일으켜요."
+  },
+  {
+   "s": 84.29,
+   "e": 90.09,
+   "en": "Well, it turns out when brains triple in size, they don't just get three times bigger, they gain new structures.",
+   "ko": "알고 보니 뇌가 세 배로 커질 때 그냥 크기만 커지는 게 아니라 새로운 구조가 생겨요."
+  },
+  {
+   "s": 90.17,
+   "e": 99.18,
+   "en": "And one of the main reasons that our brain got so big is because it got a new part called the frontal lobe— and particularly a part called the prefrontal cortex.",
+   "ko": "그리고 우리 뇌가 이렇게 커진 주요 이유 중 하나는 전두엽, 특히 전전두피질이라는 새로운 부분이 생겼기 때문이에요."
+  },
+  {
+   "s": 99.55,
+   "e": 108.6,
+   "en": "Now, what does a prefrontal cortex do for you that should justify the entire architectural overhaul of the human skull in the blink of evolutionary time?",
+   "ko": "그럼 전전두피질이 무엇을 해 주길래 진화의 눈 깜짝할 시간에 인간 두개골 구조를 통째로 바꿀 만했을까요?"
+  },
+  {
+   "s": 108.77,
+   "e": 116.11,
+   "en": "While keeping us interested, Gilbert introduced the first concept he’ll be building on: prefrontal cortex.",
+   "ko": "흥미를 붙잡아 두면서 길버트는 앞으로 쌓아 갈 첫 번째 개념인 전전두피질을 소개했어요."
+  },
+  {
+   "s": 117.2,
+   "e": 119.87,
+   "en": "Turns out the prefrontal cortex does lots of things.",
+   "ko": "알고 보니 전전두피질은 많은 일을 해요."
+  },
+  {
+   "s": 119.87,
+   "e": 125.37,
+   "en": "But one of the most important things it does is an experience simulator.",
+   "ko": "그중 가장 중요한 일 하나는 '경험 시뮬레이터' 역할이에요."
+  },
+  {
+   "s": 125.75,
+   "e": 130.88,
+   "en": "Pilots practice in flight simulators so that they don't make real mistakes in planes.",
+   "ko": "조종사들은 실제 비행기에서 실수하지 않으려고 비행 시뮬레이터로 연습하죠."
+  },
+  {
+   "s": 131.0,
+   "e": 139.68,
+   "en": "Human beings have this marvelous adaptation that they can actually have experiences in their heads before they try them out in real life.",
+   "ko": "인간은 실제로 해 보기 전에 머릿속에서 경험을 해 볼 수 있는 놀라운 적응 능력을 가지고 있어요."
+  },
+  {
+   "s": 139.68,
+   "e": 145.35,
+   "en": "This is a trick that none of our ancestors could do, that no other animal can do quite like we can.",
+   "ko": "이건 우리 조상 누구도 할 수 없었고, 다른 어떤 동물도 우리만큼은 못 하는 재주예요."
+  },
+  {
+   "s": 145.39,
+   "e": 146.98,
+   "en": "It's a marvelous adaptation.",
+   "ko": "정말 놀라운 적응이에요."
+  },
+  {
+   "s": 146.98,
+   "e": 155.61,
+   "en": "It’s up there with opposable thumbs and standing upright and language as one of the things that got our species out of the trees and into the shopping mall.",
+   "ko": "맞잡을 수 있는 엄지, 직립 보행, 언어와 함께 우리 종을 나무에서 내려와 쇼핑몰로 가게 한 것 중 하나죠."
+  },
+  {
+   "s": 156.19,
+   "e": 161.41,
+   "en": "Gilbert just slipped in a second new concept: experience simulator.",
+   "ko": "길버트는 방금 두 번째 새 개념인 '경험 시뮬레이터'를 슬쩍 넣었어요."
+  },
+  {
+   "s": 161.62,
+   "e": 166.16,
+   "en": "That’s another key building block in the big idea he’s planning to explain.",
+   "ko": "그건 그가 설명하려는 큰 아이디어의 또 다른 핵심 구성 요소예요."
+  },
+  {
+   "s": 166.41,
+   "e": 173.04,
+   "en": "The metaphor— that of a flight simulator— helps us understand what an experience simulator is.",
+   "ko": "비행 시뮬레이터라는 비유가 경험 시뮬레이터가 뭔지 이해하는 데 도움을 줘요."
+  },
+  {
+   "s": 173.67,
+   "e": 175.38,
+   "en": "Now how about an example?",
+   "ko": "이제 예를 들어 볼까요?"
+  },
+  {
+   "s": 175.67,
+   "e": 176.92,
+   "en": "All of you have done this.",
+   "ko": "여러분 모두 이걸 해 봤어요."
+  },
+  {
+   "s": 176.92,
+   "e": 184.35,
+   "en": "I mean, you know, Ben & Jerry’s doesn’t have liver and onion ice cream, and it’s not because they whipped some up, tried it, and went yuck!",
+   "ko": "그러니까, 벤앤제리스에 간과 양파 맛 아이스크림이 없는 건 한번 만들어 먹어 보고 '으엑!' 해서가 아니에요."
+  },
+  {
+   "s": 184.35,
+   "e": 191.77,
+   "en": "It’s because, without leaving your armchair, you can simulate that flavor and say yuck before you make it.",
+   "ko": "안락의자에서 일어나지 않고도 그 맛을 시뮬레이션해서 만들기 전에 '으엑' 할 수 있기 때문이죠."
+  },
+  {
+   "s": 193.1,
+   "e": 200.86,
+   "en": "Gilbert uses a single strong example of how the experience simulator works, and then you totally get what it is.",
+   "ko": "길버트는 경험 시뮬레이터가 어떻게 작동하는지 강력한 예 하나만 들고, 그러면 우리는 그게 뭔지 완전히 이해하게 돼요."
+  },
+  {
+   "s": 201.41,
+   "e": 204.41,
+   "en": "But now the talk takes a turn.",
+   "ko": "그런데 이제 강연이 방향을 틀어요."
+  },
+  {
+   "s": 204.66,
+   "e": 217.8,
+   "en": "Gilbert asks the audience to use their experience simulators to imagine going through two very different life events: winning the lottery and becoming paraplegic— which means losing the use of your legs.",
+   "ko": "길버트는 청중에게 경험 시뮬레이터를 써서 아주 다른 두 인생 사건을 상상해 보라고 해요. 복권 당첨, 그리고 하반신 마비, 즉 다리를 쓸 수 없게 되는 거예요."
+  },
+  {
+   "s": 218.13,
+   "e": 222.8,
+   "en": "He asks everyone which of these life events they would prefer to happen to them.",
+   "ko": "그는 모두에게 이 둘 중 어떤 일이 자기에게 일어나길 바라는지 물어요."
+  },
+  {
+   "s": 223.18,
+   "e": 227.31,
+   "en": "Then he shares a truly amazing piece of information.",
+   "ko": "그런 다음 정말 놀라운 정보를 하나 알려 줘요."
+  },
+  {
+   "s": 227.64,
+   "e": 233.69,
+   "en": "Interestingly, there are data on these two groups of people, data on how happy they are.",
+   "ko": "흥미롭게도 이 두 집단의 사람들이 얼마나 행복한지에 대한 데이터가 있어요."
+  },
+  {
+   "s": 233.85,
+   "e": 236.61,
+   "en": "And this is exactly what you expected, isn't it?",
+   "ko": "그리고 이건 딱 여러분이 예상한 대로죠, 그렇죠?"
+  },
+  {
+   "s": 236.9,
+   "e": 239.44,
+   "en": "But these aren’t the data, I made these up.",
+   "ko": "하지만 이건 실제 데이터가 아니에요. 제가 지어낸 거예요."
+  },
+  {
+   "s": 239.69,
+   "e": 240.94,
+   "en": "These are the data.",
+   "ko": "이게 실제 데이터예요."
+  },
+  {
+   "s": 241.07,
+   "e": 244.7,
+   "en": "You failed the pop quiz, and you’re hardly five minutes into the lecture.",
+   "ko": "여러분은 강의 시작 5분도 안 돼서 깜짝 퀴즈에서 떨어졌어요."
+  },
+  {
+   "s": 244.7,
+   "e": 255.84,
+   "en": "Because the fact is that a year after losing the use of their legs and a year after winning the lotto, lottery winners and paraplegics are equally happy with their lives.",
+   "ko": "사실은 다리를 못 쓰게 된 지 1년, 복권에 당첨된 지 1년이 지나면 복권 당첨자와 하반신 마비 환자는 자기 삶에 똑같이 만족하거든요."
+  },
+  {
+   "s": 256.13,
+   "e": 257.8,
+   "en": "What? That can't be right.",
+   "ko": "뭐라고요? 그럴 리가 없어요."
+  },
+  {
+   "s": 258.13,
+   "e": 263.47,
+   "en": "This new concept of the experience simulator has suddenly taken you to a place you didn't expect.",
+   "ko": "경험 시뮬레이터라는 새 개념이 갑자기 여러분을 예상치 못한 곳으로 데려왔어요."
+  },
+  {
+   "s": 263.8,
+   "e": 265.55,
+   "en": "A confusing place.",
+   "ko": "혼란스러운 곳으로요."
+  },
+  {
+   "s": 266.14,
+   "e": 268.89,
+   "en": "You’re in what’s called a knowledge gap.",
+   "ko": "여러분은 이른바 '지식의 틈'에 와 있어요."
+  },
+  {
+   "s": 269.43,
+   "e": 274.64,
+   "en": "There’s more information you need in order to understand the facts Gilbert has just presented to you.",
+   "ko": "길버트가 방금 보여 준 사실을 이해하려면 정보가 더 필요해요."
+  },
+  {
+   "s": 275.02,
+   "e": 277.44,
+   "en": "He goes on to fill in that gap.",
+   "ko": "그는 이어서 그 틈을 채워요."
+  },
+  {
+   "s": 277.86,
+   "e": 292.33,
+   "en": "He and his coworkers have been researching something called impact bias, which is the tendency for our experience simulators to work badly— to make us believe different experiences are more different than they actually are.",
+   "ko": "그와 동료들은 '영향력 편향'이라는 걸 연구해 왔어요. 경험 시뮬레이터가 잘못 작동해서 서로 다른 경험이 실제보다 더 크게 다르다고 믿게 만드는 경향이에요."
+  },
+  {
+   "s": 293.0,
+   "e": 301.67,
+   "en": "By putting a name on it, impact bias, the mystery of the information we’re struggling to make sense of starts to become more believable.",
+   "ko": "'영향력 편향'이라는 이름을 붙이자, 이해하려고 애쓰던 정보의 수수께끼가 더 믿을 만해지기 시작해요."
+  },
+  {
+   "s": 302.34,
+   "e": 306.09,
+   "en": "Our curiosity is now burning more brightly than before.",
+   "ko": "이제 우리의 호기심은 그 어느 때보다 뜨겁게 타올라요."
+  },
+  {
+   "s": 306.38,
+   "e": 312.43,
+   "en": "Gilbert uses our curiosity to reveal the big idea of his talk.",
+   "ko": "길버트는 우리의 호기심을 이용해 강연의 큰 아이디어를 밝혀요."
+  },
+  {
+   "s": 312.73,
+   "e": 330.62,
+   "en": "In fact, they really are, from field studies to laboratory studies, we see that winning or losing an election, gaining or losing a romantic partner, getting or not getting a promotion, passing or not passing a college test, on and on, have far less impact, less intensity, and much less duration",
+   "ko": "실제로 현장 연구부터 실험실 연구까지 보면, 선거에서 이기거나 지는 것, 연인이 생기거나 떠나는 것, 승진하거나 못 하는 것, 대학 시험에 붙거나 떨어지는 것 등등이 사람들이 예상하는 것보다 영향도, 강도도 훨씬 작고 지속 기간도 훨씬 짧아요."
+  },
+  {
+   "s": 330.79,
+   "e": 333.54,
+   "en": "than people expect them to have.",
+   "ko": "사람들이 예상하는 것보다요."
+  },
+  {
+   "s": 334.54,
+   "e": 348.8,
+   "en": "Now, in fact, a recent study— this almost floors me— a recent study showing how major life traumas affect people suggests that if it happened over three months ago, with only a few exceptions,",
+   "ko": "사실 최근 연구에서, 이건 저도 거의 놀라 넘어질 뻔했는데요, 인생의 큰 트라우마가 사람에게 어떤 영향을 주는지 보여 준 최근 연구에 따르면, 그 일이 석 달 이상 지났다면 몇 가지 예외를 빼고는"
+  },
+  {
+   "s": 348.8,
+   "e": 351.76,
+   "en": "it has no impact whatsoever on your happiness.",
+   "ko": "행복에 아무런 영향을 주지 않는대요."
+  },
+  {
+   "s": 353.39,
+   "e": 354.39,
+   "en": "Why?",
+   "ko": "왜일까요?"
+  },
+  {
+   "s": 355.06,
+   "e": 358.65,
+   "en": "Because happiness can be synthesized.",
+   "ko": "행복은 합성될 수 있기 때문이에요."
+  },
+  {
+   "s": 358.77,
+   "e": 362.9,
+   "en": "Sir Thomas Brown wrote in 1642, “I am the happiest man alive.",
+   "ko": "토머스 브라운 경은 1642년에 이렇게 썼어요. \"나는 살아 있는 사람 중 가장 행복한 사람이다."
+  },
+  {
+   "s": 362.98,
+   "e": 375.95,
+   "en": "I have that in me that can convert poverty to riches, adversity to prosperity, I am more invulnerable than Achilles; fortune hath not one place to hit me.” Kind of remarkable machinery does this guy have in his head?",
+   "ko": "내 안에는 가난을 부로, 역경을 번영으로 바꾸는 무언가가 있다. 나는 아킬레우스보다 더 상처 입지 않는다. 운명은 나를 칠 곳이 한 군데도 없다.\" 이 사람 머릿속엔 대체 어떤 놀라운 장치가 있는 걸까요?"
+  },
+  {
+   "s": 375.95,
+   "e": 381.58,
+   "en": "Well, it turns out it’s precisely the same remarkable machinery that all of us have.",
+   "ko": "알고 보니 그건 우리 모두가 가진 바로 그 놀라운 장치예요."
+  },
+  {
+   "s": 382.38,
+   "e": 399.9,
+   "en": "Human beings have something that we might think of as a psychological immune system, a system of cognitive processes, largely non-conscious cognitive processes, that help them change their views of the world so that they can feel better about the worlds in which they find themselves.",
+   "ko": "인간에게는 '심리적 면역 체계'라고 할 만한 게 있어요. 주로 무의식적인 인지 과정들로 이뤄진 체계로, 자신이 처한 세상을 더 좋게 느끼도록 세상을 보는 관점을 바꾸게 도와줘요."
+  },
+  {
+   "s": 400.52,
+   "e": 406.69,
+   "en": "There it is, Gilbert’s big idea: something called Synthetic Happiness.",
+   "ko": "바로 이거예요. 길버트의 큰 아이디어, '합성된 행복'이에요."
+  },
+  {
+   "s": 407.44,
+   "e": 409.82,
+   "en": "He goes on to describe how this works.",
+   "ko": "그는 이게 어떻게 작동하는지 이어서 설명해요."
+  },
+  {
+   "s": 409.82,
+   "e": 412.07,
+   "en": "It's like an immune system for the mind.",
+   "ko": "마음을 위한 면역 체계 같은 거예요."
+  },
+  {
+   "s": 412.41,
+   "e": 418.87,
+   "en": "Just as the immune system protects our bodies from infection, synthesized happiness protects our peace of mind.",
+   "ko": "면역 체계가 감염으로부터 몸을 지키듯, 합성된 행복은 마음의 평화를 지켜 줘요."
+  },
+  {
+   "s": 419.04,
+   "e": 424.34,
+   "en": "Our brains build happiness for themselves, even when things don’t go as planned.",
+   "ko": "우리 뇌는 일이 계획대로 되지 않을 때도 스스로 행복을 만들어 내요."
+  },
+  {
+   "s": 424.75,
+   "e": 436.93,
+   "en": "Gilbert got his audience to understand synthesized happiness by building on the concepts of prefrontal cortex, experience simulator, and impact bias.",
+   "ko": "길버트는 전전두피질, 경험 시뮬레이터, 영향력 편향이라는 개념을 쌓아 올려 청중이 합성된 행복을 이해하게 했어요."
+  },
+  {
+   "s": 437.64,
+   "e": 442.4,
+   "en": "And to make it clear, he used another metaphor: the immune system.",
+   "ko": "그리고 분명히 하려고 면역 체계라는 또 다른 비유를 썼죠."
+  },
+  {
+   "s": 443.81,
+   "e": 448.11,
+   "en": "Gilbert didn’t try to explain his complicated idea in one big leap.",
+   "ko": "길버트는 복잡한 아이디어를 한 번에 크게 뛰어넘어 설명하려 하지 않았어요."
+  },
+  {
+   "s": 448.44,
+   "e": 450.95,
+   "en": "He got there piece by piece.",
+   "ko": "하나씩 차근차근 거기에 도달했어요."
+  },
+  {
+   "s": 451.61,
+   "e": 462.33,
+   "en": "After giving us some examples of synthesized happiness in action, He goes on to show how you can live a wiser, happier life if you remember synthetic happiness exists.",
+   "ko": "합성된 행복이 실제로 작동하는 예를 몇 가지 보여 준 뒤, 합성된 행복이 있다는 걸 기억하면 더 현명하고 행복하게 살 수 있다는 걸 보여 줘요."
+  },
+  {
+   "s": 462.46,
+   "e": 466.59,
+   "en": "At the end of the explanation, the way we see the world has been upgraded.",
+   "ko": "설명이 끝나면 우리가 세상을 보는 방식이 한 단계 업그레이드돼 있어요."
+  },
+  {
+   "s": 466.8,
+   "e": 469.3,
+   "en": "It’s richer, deeper, and truer.",
+   "ko": "더 풍부하고, 더 깊고, 더 진실해지죠."
+  },
+  {
+   "s": 469.96,
+   "e": 475.18,
+   "en": "There is a lot of evidence out there suggesting that this is how understanding must be built.",
+   "ko": "이해는 이렇게 쌓아 올려야 한다는 증거가 많아요."
+  },
+  {
+   "s": 475.55,
+   "e": 481.19,
+   "en": "Like a tower, each new block of information supports the next new block of information.",
+   "ko": "탑처럼, 새 정보 블록 하나하나가 다음 블록을 받쳐 줘요."
+  },
+  {
+   "s": 481.77,
+   "e": 485.9,
+   "en": "Each bit gets stronger thanks to metaphors and examples.",
+   "ko": "비유와 예시 덕분에 각 조각이 더 튼튼해져요."
+  },
+  {
+   "s": 486.4,
+   "e": 493.53,
+   "en": "The metaphors show us the shape of each new idea so that the mind knows how to recognize it.",
+   "ko": "비유는 새 아이디어의 모양을 보여 줘서 마음이 그걸 알아볼 수 있게 해 줘요."
+  },
+  {
+   "s": 493.86,
+   "e": 502.21,
+   "en": "If the core of your talk is explaining a powerful new idea, it’s helpful to ask: what do you think your audience already knows?",
+   "ko": "강연의 핵심이 강력한 새 아이디어를 설명하는 거라면 이렇게 물어보면 도움이 돼요. 청중은 이미 무엇을 알고 있을까?"
+  },
+  {
+   "s": 502.5,
+   "e": 505.96,
+   "en": "What are the building blocks you need to explain your idea?",
+   "ko": "내 아이디어를 설명하려면 어떤 구성 요소가 필요할까?"
+  },
+  {
+   "s": 506.54,
+   "e": 513.3,
+   "en": "What metaphors and examples can you use to help listeners understand things they may not be familiar with yet?",
+   "ko": "듣는 사람이 아직 익숙하지 않은 걸 이해하도록 어떤 비유와 예시를 쓸 수 있을까?"
+  },
+  {
+   "s": 513.59,
+   "e": 518.1,
+   "en": "It can be tricky to spot what things an audience may need help understanding.",
+   "ko": "청중이 어떤 부분에서 도움이 필요할지 알아채기는 까다로울 수 있어요."
+  },
+  {
+   "s": 518.39,
+   "e": 529.98,
+   "en": "We all suffer from something economist Robin Hogarth calls “the curse of knowledge.” Basically, we find it hard to remember what it feels like not to know something that we ourselves do know.",
+   "ko": "우리 모두는 경제학자 로빈 호가스가 '지식의 저주'라고 부르는 것에 시달려요. 기본적으로, 내가 아는 걸 모른다는 게 어떤 느낌인지 기억하기 어려운 거죠."
+  },
+  {
+   "s": 530.99,
+   "e": 535.66,
+   "en": "This might be the most important requirement for clear communication.",
+   "ko": "이게 명확한 소통을 위한 가장 중요한 조건일지도 몰라요."
+  },
+  {
+   "s": 536.24,
+   "e": 541.58,
+   "en": "You can’t give a powerful new idea to an audience unless you can figure out how to explain it.",
+   "ko": "설명하는 방법을 알아내지 못하면 청중에게 강력한 새 아이디어를 전할 수 없어요."
+  },
+  {
+   "s": 541.87,
+   "e": 546.38,
+   "en": "That can only be done step by step, fueled by curiosity.",
+   "ko": "그건 호기심을 연료 삼아 한 걸음씩 할 수밖에 없어요."
+  }
+ ]
+}

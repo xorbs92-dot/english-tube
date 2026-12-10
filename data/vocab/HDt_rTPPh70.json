@@ -1,0 +1,205 @@
+{
+ "videoId": "HDt_rTPPh70",
+ "words": [
+  {
+   "w": "bewildering",
+   "ipa": "/bɪˈwɪldərɪŋ/",
+   "pos": "형용사",
+   "ko": "어리둥절하게 하는",
+   "ex": [
+    "The instructions were bewildering.",
+    "설명이 정말 헷갈렸어요."
+   ],
+   "i": 0,
+   "a": "e8933af405b7.m4a",
+   "xa": "a018da058db6.m4a",
+   "ab": "8b3117f92c02.m4a",
+   "xab": "8454c0544d3a.m4a"
+  },
+  {
+   "w": "obsession",
+   "ipa": "/əbˈseʃən/",
+   "pos": "명사",
+   "ko": "집착",
+   "ex": [
+    "He has an obsession with sneakers.",
+    "그는 운동화에 집착해요."
+   ],
+   "i": 0,
+   "a": "d86ae9f8c1cf.m4a",
+   "xa": "a36e0ebe96cc.m4a",
+   "ab": "96f11ccbae0c.m4a",
+   "xab": "cfd7f5f0c84d.m4a"
+  },
+  {
+   "w": "whiff",
+   "ipa": "/wɪf/",
+   "pos": "명사",
+   "ko": "(냄새를) 한 번 맡음",
+   "ex": [
+    "One whiff of coffee wakes me up.",
+    "커피 냄새만 맡아도 잠이 깨요."
+   ],
+   "i": 1,
+   "a": "fd498821e8a2.m4a",
+   "xa": "ad2e1db2476b.m4a",
+   "ab": "72498f551397.m4a",
+   "xab": "aab5748239c6.m4a"
+  },
+  {
+   "w": "stoic",
+   "ipa": "/ˈstoʊɪk/",
+   "pos": "형용사",
+   "ko": "감정을 드러내지 않는, 무덤덤한",
+   "ex": [
+    "He stayed stoic during the bad news.",
+    "그는 나쁜 소식에도 무덤덤했어요."
+   ],
+   "i": 1,
+   "a": "8b736366dabf.m4a",
+   "xa": "8398cc455cbf.m4a",
+   "ab": "e10feafed4d6.m4a",
+   "xab": "b8894fd30d61.m4a"
+  },
+  {
+   "w": "drool",
+   "ipa": "/druːl/",
+   "pos": "동사",
+   "ko": "침을 흘리다",
+   "ex": [
+    "The dog drooled over my sandwich.",
+    "개가 내 샌드위치를 보고 침을 흘렸어요."
+   ],
+   "find": "drool(ing)?",
+   "i": 1,
+   "a": "7895fa5f5800.m4a",
+   "xa": "9b22c562aca2.m4a",
+   "ab": "b7778b0668da.m4a",
+   "xab": "8e7dac3c2b4e.m4a"
+  },
+  {
+   "w": "euphoria",
+   "ipa": "/juːˈfɔːriə/",
+   "pos": "명사",
+   "ko": "극도의 행복감",
+   "ex": [
+    "Winning gave her a feeling of euphoria.",
+    "우승하고 그녀는 극도의 행복감을 느꼈어요."
+   ],
+   "i": 1,
+   "a": "b5c6d4c0405a.m4a",
+   "xa": "813b5cfd2ac6.m4a",
+   "ab": "b21d71bf7758.m4a",
+   "xab": "83878d0434eb.m4a"
+  },
+  {
+   "w": "go crazy for",
+   "ipa": "/ɡoʊ ˈkreɪzi fɔːr/",
+   "pos": "숙어",
+   "ko": "~에 열광하다",
+   "ex": [
+    "Kids go crazy for ice cream.",
+    "아이들은 아이스크림에 열광해요."
+   ],
+   "find": "go crazy for",
+   "i": 2,
+   "a": "a858f3979ace.m4a",
+   "xa": "f48a97df6692.m4a",
+   "ab": "270ada65f10d.m4a",
+   "xab": "ec84dddaac73.m4a"
+  },
+  {
+   "w": "painstakingly",
+   "ipa": "/ˈpeɪnzteɪkɪŋli/",
+   "pos": "부사",
+   "ko": "공들여, 꼼꼼하게",
+   "ex": [
+    "She painstakingly fixed the old watch.",
+    "그녀는 공들여 낡은 시계를 고쳤어요."
+   ],
+   "i": 5,
+   "a": "c0ed05eb477c.m4a",
+   "xa": "e53de5f391ca.m4a",
+   "ab": "801e72d60eee.m4a",
+   "xab": "fef751c95f41.m4a"
+  },
+  {
+   "w": "be drawn to",
+   "ipa": "/bi drɔːn tə/",
+   "pos": "숙어",
+   "ko": "~에 끌리다",
+   "ex": [
+    "I'm always drawn to bright colors.",
+    "저는 늘 밝은 색에 끌려요."
+   ],
+   "find": "drawn to",
+   "i": 6,
+   "a": "b26334702885.m4a",
+   "xa": "37496fa1fb6b.m4a",
+   "ab": "021c55db58af.m4a",
+   "xab": "00e8fc1a0232.m4a"
+  },
+  {
+   "w": "pounce on",
+   "ipa": "/paʊns ɑːn/",
+   "pos": "동사구",
+   "ko": "~에 덮치다, 달려들다",
+   "ex": [
+    "The cat pounced on the toy mouse.",
+    "고양이가 장난감 쥐에 달려들었어요."
+   ],
+   "find": "pounced on",
+   "i": 7,
+   "a": "bab6a683472b.m4a",
+   "xa": "881268cd084a.m4a",
+   "ab": "ba6eec74125e.m4a",
+   "xab": "33a0e13feb8d.m4a"
+  },
+  {
+   "w": "relieve stress",
+   "ipa": "/rɪˈliːv stres/",
+   "pos": "숙어",
+   "ko": "스트레스를 풀다",
+   "ex": [
+    "Exercise helps relieve stress.",
+    "운동은 스트레스를 푸는 데 도움이 돼요."
+   ],
+   "i": 9,
+   "a": "83e466407f2b.m4a",
+   "xa": "0f0437597249.m4a",
+   "ab": "10180bec1639.m4a",
+   "xab": "6294ed76ce1a.m4a"
+  },
+  {
+   "w": "signature",
+   "ipa": "/ˈsɪɡnətʃər/",
+   "pos": "형용사",
+   "ko": "대표적인, 특징적인",
+   "ex": [
+    "This is the chef's signature dish.",
+    "이게 그 셰프의 대표 요리예요."
+   ],
+   "i": 10,
+   "a": "956305f481d6.m4a",
+   "xa": "5b11d385d88a.m4a",
+   "ab": "9a8a5b8a6955.m4a",
+   "xab": "a4eab6de0a38.m4a"
+  },
+  {
+   "w": "mosquito repellent",
+   "ipa": "/məˈskiːtoʊ rɪˈpelənt/",
+   "pos": "명사",
+   "ko": "모기 퇴치제",
+   "ex": [
+    "Don't forget the mosquito repellent.",
+    "모기 퇴치제 잊지 마."
+   ],
+   "find": "mosquito|repellent",
+   "i": 18,
+   "a": "48d005f75b67.m4a",
+   "xa": "44a6c9c990bb.m4a",
+   "ab": "07e2a3fdf6d5.m4a",
+   "xab": "ae9ede7ab0f5.m4a"
+  }
+ ]
+}

@@ -1,0 +1,255 @@
+{
+ "videoId": "_gP3aXvNmv8",
+ "title": "Ever walk into a room and forget what you were doing? - Gabriel Radvansky",
+ "channel": "TED-Ed",
+ "enSource": "manual",
+ "koSource": "youtube-ko",
+ "sentences": [
+  {
+   "s": 7.38,
+   "e": 10.63,
+   "en": "You enter your living room, then pause.",
+   "ko": "거실에 들어가다가 멈칫합니다."
+  },
+  {
+   "s": 11.01,
+   "e": 16.18,
+   "en": "You feel your mission’s momentum— but its aim is suddenly lost.",
+   "ko": "뭔가 하려고 한 거 같은데 갑자기 생각이 나지 않는 거죠."
+  },
+  {
+   "s": 16.51,
+   "e": 20.89,
+   "en": "So, what just happened? And why does it keep happening?",
+   "ko": "무슨 일이 있었던 걸까요? 왜 이런 일이 계속 일어나는 걸까요?"
+  },
+  {
+   "s": 21.27,
+   "e": 29.15,
+   "en": "Well, you’re not alone; this is actually a common phenomenon scientists have termed the doorway effect.",
+   "ko": "사실 모두가 겪는 문제입니다. 사실 이건 과학자들이 ‘문지방 효과’라고 이름 붙인 흔한 현상인데,"
+  },
+  {
+   "s": 29.94,
+   "e": 39.16,
+   "en": "According to psychological models, our brains parse life’s continuous flow of time and activity into distinct events.",
+   "ko": "심리학 모델에 따르면 뇌는 시간과 활동의 연속적인 흐름을 개별 사건들로 쪼개 처리합니다."
+  },
+  {
+   "s": 39.53,
+   "e": 45.46,
+   "en": "As a situation unfolds, the brain develops a working model of the event.",
+   "ko": "어떤 상황이 진행됨에 따라 뇌는 그 상황의 작업 모델을 만들어 나갑니다."
+  },
+  {
+   "s": 45.71,
+   "e": 55.97,
+   "en": "It likely does this by employing its default mode network, the brain regions that work together to accomplish many resting thought processes.",
+   "ko": "뇌는 ‘기본 상태 네트워크’를 사용하여 이를 처리하는 것으로 보이는데 이는 휴식 중에도 다양한 사고 과정을 수행하기 위해 함께 작용하는 뇌 영역입니다."
+  },
+  {
+   "s": 56.55,
+   "e": 70.94,
+   "en": "Then, when there's a big enough change, the brain is thought to identify an event boundary, at which point it stores the prior event model, and begins developing a new working model.",
+   "ko": "변화가 충분히 누적되면, 뇌는 사건의 경계를 정하고, 이전 상황 모델을 저장한 후, 새로운 작업 모델을 만들기 시작합니다."
+  },
+  {
+   "s": 71.48,
+   "e": 86.12,
+   "en": "During this switch, called an event update, parts of the default mode network seem to interact with the memory-storing hippocampus, perhaps transporting the experience into longer-term memory.",
+   "ko": "‘이벤트 업데이트’라는 이 전환 과정에서 기본 상태 네트워크의 일부가 기억을 저장하는 해마와 상호 작용하여 그 경험을 장기 기억으로 옮깁니다."
+  },
+  {
+   "s": 86.71,
+   "e": 95.26,
+   "en": "In the process, the brain clears its short-term memory, making room for the new information that’s already pouring in.",
+   "ko": "이 과정에서 뇌는 단기 기억을 정리해서 쏟아져 들어오는 새로운 정보를 위한 공간을 마련합니다."
+  },
+  {
+   "s": 95.67,
+   "e": 100.05,
+   "en": "But sometimes that can be stuff you weren't quite done with.",
+   "ko": "하지만 가끔 아직 안 끝난 상황에 영향을 줄 수도 있죠."
+  },
+  {
+   "s": 100.43,
+   "e": 110.19,
+   "en": "It’s still not fully clear if the doorway effect, also called the location updating effect, befalls some people more than others.",
+   "ko": "문지방 효과, 또는 ‘위치 갱신효과’라고 부르는 이 현상이 어떤 사람이 특히 더 자주 겪는지는 아직 명확하지 않습니다."
+  },
+  {
+   "s": 110.4,
+   "e": 115.03,
+   "en": "But one study found that age had very little bearing.",
+   "ko": "하지만 한 연구에 따르면 나이는 관련이 거의 없는 걸로 나타났습니다."
+  },
+  {
+   "s": 115.4,
+   "e": 127.58,
+   "en": "Scientists are working to better understand the phenomenon by pinpointing the conditions that trigger it, which, yes, includes doorways, both physical and virtual.",
+   "ko": "과학자들은 이런 현상을 유발하는 원인을 특정해서 이 현상을 더 잘 이해하려고 노력하고 있죠. 여기에는 실제 문지방과 가상 문지방이 모두 포함됩니다."
+  },
+  {
+   "s": 128.21,
+   "e": 141.14,
+   "en": "In one study, college students in real and virtual spaces were asked to pick up objects, walk set distances carrying them out of view, then try to recall what they were holding.",
+   "ko": "한 연구에서는, 실제 공간과 가상 공간에 있는 대학생들에게 물건을 시야에서 안 보이게 든 채로 걸어가라고 한 후, 무엇을 들고 있었는지 기억해 보라고 했습니다."
+  },
+  {
+   "s": 142.01,
+   "e": 147.64,
+   "en": "Time and distance remained constant, but some traveled through a doorway.",
+   "ko": "시간과 거리는 일정했지만 일부는 문을 지나가도록 했는데"
+  },
+  {
+   "s": 148.19,
+   "e": 153.69,
+   "en": "Those who did tended to respond slower and be more likely to forget.",
+   "ko": "문을 지나간 이들은 대답 반응이 더 느리고 들고있던 물건을 잘 기억하지 못했습니다."
+  },
+  {
+   "s": 154.44,
+   "e": 160.24,
+   "en": "And passing through multiple doorways seems to worsen the memory-thwarting effect.",
+   "ko": "그리고 문을 여러 개 통과하면 기억력 저하 효과가 더 심해지는 것 같았죠."
+  },
+  {
+   "s": 160.74,
+   "e": 163.99,
+   "en": "It's also not helped by multitasking.",
+   "ko": "다중 작업도 도움이 되지 않습니다."
+  },
+  {
+   "s": 164.24,
+   "e": 171.75,
+   "en": "In another VR experiment, participants were first asked to memorize the colors and shapes of different objects.",
+   "ko": "또 다른 VR 실험에서는 참가자들에게 먼저 다양한 물체의 색상과 모양을 기억하라고 했죠."
+  },
+  {
+   "s": 172.0,
+   "e": 177.42,
+   "en": "Then, some moved across the same room while others entered another.",
+   "ko": "그런 다음 한 집단은 같은 방의 끝으로 이동하고 다른 집단은 다른 방으로 이동했습니다."
+  },
+  {
+   "s": 178.09,
+   "e": 187.43,
+   "en": "When they were asked to also complete a counting task, those who traveled through the doorway had a harder time recalling the original objects.",
+   "ko": "숫자를 세라는 과제도 더해졌는데, 문을 지나간 사람들은 물건을 기억하는 데에 더 큰 어려움을 겪었죠."
+  },
+  {
+   "s": 187.81,
+   "e": 193.31,
+   "en": "Moving through the doorway distracted seemed to somehow overload their memory.",
+   "ko": "문을 지나가며 주의가 분산되면 기억에 과부하가 걸리는 듯했습니다."
+  },
+  {
+   "s": 193.86,
+   "e": 197.73,
+   "en": "But the effect plagues people beyond literal doorways.",
+   "ko": "그런데 이런 현상이 실제 문을 통과할 때만 나타나는 건 아닙니다."
+  },
+  {
+   "s": 197.94,
+   "e": 203.45,
+   "en": "Looking through clear walls into adjacent rooms also appears to do the trick.",
+   "ko": "투명한 벽을 통해 인접한 방을 들여다보는 것도 같은 효과를 일으키죠."
+  },
+  {
+   "s": 203.7,
+   "e": 217.55,
+   "en": "And really, whatever triggers an event update is thought to do the same: an alarm ringing; a friend changing the subject; or a shift in location, time, motivation, or computer tab.",
+   "ko": "알람이 울리거나, 친구가 대화 주제를 바꾸거나, 장소, 시간, 동기 부여, 컴퓨터 탭을 바꾸는 등 상황이 갑자기 바뀌면 같은 효과를 일으킵니다."
+  },
+  {
+   "s": 217.92,
+   "e": 232.98,
+   "en": "Likewise, when people come upon an event boundary while reading stories, like a sentence describing a considerable time jump, researchers have observed that their reading speed may slow, their neural activity increases,",
+   "ko": "마찬가지로, 책을 읽다가 시간이 크게 달라지는 문장 같은 어떤 사건 경계를 마주치면 읽기 속도가 느려지고 신경 활동이 증가하며"
+  },
+  {
+   "s": 232.98,
+   "e": 238.86,
+   "en": "and they have more difficulty answering questions about what a character was just doing.",
+   "ko": "소설 속 인물들이 무엇을 하고 있었는지 잘 기억을 하지 못한다는 연구자들의 관찰이 있죠."
+  },
+  {
+   "s": 239.36,
+   "e": 242.82,
+   "en": "But this isn't always the case with event updating.",
+   "ko": "하지만 문지방 효과가 늘 부정적인 건 아닙니다."
+  },
+  {
+   "s": 243.03,
+   "e": 247.58,
+   "en": "In certain circumstances, doorways actually seem to aid memory.",
+   "ko": "사실 어떤 상황에서는 문이 기억력에 도움이 될 수도 있습니다."
+  },
+  {
+   "s": 248.12,
+   "e": 257.42,
+   "en": "In one study, participants were given lists of words, and in between them, they either moved spots within one room or walked into another.",
+   "ko": "한 연구에서는 참가자들에게 단어 목록을 주고 같은 방에서 자리를 옮기거나 다른 방으로 걸어다니도록 했습니다."
+  },
+  {
+   "s": 257.92,
+   "e": 263.05,
+   "en": "Those who switched rooms wound up recalling the words more faithfully.",
+   "ko": "다른 방으로 넘어간 사람들은 단어를 더 쉽게 떠올렸죠."
+  },
+  {
+   "s": 263.76,
+   "e": 277.11,
+   "en": "The key difference in a doorway’s ability to strengthen versus muddle memory might be the act of separating information into discrete events versus sharing it among multiple.",
+   "ko": "문이 기억에 도움이 될지 아니면 헷갈리게 할지는 정보를 각각의 사건으로 구분하느냐, 혹은 여러 사건에 걸쳐 공유하느냐에 따라 달라질 수 있습니다."
+  },
+  {
+   "s": 277.44,
+   "e": 286.53,
+   "en": "This may result in clearer compartmentalization that helps reduce competition and interference when trying to recall the information.",
+   "ko": "이렇게 하면 정보가 더 명확하게 구분되어, 기억을 떠올릴 때 정보끼리 충돌하거나 서로 방해하는 현상을 줄일 수 있습니다."
+  },
+  {
+   "s": 286.82,
+   "e": 292.46,
+   "en": "Generally, event updating is the brain attempting to adapt to new situations.",
+   "ko": "일반적으로 상황이 바뀌면 뇌가 새로운 상황에 적응하려고 합니다."
+  },
+  {
+   "s": 292.7,
+   "e": 296.38,
+   "en": "But the doorway side effect can be disorienting.",
+   "ko": "하지만 문지방 효과가 부작용을 일으킬 수도 있죠."
+  },
+  {
+   "s": 297.17,
+   "e": 301.67,
+   "en": "So, how can we best pick our train of thought back up?",
+   "ko": "그렇다면 어떻게 해야 사고 흐름을 잘 유지할 수 있을까요?"
+  },
+  {
+   "s": 302.3,
+   "e": 305.8,
+   "en": "Thankfully, the confusion tends to resolve on its own.",
+   "ko": "다행히 이런 혼란은 대개 저절로 사라집니다."
+  },
+  {
+   "s": 306.22,
+   "e": 309.68,
+   "en": "But retracing your steps may help jog your memory.",
+   "ko": "그런데 왔던 길을 되짚어 보면 기억을 되살리는 데 도움이 될 수 있습니다."
+  },
+  {
+   "s": 309.97,
+   "e": 321.4,
+   "en": "And people have also suggested that attempts at deliberately preventing the doorway effect can help, consciously keeping their goal in mind— perhaps repeating it verbally.",
+   "ko": "또한 의식적으로 문지방 효과를 막으려고 하면 도움이 된다고도 합니다. 의식적으로 목표를 계속 되뇌거나, 또는 반복해서 말하는 것이죠."
+  },
+  {
+   "s": 322.03,
+   "e": 326.66,
+   "en": "Really, whatever helps you stay caught up so your head doesn’t get ahead of you.",
+   "ko": "사실 생각이 앞서가지 않도록 집중하게 만든다면 무엇이든 가능합니다."
+  }
+ ]
+}

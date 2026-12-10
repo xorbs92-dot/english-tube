@@ -1,0 +1,190 @@
+{
+ "videoId": "65I_1sgTMLE",
+ "words": [
+  {
+   "w": "uproar",
+   "ipa": "/ˈʌprɔːr/",
+   "pos": "명사",
+   "ko": "소란, 격렬한 반발",
+   "ex": [
+    "The decision caused an uproar.",
+    "그 결정은 큰 반발을 불러왔어요."
+   ],
+   "i": 1,
+   "a": "6eb79f0f557b.m4a",
+   "xa": "23ac1d6cb2ee.m4a",
+   "ab": "189139a31a66.m4a",
+   "xab": "b10874da416c.m4a"
+  },
+  {
+   "w": "be appalled by",
+   "ipa": "/bi əˈpɔːld baɪ/",
+   "pos": "숙어",
+   "ko": "~에 경악하다",
+   "ex": [
+    "I was appalled by his rudeness.",
+    "그의 무례함에 경악했어요."
+   ],
+   "find": "appalled by",
+   "i": 1,
+   "a": "c62c3098c5ae.m4a",
+   "xa": "5945641f910f.m4a",
+   "ab": "b7a269a6d2bf.m4a",
+   "xab": "0c58328a4d48.m4a"
+  },
+  {
+   "w": "outrage",
+   "ipa": "/ˈaʊtreɪdʒ/",
+   "pos": "명사",
+   "ko": "격분",
+   "ex": [
+    "The news caused public outrage.",
+    "그 소식은 대중의 분노를 샀어요."
+   ],
+   "i": 2,
+   "a": "5d439ed8990b.m4a",
+   "xa": "04c5893b91d1.m4a",
+   "ab": "c6980bfe231b.m4a",
+   "xab": "23c4ee786ecc.m4a"
+  },
+  {
+   "w": "take something seriously",
+   "ipa": "/teɪk ˈsɪriəsli/",
+   "pos": "숙어",
+   "ko": "~을 진지하게 받아들이다",
+   "ex": [
+    "She takes her job very seriously.",
+    "그녀는 일을 아주 진지하게 대해요."
+   ],
+   "find": "take grammar seriously|take .* seriously",
+   "i": 3,
+   "a": "6a5b6e92bf27.m4a",
+   "xa": "6eb2a27ed5e4.m4a",
+   "ab": "8b157b525b2f.m4a",
+   "xab": "f179eed23388.m4a"
+  },
+  {
+   "w": "preposition",
+   "ipa": "/ˌprepəˈzɪʃən/",
+   "pos": "명사",
+   "ko": "전치사",
+   "ex": [
+    "'On' and 'in' are prepositions.",
+    "'on'과 'in'은 전치사예요."
+   ],
+   "find": "prepositions?",
+   "i": 7,
+   "a": "194585b4279f.m4a",
+   "xa": "d966cec0b867.m4a",
+   "ab": "8e36a03a2e84.m4a",
+   "xab": "b92af9fc280c.m4a"
+  },
+  {
+   "w": "stickler",
+   "ipa": "/ˈstɪklər/",
+   "pos": "명사",
+   "ko": "(규칙에) 깐깐한 사람",
+   "ex": [
+    "My teacher is a stickler for spelling.",
+    "우리 선생님은 철자에 깐깐해요."
+   ],
+   "i": 9,
+   "a": "9bbd3b4251d2.m4a",
+   "xa": "0ab2a76a69ec.m4a",
+   "ab": "19f15805ea6c.m4a",
+   "xab": "7b94801a0f75.m4a"
+  },
+  {
+   "w": "all the rage",
+   "ipa": "/ɔːl ðə reɪdʒ/",
+   "pos": "숙어",
+   "ko": "대유행인",
+   "ex": [
+    "Short videos are all the rage now.",
+    "요즘 짧은 영상이 대유행이에요."
+   ],
+   "i": 9,
+   "a": "349a60cc74eb.m4a",
+   "xa": "f1e4c0f608a2.m4a",
+   "ab": "566c388b88f4.m4a",
+   "xab": "441fbcda08bc.m4a"
+  },
+  {
+   "w": "to say the least",
+   "ipa": "/tə seɪ ðə liːst/",
+   "pos": "숙어",
+   "ko": "줄여 말해도, 조금도 과장 없이",
+   "ex": [
+    "The trip was difficult, to say the least.",
+    "그 여행은 줄여 말해도 힘들었어요."
+   ],
+   "i": 12,
+   "a": "bdea5a4a7295.m4a",
+   "xa": "061b6687a7a3.m4a",
+   "ab": "80e6d2eb8df1.m4a",
+   "xab": "aad4c3adf32f.m4a"
+  },
+  {
+   "w": "singular they",
+   "ipa": "/ˈsɪŋɡjələr ðeɪ/",
+   "pos": "명사",
+   "ko": "단수 they(성별을 모를 때 쓰는 'they')",
+   "ex": [
+    "Someone left their umbrella—singular they!",
+    "누가 우산을 두고 갔네요. 이게 단수 they예요."
+   ],
+   "find": "singular",
+   "i": 26,
+   "a": "3550d2105d37.m4a",
+   "xa": "b3c9ac36dfd1.m4a",
+   "ab": "002426acfaf0.m4a",
+   "xab": "122822771102.m4a"
+  },
+  {
+   "w": "pronoun",
+   "ipa": "/ˈproʊnaʊn/",
+   "pos": "명사",
+   "ko": "대명사",
+   "ex": [
+    "'He' and 'she' are pronouns.",
+    "'he'와 'she'는 대명사예요."
+   ],
+   "find": "pronouns?",
+   "i": 26,
+   "a": "d418b5286afa.m4a",
+   "xa": "9665d60796c8.m4a",
+   "ab": "a40a29494ad6.m4a",
+   "xab": "4202ee2b4f94.m4a"
+  },
+  {
+   "w": "split an infinitive",
+   "ipa": "/splɪt ən ɪnˈfɪnətɪv/",
+   "pos": "숙어",
+   "ko": "to와 동사 사이에 부사를 넣다",
+   "ex": [
+    "'To boldly go' splits an infinitive.",
+    "'To boldly go'는 to부정사 사이에 부사를 넣은 거예요."
+   ],
+   "find": "split(ting)? (an )?infinitives?",
+   "a": "aff813750a1c.m4a",
+   "xa": "8c51b18a3c2a.m4a",
+   "ab": "7c64c95ea5e2.m4a",
+   "xab": "ea18661157fe.m4a"
+  },
+  {
+   "w": "evolve",
+   "ipa": "/ɪˈvɑːlv/",
+   "pos": "동사",
+   "ko": "발전하다, 변화하다",
+   "ex": [
+    "Languages evolve over time.",
+    "언어는 시간이 지나며 변해요."
+   ],
+   "find": "evolv(e|es|ing)",
+   "a": "76a1ed1c8941.m4a",
+   "xa": "e36cf5e42205.m4a",
+   "ab": "3b35b0f95aba.m4a",
+   "xab": "c60b67989861.m4a"
+  }
+ ]
+}

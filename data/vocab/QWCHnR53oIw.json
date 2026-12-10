@@ -1,0 +1,189 @@
+{
+ "videoId": "QWCHnR53oIw",
+ "words": [
+  {
+   "w": "snack on",
+   "ipa": "/snæk ɑːn/",
+   "pos": "동사구",
+   "ko": "~을 간식으로 먹다",
+   "ex": [
+    "I snack on nuts at work.",
+    "회사에서 견과류를 간식으로 먹어요."
+   ],
+   "i": 0,
+   "a": "473882238b53.m4a",
+   "xa": "17795f9fa31b.m4a",
+   "ab": "66b6c015623a.m4a",
+   "xab": "b3ef264aac4b.m4a"
+  },
+  {
+   "w": "forbidden",
+   "ipa": "/fərˈbɪdən/",
+   "pos": "형용사",
+   "ko": "금지된",
+   "ex": [
+    "Smoking is forbidden here.",
+    "여기서는 흡연이 금지돼요."
+   ],
+   "i": 0,
+   "a": "9a4658535228.m4a",
+   "xa": "7ac0122bd7d9.m4a",
+   "ab": "10679de613b3.m4a",
+   "xab": "bded0d5f450d.m4a"
+  },
+  {
+   "w": "pop up",
+   "ipa": "/pɑːp ʌp/",
+   "pos": "동사구",
+   "ko": "불쑥 나타나다",
+   "ex": [
+    "New cafés keep popping up.",
+    "새 카페가 계속 생겨나요."
+   ],
+   "find": "pops? up",
+   "i": 1,
+   "a": "5995653f9dd6.m4a",
+   "xa": "7368b1fe6fe0.m4a",
+   "ab": "b3db61c8a268.m4a",
+   "xab": "b8afcbbc55d5.m4a"
+  },
+  {
+   "w": "packaging",
+   "ipa": "/ˈpækɪdʒɪŋ/",
+   "pos": "명사",
+   "ko": "포장(재)",
+   "ex": [
+    "There's too much plastic packaging.",
+    "플라스틱 포장이 너무 많아요."
+   ],
+   "i": 1,
+   "a": "5946bac11d21.m4a",
+   "xa": "ac6b5eca60c8.m4a",
+   "ab": "96f54ac9d335.m4a",
+   "xab": "42d9bc52791d.m4a"
+  },
+  {
+   "w": "mine",
+   "ipa": "/maɪn/",
+   "pos": "동사",
+   "ko": "채굴하다",
+   "ex": [
+    "Gold is mined in Africa.",
+    "금은 아프리카에서 채굴돼요."
+   ],
+   "find": "mined",
+   "i": 3,
+   "a": "33bbff7ec754.m4a",
+   "xa": "b960c7143721.m4a",
+   "ab": "e9d4c3d41b13.m4a",
+   "xab": "f87dfe0f263d.m4a"
+  },
+  {
+   "w": "uniform",
+   "ipa": "/ˈjuːnɪfɔːrm/",
+   "pos": "형용사",
+   "ko": "균일한",
+   "ex": [
+    "The beads are uniform in size.",
+    "구슬들은 크기가 균일해요."
+   ],
+   "i": 4,
+   "a": "8708dfec5f0a.m4a",
+   "xa": "4e0bb98c74aa.m4a",
+   "ab": "9a64dc5a5994.m4a",
+   "xab": "0eda69a8fd10.m4a"
+  },
+  {
+   "w": "porous",
+   "ipa": "/ˈpɔːrəs/",
+   "pos": "형용사",
+   "ko": "구멍이 많은, 다공성의",
+   "ex": [
+    "Sponges are porous.",
+    "스펀지는 구멍이 많아요."
+   ],
+   "i": 5,
+   "a": "2335e98ac749.m4a",
+   "xa": "f28921516747.m4a",
+   "ab": "f6fe0cb94c84.m4a",
+   "xab": "968fee59a213.m4a"
+  },
+  {
+   "w": "identical",
+   "ipa": "/aɪˈdentɪkəl/",
+   "pos": "형용사",
+   "ko": "똑같은",
+   "ex": [
+    "The twins wore identical outfits.",
+    "쌍둥이는 똑같은 옷을 입었어요."
+   ],
+   "i": 6,
+   "a": "f594d8d18420.m4a",
+   "xa": "b1100f0efc14.m4a",
+   "ab": "059147a0b3eb.m4a",
+   "xab": "508c40c300ee.m4a"
+  },
+  {
+   "w": "humid",
+   "ipa": "/ˈhjuːmɪd/",
+   "pos": "형용사",
+   "ko": "습한",
+   "ex": [
+    "Summer in Seoul is hot and humid.",
+    "서울의 여름은 덥고 습해요."
+   ],
+   "i": 11,
+   "a": "08c932cdd562.m4a",
+   "xa": "77ce66a1dd04.m4a",
+   "ab": "7d292ea8ac2b.m4a",
+   "xab": "9615529e58d7.m4a"
+  },
+  {
+   "w": "choking hazard",
+   "ipa": "/ˈtʃoʊkɪŋ ˈhæzərd/",
+   "pos": "명사",
+   "ko": "질식 위험",
+   "ex": [
+    "Small toys are a choking hazard.",
+    "작은 장난감은 질식 위험이 있어요."
+   ],
+   "find": "choking",
+   "i": 27,
+   "a": "3b130e0b0ad1.m4a",
+   "xa": "53df6af27ef3.m4a",
+   "ab": "8101dba9df3f.m4a",
+   "xab": "81cfab41577a.m4a"
+  },
+  {
+   "w": "Do not eat.",
+   "ipa": "/duː nɑːt iːt/",
+   "pos": "표현",
+   "ko": "먹지 마시오",
+   "ex": [
+    "The packet says 'Do not eat.'",
+    "봉지에 '먹지 마시오'라고 쓰여 있어요."
+   ],
+   "find": "do not eat",
+   "i": 27,
+   "a": "b9f0b6cfd24d.m4a",
+   "xa": "13d92c474a60.m4a",
+   "ab": "8a93bbe7eed4.m4a",
+   "xab": "cc40281c7186.m4a"
+  },
+  {
+   "w": "absorb",
+   "ipa": "/əbˈzɔːrb/",
+   "pos": "동사",
+   "ko": "흡수하다",
+   "ex": [
+    "Silica gel absorbs moisture.",
+    "실리카겔은 습기를 흡수해요."
+   ],
+   "find": "absorb(s)?",
+   "a": "8a5179746fb6.m4a",
+   "xa": "7350f91ef8b9.m4a",
+   "ab": "c9dbfcce40df.m4a",
+   "xab": "6e59ab0c1d3f.m4a"
+  }
+ ]
+}

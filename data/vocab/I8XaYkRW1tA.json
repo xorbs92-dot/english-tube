@@ -1,0 +1,190 @@
+{
+ "videoId": "I8XaYkRW1tA",
+ "words": [
+  {
+   "w": "find your way",
+   "ipa": "/faɪnd jər weɪ/",
+   "pos": "숙어",
+   "ko": "길을 찾아가다",
+   "ex": [
+    "Can you find your way home?",
+    "집까지 길 찾아갈 수 있어?"
+   ],
+   "find": "find their way|find your way",
+   "i": 1,
+   "a": "493729b76232.m4a",
+   "xa": "457d3b80c99e.m4a",
+   "ab": "2e13aa82f417.m4a",
+   "xab": "a3f6e5c0c479.m4a"
+  },
+  {
+   "w": "daunting",
+   "ipa": "/ˈdɔːntɪŋ/",
+   "pos": "형용사",
+   "ko": "벅찬, 겁나는",
+   "ex": [
+    "Moving abroad can be daunting.",
+    "해외 이주는 벅찰 수 있어요."
+   ],
+   "i": 2,
+   "a": "d8d0ea7ee5da.m4a",
+   "xa": "ea2aa55a947b.m4a",
+   "ab": "30c845c01b6e.m4a",
+   "xab": "eecea3888194.m4a"
+  },
+  {
+   "w": "whiz",
+   "ipa": "/wɪz/",
+   "pos": "명사",
+   "ko": "달인, 귀재",
+   "ex": [
+    "She's a math whiz.",
+    "그녀는 수학 천재예요."
+   ],
+   "i": 3,
+   "a": "954fcbea9350.m4a",
+   "xa": "9d61618d1b0b.m4a",
+   "ab": "af1ccf5a3afa.m4a",
+   "xab": "67969c90df70.m4a"
+  },
+  {
+   "w": "get lost",
+   "ipa": "/ɡet lɔːst/",
+   "pos": "숙어",
+   "ko": "길을 잃다",
+   "ex": [
+    "I always get lost in big cities.",
+    "저는 큰 도시에서 늘 길을 잃어요."
+   ],
+   "i": 3,
+   "a": "d05057a175a4.m4a",
+   "xa": "b89a1bc0288a.m4a",
+   "ab": "187065a2350b.m4a",
+   "xab": "fd4d627c39db.m4a"
+  },
+  {
+   "w": "route",
+   "ipa": "/ruːt/",
+   "pos": "명사",
+   "ko": "경로, 길",
+   "ex": [
+    "This is the fastest route to the airport.",
+    "이게 공항까지 가장 빠른 길이에요."
+   ],
+   "i": 3,
+   "a": "13614f294dcf.m4a",
+   "xa": "66cecdcd0cab.m4a",
+   "ab": "0138a58ed317.m4a",
+   "xab": "289d8d983543.m4a"
+  },
+  {
+   "w": "landmark",
+   "ipa": "/ˈlændmɑːrk/",
+   "pos": "명사",
+   "ko": "랜드마크, 주요 지형지물",
+   "ex": [
+    "Turn left at the big church—it's a good landmark.",
+    "큰 교회에서 좌회전하세요. 좋은 표지예요."
+   ],
+   "find": "landmarks?",
+   "i": 5,
+   "a": "6e492248685f.m4a",
+   "xa": "0565d16cc8d4.m4a",
+   "ab": "7b8857cb0739.m4a",
+   "xab": "a9579ee32351.m4a"
+  },
+  {
+   "w": "mental map",
+   "ipa": "/ˈmentəl mæp/",
+   "pos": "명사",
+   "ko": "머릿속 지도",
+   "ex": [
+    "I have a mental map of the city.",
+    "머릿속에 도시 지도가 있어요."
+   ],
+   "find": "mental maps?|mental mapping",
+   "i": 8,
+   "a": "d84aaa26b97f.m4a",
+   "xa": "5d6f0c9aa36d.m4a",
+   "ab": "b9f1f78112e7.m4a",
+   "xab": "e887a255570f.m4a"
+  },
+  {
+   "w": "figure out",
+   "ipa": "/ˈfɪɡjər aʊt/",
+   "pos": "동사구",
+   "ko": "알아내다",
+   "ex": [
+    "I can't figure out how to get there.",
+    "거기 어떻게 가는지 모르겠어요."
+   ],
+   "i": 9,
+   "a": "9a5b71da25fe.m4a",
+   "xa": "fcd2861587b0.m4a",
+   "ab": "191dfa7a6768.m4a",
+   "xab": "7906b2c7761b.m4a"
+  },
+  {
+   "w": "consolidate",
+   "ipa": "/kənˈsɑːlɪdeɪt/",
+   "pos": "동사",
+   "ko": "(기억을) 굳히다, 통합하다",
+   "ex": [
+    "Sleep helps consolidate memories.",
+    "잠은 기억을 굳히는 데 도움이 돼요."
+   ],
+   "find": "consolidates?",
+   "i": 12,
+   "a": "e88721b1d70e.m4a",
+   "xa": "8a59c951e89f.m4a",
+   "ab": "5f3146700026.m4a",
+   "xab": "827310a30ba6.m4a"
+  },
+  {
+   "w": "GPS",
+   "ipa": "/ˌdʒiː piː ˈes/",
+   "pos": "명사",
+   "ko": "GPS, 위치 안내",
+   "ex": [
+    "I rely on GPS too much.",
+    "저는 GPS에 너무 의존해요."
+   ],
+   "i": 29,
+   "a": "46e2a9b4c2f6.m4a",
+   "xa": "4ea3499afa17.m4a",
+   "ab": "42ab227bd202.m4a",
+   "xab": "9a6cf72520ec.m4a"
+  },
+  {
+   "w": "sense of direction",
+   "ipa": "/sens əv dəˈrekʃən/",
+   "pos": "명사",
+   "ko": "방향 감각",
+   "ex": [
+    "I have a terrible sense of direction.",
+    "저는 길치예요."
+   ],
+   "i": 30,
+   "a": "6bcbf0fb9538.m4a",
+   "xa": "acf681313f01.m4a",
+   "ab": "b6bba15661a8.m4a",
+   "xab": "aec2f9c8011a.m4a"
+  },
+  {
+   "w": "explore",
+   "ipa": "/ɪkˈsplɔːr/",
+   "pos": "동사",
+   "ko": "탐험하다, 돌아다녀 보다",
+   "ex": [
+    "Let's explore the old town.",
+    "구시가지를 돌아다녀 보자."
+   ],
+   "find": "explor(e|ing)",
+   "i": 32,
+   "a": "2841037feff6.m4a",
+   "xa": "55a46b0f18ac.m4a",
+   "ab": "b2b983cb73eb.m4a",
+   "xab": "ec44737622bd.m4a"
+  }
+ ]
+}

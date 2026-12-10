@@ -942,6 +942,244 @@
      "ko": "song"
     }
    ]
+  },
+  {
+   "id": "미국-영어-ted-ed",
+   "title": "미국 영어 · TED-Ed",
+   "lessons": [
+    {
+     "videoId": "hrISPUpa3sc",
+     "title": "How to walk correctly - Allegra Pearl",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 41,
+     "ko": "claude"
+    },
+    {
+     "videoId": "1IVlILdETAw",
+     "title": "What happens if you accidentally eat moldy food? - Josephine Wee",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 39,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "aDblEBU41nA",
+     "title": "Why is pepper such a popular spice? - Carolyn Beans",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 39,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "nBVuemyrMgE",
+     "title": "Is salt the most important ingredient in history? - Carolyn Beans",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 35,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "8RPK5KwYhgA",
+     "title": "What if you didn’t brush your teeth for a year? - Justin Merritt",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 39,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "a_4eFB8pPwI",
+     "title": "5 sneaky ways stores get you to spend more",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 43,
+     "ko": "claude"
+    },
+    {
+     "videoId": "av3zdxYvCp8",
+     "title": "3 things to never do with a credit card",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 43,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "1uTRlM6MbMo",
+     "title": "How to present your ideas effectively",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 62,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "h6CmKF-mN2U",
+     "title": "Which is better: Buying or renting a home? - Ella Feldman",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 49,
+     "ko": "claude"
+    },
+    {
+     "videoId": "G3hXvByzLHs",
+     "title": "6 ways to be more persuasive",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 53,
+     "ko": "claude"
+    },
+    {
+     "videoId": "N2uQWfV6Jr4",
+     "title": "4 ways to fix your attention span - Shannon Odell",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 43,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "EMbZ72cCAzI",
+     "title": "How to explain something complicated",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 86,
+     "ko": "claude"
+    },
+    {
+     "videoId": "I8XaYkRW1tA",
+     "title": "Why do some people have a better sense of direction than others? - Oliver Baumann",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 34,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "_gP3aXvNmv8",
+     "title": "Ever walk into a room and forget what you were doing? - Gabriel Radvansky",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 41,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "BSdEiOYvKpE",
+     "title": "What are tariffs, and how do they work?",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 42,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "JOs-q7rXqdk",
+     "title": "4 ways to tell a great story",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 47,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "-61qDRPG3to",
+     "title": "The fastest way to board a plane, according to mathematics - Rachel Yang",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 41,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "JhxuP0AuRPA",
+     "title": "When did we start using passports? - Kristin Surak",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 36,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "DbEZmLoGDbk",
+     "title": "How a broken heart affects your body",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 37,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "FBpBUwlDId0",
+     "title": "Should you rinse your dishes before placing them in the dishwasher? - Rachel Yang",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 41,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "HDt_rTPPh70",
+     "title": "Why does catnip make cats go crazy? - Jaap de Roode",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 33,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "pyDZpDkU46Y",
+     "title": "The dark origins of Disney fairy tales - Claudia Schwabe",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 30,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "aob7rM5PV5A",
+     "title": "What toys have kids played with throughout history?",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 33,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "mA1lnxfqHk8",
+     "title": "The missing ingredient in how we learn",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 34,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "qKM4JzToM-A",
+     "title": "The fascinating reason you loved peek-a-boo",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 40,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "65I_1sgTMLE",
+     "title": "Why do we use \"they\" as a singular pronoun? - Arika Okrent",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 36,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "kRAl4Xgs_NU",
+     "title": "Why kids need to take more risks",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 37,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "qLrnn24C3zU",
+     "title": "Do imaginary friends make you smarter?",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 39,
+     "ko": "youtube-ko"
+    },
+    {
+     "videoId": "QWCHnR53oIw",
+     "title": "What happens if you eat a silica gel packet? - Vivian Jiang",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 34,
+     "ko": "youtube-ko"
+    }
+   ]
   }
  ]
 }

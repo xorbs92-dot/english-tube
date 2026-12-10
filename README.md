@@ -88,6 +88,7 @@ data/subs/<id>.json 영상별 문장 자막 {s, e, en, ko}
 data/vocab/<id>.json 영상별 단어장 {w, ipa, pos, ko, ex, i(영상 속 문장 번호), find}
 data/dict.json      모든 강의 단어를 모은 사전 (단어 팝업용, mkaudio가 만듦)
 tools/mkaudio.py    발음 파일(data/audio, 미국식 Ava·영국식 Jamie) 만들기 — mkvocab이 자동으로 실행
+tools/setko_batch.py 한글 번역 일괄 입력 (python3 tools/setko_batch.py 번역.json)
 tools/mkvocab.py    단어장 만들기: tools/vocab/*.json 원본 → data/vocab (.venv/bin/python tools/mkvocab.py tools/vocab/파일.json)
                     기존 단어장에 더하고(같은 단어는 교체) 영상 순서대로 정렬
 ```
@@ -98,6 +99,8 @@ tools/mkvocab.py    단어장 만들기: tools/vocab/*.json 원본 → data/voca
 - 초중급 회화: BBC Real Easy English 30강
 - BBC 6 Minute English: 30강 목표 (유튜브가 자막 요청을 막아서 일부만 추가됨)
 - TED 명강의: 30강 목표 (같은 이유로 일부 대기 중)
+- 미국 영어 · TED-Ed: 미국인 내레이션 위주의 5분 교양 애니메이션 29강 (24강은 유튜브 한국어 자막, 5강은 직접 번역). 강의당 단어·숙어 12~15개.
+- (예정) 미국 발음 · Rachel's English 30강, 미국 길거리 인터뷰(Easy English 미국편) — 유튜브 자막 차단이 풀리면 추가
 - 팝송 · 비욘세 & 아델: 공식 뮤직비디오 8곡. 가사는 저작권 때문에 싣지 않아요. 곡 이야기 + 구간별 흐름(1절·후렴·2절…) + 핵심 표현·단어(곡당 25~28개, 예문은 직접 만든 문장)만 있어요. 공식 한국어 자막은 8곡 모두 없어서 유튜브 공식 영어 자막이 켜지고, ⚙ → 자막 → 자동 번역 → 한국어로 기계 번역을 볼 수 있어요.
   courses.json에서 `"type": "song"`인 코스는 이렇게 표시되고, 단어장 원본은 tools/vocab/v_pop.json (`{"about": 곡 소개, "words": [...]}`)
 

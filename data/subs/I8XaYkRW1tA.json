@@ -1,0 +1,213 @@
+{
+ "videoId": "I8XaYkRW1tA",
+ "title": "Why do some people have a better sense of direction than others? - Oliver Baumann",
+ "channel": "TED-Ed",
+ "enSource": "manual",
+ "koSource": "youtube-ko",
+ "sentences": [
+  {
+   "s": 6.88,
+   "e": 14.63,
+   "en": "In July of 2025, top athletes competed in a kilometers-long race— but it had no set path.",
+   "ko": "2025년 7월, 정상급 운동 선수들이 수 킬로미터에 달하는 경주에 참가했습니다. 이 대회에 정해진 경로는 없었는데,"
+  },
+  {
+   "s": 14.97,
+   "e": 32.57,
+   "en": "That's because it was the World Orienteering Championships, and participants equipped with only maps and compasses were expected to find their way between far-off checkpoints at high speeds, weaving between trees, sprinting over rocks, and skirting cliffs.",
+   "ko": "세계 오리엔티어링 선수권 대회였기 때문입니다. 참가자들은 오직 지도와 나침반만 가지고 멀리 떨어진 통과 지점 사이를 빠르게 찾아 나가야 했습니다. 그 과정에서 나무 사이를 누비고 바위를 뛰어넘고 벼랑을 따라 달리기도 했죠."
+  },
+  {
+   "s": 32.95,
+   "e": 34.95,
+   "en": "This might sound a little daunting.",
+   "ko": "아주 힘든 경기인 것처럼 보일 수 있습니다."
+  },
+  {
+   "s": 34.99,
+   "e": 50.67,
+   "en": "But whether you identify as a wayfinding whiz or get lost returning from the grocery store, your brain has a built-in navigation system that facilitates spatial skills, from sensing which direction is north to map reading and route learning.",
+   "ko": "하지만 여러분이 길찾기 고수든, 마트에서 돌아오는 길에 길을 잃는 사람이든, 여러분의 뇌 속에는 공간지각능력을 향상해주는 길찾기 시스템이 내장되어 있습니다. 이 시스템은 북쪽을 감지하는 일부터 지도 읽기와 경로 학습까지 돕습니다."
+  },
+  {
+   "s": 51.05,
+   "e": 56.72,
+   "en": "It consists of two major parts: the striatum and the hippocampus.",
+   "ko": "이는 크게 두 부분으로 이루어져 있는데 바로 선조체와 해마입니다."
+  },
+  {
+   "s": 57.01,
+   "e": 62.1,
+   "en": "The striatum is clued into sensory inputs, like nearby landmarks.",
+   "ko": "선조체는 주변에 눈에 띄는 물체 같은 감각 정보를 인지합니다."
+  },
+  {
+   "s": 62.14,
+   "e": 72.23,
+   "en": "With repetition, it comes to associate specific stimuli and actions with certain responses and outcomes, linking these cues with set routes.",
+   "ko": "반복을 통해, 특정 자극과 행동을 특정 반응 및 결과와 연관 짓게 되고, 이러한 단서들을 정해진 경로와 연결합니다."
+  },
+  {
+   "s": 72.32,
+   "e": 79.74,
+   "en": "This forms navigation habits; for example, when you automatically take the same sequence of turns on your way home.",
+   "ko": "이 과정을 통해 경로 탐색 습관이 만들어집니다. 예를 들어, 집에 가는 길에 무의식적으로 늘 같은 순서로 방향을 잡는 것이죠."
+  },
+  {
+   "s": 80.78,
+   "e": 87.12,
+   "en": "The hippocampus, meanwhile, constructs continuous, dynamic mental maps of your environment.",
+   "ko": "한편, 해마는 주변 환경에 대한 지속적이고 역동적인 심상 지도를 구성합니다."
+  },
+  {
+   "s": 87.5,
+   "e": 93.71,
+   "en": "It helps you figure out how to get somewhere, even if you've never been or haven't taken that exact route before.",
+   "ko": "해마는 목적지에 가는 방법을 알아내는 걸 도와줍니다. 처음 가는 장소이거나, 새로운 길이어도 말이죠."
+  },
+  {
+   "s": 93.97,
+   "e": 108.44,
+   "en": "Researchers realized the hippocampus’ importance in mental mapping in the 70s, while observing rats’ brain activity and noticing that specific neurons in the hippocampus fired when the rats were in certain spaces.",
+   "ko": "70년대에 연구자들은 쥐의 뇌 활동을 관찰했는데, 쥐가 특정 공간에 가면 해마의 특정 뉴런이 활성화 된다는 사실을 알게 되었고, 이로 인해 심상 지도에 해마가 얼마나 중요한지 깨달았습니다."
+  },
+  {
+   "s": 109.44,
+   "e": 120.91,
+   "en": "The same thing also happened in complete darkness, indicating that these neurons, which came to be called “place cells,” formed cognitive maps independent of sensory input.",
+   "ko": "완전한 어둠 속에서도 똑같은 현상이 나타났습니다. 이는 훗날 ‘장소 세포’라고 불리게 된 뉴런들이 감각 정보와 관계없이 머릿속 지도를 형성한다는 것을 보여줍니다."
+  },
+  {
+   "s": 121.2,
+   "e": 131.29,
+   "en": "It seems that activity in these areas during sleep represents a kind of place replay as the brain consolidates spatial information.",
+   "ko": "수면 중 이 영역에서 나타나는 활동은 뇌가 공간 정보를 통합하는 과정에서 일종의 ‘장소 재생’을 하는 것으로 보입니다."
+  },
+  {
+   "s": 131.71,
+   "e": 139.89,
+   "en": "And in 2005, researchers discovered additional types of navigational neurons in the region surrounding the hippocampus.",
+   "ko": "그리고 2005년, 연구자들은 해마 주변에서 유형이 다른 탐색 뉴런을 발견했는대 바로 ‘격자 세포’입니다."
+  },
+  {
+   "s": 140.18,
+   "e": 150.35,
+   "en": "This includes “grid cells,” which fire in a regular pattern as one moves, providing the brain with a kind of internal coordinate system.",
+   "ko": "이것은 우리가 움직일 때 규칙적인 패턴으로 발화하여 뇌에 일종의 내부 좌표 체계를 제공합니다."
+  },
+  {
+   "s": 150.65,
+   "e": 158.91,
+   "en": "Together, the breakthrough discoveries that put place and grid cells on the map earned the 2014 Nobel Prize.",
+   "ko": "장소 세포와 격자 세포를 세상에 알린 획기적인 발견들은 2014년 노벨상을 공동 수상했습니다."
+  },
+  {
+   "s": 159.86,
+   "e": 170.92,
+   "en": "But while the striatum and hippocampus form a navigation system that allows our brains to adapt between strategies depending on the task, we still struggle to find our ways.",
+   "ko": "그런데 선조체와 해마가 뇌에 길찾기 시스템을 만들어 뇌가 상황에 따라 전략을 바꿀 수 있게 하지만 우리는 여전히 길을 잃지요."
+  },
+  {
+   "s": 171.67,
+   "e": 180.01,
+   "en": "In the absence of strong external cues, people tend to make small errors that send them off course and into circles.",
+   "ko": "강한 외부 신호가 없는 상황에서 사람들은 작은 실수를 저지르고 그 결과로 길을 벗어나 원을 그리며 돌게 되는 경향이 있습니다."
+  },
+  {
+   "s": 180.18,
+   "e": 184.26,
+   "en": "And generally, some of us find ourselves lost more often than others.",
+   "ko": "그리고 일반적으로, 우리 중 일부는 다른 사람들보다 더 자주 길을 잃곤 합니다."
+  },
+  {
+   "s": 184.47,
+   "e": 196.15,
+   "en": "Most people can handle a striatum-centric, well-practiced route; but those who lean more on hippocampus-forward self-orienting tend to stand out as navigators.",
+   "ko": "대부분 사람들은 선조체 중심적이고 잘 연습된 경로를 따라갈 수 있습니다. 하지만 해마를 중심으로 자기 지향성에 더 의존하는 사람들은 길을 찾을 때 더 뛰어난 편입니다."
+  },
+  {
+   "s": 196.73,
+   "e": 204.37,
+   "en": "Twin studies suggest that genetics account for around 60% of the variation in our navigation abilities.",
+   "ko": "쌍둥이 연구에 따르면, 길 찾기 능력의 개인차 중 약 60%는 유전적 요인으로 설명됩니다."
+  },
+  {
+   "s": 204.7,
+   "e": 212.5,
+   "en": "These abilities appear independent of general intelligence, suggesting that navigation is its own distinct cognitive skill.",
+   "ko": "이 능력은 일반 지능과는 별개이며, 길 찾기는 독립적인 인지 능력임을 보여줍니다."
+  },
+  {
+   "s": 212.67,
+   "e": 218.05,
+   "en": "And crucially, research indicates that it’s one that can be practiced and improved.",
+   "ko": "결정적으로, 연구에 따르면 길찾기 능력은 연습하거나 개선할 수 있는 것으로 밝혀졌습니다."
+  },
+  {
+   "s": 218.97,
+   "e": 231.35,
+   "en": "Compared to people from suburban and rural areas, those who grew up in cities— especially ones with more uniform, grid-like layouts— appear to struggle more with navigating less ordered environments.",
+   "ko": "교외나 시골 지역 사람들과 비교해서 도시에서 자란 사람들, 특히 더 균일하고 격자 모양으로 짜인 도시에서 자란 사람들은 규칙성이 덜한 환경에서 길을 찾는 데에 어려움을 더 많이 겪습니다."
+  },
+  {
+   "s": 231.73,
+   "e": 239.86,
+   "en": "And in a 2010 study, rugby players and martial artists were blindfolded and asked to navigate back to a starting point.",
+   "ko": "2010년 한 연구에서, 눈을 가린 럭비 선수들과 무술가들에게 처음 출발했던 지점으로 다시 돌아가보라고 했는데,"
+  },
+  {
+   "s": 240.07,
+   "e": 253.25,
+   "en": "The rugby players, who train at much larger scales, did so with more directional accuracy, suggesting that the difference in their spatial training improved their judgement across longer distances.",
+   "ko": "더 넓은 공간에서 훈련하는 럭비 선수들이 방향 정확도가 훨씬 더 높았으며, 이는 공간 훈련의 차이가 장거리에서의 판단력을 향상시켰음을 보여줍니다."
+  },
+  {
+   "s": 253.96,
+   "e": 266.76,
+   "en": "London cab drivers, meanwhile, must learn what’s referred to as “the knowledge,” which consists of extensive routes and landmarks across the city’s infamously complex maze of streets.",
+   "ko": "한편 런던의 택시 운전사들은 복잡한 미로처럼 얽힌 런던 도로 곳곳에 있는 수많은 경로와 랜드마크를 익히는 이른바 ‘더 놀리지’ 시험을 통과해야 합니다."
+  },
+  {
+   "s": 267.1,
+   "e": 273.81,
+   "en": "Those who successfully complete the training have been observed to experience significant hippocampal growth.",
+   "ko": "훈련을 성공적으로 마친 사람들은 해마가 상당히 커지는 것으로 알려졌죠."
+  },
+  {
+   "s": 274.81,
+   "e": 278.77,
+   "en": "But the brain’s malleability can be a double-edged sword.",
+   "ko": "하지만 뇌의 유연성은 양날의 검과 같습니다."
+  },
+  {
+   "s": 279.11,
+   "e": 288.12,
+   "en": "While GPS devices reliably get us around, they lead to worse spatial reconstructions than verbal directions and paper maps do.",
+   "ko": "GPS 장치를 사용하면 편하게 길을 찾을 수 있지만, 말로 설명한 길 안내나 종이 지도보다 공간을 머릿속에 그리는 능력을 떨어트리죠."
+  },
+  {
+   "s": 288.49,
+   "e": 301.21,
+   "en": "By allowing our brains to engage less actively with environmental cues, GPS may degrade the hippocampal navigation system and impair our own internal sense of direction.",
+   "ko": "우리 뇌가 주위 환경 신호를 덜 받아들이게 만듦으로써 GPS 장치는 해마의 길찾기 능력을 저하하고 우리 몸속의 방향 감각을 손상할 수 있습니다."
+  },
+  {
+   "s": 301.71,
+   "e": 310.51,
+   "en": "So, to help improve it, you can try putting your GPS away on more familiar routes and paying attention to distant landmarks.",
+   "ko": "따라서 익숙한 길을 갈 때에는 GPS에 의존하지 말고 멀리에 있는 상징물들에 주의를 기울여 보는 것도 좋은 방법입니다."
+  },
+  {
+   "s": 310.6,
+   "e": 322.78,
+   "en": "Instead of using turn-by-turn directions, consider experimenting with a paper map and exploring new places on foot, since physical movement helps the brain encode spatial information.",
+   "ko": "물리적 움직임은 뇌가 공간 정보를 처리하는 데 도움이 되기 때문에 상세한 길안내를 따르는 대신 종이 지도를 가지고 실험하며, 도보로 새로운 장소를 탐험해 보세요."
+  },
+  {
+   "s": 323.11,
+   "e": 331.53,
+   "en": "Then, with a little practice, the next time you get turned around, maybe you can first look within yourself to find your way.",
+   "ko": "그러고 나면 조금만 연습해도, 다음에 길을 헤맬 때 스스로의 감각을 믿고 길을 찾아낼 수 있을 것입니다."
+  }
+ ]
+}
