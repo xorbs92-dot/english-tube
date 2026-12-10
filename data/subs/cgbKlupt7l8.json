@@ -3,85 +3,85 @@
  "title": "English Pronunciation - Linking: Vowel to Vowel -- American Accent",
  "channel": "Rachel's English",
  "enSource": "manual",
- "koSource": "none",
+ "koSource": "claude",
  "sentences": [
   {
    "s": 7.24,
    "e": 24.96,
    "en": "Today I'm going to do another video on linking. And today specifically, we'll talk about linking two words when one ends in a vowel sound and the next one begins in a vowel sound -- vowel or diphthong sound. In this case, there should be consonant sound when you are linking; there",
-   "ko": ""
+   "ko": "오늘은 연음 영상을 하나 더 할게요. 특히 오늘은 한 단어가 모음 소리로 끝나고 다음 단어가 모음, 즉 모음이나 이중모음 소리로 시작할 때 두 단어를 잇는 걸 다룰 거예요. 이 경우 이어 말할 때 소리가 계속 이어져야 하고,"
   },
   {
    "s": 24.96,
    "e": 31.94,
    "en": "should be no break between the words. Let's take for example the sentence, \"Did you exercise?\"",
-   "ko": ""
+   "ko": "단어 사이에 끊김이 없어야 해요. 예를 들어 'Did you exercise?'라는 문장을 볼게요."
   },
   {
    "s": 31.94,
    "e": 48.73,
    "en": "Ooo--eh, oo-eh. You--eh, you exercise. Some of my students put a tiny break between each word. And if you say oo eh with a tiny break, no matter now small that break is, it's still",
-   "ko": ""
+   "ko": "우--에, 우-에. You--eh, you exercise. 제 학생들 중엔 단어마다 아주 짧게 끊는 사람이 있어요. 우 에를 아주 짧게라도 끊어서 말하면, 아무리 짧아도"
   },
   {
    "s": 48.73,
    "e": 63.05,
    "en": "not linked. Ooeh, ooeh, constant sound. Now, I'll note that there are two consonant sounds, the W and the Y, that are glide consonants. And you may find that you feel like you're",
-   "ko": ""
+   "ko": "연결된 게 아니에요. 우에, 우에, 계속 이어지는 소리. 참고로 W와 Y라는 두 자음은 활음 자음이에요. 그래서 이어 말할 때"
   },
   {
    "s": 63.05,
    "e": 82.17,
    "en": "making one of these sometimes when you link. That's ok. You-eh. The 'oo' as in 'boo' is very related to the W consonant sound. So if you feel like you're making that W consonant sound, don't worry about it. Think about the constant sound, uh, of your vocal cords underneath",
-   "ko": ""
+   "ko": "이 소리를 내는 것처럼 느껴질 수 있어요. 괜찮아요. You-eh. 'boo'의 'oo'는 W 자음과 아주 가까워요. 그러니까 W 소리를 내는 것 같아도 걱정하지 마세요. 내는 모음 아래에서 성대가 계속 울리는 소리, 어, 를"
   },
   {
    "s": 82.17,
    "e": 101.23,
    "en": "the vowel sounds that you're making. Oo-eh, oo-eh. For some of you this will be no problem because your native language also links. For some of you however, though it's a simple concept, it will take a while to get comfortable with that, to break the habit of putting tiny",
-   "ko": ""
+   "ko": "생각하세요. 우-에, 우-에. 모국어에도 연음이 있다면 어떤 분들에겐 전혀 문제가 안 될 거예요. 하지만 어떤 분들에겐 간단한 개념이라도 단어 사이를 끊는 습관을 고치고 익숙해지는 데"
   },
   {
    "s": 101.23,
    "e": 115.56,
    "en": "breaks between words. So, let's look at some further examples. In this sentence, the word yellow ends with the 'oh' as in 'no' diphthong, and the word apple with the AA vowel. Oh,",
-   "ko": ""
+   "ko": "시간이 걸릴 거예요. 그럼 예를 더 볼게요. 이 문장에서 yellow는 'no'의 'oh' 이중모음으로 끝나고 apple은 AA 모음이에요. 오,"
   },
   {
    "s": 115.56,
    "e": 140.46,
    "en": "aa. Oh-aa, oh-aa, no break in sound. Oh-aa. And now quicker: oh-aa, oh-aa. I'd like the yellow apple. The 'ai' as in 'buy' diphthong linking with the AA. Aiaa, aiaa, aiaa. I actually",
-   "ko": ""
+   "ko": "애. 오-애, 오-애, 소리가 끊기지 않아요. 오-애. 이제 빠르게: 오-애, 오-애. I'd like the yellow apple. 'buy'의 'ai' 이중모음이 AA와 이어져요. 아이애, 아이애, 아이애. I actually"
   },
   {
    "s": 140.46,
    "e": 164.45,
    "en": "did. This next sentence in the title of a standard that I happened to have in my head while I was brainstorming this blog. We have the 'ee' as in 'she' vowel linking to the 'ih' as in 'sit' vowel. Ee-ih, ee-ih, ee-ih. Don't fence me in. Here we have the 'ee' as",
-   "ko": ""
+   "ko": "did. 다음 문장은 이 블로그를 구상할 때 머릿속에 맴돌던 스탠더드 곡의 제목이에요. 'she'의 'ee' 모음이 'sit'의 'ih' 모음과 이어져요. 이-이, 이-이, 이-이. Don't fence me in. 여기선"
   },
   {
    "s": 164.45,
    "e": 190.54,
    "en": "in 'she' linking to the schwa sound. Ee-uh, ee-uh. She wants to be alone. And here the 'ow' as in 'now' diphthong linking to the schwa. Ow-uh, ow-uh, ow-uh. How about tomorrow?",
-   "ko": ""
+   "ko": "'she'의 'ee'가 슈와 소리와 이어져요. 이-어, 이-어. She wants to be alone. 그리고 여기선 'now'의 'ow' 이중모음이 슈와와 이어져요. 아우-어, 아우-어, 아우-어. How about tomorrow?"
   },
   {
    "s": 190.54,
    "e": 212.32,
    "en": "The EE vowel linking to the AA vowel. Ee, aa, ee-aa, ee-aa, ee-aa. I like Woody Allen movies. The 'ee' as in 'she' vowel linking to the 'ah' as in 'father' vowel. Ee, ah,",
-   "ko": ""
+   "ko": "EE 모음이 AA 모음과 이어져요. 이, 애, 이-애, 이-애, 이-애. I like Woody Allen movies. 'she'의 'ee' 모음이 'father'의 'ah' 모음과 이어져요. 이, 아,"
   },
   {
    "s": 212.32,
    "e": 233.96,
    "en": "ee-ah, ee-ah, ee-ah. I'd be honored. This last sentence has two examples. The 'ai' as in 'buy' diphthong linking to the 'aw' as in 'law' vowel. Ai-aw, ai-aw, ai-aw. I almost.",
-   "ko": ""
+   "ko": "이-아, 이-아, 이-아. I'd be honored. 마지막 문장엔 예가 두 개 있어요. 'buy'의 'ai' 이중모음이 'law'의 'aw' 모음과 이어져요. 아이-오, 아이-오, 아이-오. I almost."
   },
   {
    "s": 233.96,
    "e": 250.82,
    "en": "The 'ee' as in 'she' vowel linking to the 'ai' as in 'buy' diphthong. Ee, ai, ee-ai, ee-ai, ee-ai. The ice. I almost fell on the ice. That's it and thanks so much for using Rachel's English.",
-   "ko": ""
+   "ko": "'she'의 'ee' 모음이 'buy'의 'ai' 이중모음과 이어져요. 이, 아이, 이-아이, 이-아이, 이-아이. The ice. I almost fell on the ice. 여기까지예요. 레이첼스 잉글리시를 이용해 주셔서 정말 고마워요."
   }
  ]
 }
