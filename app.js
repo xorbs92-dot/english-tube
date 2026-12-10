@@ -83,7 +83,7 @@ function showHome() {
         <a href="#/c/${encodeURIComponent(c.id)}/${ni}"><button class="primary">${done ? "이어서 학습" : "시작하기"} · ${ni + 1}강</button></a></div>
       <div class="bar"><i style="width:${pct}%"></i></div>
       <div style="color:var(--sub);font-size:13px;margin-bottom:6px">${done}/${c.lessons.length} 완료 (${pct}%)</div>
-      <details ${c.lessons.length <= 12 ? "open" : ""}><summary style="cursor:pointer;color:var(--sub);font-size:14px">레슨 목록</summary>
+      <details ${c.lessons.length <= 12 ? "open" : ""}><summary style="cursor:pointer;color:var(--sub);font-size:14px">레슨 목록 · 전체 ${c.lessons.length}강 (눌러서 펼치기)</summary>
       <ul class="lessons">${c.lessons.map((l, i) => {
         const p = progress[l.videoId];
         const meta = [l.channel, l.duration ? fmt(l.duration) : "", c.type === "song" ? "노래 · 핵심 표현" : l.ko === "none" ? "영어 자막만" : ""].filter(Boolean).join(" · ");
