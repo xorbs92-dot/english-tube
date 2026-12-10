@@ -1178,6 +1178,14 @@
      "duration": null,
      "sentences": 34,
      "ko": "youtube-ko"
+    },
+    {
+     "videoId": "iCBzEZek5cY",
+     "title": "How long can hair grow? - Maksim Plikus",
+     "channel": "TED-Ed",
+     "duration": null,
+     "sentences": 34,
+     "ko": "youtube-ko"
     }
    ]
   },
@@ -1415,6 +1423,116 @@
      "channel": "Rachel's English",
      "duration": null,
      "sentences": 65,
+     "ko": "claude"
+    }
+   ]
+  },
+  {
+   "id": "미국-길거리-인터뷰-easy-english",
+   "title": "미국 길거리 인터뷰 · Easy English",
+   "lessons": [
+    {
+     "videoId": "AmlF6xq2SaQ",
+     "title": "Easy English 11 - What do you like about New York?",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 20,
+     "ko": "claude"
+    },
+    {
+     "videoId": "3jWR4gt0c3M",
+     "title": "Easy English 12 - Thanksgiving",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 35,
+     "ko": "claude"
+    },
+    {
+     "videoId": "je6UodDvXwA",
+     "title": "Easy English 17 - Minnesota",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 27,
+     "ko": "claude"
+    },
+    {
+     "videoId": "hCeMliPzG6A",
+     "title": "Easy English 19 - Message to the world",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 29,
+     "ko": "claude"
+    },
+    {
+     "videoId": "33IxyDQ2_5Q",
+     "title": "Easy English 22 - What's your favorite season?",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 27,
+     "ko": "claude"
+    },
+    {
+     "videoId": "YcwXq5sK5LM",
+     "title": "Easy English 23 - Do you think you're smart?",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 49,
+     "ko": "claude"
+    },
+    {
+     "videoId": "iO4lwmO5EMY",
+     "title": "Easy English 24 - Trick Questions",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 45,
+     "ko": "claude"
+    },
+    {
+     "videoId": "Ue9a29y8AsY",
+     "title": "Easy English 25 - Forming questions",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 32,
+     "ko": "claude"
+    },
+    {
+     "videoId": "kf0yY5ZBz6A",
+     "title": "Easy English 26 - If you won the lottery",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 95,
+     "ko": "claude"
+    },
+    {
+     "videoId": "zZNO2OQttYw",
+     "title": "Easy English 28 - The meaning of life",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 56,
+     "ko": "claude"
+    },
+    {
+     "videoId": "OlyYE6USuO0",
+     "title": "Easy English 29 - Talking about the future",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 81,
+     "ko": "claude"
+    },
+    {
+     "videoId": "hjIFw2Ic__s",
+     "title": "Easy English 32 - Travel destinations",
+     "channel": "Easy Languages",
+     "duration": null,
+     "sentences": 39,
+     "ko": "claude"
+    },
+    {
+     "videoId": "RpIQnLllZx0",
+     "title": "What language do you speak? | Easy English 34",
+     "channel": "Easy Languages",
+     "duration": 0,
+     "sentences": 30,
      "ko": "claude"
     }
    ]

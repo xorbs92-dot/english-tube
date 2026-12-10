@@ -1,0 +1,243 @@
+{
+ "videoId": "hjIFw2Ic__s",
+ "title": "Easy English 32 - Travel destinations",
+ "channel": "Easy Languages",
+ "enSource": "auto",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 0.03,
+   "e": 8.28,
+   "en": "oh hey I didn't see you there welcome to easy American English today we're in the beautiful beach of Margate and we're",
+   "ko": "어, 안녕하세요, 거기 계신 줄 몰랐네요. 이지 아메리칸 잉글리시에 오신 걸 환영해요. 오늘은 아름다운 마게이트 해변에 와 있어요."
+  },
+  {
+   "s": 8.28,
+   "e": 13.61,
+   "en": "going to be interviewing the people today what their ideal vacation spot would",
+   "ko": "오늘은 사람들에게 꿈의 휴가지가 어디인지 인터뷰할 거예요."
+  },
+  {
+   "s": 25.88,
+   "e": 33.84,
+   "en": "we can go anywhere in the world for your ideal vacation where would that be um probably Margate Margate yep Margate",
+   "ko": "세계 어디든 갈 수 있다면 꿈의 휴가지는 어디예요? 음, 아마 마게이트요. 마게이트? 네, 마게이트요."
+  },
+  {
+   "s": 33.84,
+   "e": 40.56,
+   "en": "what's so great about Margate beautiful people a good time nice and California",
+   "ko": "마게이트가 뭐가 그렇게 좋아요? 아름다운 사람들, 즐거운 시간, 좋아요. 그리고 캘리포니아요."
+  },
+  {
+   "s": 40.56,
+   "e": 47.36,
+   "en": "California yeah that good ski parks and good waves all right modred yell vacation spot be",
+   "ko": "캘리포니아요? 네, 스키장도 좋고 파도도 좋아요. 좋아요. 꿈의 휴가지는요?"
+  },
+  {
+   "s": 47.36,
+   "e": 55.26,
+   "en": "my ideal vacation spot would be probably Jamaica Jamaica why Jamaica I know I've",
+   "ko": "제 꿈의 휴가지는 아마 자메이카예요. 자메이카, 왜 자메이카예요? 음,"
+  },
+  {
+   "s": 55.26,
+   "e": 61.41,
+   "en": "been there a few times and I like it yeah what's the coolest the people yeah what's do you know any cool people from",
+   "ko": "몇 번 가 봤는데 좋더라고요. 네, 제일 멋진 건요? 사람들이요. 네, 자메이카 출신 멋진 사람 아는 사람 있어요?"
+  },
+  {
+   "s": 61.41,
+   "e": 69.12,
+   "en": "Jamaica Oh specifically Oh Bob Marley Billy Bob Marley right all right that's a tough question",
+   "ko": "아, 구체적으로요? 아, 밥 말리. 밥 말리, 그렇죠. 좋아요. 어려운 질문이네요."
+  },
+  {
+   "s": 69.12,
+   "e": 77.94,
+   "en": "I'd go anywhere in the world I would probably want to go somewhere I've never been for like an Asian country that ever",
+   "ko": "세계 어디든 간다면 아마 한 번도 안 가 본 곳에 가고 싶어요. 아시아 국가 같은 데요."
+  },
+  {
+   "s": 77.94,
+   "e": 86.58,
+   "en": "been sick the Asian continent the Bahamas why the Bahamas sunny and hot like here yeah but it's like better",
+   "ko": "아시아 대륙이요. 바하마요. 왜 바하마예요? 여기처럼 화창하고 덥잖아요. 네, 그런데 거기가"
+  },
+  {
+   "s": 86.58,
+   "e": 95.22,
+   "en": "weather it's better weather what's that supposed to mean this isn't good enough for you this is nicer down there",
+   "ko": "날씨가 더 좋아요. 날씨가 더 좋다고요? 그게 무슨 뜻이에요? 여긴 성에 안 찬다는 거예요? 거기가 더 좋아요."
+  },
+  {
+   "s": 95.22,
+   "e": 101.94,
+   "en": "I'm Serbian so I'd love to try to visit Serbia I've never been there before was born here in the US",
+   "ko": "저는 세르비아계라서 세르비아에 가 보고 싶어요. 한 번도 안 가 봤어요. 여기 미국에서 태어났거든요."
+  },
+  {
+   "s": 101.94,
+   "e": 109.65,
+   "en": "yeah it always just when I go there here this is really I like it here too it's",
+   "ko": "네, 저는 항상 여기 와요. 여기 정말, 저도 여기가 좋아요."
+  },
+  {
+   "s": 109.65,
+   "e": 116.61,
+   "en": "very relaxing it's the beach is big and this is what I liked it for I admit I haven't haven't travelled extensively",
+   "ko": "아주 편안하고 해변이 넓어요. 그래서 좋아해요. 솔직히 여행을 많이 다니진 않았는데"
+  },
+  {
+   "s": 116.61,
+   "e": 125.04,
+   "en": "but I like it here what's your favorite part about the beach relaxing it's comforting it's just get away from it",
+   "ko": "여기가 좋아요. 해변에서 제일 좋은 게 뭐예요? 편안함이요. 위안이 돼요. 그냥 모든 것에서"
+  },
+  {
+   "s": 125.04,
+   "e": 132.09,
+   "en": "all from the bustle of New York that's right with like Southeast Asia a lot of",
+   "ko": "벗어나는 거요. 뉴욕의 북적거림에서요. 맞아요. 동남아시아 같은 데요. 요즘 많은"
+  },
+  {
+   "s": 132.09,
+   "e": 139.71,
+   "en": "people are going there Thailand Vietnam who's going there my sister went there",
+   "ko": "사람들이 거기 가요. 태국, 베트남. 누가 거기 가요? 제 여동생이 갔어요."
+  },
+  {
+   "s": 139.71,
+   "e": 146.64,
+   "en": "my buddy moved there to teach English cool so a couple people what would you",
+   "ko": "제 친구는 영어 가르치러 거기로 이사 갔어요. 멋지네요. 몇 사람이 갔군요. 거기 도착하면"
+  },
+  {
+   "s": 146.64,
+   "e": 154.92,
+   "en": "do there when you got there go to the beach do some more of this eat the food see some of the locals catch",
+   "ko": "뭘 할 거예요? 해변에 가서 이런 거 더 하고, 음식 먹고, 현지 사람들 만나고,"
+  },
+  {
+   "s": 154.92,
+   "e": 162.93,
+   "en": "the sights ah Bora Bora Bora Bora yeah I saw it on the Kardashians and it was",
+   "ko": "구경하고요. 아, 보라보라요. 보라보라요? 네, 카다시안 가족 쇼에서 봤는데"
+  },
+  {
+   "s": 162.93,
+   "e": 170.58,
+   "en": "really pretty maybe China watch I got trying to see what that's all I'm not a Japan jo go and check out Japan why",
+   "ko": "정말 예뻤어요. 아마 중국이요. 그게 다예요. 저는 일본에 가서 둘러보고 싶어요. 왜"
+  },
+  {
+   "s": 170.58,
+   "e": 177.78,
+   "en": "Japan I have very good things about it here it's very beautiful and you know it's just I hear it's just completely",
+   "ko": "일본이요? 좋은 얘기를 많이 들었어요. 정말 아름답대요. 그리고 듣기로는"
+  },
+  {
+   "s": 177.78,
+   "e": 186.66,
+   "en": "different than what's like here and like if you live in a place in Japan it's just really small and different cool try",
+   "ko": "여기랑 완전히 다르대요. 일본에서는 사는 곳이 정말 작고 다르대요. 멋지네요."
+  },
+  {
+   "s": 186.66,
+   "e": 194.3,
+   "en": "got different things I would go to Hawaii because of the waves surfing and it's like tropical down there yeah yeah",
+   "ko": "다른 것들이 있죠. 저는 하와이에 갈 거예요. 파도랑 서핑 때문에요. 거긴 열대잖아요. 네 네."
+  },
+  {
+   "s": 194.3,
+   "e": 201.02,
+   "en": "what about you I would go to Hawaii cuz my parents got married there and they're telling me how",
+   "ko": "당신은요? 저도 하와이에 갈 거예요. 부모님이 거기서 결혼하셨는데 얼마나"
+  },
+  {
+   "s": 201.02,
+   "e": 209.11,
+   "en": "awesome it is um Hawaii Hawaii yeah it's really nice there yeah a lot of Sun yeah",
+   "ko": "멋진지 얘기해 주셨거든요. 음, 하와이. 하와이. 네, 거기 정말 좋아요. 네, 햇빛도 많고요. 네."
+  },
+  {
+   "s": 209.11,
+   "e": 217.55,
+   "en": "fish a lot of fish you guys know we're at a beach right okay I'm just making sure I would have to say in New Zealand",
+   "ko": "물고기요. 물고기가 많아요. 여기 해변인 거 아시죠? 좋아요, 그냥 확인하는 거예요. 저는 뉴질랜드라고 해야겠네요."
+  },
+  {
+   "s": 217.55,
+   "e": 225.59,
+   "en": "New Zealand yes we're in New Zealand I don't know I'm not very familiar with it uh I guess more more of the mountainous",
+   "ko": "뉴질랜드요? 네. 뉴질랜드에 가면 뭘 할 거예요? 모르겠어요, 잘 몰라서요. 어, 아마 산악"
+  },
+  {
+   "s": 225.59,
+   "e": 232.4,
+   "en": "regions I know the the Lord of the Rings movies have been filmed over there and it looks beautiful I've seen pictures I",
+   "ko": "지역이요. '반지의 제왕' 영화를 거기서 찍었다고 알고 있는데 정말 아름다워 보여요. 사진을 봤는데"
+  },
+  {
+   "s": 232.4,
+   "e": 239.57,
+   "en": "really want to go I really want to Australia Australia yeah I have lots of friends that live in Sydney and I always",
+   "ko": "정말 가 보고 싶어요. 정말 가고 싶어요. 호주요. 호주? 네, 시드니에 사는 친구가 많은데 항상"
+  },
+  {
+   "s": 239.57,
+   "e": 248.3,
+   "en": "just heard good things about it so and eat ice cream in Australia yes is that something you can only do in Australia no but it was just a novelty",
+   "ko": "좋은 얘기만 들었어요. 그리고 호주에서 아이스크림 먹기요. 네. 그게 호주에서만 할 수 있는 거예요? 아뇨, 그냥 신기해서요."
+  },
+  {
+   "s": 248.3,
+   "e": 256.37,
+   "en": "of it you know going Australia and eating ice cream you guys sound like you're going to be going to the same region of the world yeah we are waiting",
+   "ko": "호주에 가서 아이스크림 먹는 거요. 두 분 다 같은 지역으로 가시는 것 같네요. 네, 기다리고 있어요."
+  },
+  {
+   "s": 256.37,
+   "e": 263.67,
+   "en": "so yeah yeah what were your idea right here in Margate New Jersey on my",
+   "ko": "그래서 네, 네. 꿈의 휴가지는요? 바로 여기 뉴저지 마게이트, 제"
+  },
+  {
+   "s": 263.67,
+   "e": 269.97,
+   "en": "Beach why here it's very comfortable I know where I know where everything is I",
+   "ko": "해변이요. 왜 여기예요? 아주 편하거든요. 어디에 뭐가 있는지 다 알고,"
+  },
+  {
+   "s": 269.97,
+   "e": 277.74,
+   "en": "enjoy being here my family is here with me there's no other place I'd rather be even uh how does this place stack up I",
+   "ko": "여기 있는 게 좋아요. 가족도 여기 함께 있고요. 여기 말고 있고 싶은 곳이 없어요. 그런데 어, 여기는 어떤 수준이에요? 최고라고 하셨는데"
+  },
+  {
+   "s": 277.74,
+   "e": 286.01,
+   "en": "know you said it's the best compared to other Jersey beaches I've ever actually hurts well actually there probably are better",
+   "ko": "다른 저지 해변들과 비교하면요? 음, 사실 세상엔 아마 더 좋은 해변들도"
+  },
+  {
+   "s": 286.01,
+   "e": 291.92,
+   "en": "beaches in the world but when you put together all the other things I just mentioned this Beach is where I'd rather",
+   "ko": "있겠죠. 그런데 방금 말한 다른 것들을 다 합치면 이 해변이 제가 제일 있고 싶은"
+  },
+  {
+   "s": 291.92,
+   "e": 300.19,
+   "en": "be can't say it any better than that are these the beautiful people around here absolutely",
+   "ko": "곳이에요. 그보다 더 잘 말할 수는 없겠네요. 이게 여기 아름다운 사람들이에요? 물론이죠."
+  },
+  {
+   "s": 300.19,
+   "e": 306.97,
+   "en": "it was the most beautiful out of all of these people like they're great",
+   "ko": "이 사람들 중에 제일 아름다웠어요. 다들 멋져요."
+  }
+ ]
+}

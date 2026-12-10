@@ -1,0 +1,176 @@
+{
+ "videoId": "hjIFw2Ic__s",
+ "words": [
+  {
+   "w": "ideal",
+   "ipa": "/aɪˈdiːəl/",
+   "pos": "형용사",
+   "ko": "이상적인, 꿈의",
+   "ex": [
+    "Where's your ideal vacation spot?",
+    "꿈의 휴가지는 어디예요?"
+   ],
+   "i": 1,
+   "a": "0f57b9d73206.m4a",
+   "xa": "3236c9f03db3.m4a",
+   "ab": "35be53508c8f.m4a",
+   "xab": "e1928e5a3d5b.m4a"
+  },
+  {
+   "w": "vacation spot",
+   "ipa": "/veɪˈkeɪʃən spɑːt/",
+   "pos": "명사",
+   "ko": "휴가지",
+   "ex": [
+    "My ideal vacation spot is Jamaica.",
+    "제 꿈의 휴가지는 자메이카예요."
+   ],
+   "find": "vacation spot",
+   "i": 1,
+   "a": "bba7b92b3b83.m4a",
+   "xa": "32e3091cea15.m4a",
+   "ab": "5c27cd39159e.m4a",
+   "xab": "70bcb853964b.m4a"
+  },
+  {
+   "w": "a tough question",
+   "ipa": "/ə tʌf ˈkwestʃən/",
+   "pos": "표현",
+   "ko": "어려운 질문",
+   "ex": [
+    "That's a tough question.",
+    "어려운 질문이네요."
+   ],
+   "find": "tough question",
+   "i": 7,
+   "a": "2566688a7499.m4a",
+   "xa": "780e3001b901.m4a",
+   "ab": "e961570328e0.m4a",
+   "xab": "f5a670c5546a.m4a"
+  },
+  {
+   "w": "travel extensively",
+   "ipa": "/ˈtrævəl ɪkˈstensɪvli/",
+   "pos": "숙어",
+   "ko": "여기저기 많이 여행하다",
+   "ex": [
+    "I haven't traveled extensively.",
+    "여행을 많이 다니진 않았어요."
+   ],
+   "find": "travell?ed extensively",
+   "i": 13,
+   "a": "37905d9b6c57.m4a",
+   "xa": "f671feb09261.m4a",
+   "ab": "b879bc7a721d.m4a",
+   "xab": "6182aba911e6.m4a"
+  },
+  {
+   "w": "the hustle and bustle",
+   "ipa": "/ðə ˈhʌsəl ən ˈbʌsəl/",
+   "pos": "숙어",
+   "ko": "북적거림",
+   "ex": [
+    "Away from the bustle of New York.",
+    "뉴욕의 북적거림에서 벗어나."
+   ],
+   "find": "bustle",
+   "i": 15,
+   "a": "bf1b1435f6eb.m4a",
+   "xa": "8f2799cb02e3.m4a",
+   "ab": "cbf9584114a7.m4a",
+   "xab": "fd13fe90cdcb.m4a"
+  },
+  {
+   "w": "tropical",
+   "ipa": "/ˈtrɑːpɪkəl/",
+   "pos": "형용사",
+   "ko": "열대의",
+   "ex": [
+    "It's tropical down there.",
+    "거긴 열대 지방이에요."
+   ],
+   "i": 23,
+   "a": "027f65482a9c.m4a",
+   "xa": "bb2fa815c689.m4a",
+   "ab": "685271dc3364.m4a",
+   "xab": "28a06596703a.m4a"
+  },
+  {
+   "w": "novelty",
+   "ipa": "/ˈnɑːvəlti/",
+   "pos": "명사",
+   "ko": "신기함, 새로움",
+   "ex": [
+    "It was just the novelty of it.",
+    "그냥 신기해서요."
+   ],
+   "i": 30,
+   "a": "2436f4f88221.m4a",
+   "xa": "fa0743662328.m4a",
+   "ab": "1b34fd8db01f.m4a",
+   "xab": "02819e92ff61.m4a"
+  },
+  {
+   "w": "stack up",
+   "ipa": "/stæk ʌp/",
+   "pos": "동사구",
+   "ko": "(비교해) 어떤 수준이다",
+   "ex": [
+    "How does this beach stack up?",
+    "이 해변은 다른 곳과 비교하면 어때요?"
+   ],
+   "find": "stack up",
+   "i": 34,
+   "a": "4a8c34d9911a.m4a",
+   "xa": "babaaa19fc13.m4a",
+   "ab": "129834319658.m4a",
+   "xab": "c4c53eb7f87a.m4a"
+  },
+  {
+   "w": "I'd rather be ...",
+   "ipa": "/aɪd ˈræðər bi/",
+   "pos": "표현",
+   "ko": "차라리 ~에 있고 싶다",
+   "ex": [
+    "There's no other place I'd rather be.",
+    "여기 말고 있고 싶은 곳이 없어요."
+   ],
+   "find": "rather be",
+   "i": 34,
+   "a": "7f365a56480c.m4a",
+   "xa": "1f88463d63e1.m4a",
+   "ab": "4c4f74281c1f.m4a",
+   "xab": "92d57fa18f76.m4a"
+  },
+  {
+   "w": "get away from it all",
+   "ipa": "/ɡet əˈweɪ frəm ɪt ɔːl/",
+   "pos": "숙어",
+   "ko": "모든 걸 떠나 쉬다",
+   "ex": [
+    "It's a way to get away from it all.",
+    "모든 걸 떠나 쉬는 방법이에요."
+   ],
+   "find": "get away from it\\s+all",
+   "a": "01c2f6648889.m4a",
+   "xa": "47e569409537.m4a",
+   "ab": "f7992466eeeb.m4a",
+   "xab": "43db327948f7.m4a"
+  },
+  {
+   "w": "catch the sights",
+   "ipa": "/kætʃ ðə saɪts/",
+   "pos": "숙어",
+   "ko": "명소를 구경하다",
+   "ex": [
+    "Eat the food and catch the sights.",
+    "음식 먹고 명소 구경해요."
+   ],
+   "find": "catch\\s+the sights",
+   "a": "4a7d112d38b8.m4a",
+   "xa": "06da8bd92cc3.m4a",
+   "ab": "c650b43d54c7.m4a",
+   "xab": "7acf7eb52d88.m4a"
+  }
+ ]
+}

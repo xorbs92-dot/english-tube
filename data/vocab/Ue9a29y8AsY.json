@@ -1,0 +1,164 @@
+{
+ "videoId": "Ue9a29y8AsY",
+ "words": [
+  {
+   "w": "question word",
+   "ipa": "/ˈkwestʃən wɜːrd/",
+   "pos": "명사",
+   "ko": "의문사",
+   "ex": [
+    "I'll give them some question words.",
+    "의문사를 몇 개 줄 거예요."
+   ],
+   "find": "question words?",
+   "i": 0,
+   "a": "dac4842860de.m4a",
+   "xa": "b1e97b38ea38.m4a",
+   "ab": "fe6ad28f23a1.m4a",
+   "xab": "4fd556409433.m4a"
+  },
+  {
+   "w": "come up with",
+   "ipa": "/kʌm ʌp wɪð/",
+   "pos": "동사구",
+   "ko": "(생각을) 떠올리다",
+   "ex": [
+    "See what questions they can come up with.",
+    "어떤 질문을 떠올리는지 봐요."
+   ],
+   "find": "come up with",
+   "i": 0,
+   "a": "b8e8c4199862.m4a",
+   "xa": "92a9e6463b10.m4a",
+   "ab": "52f3ea240f7e.m4a",
+   "xab": "fa02cbfb6dce.m4a"
+  },
+  {
+   "w": "Should I ...?",
+   "ipa": "/ʃʊd aɪ/",
+   "pos": "표현",
+   "ko": "~할까?",
+   "ex": [
+    "Should I take an Uber or a taxi?",
+    "우버를 탈까, 택시를 탈까?"
+   ],
+   "find": "should I",
+   "i": 4,
+   "a": "1012964a36ce.m4a",
+   "xa": "04256c2a0d6c.m4a",
+   "ab": "23fab0957e88.m4a",
+   "xab": "a00566fd1a70.m4a"
+  },
+  {
+   "w": "Could you pass me ...?",
+   "ipa": "/kʊd jə pæs miː/",
+   "pos": "표현",
+   "ko": "~ 좀 건네줄래요?",
+   "ex": [
+    "Could you pass me the sugar?",
+    "설탕 좀 건네줄래요?"
+   ],
+   "find": "could you pass me",
+   "i": 7,
+   "a": "dd96684f60a1.m4a",
+   "xa": "c0434d44e737.m4a",
+   "ab": "7c215fed4e4e.m4a",
+   "xab": "44ce8206d907.m4a"
+  },
+  {
+   "w": "Would you like ...?",
+   "ipa": "/wʊd jə laɪk/",
+   "pos": "표현",
+   "ko": "~하시겠어요?",
+   "ex": [
+    "Would you like a cup of tea?",
+    "차 한잔하실래요?"
+   ],
+   "find": "would you like",
+   "i": 11,
+   "a": "1a7e4dd723da.m4a",
+   "xa": "b7a046ea349e.m4a",
+   "ab": "ce56770ec061.m4a",
+   "xab": "5bdbaf79c32d.m4a"
+  },
+  {
+   "w": "Is there anything ...?",
+   "ipa": "/ɪz ðer ˈeniθɪŋ/",
+   "pos": "표현",
+   "ko": "~한 게 있나요?",
+   "ex": [
+    "Is there anything you don't eat?",
+    "안 드시는 음식 있어요?"
+   ],
+   "find": "is there anything",
+   "i": 14,
+   "a": "a5a1e3e340e0.m4a",
+   "xa": "bfaad77a55b2.m4a",
+   "ab": "03aa3e42f6e1.m4a",
+   "xab": "5a44afb2ff04.m4a"
+  },
+  {
+   "w": "Will you be free later?",
+   "ipa": "/wɪl jə bi friː ˈleɪtər/",
+   "pos": "표현",
+   "ko": "이따 시간 돼?",
+   "ex": [
+    "Will you be free later? Let's get coffee.",
+    "이따 시간 돼? 커피 마시자."
+   ],
+   "find": "will you be free later",
+   "i": 20,
+   "a": "e5da7ed53531.m4a",
+   "xa": "c1b06abf552a.m4a",
+   "ab": "076caa651b2b.m4a",
+   "xab": "3c35ed5c5393.m4a"
+  },
+  {
+   "w": "construct",
+   "ipa": "/kənˈstrʌkt/",
+   "pos": "동사",
+   "ko": "짓다, 건설하다",
+   "ex": [
+    "When was it constructed?",
+    "이건 언제 지어졌어요?"
+   ],
+   "find": "constructed",
+   "i": 22,
+   "a": "0ce07f02e175.m4a",
+   "xa": "2b7f589bdaa4.m4a",
+   "ab": "662f0addef8b.m4a",
+   "xab": "b60ebd4d750e.m4a"
+  },
+  {
+   "w": "stumped",
+   "ipa": "/stʌmpt/",
+   "pos": "형용사",
+   "ko": "말문이 막힌, 쩔쩔매는",
+   "ex": [
+    "Many people got stumped.",
+    "많은 사람이 말문이 막혔어요."
+   ],
+   "i": 28,
+   "a": "2a0096d38444.m4a",
+   "xa": "051aa9446650.m4a",
+   "ab": "c818c97da281.m4a",
+   "xab": "82c5fd7d4d0d.m4a"
+  },
+  {
+   "w": "put on the spot",
+   "ipa": "/pʊt ɑːn ðə spɑːt/",
+   "pos": "숙어",
+   "ko": "갑자기 곤란한 질문을 받다",
+   "ex": [
+    "Being put on the spot is hard.",
+    "갑자기 질문받으면 어려워요."
+   ],
+   "find": "put on the spot",
+   "i": 28,
+   "a": "9fa6d512993f.m4a",
+   "xa": "386be5539b11.m4a",
+   "ab": "15c43fda1c4f.m4a",
+   "xab": "d6f36ab7fd5d.m4a"
+  }
+ ]
+}
