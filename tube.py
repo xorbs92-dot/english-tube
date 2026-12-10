@@ -34,7 +34,27 @@ DATA = os.path.join(ROOT, "data")
 SUBS = os.path.join(DATA, "subs")
 COURSES = os.path.join(DATA, "courses.json")
 
-api = YouTubeTranscriptApi()
+def _make_api():
+    """TUBE_SOURCE_IP=172.20.10.x 로 실행하면 그 연결(예: 휴대폰 핫스팟)로만 자막을 받는다.
+    (유선·와이파이가 같이 연결돼 있어 막힌 쪽으로 나갈 때 사용)"""
+    src = os.environ.get("TUBE_SOURCE_IP")
+    if not src:
+        return YouTubeTranscriptApi()
+    import requests
+    from requests.adapters import HTTPAdapter
+
+    class _Src(HTTPAdapter):
+        def init_poolmanager(self, *a, **k):
+            k["source_address"] = (src, 0)
+            super().init_poolmanager(*a, **k)
+
+    s = requests.Session()
+    s.mount("https://", _Src())
+    s.mount("http://", _Src())
+    return YouTubeTranscriptApi(http_client=s)
+
+
+api = _make_api()
 LIMIT = None  # --limit=N : 재생목록에서 앞의 N개만
 
 
