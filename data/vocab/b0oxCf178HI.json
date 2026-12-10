@@ -1,0 +1,175 @@
+{
+ "videoId": "b0oxCf178HI",
+ "words": [
+  {
+   "w": "I'm the worst.",
+   "ipa": "/aɪm ðə wɜːrst/",
+   "pos": "표현",
+   "ko": "나 진짜 최악이야(농담조 자책)",
+   "ex": [
+    "I forgot again. I'm the worst.",
+    "또 까먹었어. 나 진짜 최악이야."
+   ],
+   "find": "I'm the worst",
+   "i": 0,
+   "a": "45a69c4a8737.m4a",
+   "xa": "0316fe3a79ea.m4a",
+   "ab": "12e7bca1ec49.m4a",
+   "xab": "ec33d640c18b.m4a"
+  },
+  {
+   "w": "throw up",
+   "ipa": "/θroʊ ʌp/",
+   "pos": "동사구",
+   "ko": "토하다",
+   "ex": [
+    "I threw up and felt terrible.",
+    "토하고 몸이 너무 안 좋았어요."
+   ],
+   "find": "throw up|threw up",
+   "i": 2,
+   "a": "4378ac1dbae4.m4a",
+   "xa": "9f9f65582398.m4a",
+   "ab": "825ba272cb72.m4a",
+   "xab": "91e38bdfd8df.m4a"
+  },
+  {
+   "w": "overall",
+   "ipa": "/ˌoʊvərˈɔːl/",
+   "pos": "부사",
+   "ko": "전반적으로",
+   "ex": [
+    "Overall, I had a great time.",
+    "전반적으로 정말 즐거웠어요."
+   ],
+   "i": 3,
+   "a": "148577cc1014.m4a",
+   "xa": "5cf02a560cf3.m4a",
+   "ab": "b207c8dcd410.m4a",
+   "xab": "d4cfae74ec07.m4a"
+  },
+  {
+   "w": "Got 'em.",
+   "ipa": "/ˈɡɑːrəm/",
+   "pos": "표현",
+   "ko": "잡았다, 챙겼어(got them/him)",
+   "ex": [
+    "Keys? Got 'em.",
+    "열쇠? 챙겼어."
+   ],
+   "find": "got them|got him",
+   "i": 7,
+   "a": "9e3f318f1736.m4a",
+   "xa": "7e89c59f58e2.m4a",
+   "ab": "2fe7191b6b21.m4a",
+   "xab": "5ff6a7fafefc.m4a"
+  },
+  {
+   "w": "random",
+   "ipa": "/ˈrændəm/",
+   "pos": "형용사",
+   "ko": "뜬금없는, 우연한",
+   "ex": [
+    "It was kind of random that we got him.",
+    "걔를 데려온 건 좀 뜬금없었어요."
+   ],
+   "i": 9,
+   "a": "9ff6c5aac8b4.m4a",
+   "xa": "acef0934f7d4.m4a",
+   "ab": "4aa2b9f03c8c.m4a",
+   "xab": "f2ac52dc7900.m4a"
+  },
+  {
+   "w": "negotiate",
+   "ipa": "/nɪˈɡoʊʃieɪt/",
+   "pos": "동사",
+   "ko": "협상하다",
+   "ex": [
+    "You could actually negotiate with people.",
+    "사람들과 실제로 협상할 수 있었어요."
+   ],
+   "i": 10,
+   "a": "31dc5b062f95.m4a",
+   "xa": "e6dea0b457bf.m4a",
+   "ab": "6fcd87403f0f.m4a",
+   "xab": "d82697e5c168.m4a"
+  },
+  {
+   "w": "listening comprehension",
+   "ipa": "/ˈlɪsənɪŋ ˌkɑːmprɪˈhenʃən/",
+   "pos": "명사",
+   "ko": "듣기 이해력",
+   "ex": [
+    "Let's test your listening comprehension.",
+    "듣기 실력을 테스트해 봐요."
+   ],
+   "i": 12,
+   "a": "10202b6998b0.m4a",
+   "xa": "84986b05cfa7.m4a",
+   "ab": "73b9d6990161.m4a",
+   "xab": "0b8c0b29bed0.m4a"
+  },
+  {
+   "w": "Should we keep going?",
+   "ipa": "/ʃʊd wi kiːp ˈɡoʊɪŋ/",
+   "pos": "표현",
+   "ko": "계속 갈까?",
+   "ex": [
+    "Alright, should we keep going?",
+    "좋아, 계속 갈까?"
+   ],
+   "find": "should we keep going",
+   "i": 17,
+   "a": "d72359e7308f.m4a",
+   "xa": "7d14c7714e0b.m4a",
+   "ab": "848b3ef5a9d2.m4a",
+   "xab": "4f9dadc0e1c7.m4a"
+  },
+  {
+   "w": "more or less",
+   "ipa": "/mɔːr ɔːr les/",
+   "pos": "숙어",
+   "ko": "대략, 거의",
+   "ex": [
+    "It's done, more or less.",
+    "거의 끝났어요."
+   ],
+   "i": 19,
+   "a": "2cd9864d7eb5.m4a",
+   "xa": "fdbfb7d74bfb.m4a",
+   "ab": "75f544b1d68c.m4a",
+   "xab": "0a569f5196a7.m4a"
+  },
+  {
+   "w": "roughly",
+   "ipa": "/ˈrʌfli/",
+   "pos": "부사",
+   "ko": "대략",
+   "ex": [
+    "It's roughly $10 a day.",
+    "하루에 대략 10달러예요."
+   ],
+   "i": 19,
+   "a": "a5f4f5af4891.m4a",
+   "xa": "fb53c1d79ec7.m4a",
+   "ab": "816b02535a22.m4a",
+   "xab": "b0d7a3a93b68.m4a"
+  },
+  {
+   "w": "a rough idea",
+   "ipa": "/ə rʌf aɪˈdiːə/",
+   "pos": "숙어",
+   "ko": "대략적인 감",
+   "ex": [
+    "This should give you a rough idea.",
+    "이걸로 대략 감이 올 거예요."
+   ],
+   "find": "rough idea",
+   "i": 20,
+   "a": "37af3c55a640.m4a",
+   "xa": "8e9a322cd2b4.m4a",
+   "ab": "1c231380bb73.m4a",
+   "xab": "58a1de4eccf6.m4a"
+  }
+ ]
+}

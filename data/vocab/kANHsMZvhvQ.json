@@ -1,0 +1,146 @@
+{
+ "videoId": "kANHsMZvhvQ",
+ "words": [
+  {
+   "w": "main verb",
+   "ipa": "/meɪn vɜːrb/",
+   "pos": "명사",
+   "ko": "본동사",
+   "ex": [
+    "'Think' is the main verb.",
+    "'Think'가 본동사예요."
+   ],
+   "i": 2,
+   "a": "6bcc7c6633c2.m4a",
+   "xa": "25805edd4da9.m4a",
+   "ab": "9f017ed8c419.m4a",
+   "xab": "06dcd9e627f8.m4a"
+  },
+  {
+   "w": "I do it all the time.",
+   "ipa": "/aɪ duː ɪt ɔːl ðə taɪm/",
+   "pos": "표현",
+   "ko": "나 그거 늘 해",
+   "ex": [
+    "Cooking? I do it all the time.",
+    "요리? 난 늘 해."
+   ],
+   "find": "do it all the time",
+   "i": 4,
+   "a": "591e7070f112.m4a",
+   "xa": "5a205bff2e4e.m4a",
+   "ab": "f899eef6decb.m4a",
+   "xab": "151593c195d4.m4a"
+  },
+  {
+   "w": "What do you think?",
+   "ipa": "/wʌt də jə θɪŋk/",
+   "pos": "표현",
+   "ko": "어떻게 생각해?",
+   "ex": [
+    "I like this one. What do you think?",
+    "난 이게 좋아. 넌 어떻게 생각해?"
+   ],
+   "find": "what do you think",
+   "i": 5,
+   "a": "cda1ea368452.m4a",
+   "xa": "c378211880ac.m4a",
+   "ab": "50c44094738e.m4a",
+   "xab": "6effaf049118.m4a"
+  },
+  {
+   "w": "auxiliary verb",
+   "ipa": "/ɔːɡˈzɪliəri vɜːrb/",
+   "pos": "명사",
+   "ko": "조동사",
+   "ex": [
+    "'Do' can be an auxiliary verb.",
+    "'Do'는 조동사가 될 수 있어요."
+   ],
+   "find": "auxill?iary verb",
+   "i": 7,
+   "a": "ec39e3c5f9ad.m4a",
+   "xa": "dc76c67baaea.m4a",
+   "ab": "d8234527f2f6.m4a",
+   "xab": "b0626596c20c.m4a"
+  },
+  {
+   "w": "accounting",
+   "ipa": "/əˈkaʊntɪŋ/",
+   "pos": "명사",
+   "ko": "회계",
+   "ex": [
+    "She does accounting for the firm.",
+    "그녀는 그 회사의 회계를 맡고 있어요."
+   ],
+   "i": 29,
+   "a": "eaf3fd21191b.m4a",
+   "xa": "52c8b78da64b.m4a",
+   "ab": "12b37f5b3e0c.m4a",
+   "xab": "68674a5b6523.m4a"
+  },
+  {
+   "w": "How do you feel?",
+   "ipa": "/haʊ də jə fiːl/",
+   "pos": "표현",
+   "ko": "기분 어때?, 몸 어때?",
+   "ex": [
+    "How do you feel today?",
+    "오늘 몸 어때?"
+   ],
+   "find": "how do you feel",
+   "i": 49,
+   "a": "24ddf8c96474.m4a",
+   "xa": "bde90ef95d6b.m4a",
+   "ab": "af18c1fcb942.m4a",
+   "xab": "04fee23dd536.m4a"
+  },
+  {
+   "w": "emphasis",
+   "ipa": "/ˈemfəsɪs/",
+   "pos": "명사",
+   "ko": "강조",
+   "ex": [
+    "We add 'do' for emphasis.",
+    "강조하려고 'do'를 넣어요."
+   ],
+   "i": 56,
+   "a": "930ffd428999.m4a",
+   "xa": "ab5fb5a3f735.m4a",
+   "ab": "2b528604c215.m4a",
+   "xab": "6d1d33069c66.m4a"
+  },
+  {
+   "w": "I do like them.",
+   "ipa": "/aɪ duː laɪk ðəm/",
+   "pos": "표현",
+   "ko": "(강조) 정말 좋아해",
+   "ex": [
+    "You don't like them? I do like them!",
+    "안 좋아한다고? 정말 좋아한다니까!"
+   ],
+   "find": "I do like them",
+   "i": 57,
+   "a": "53b7d59c1b2b.m4a",
+   "xa": "ed29533808bf.m4a",
+   "ab": "b43cf8e48651.m4a",
+   "xab": "2944b3829cb7.m4a"
+  },
+  {
+   "w": "It does work.",
+   "ipa": "/ɪt dʌz wɜːrk/",
+   "pos": "표현",
+   "ko": "(강조) 된다니까",
+   "ex": [
+    "It does work—you're doing it wrong.",
+    "된다니까, 네가 잘못하고 있는 거야."
+   ],
+   "find": "it does work",
+   "i": 61,
+   "a": "1645c3f8a30e.m4a",
+   "xa": "c3eb99c0b049.m4a",
+   "ab": "ad104755a1a5.m4a",
+   "xab": "8a1bf72004bd.m4a"
+  }
+ ]
+}

@@ -1,0 +1,129 @@
+{
+ "videoId": "mUupfHhOnHg",
+ "words": [
+  {
+   "w": "informal",
+   "ipa": "/ɪnˈfɔːrməl/",
+   "pos": "형용사",
+   "ko": "격식 없는, 편한",
+   "ex": [
+    "In informal English, T often sounds like D.",
+    "편한 영어에선 T가 D처럼 들리는 경우가 많아요."
+   ],
+   "i": 2,
+   "a": "34c74047cc18.m4a",
+   "xa": "80bfd7e7e576.m4a",
+   "ab": "3fd20da2d4be.m4a",
+   "xab": "fac8244053e9.m4a"
+  },
+  {
+   "w": "thought group",
+   "ipa": "/θɔːt ɡruːp/",
+   "pos": "명사",
+   "ko": "의미 단위(한 덩어리로 말하는 묶음)",
+   "ex": [
+    "Link all the words in one thought group.",
+    "한 의미 단위 안의 단어는 다 이어 말하세요."
+   ],
+   "find": "thought groups?",
+   "i": 4,
+   "a": "038671c490e8.m4a",
+   "xa": "09af133b13eb.m4a",
+   "ab": "d768172b5412.m4a",
+   "xab": "b559079b7b09.m4a"
+  },
+  {
+   "w": "part of",
+   "ipa": "/pɑːrt əv/",
+   "pos": "표현",
+   "ko": "~의 일부",
+   "ex": [
+    "It's part of the problem.",
+    "그게 문제의 일부예요."
+   ],
+   "i": 7,
+   "a": "d9e191079d8a.m4a",
+   "xa": "0784d068062b.m4a",
+   "ab": "01657c3f8627.m4a",
+   "xab": "0cba32f7ed40.m4a"
+  },
+  {
+   "w": "sort of",
+   "ipa": "/sɔːrt əv/",
+   "pos": "표현",
+   "ko": "좀, 약간",
+   "ex": [
+    "I'm sort of disappointed.",
+    "좀 실망했어요."
+   ],
+   "i": 9,
+   "a": "128ae0080baf.m4a",
+   "xa": "6bfa540596a6.m4a",
+   "ab": "6cb53c7321f8.m4a",
+   "xab": "56678ce41904.m4a"
+  },
+  {
+   "w": "at a birthday party",
+   "ipa": "/æt ə ˈbɜːrθdeɪ ˈpɑːrti/",
+   "pos": "표현",
+   "ko": "생일 파티에",
+   "ex": [
+    "She's at a birthday party.",
+    "그녀는 생일 파티에 가 있어요."
+   ],
+   "find": "at a birthday party",
+   "i": 10,
+   "a": "36d0832b11a6.m4a",
+   "xa": "f2c34215d29b.m4a",
+   "ab": "03331b6f26b1.m4a",
+   "xab": "4b5ba105de18.m4a"
+  },
+  {
+   "w": "I thought that I was late.",
+   "ipa": "/aɪ θɔːt ðæt aɪ wəz leɪt/",
+   "pos": "표현",
+   "ko": "늦은 줄 알았어",
+   "ex": [
+    "I ran because I thought that I was late.",
+    "늦은 줄 알고 뛰었어."
+   ],
+   "find": "thought that I was late",
+   "i": 12,
+   "a": "4591ea78423a.m4a",
+   "xa": "85ec0cac9ba5.m4a",
+   "ab": "c190e5de0218.m4a",
+   "xab": "d762665ed3d1.m4a"
+  },
+  {
+   "w": "character",
+   "ipa": "/ˈkærəktər/",
+   "pos": "명사",
+   "ko": "특징, 성격",
+   "ex": [
+    "Linking is part of the character of American English.",
+    "연음은 미국 영어의 특징이에요."
+   ],
+   "i": 14,
+   "a": "43dbf77f9d29.m4a",
+   "xa": "94d58404289f.m4a",
+   "ab": "8c1b8bccbed0.m4a",
+   "xab": "c6cd0de76875.m4a"
+  },
+  {
+   "w": "capture",
+   "ipa": "/ˈkæptʃər/",
+   "pos": "동사",
+   "ko": "포착하다, 담아내다",
+   "ex": [
+    "This helps you capture the American sound.",
+    "이게 미국식 소리를 잡는 데 도움이 돼요."
+   ],
+   "find": "capturing|capture",
+   "i": 14,
+   "a": "669581793f4a.m4a",
+   "xa": "37322dd04223.m4a",
+   "ab": "294229c0a1c8.m4a",
+   "xab": "9f13ce6db607.m4a"
+  }
+ ]
+}

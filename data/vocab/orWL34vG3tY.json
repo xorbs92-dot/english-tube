@@ -1,0 +1,207 @@
+{
+ "videoId": "orWL34vG3tY",
+ "words": [
+  {
+   "w": "greet",
+   "ipa": "/ɡriːt/",
+   "pos": "동사",
+   "ko": "인사하다, 맞이하다",
+   "ex": [
+    "She greeted me with a big smile.",
+    "그녀는 환하게 웃으며 나를 맞았어요."
+   ],
+   "find": "greet(ing)?",
+   "i": 0,
+   "a": "7cd7617671e6.m4a",
+   "xa": "8e80c57bbd63.m4a",
+   "ab": "a9713e7366f1.m4a",
+   "xab": "815d8d9d0219.m4a"
+  },
+  {
+   "w": "What's up?",
+   "ipa": "/wʌts ʌp/",
+   "pos": "표현",
+   "ko": "잘 지내?, 무슨 일이야?",
+   "ex": [
+    "Hey, what's up? — Not much.",
+    "야, 잘 지내? — 별일 없어."
+   ],
+   "find": "what'?s up|whassup",
+   "i": 5,
+   "a": "c1867db49062.m4a",
+   "xa": "689769f3f96d.m4a",
+   "ab": "ea30f003c47d.m4a",
+   "xab": "5ceffd66338e.m4a"
+  },
+  {
+   "w": "Hey guys",
+   "ipa": "/heɪ ɡaɪz/",
+   "pos": "표현",
+   "ko": "안녕 얘들아(성별 무관)",
+   "ex": [
+    "Hey guys, how are you?",
+    "안녕 얘들아, 잘 지내?"
+   ],
+   "find": "guys",
+   "i": 9,
+   "a": "f437a7c15de1.m4a",
+   "xa": "332bb5ee9c0c.m4a",
+   "ab": "8a916f718056.m4a",
+   "xab": "7f5fab0d4f4f.m4a"
+  },
+  {
+   "w": "casual",
+   "ipa": "/ˈkæʒuəl/",
+   "pos": "형용사",
+   "ko": "가벼운, 격식 없는",
+   "ex": [
+    "'Hey' is pretty casual.",
+    "'Hey'는 꽤 가벼운 인사예요."
+   ],
+   "i": 14,
+   "a": "80da989c788e.m4a",
+   "xa": "b132cb54eb36.m4a",
+   "ab": "0c99c1815ea8.m4a",
+   "xab": "6ad7585b8c8b.m4a"
+  },
+  {
+   "w": "diphthong",
+   "ipa": "/ˈdɪfθɔːŋ/",
+   "pos": "명사",
+   "ko": "이중모음",
+   "ex": [
+    "'Hi' has the AI diphthong.",
+    "'Hi'에는 AI 이중모음이 있어요."
+   ],
+   "i": 15,
+   "a": "ebd5b1219a57.m4a",
+   "xa": "e2a87b2c9bb7.m4a",
+   "ab": "4c74a8ed08b6.m4a",
+   "xab": "a7b07f119ae6.m4a"
+  },
+  {
+   "w": "stressed",
+   "ipa": "/strest/",
+   "pos": "형용사",
+   "ko": "강세가 있는",
+   "ex": [
+    "'Hey' is a stressed word.",
+    "'Hey'는 강세가 있는 단어예요."
+   ],
+   "i": 15,
+   "a": "a56b6e5a4ffc.m4a",
+   "xa": "24fbc24d8100.m4a",
+   "ab": "50e01bd76cbd.m4a",
+   "xab": "15b492fbd68f.m4a"
+  },
+  {
+   "w": "drop your jaw",
+   "ipa": "/drɑːp jər dʒɔː/",
+   "pos": "숙어",
+   "ko": "턱을 내리다",
+   "ex": [
+    "Drop your jaw for the AA vowel.",
+    "AA 모음에서는 턱을 내리세요."
+   ],
+   "find": "drop (your|the) jaw|jaw drop",
+   "i": 22,
+   "a": "c3384be006a2.m4a",
+   "xa": "31c5b2e88ccd.m4a",
+   "ab": "e6c0c06cba44.m4a",
+   "xab": "6059400130b1.m4a"
+  },
+  {
+   "w": "How's it going?",
+   "ipa": "/haʊz ɪt ˈɡoʊɪŋ/",
+   "pos": "표현",
+   "ko": "어떻게 지내?",
+   "ex": [
+    "Hey Max, how's it going?",
+    "안녕 맥스, 어떻게 지내?"
+   ],
+   "find": "how's it go",
+   "i": 46,
+   "a": "2f0ee0328a59.m4a",
+   "xa": "ce2e0ec64a66.m4a",
+   "ab": "b2b845f48132.m4a",
+   "xab": "92c9c3b48b71.m4a"
+  },
+  {
+   "w": "Not much.",
+   "ipa": "/nɑːt mʌtʃ/",
+   "pos": "표현",
+   "ko": "별일 없어",
+   "ex": [
+    "What's going on? — Not much.",
+    "무슨 일 있어? — 별일 없어."
+   ],
+   "find": "not much",
+   "i": 52,
+   "a": "093f8fe6db2f.m4a",
+   "xa": "804afb6feec9.m4a",
+   "ab": "3a758c3cae3f.m4a",
+   "xab": "4ffa89df3423.m4a"
+  },
+  {
+   "w": "hang out",
+   "ipa": "/hæŋ aʊt/",
+   "pos": "동사구",
+   "ko": "놀다, 시간을 보내다",
+   "ex": [
+    "We're just hanging out.",
+    "그냥 놀고 있어."
+   ],
+   "find": "hanging out|hang out",
+   "i": 53,
+   "a": "0688e2d7a68f.m4a",
+   "xa": "c93d437037b9.m4a",
+   "ab": "1d2c092705f3.m4a",
+   "xab": "1a1facb8c651.m4a"
+  },
+  {
+   "w": "fabulous",
+   "ipa": "/ˈfæbjələs/",
+   "pos": "형용사",
+   "ko": "끝내주는, 굉장한",
+   "ex": [
+    "How are you? — Fabulous!",
+    "어떻게 지내? — 끝내주지!"
+   ],
+   "i": 56,
+   "a": "1aa04ffe8428.m4a",
+   "xa": "fe7915b1dc25.m4a",
+   "ab": "147d637e9737.m4a",
+   "xab": "da467986d894.m4a"
+  },
+  {
+   "w": "Stop T",
+   "ipa": "/stɑːp tiː/",
+   "pos": "명사",
+   "ko": "멈추는 T(터뜨리지 않는 T)",
+   "ex": [
+    "'It' in 'how's it going' has a Stop T.",
+    "'how's it going'의 'it'은 멈추는 T예요."
+   ],
+   "i": 70,
+   "a": "a9ecc951f010.m4a",
+   "xa": "91f54d364331.m4a",
+   "ab": "5f0ff7afa920.m4a",
+   "xab": "bf591cd4acbf.m4a"
+  },
+  {
+   "w": "Flap T",
+   "ipa": "/flæp tiː/",
+   "pos": "명사",
+   "ko": "플랩 T(D처럼 들리는 T)",
+   "ex": [
+    "'Water' has a Flap T.",
+    "'Water'에는 플랩 T가 있어요."
+   ],
+   "i": 77,
+   "a": "f8bcb535df5d.m4a",
+   "xa": "c5ec3a0a070e.m4a",
+   "ab": "5c4aa5d78f52.m4a",
+   "xab": "e77501c25b5d.m4a"
+  }
+ ]
+}

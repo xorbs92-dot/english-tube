@@ -1,0 +1,156 @@
+{
+ "videoId": "-i7-DDAW-ok",
+ "words": [
+  {
+   "w": "pure vowel",
+   "ipa": "/pjʊr ˈvaʊəl/",
+   "pos": "명사",
+   "ko": "순수 모음(변하지 않는 모음)",
+   "ex": [
+    "AA can be a pure vowel.",
+    "AA는 순수 모음이 될 수 있어요."
+   ],
+   "i": 1,
+   "a": "c743c702f05f.m4a",
+   "xa": "ddf0dffe0eaf.m4a",
+   "ab": "658e5f7aa733.m4a",
+   "xab": "5c8cb1f2c3bd.m4a"
+  },
+  {
+   "w": "modified",
+   "ipa": "/ˈmɑːdɪfaɪd/",
+   "pos": "형용사",
+   "ko": "변형된",
+   "ex": [
+    "Before N, AA is a modified vowel.",
+    "N 앞에서 AA는 변형된 모음이에요."
+   ],
+   "i": 1,
+   "a": "e9b9249c6d4e.m4a",
+   "xa": "7ee4ab8f8203.m4a",
+   "ab": "d7af3ca8c43e.m4a",
+   "xab": "502241ce6f49.m4a"
+  },
+  {
+   "w": "quite a bit",
+   "ipa": "/kwaɪt ə bɪt/",
+   "pos": "숙어",
+   "ko": "꽤 많이",
+   "ex": [
+    "The jaw drops quite a bit.",
+    "턱이 꽤 많이 내려가요."
+   ],
+   "i": 3,
+   "a": "8b941a030d91.m4a",
+   "xa": "a18a148bdcda.m4a",
+   "ab": "83038f8c69dc.m4a",
+   "xab": "af3a2e4ff427.m4a"
+  },
+  {
+   "w": "stretch up",
+   "ipa": "/stretʃ ʌp/",
+   "pos": "동사구",
+   "ko": "위로 뻗다",
+   "ex": [
+    "The back of the tongue stretches up.",
+    "혀 뒤쪽이 위로 올라가요."
+   ],
+   "find": "stretch(es)? up",
+   "i": 4,
+   "a": "d7a7dc395213.m4a",
+   "xa": "623248c1977a.m4a",
+   "ab": "db1ed416820f.m4a",
+   "xab": "e7112d0a0018.m4a"
+  },
+  {
+   "w": "corners of the mouth",
+   "ipa": "/ˈkɔːrnərz əv ðə maʊθ/",
+   "pos": "명사",
+   "ko": "입꼬리",
+   "ex": [
+    "The corners of the mouth pull back.",
+    "입꼬리가 뒤로 당겨져요."
+   ],
+   "i": 7,
+   "a": "1928d184842e.m4a",
+   "xa": "f54c9f8c080f.m4a",
+   "ab": "beeed93c28a7.m4a",
+   "xab": "0261cda09830.m4a"
+  },
+  {
+   "w": "up close",
+   "ipa": "/ʌp kloʊs/",
+   "pos": "숙어",
+   "ko": "가까이서",
+   "ex": [
+    "Let's take a look up close.",
+    "가까이서 봐요."
+   ],
+   "i": 8,
+   "a": "31c4fd91ec6a.m4a",
+   "xa": "9e38b7791d63.m4a",
+   "ab": "2401c0599625.m4a",
+   "xab": "452f182b6d60.m4a"
+  },
+  {
+   "w": "pitch",
+   "ipa": "/pɪtʃ/",
+   "pos": "명사",
+   "ko": "음높이",
+   "ex": [
+    "The vowel goes up and comes down in pitch.",
+    "모음의 음높이가 올라갔다 내려가요."
+   ],
+   "i": 11,
+   "a": "91d63961026c.m4a",
+   "xa": "814d7f8dea7f.m4a",
+   "ab": "b406c1131858.m4a",
+   "xab": "015884703eed.m4a"
+  },
+  {
+   "w": "backtrack",
+   "ipa": "/ˈbæktræk/",
+   "pos": "동사",
+   "ko": "되돌아가다, 말을 바꾸다",
+   "ex": [
+    "He had to backtrack on his promise.",
+    "그는 약속을 번복해야 했어요."
+   ],
+   "i": 12,
+   "a": "f2deb44b2c92.m4a",
+   "xa": "4e0b98c72b89.m4a",
+   "ab": "c1d47bebdade.m4a",
+   "xab": "fc98ded049ae.m4a"
+  },
+  {
+   "w": "compare",
+   "ipa": "/kəmˈper/",
+   "pos": "동사",
+   "ko": "비교하다",
+   "ex": [
+    "Let's compare them.",
+    "둘을 비교해 봐요."
+   ],
+   "i": 14,
+   "a": "3d5845f887ff.m4a",
+   "xa": "4463b20456f7.m4a",
+   "ab": "e51c4ea2087d.m4a",
+   "xab": "c5744740fa3a.m4a"
+  },
+  {
+   "w": "morph into",
+   "ipa": "/mɔːrf ˈɪntuː/",
+   "pos": "동사구",
+   "ko": "~로 변하다",
+   "ex": [
+    "The vowel morphs into an UH sound.",
+    "모음이 UH 소리로 변해요."
+   ],
+   "find": "morph",
+   "a": "e589d8450d47.m4a",
+   "xa": "1debb71c4062.m4a",
+   "ab": "f5d7926be399.m4a",
+   "xab": "586fb355ce74.m4a"
+  }
+ ]
+}

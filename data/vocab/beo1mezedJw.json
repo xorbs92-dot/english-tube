@@ -1,0 +1,178 @@
+{
+ "videoId": "beo1mezedJw",
+ "words": [
+  {
+   "w": "in slow motion",
+   "ipa": "/ɪn sloʊ ˈmoʊʃən/",
+   "pos": "숙어",
+   "ko": "느린 동작으로",
+   "ex": [
+    "Let's watch it in slow motion.",
+    "느린 동작으로 봐요."
+   ],
+   "i": 2,
+   "a": "abdb4b343823.m4a",
+   "xa": "79225ca76304.m4a",
+   "ab": "06fef7fd9cde.m4a",
+   "xab": "16c5e19679c3.m4a"
+  },
+  {
+   "w": "This thing",
+   "ipa": "/ðɪs θɪŋ/",
+   "pos": "표현",
+   "ko": "이것",
+   "ex": [
+    "What is this thing?",
+    "이거 뭐야?"
+   ],
+   "find": "this thing",
+   "i": 3,
+   "a": "cff9d4488134.m4a",
+   "xa": "f48d75f39bbf.m4a",
+   "ab": "25e4e956e44a.m4a",
+   "xab": "4848665943dc.m4a"
+  },
+  {
+   "w": "Was that ...?",
+   "ipa": "/wʌz ðæt/",
+   "pos": "표현",
+   "ko": "그게 ~였어?",
+   "ex": [
+    "Was that your sister?",
+    "그게 네 여동생이었어?"
+   ],
+   "find": "was that",
+   "i": 7,
+   "a": "55a7b42fa682.m4a",
+   "xa": "f383e3b1928d.m4a",
+   "ab": "78e99ff0b62b.m4a",
+   "xab": "a06199ec9678.m4a"
+  },
+  {
+   "w": "get away with",
+   "ipa": "/ɡet əˈweɪ wɪð/",
+   "pos": "동사구",
+   "ko": "~해도 무사하다, 그럭저럭 통하다",
+   "ex": [
+    "You can get away with a lighter TH sound.",
+    "TH를 좀 가볍게 내도 괜찮아요."
+   ],
+   "find": "get away with",
+   "i": 9,
+   "a": "d8959195570f.m4a",
+   "xa": "65715235092c.m4a",
+   "ab": "2180053c6ff8.m4a",
+   "xab": "c4512c887431.m4a"
+  },
+  {
+   "w": "Sit there.",
+   "ipa": "/sɪt ðer/",
+   "pos": "표현",
+   "ko": "거기 앉아",
+   "ex": [
+    "Please sit there.",
+    "거기 앉으세요."
+   ],
+   "find": "sit there",
+   "i": 13,
+   "a": "47b379b1dfeb.m4a",
+   "xa": "1fdd797d4a57.m4a",
+   "ab": "3197bc93bef7.m4a",
+   "xab": "a0fb87a4046f.m4a"
+  },
+  {
+   "w": "Of these",
+   "ipa": "/əv ðiːz/",
+   "pos": "표현",
+   "ko": "이것들 중에",
+   "ex": [
+    "Which of these do you like?",
+    "이것들 중에 뭐가 좋아?"
+   ],
+   "find": "of these",
+   "i": 18,
+   "a": "40637924c011.m4a",
+   "xa": "6deba9e2ecb8.m4a",
+   "ab": "4216501c85c4.m4a",
+   "xab": "e8531457e6c3.m4a"
+  },
+  {
+   "w": "North star",
+   "ipa": "/nɔːrθ stɑːr/",
+   "pos": "명사",
+   "ko": "북극성",
+   "ex": [
+    "Sailors used the North Star to navigate.",
+    "선원들은 북극성을 보고 길을 찾았어요."
+   ],
+   "find": "north star",
+   "i": 26,
+   "a": "a656afb598c5.m4a",
+   "xa": "d829b5275809.m4a",
+   "ab": "33a5b4051f4a.m4a",
+   "xab": "5ecc531fd5a5.m4a"
+  },
+  {
+   "w": "health code",
+   "ipa": "/helθ koʊd/",
+   "pos": "명사",
+   "ko": "위생 규정",
+   "ex": [
+    "The restaurant broke the health code.",
+    "그 식당은 위생 규정을 어겼어요."
+   ],
+   "find": "health code",
+   "i": 39,
+   "a": "08bd894a2a00.m4a",
+   "xa": "77b9ecfd40fd.m4a",
+   "ab": "a9d259ed103f.m4a",
+   "xab": "ea1f3a79f010.m4a"
+  },
+  {
+   "w": "South side",
+   "ipa": "/saʊθ saɪd/",
+   "pos": "명사",
+   "ko": "남쪽 지역",
+   "ex": [
+    "She lives on the south side of the city.",
+    "그녀는 도시 남쪽에 살아요."
+   ],
+   "find": "south side",
+   "i": 44,
+   "a": "659a624563b2.m4a",
+   "xa": "2bcde88b5256.m4a",
+   "ab": "a395a39b588c.m4a",
+   "xab": "35341bffcb37.m4a"
+  },
+  {
+   "w": "over and over",
+   "ipa": "/ˈoʊvər ən ˈoʊvər/",
+   "pos": "숙어",
+   "ko": "반복해서",
+   "ex": [
+    "Practice them over and over.",
+    "반복해서 연습하세요."
+   ],
+   "i": 47,
+   "a": "d741e9c0fb62.m4a",
+   "xa": "fe8e08e61d36.m4a",
+   "ab": "78efdb0cc85a.m4a",
+   "xab": "09d02008619e.m4a"
+  },
+  {
+   "w": "repetition",
+   "ipa": "/ˌrepəˈtɪʃən/",
+   "pos": "명사",
+   "ko": "반복",
+   "ex": [
+    "Repetition really will help.",
+    "반복이 정말 도움이 될 거예요."
+   ],
+   "i": 47,
+   "a": "90f17ac0f23e.m4a",
+   "xa": "3a2c31650121.m4a",
+   "ab": "4f685b472f28.m4a",
+   "xab": "42e2a3babe6a.m4a"
+  }
+ ]
+}

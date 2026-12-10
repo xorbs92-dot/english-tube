@@ -1,0 +1,131 @@
+{
+ "videoId": "cgbKlupt7l8",
+ "words": [
+  {
+   "w": "Did you exercise?",
+   "ipa": "/dɪd juː ˈeksərsaɪz/",
+   "pos": "표현",
+   "ko": "운동했어?",
+   "ex": [
+    "Did you exercise this morning?",
+    "오늘 아침에 운동했어?"
+   ],
+   "find": "did you exercise",
+   "i": 1,
+   "a": "feba7f8a232a.m4a",
+   "xa": "545f57769a6d.m4a",
+   "ab": "ef83ff05b640.m4a",
+   "xab": "bb0460847722.m4a"
+  },
+  {
+   "w": "glide",
+   "ipa": "/ɡlaɪd/",
+   "pos": "명사",
+   "ko": "활음(W, Y처럼 미끄러지는 소리)",
+   "ex": [
+    "W and Y are glide consonants.",
+    "W와 Y는 활음 자음이에요."
+   ],
+   "i": 3,
+   "a": "dc99f0ffaf12.m4a",
+   "xa": "5c6db3387176.m4a",
+   "ab": "145eeff92d55.m4a",
+   "xab": "6389969d8475.m4a"
+  },
+  {
+   "w": "break the habit",
+   "ipa": "/breɪk ðə ˈhæbɪt/",
+   "pos": "숙어",
+   "ko": "습관을 고치다",
+   "ex": [
+    "It takes time to break the habit.",
+    "습관을 고치는 데는 시간이 걸려요."
+   ],
+   "find": "break the habit",
+   "i": 5,
+   "a": "a775aab19978.m4a",
+   "xa": "77979a09ecbf.m4a",
+   "ab": "ff1545cb36a3.m4a",
+   "xab": "8ca01010a832.m4a"
+  },
+  {
+   "w": "How about tomorrow?",
+   "ipa": "/haʊ əˈbaʊt təˈmɑːroʊ/",
+   "pos": "표현",
+   "ko": "내일은 어때?",
+   "ex": [
+    "I'm busy today. How about tomorrow?",
+    "오늘은 바빠. 내일은 어때?"
+   ],
+   "find": "how about tomorrow",
+   "i": 9,
+   "a": "a4a151f8ad4d.m4a",
+   "xa": "a173f12c1f6c.m4a",
+   "ab": "69304ecd3961.m4a",
+   "xab": "5bbd8ebb06c5.m4a"
+  },
+  {
+   "w": "She wants to be alone.",
+   "ipa": "/ʃiː wɑːnts tə bi əˈloʊn/",
+   "pos": "표현",
+   "ko": "그녀는 혼자 있고 싶어 해",
+   "ex": [
+    "Leave her. She wants to be alone.",
+    "그냥 둬. 혼자 있고 싶대."
+   ],
+   "find": "wants to be alone",
+   "i": 9,
+   "a": "1cdf00c48456.m4a",
+   "xa": "fb8f99940e41.m4a",
+   "ab": "b65e8461266e.m4a",
+   "xab": "d5cac466b637.m4a"
+  },
+  {
+   "w": "I'd be honored.",
+   "ipa": "/aɪd bi ˈɑːnərd/",
+   "pos": "표현",
+   "ko": "영광이에요",
+   "ex": [
+    "Would you give a speech? — I'd be honored.",
+    "연설해 주실래요? — 영광이에요."
+   ],
+   "find": "I'd be honored",
+   "i": 11,
+   "a": "a9269714b37e.m4a",
+   "xa": "d3a0f3ee31e9.m4a",
+   "ab": "bd75618de830.m4a",
+   "xab": "87db4b978f0f.m4a"
+  },
+  {
+   "w": "fall on the ice",
+   "ipa": "/fɔːl ɑːn ði aɪs/",
+   "pos": "표현",
+   "ko": "얼음에 미끄러져 넘어지다",
+   "ex": [
+    "I almost fell on the ice.",
+    "얼음에서 넘어질 뻔했어요."
+   ],
+   "find": "fell on the ice",
+   "i": 12,
+   "a": "6b3843f52022.m4a",
+   "xa": "0a60fbdef399.m4a",
+   "ab": "12059ec74b9c.m4a",
+   "xab": "23119c0d0da2.m4a"
+  },
+  {
+   "w": "I actually did.",
+   "ipa": "/aɪ ˈæktʃuəli dɪd/",
+   "pos": "표현",
+   "ko": "사실 했어",
+   "ex": [
+    "You didn't call her, did you? — I actually did.",
+    "그녀한테 전화 안 했지? — 사실 했어."
+   ],
+   "find": "I actually did",
+   "a": "4a0a79306dd2.m4a",
+   "xa": "4c30e1fb62ce.m4a",
+   "ab": "d6431c9c217d.m4a",
+   "xab": "3c9c38f021df.m4a"
+  }
+ ]
+}

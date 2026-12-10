@@ -1,0 +1,112 @@
+{
+ "videoId": "G_OQjKLvt0E",
+ "words": [
+  {
+   "w": "roof of the mouth",
+   "ipa": "/ruːf əv ðə maʊθ/",
+   "pos": "명사",
+   "ko": "입천장",
+   "ex": [
+    "Touch the roof of the mouth with your tongue.",
+    "혀로 입천장을 대세요."
+   ],
+   "i": 3,
+   "a": "92d96d647504.m4a",
+   "xa": "6858cfe15991.m4a",
+   "ab": "8e53c7b9ff94.m4a",
+   "xab": "6e9e41427424.m4a"
+  },
+  {
+   "w": "hold out",
+   "ipa": "/hoʊld aʊt/",
+   "pos": "동사구",
+   "ko": "(소리를) 길게 끌다",
+   "ex": [
+    "You can hold out the R sound.",
+    "R 소리는 길게 끌 수 있어요."
+   ],
+   "find": "hold (it )?out",
+   "i": 6,
+   "a": "e83c899e512e.m4a",
+   "xa": "87fc358a3bbb.m4a",
+   "ab": "9f32c88318ce.m4a",
+   "xab": "6cf0c6944c08.m4a"
+  },
+  {
+   "w": "voiced",
+   "ipa": "/vɔɪst/",
+   "pos": "형용사",
+   "ko": "유성음의(성대가 울리는)",
+   "ex": [
+    "The R consonant is voiced.",
+    "R 자음은 유성음이에요."
+   ],
+   "i": 7,
+   "a": "74bdec8c1515.m4a",
+   "xa": "3ae8036bdc1f.m4a",
+   "ab": "bb60041ce3f6.m4a",
+   "xab": "e4af2926b983.m4a"
+  },
+  {
+   "w": "flare",
+   "ipa": "/fler/",
+   "pos": "동사",
+   "ko": "(입술이) 벌어지다",
+   "ex": [
+    "The lips flare for the R.",
+    "R에서는 입술이 벌어져요."
+   ],
+   "i": 23,
+   "a": "09d56bad2cd9.m4a",
+   "xa": "8a3106887d99.m4a",
+   "ab": "762f0cc6ae84.m4a",
+   "xab": "025879f67521.m4a"
+  },
+  {
+   "w": "hollow",
+   "ipa": "/ˈhɑːloʊ/",
+   "pos": "형용사",
+   "ko": "텅 빈 (소리)",
+   "ex": [
+    "Too much jaw drop makes the sound hollow.",
+    "턱을 너무 내리면 소리가 텅 비어요."
+   ],
+   "i": 27,
+   "a": "2183269732a8.m4a",
+   "xa": "f5a564d9631f.m4a",
+   "ab": "ff003c35d7ec.m4a",
+   "xab": "646027692bb1.m4a"
+  },
+  {
+   "w": "consonant cluster",
+   "ipa": "/ˈkɑːnsənənt ˈklʌstər/",
+   "pos": "명사",
+   "ko": "자음군",
+   "ex": [
+    "'Pr' in 'proud' is a consonant cluster.",
+    "'proud'의 'pr'은 자음군이에요."
+   ],
+   "i": 37,
+   "a": "1951fd7a5566.m4a",
+   "xa": "d668254f332e.m4a",
+   "ab": "bb057f45fab8.m4a",
+   "xab": "49a9fd827ce7.m4a"
+  },
+  {
+   "w": "Read. Great. Try.",
+   "ipa": "/riːd ɡreɪt traɪ/",
+   "pos": "표현",
+   "ko": "R 연습 단어들",
+   "ex": [
+    "Practice: read, great, try, right.",
+    "연습: read, great, try, right."
+   ],
+   "find": "read",
+   "i": 57,
+   "a": "51ae3023c6c2.m4a",
+   "xa": "beb9e9836a85.m4a",
+   "ab": "216952d89fbf.m4a",
+   "xab": "63d3c6737da8.m4a"
+  }
+ ]
+}

@@ -1,0 +1,161 @@
+{
+ "videoId": "QuOw_KnFk3Y",
+ "words": [
+  {
+   "w": "I'll tell her we're leaving.",
+   "ipa": "/aɪl tel hɜːr wɪr ˈliːvɪŋ/",
+   "pos": "표현",
+   "ko": "우리 간다고 그녀에게 말할게",
+   "ex": [
+    "Wait here. I'll tell her we're leaving.",
+    "여기서 기다려. 우리 간다고 말할게."
+   ],
+   "find": "I'll tell her",
+   "i": 1,
+   "a": "d9e8eecbde00.m4a",
+   "xa": "446b5680dc6f.m4a",
+   "ab": "cd55bd766caa.m4a",
+   "xab": "85640372558d.m4a"
+  },
+  {
+   "w": "Was he there?",
+   "ipa": "/wʌz hiː ðer/",
+   "pos": "표현",
+   "ko": "그가 거기 있었어?",
+   "ex": [
+    "Was he there when you arrived?",
+    "네가 도착했을 때 그가 거기 있었어?"
+   ],
+   "find": "was he there",
+   "i": 4,
+   "a": "d326ebe113fd.m4a",
+   "xa": "f3c7db6081fc.m4a",
+   "ab": "58ba06228df9.m4a",
+   "xab": "cb31e999e29c.m4a"
+  },
+  {
+   "w": "punctuation",
+   "ipa": "/ˌpʌŋktʃuˈeɪʃən/",
+   "pos": "명사",
+   "ko": "문장 부호",
+   "ex": [
+    "Punctuation signals a pause.",
+    "문장 부호는 쉼을 나타내요."
+   ],
+   "i": 6,
+   "a": "9ee62d685ad0.m4a",
+   "xa": "259df35cfbe3.m4a",
+   "ab": "f8ac6d16430f.m4a",
+   "xab": "7129490ddfb0.m4a"
+  },
+  {
+   "w": "content words",
+   "ipa": "/ˈkɑːntent wɜːrdz/",
+   "pos": "명사",
+   "ko": "내용어(명사, 동사 등 의미 있는 단어)",
+   "ex": [
+    "Content words are stressed.",
+    "내용어엔 강세가 있어요."
+   ],
+   "i": 10,
+   "a": "ac99780ff4c4.m4a",
+   "xa": "38c0a506b7aa.m4a",
+   "ab": "6e0182f988e3.m4a",
+   "xab": "3b0f41790f92.m4a"
+  },
+  {
+   "w": "function words",
+   "ipa": "/ˈfʌŋkʃən wɜːrdz/",
+   "pos": "명사",
+   "ko": "기능어(전치사, 관사 등)",
+   "ex": [
+    "Function words are usually unstressed.",
+    "기능어는 보통 강세가 없어요."
+   ],
+   "i": 11,
+   "a": "aa3144d0a3a9.m4a",
+   "xa": "b75df5ae973d.m4a",
+   "ab": "fd514909d5e1.m4a",
+   "xab": "7a1d66f7daab.m4a"
+  },
+  {
+   "w": "helping verb",
+   "ipa": "/ˈhelpɪŋ vɜːrb/",
+   "pos": "명사",
+   "ko": "조동사",
+   "ex": [
+    "'Have' is a helping verb here.",
+    "여기서 'have'는 조동사예요."
+   ],
+   "find": "helping verbs?",
+   "i": 12,
+   "a": "7a59d7986736.m4a",
+   "xa": "0a5946d52f8f.m4a",
+   "ab": "2facb232fbd9.m4a",
+   "xab": "2769dce92c01.m4a"
+  },
+  {
+   "w": "What have you done?",
+   "ipa": "/wʌt həv juː dʌn/",
+   "pos": "표현",
+   "ko": "무슨 짓을 한 거야?",
+   "ex": [
+    "The kitchen is a mess! What have you done?",
+    "부엌이 엉망이네! 무슨 짓을 한 거야?"
+   ],
+   "find": "what have you done",
+   "i": 12,
+   "a": "dd89a40b628e.m4a",
+   "xa": "2834350601f8.m4a",
+   "ab": "68e14c393a00.m4a",
+   "xab": "72cf0c6388b8.m4a"
+  },
+  {
+   "w": "What was his name again?",
+   "ipa": "/wʌt wəz hɪz neɪm əˈɡen/",
+   "pos": "표현",
+   "ko": "그 사람 이름이 뭐였더라?",
+   "ex": [
+    "What was his name again? I forgot.",
+    "그 사람 이름 뭐였더라? 까먹었어."
+   ],
+   "find": "what was his name again",
+   "i": 22,
+   "a": "5d14a1f82b22.m4a",
+   "xa": "54ff0d17d95f.m4a",
+   "ab": "ad1ae877c4b9.m4a",
+   "xab": "dba4ae95dfa1.m4a"
+  },
+  {
+   "w": "I told him no.",
+   "ipa": "/aɪ toʊld hɪm noʊ/",
+   "pos": "표현",
+   "ko": "그에게 안 된다고 했어",
+   "ex": [
+    "He asked to borrow my car. I told him no.",
+    "차 빌려 달래서 안 된다고 했어."
+   ],
+   "find": "told him no",
+   "i": 23,
+   "a": "bb0a6439c595.m4a",
+   "xa": "2911a090a921.m4a",
+   "ab": "b602285b3169.m4a",
+   "xab": "ad6ece7af8b6.m4a"
+  },
+  {
+   "w": "everyday speech",
+   "ipa": "/ˈevrideɪ spiːtʃ/",
+   "pos": "명사",
+   "ko": "일상 대화",
+   "ex": [
+    "Bring this into your everyday speech.",
+    "이걸 일상 대화에 써 보세요."
+   ],
+   "i": 25,
+   "a": "a513482c4c0f.m4a",
+   "xa": "02a3a5212261.m4a",
+   "ab": "12f6762ac46a.m4a",
+   "xab": "79e0e2117b72.m4a"
+  }
+ ]
+}

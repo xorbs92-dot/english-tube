@@ -1,0 +1,97 @@
+{
+ "videoId": "MvA6u5x1jI8",
+ "words": [
+  {
+   "w": "I'm gonna",
+   "ipa": "/aɪm ˈɡʌnə/",
+   "pos": "표현",
+   "ko": "~할 거야(I am going to)",
+   "ex": [
+    "I'm gonna see her later.",
+    "나중에 그녀를 볼 거야."
+   ],
+   "find": "gonna",
+   "i": 0,
+   "a": "5429425d1b78.m4a",
+   "xa": "eca98b7d3001.m4a",
+   "ab": "2ad11cd0f146.m4a",
+   "xab": "a920d9517b62.m4a"
+  },
+  {
+   "w": "like crazy",
+   "ipa": "/laɪk ˈkreɪzi/",
+   "pos": "숙어",
+   "ko": "미친 듯이, 마구",
+   "ex": [
+    "We reduce these phrases like crazy.",
+    "우리는 이런 표현을 마구 줄여요."
+   ],
+   "i": 9,
+   "a": "c9dff2632756.m4a",
+   "xa": "6cbb4369e8c6.m4a",
+   "ab": "94985f626b4a.m4a",
+   "xab": "36e280745b1c.m4a"
+  },
+  {
+   "w": "I'm going to be a little late.",
+   "ipa": "/aɪm ˈɡʌnə bi ə ˈlɪtəl leɪt/",
+   "pos": "표현",
+   "ko": "좀 늦을 거야",
+   "ex": [
+    "Sorry, I'm going to be a little late.",
+    "미안, 좀 늦을 거야."
+   ],
+   "find": "be a little late",
+   "i": 28,
+   "a": "c18a5d05d267.m4a",
+   "xa": "d7d9e2886aa3.m4a",
+   "ab": "110839d6423f.m4a",
+   "xab": "2359877cce81.m4a"
+  },
+  {
+   "w": "graduate",
+   "ipa": "/ˈɡrædʒueɪt/",
+   "pos": "동사",
+   "ko": "졸업하다",
+   "ex": [
+    "I'm gonna graduate next year.",
+    "나 내년에 졸업해."
+   ],
+   "i": 33,
+   "a": "396c7602c7f5.m4a",
+   "xa": "3f7a0a105b15.m4a",
+   "ab": "ec11a169a9b5.m4a",
+   "xab": "878ace1345ff.m4a"
+  },
+  {
+   "w": "improvise",
+   "ipa": "/ˈɪmprəvaɪz/",
+   "pos": "동사",
+   "ko": "즉흥으로 하다",
+   "ex": [
+    "Let me improvise for a second.",
+    "잠깐 즉흥으로 해 볼게요."
+   ],
+   "i": 35,
+   "a": "f46b494798a4.m4a",
+   "xa": "6a6d5c084171.m4a",
+   "ab": "66cb66e2cedc.m4a",
+   "xab": "df8b84191edd.m4a"
+  },
+  {
+   "w": "transfer",
+   "ipa": "/trænsˈfɜːr/",
+   "pos": "동사",
+   "ko": "옮기다, 전송하다",
+   "ex": [
+    "I'm going to transfer the files.",
+    "파일을 옮길게요."
+   ],
+   "i": 37,
+   "a": "cd99c445c571.m4a",
+   "xa": "63ca0bacdfb7.m4a",
+   "ab": "2ebbf29ba5e1.m4a",
+   "xab": "0688ecea4896.m4a"
+  }
+ ]
+}

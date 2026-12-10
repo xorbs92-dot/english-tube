@@ -1,0 +1,99 @@
+{
+ "videoId": "f7vuNqnHgZo",
+ "words": [
+  {
+   "w": "I'll be at school.",
+   "ipa": "/aɪl bi ət skuːl/",
+   "pos": "표현",
+   "ko": "나 학교에 있을 거야",
+   "ex": [
+    "Call me later. I'll be at school.",
+    "나중에 전화해. 학교에 있을 거야."
+   ],
+   "find": "be at school",
+   "i": 7,
+   "a": "f3561a2f741f.m4a",
+   "xa": "20af544a5ca9.m4a",
+   "ab": "0f0a05f0c089.m4a",
+   "xab": "43d0d0e6fcfe.m4a"
+  },
+  {
+   "w": "I'll be at her house.",
+   "ipa": "/aɪl bi ət hɜːr haʊs/",
+   "pos": "표현",
+   "ko": "그녀 집에 있을 거야",
+   "ex": [
+    "Tonight I'll be at her house.",
+    "오늘 밤엔 그녀 집에 있을 거야."
+   ],
+   "find": "at her house",
+   "i": 11,
+   "a": "504bafe8af48.m4a",
+   "xa": "5c9ac56cccb0.m4a",
+   "ab": "46511ba5ea5c.m4a",
+   "xab": "bdc1d769b101.m4a"
+  },
+  {
+   "w": "corner store",
+   "ipa": "/ˈkɔːrnər stɔːr/",
+   "pos": "명사",
+   "ko": "동네 구멍가게",
+   "ex": [
+    "I got it at the corner store.",
+    "동네 가게에서 샀어요."
+   ],
+   "i": 12,
+   "a": "8ae424427867.m4a",
+   "xa": "508e8d8685a9.m4a",
+   "ab": "1c55aa20ba41.m4a",
+   "xab": "cc5297bdb220.m4a"
+  },
+  {
+   "w": "until",
+   "ipa": "/ənˈtɪl/",
+   "pos": "전치사",
+   "ko": "~까지",
+   "ex": [
+    "I'll be at Anna's until 6.",
+    "6시까지 애나네 집에 있을 거야."
+   ],
+   "i": 13,
+   "a": "407019369ac3.m4a",
+   "xa": "a81032c5b95a.m4a",
+   "ab": "47e4d9d2eccd.m4a",
+   "xab": "a1863cbacb7b.m4a"
+  },
+  {
+   "w": "I'm busy at the moment.",
+   "ipa": "/aɪm ˈbɪzi ət ðə ˈmoʊmənt/",
+   "pos": "표현",
+   "ko": "지금은 바빠",
+   "ex": [
+    "Can I call you back? I'm busy at the moment.",
+    "다시 전화해도 될까? 지금은 바빠."
+   ],
+   "find": "busy at the moment",
+   "i": 14,
+   "a": "b5e0df4f4ffa.m4a",
+   "xa": "2f27b1146149.m4a",
+   "ab": "d4e2a26b64ea.m4a",
+   "xab": "b4bc11e8bdde.m4a"
+  },
+  {
+   "w": "integrate",
+   "ipa": "/ˈɪntɪɡreɪt/",
+   "pos": "동사",
+   "ko": "통합하다, 녹여 넣다",
+   "ex": [
+    "Integrate reductions into your speech.",
+    "약화를 말에 녹여 넣으세요."
+   ],
+   "find": "integrating|integrate",
+   "i": 15,
+   "a": "2f920506aacb.m4a",
+   "xa": "545479fe174e.m4a",
+   "ab": "ec92c3b57790.m4a",
+   "xab": "aa33f26ab9b7.m4a"
+  }
+ ]
+}

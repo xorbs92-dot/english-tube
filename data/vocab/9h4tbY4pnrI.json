@@ -1,0 +1,195 @@
+{
+ "videoId": "9h4tbY4pnrI",
+ "words": [
+  {
+   "w": "pick up",
+   "ipa": "/pɪk ʌp/",
+   "pos": "동사구",
+   "ko": "(전화를) 받다",
+   "ex": [
+    "We'll see if she picks up.",
+    "받으시는지 봐요."
+   ],
+   "find": "picks? up",
+   "i": 6,
+   "a": "dca9ce6aa3c2.m4a",
+   "xa": "44b567b66282.m4a",
+   "ab": "d28615590a16.m4a",
+   "xab": "f11936580d0c.m4a"
+  },
+  {
+   "w": "What's up?",
+   "ipa": "/wʌts ʌp/",
+   "pos": "표현",
+   "ko": "잘 지내?, 무슨 일이야?",
+   "ex": [
+    "Hey mom! — What's up?",
+    "엄마 안녕! — 무슨 일이야?"
+   ],
+   "find": "what's up",
+   "i": 9,
+   "a": "c1867db49062.m4a",
+   "xa": "038a96b9c6e8.m4a",
+   "ab": "ea30f003c47d.m4a",
+   "xab": "c7bd8e87e22f.m4a"
+  },
+  {
+   "w": "Not much.",
+   "ipa": "/nɑːt mʌtʃ/",
+   "pos": "표현",
+   "ko": "별일 없어",
+   "ex": [
+    "What's up? — Not much.",
+    "잘 지내? — 별일 없어."
+   ],
+   "find": "not much",
+   "i": 10,
+   "a": "093f8fe6db2f.m4a",
+   "xa": "6869043215c2.m4a",
+   "ab": "3a758c3cae3f.m4a",
+   "xab": "47f2d6fafe09.m4a"
+  },
+  {
+   "w": "Pretty good.",
+   "ipa": "/ˈprɪdi ɡʊd/",
+   "pos": "표현",
+   "ko": "꽤 좋아",
+   "ex": [
+    "How are you? — Pretty good.",
+    "어때? — 꽤 좋아."
+   ],
+   "find": "pretty good",
+   "i": 10,
+   "a": "ca8164fa7f88.m4a",
+   "xa": "0f67abe395f0.m4a",
+   "ab": "34f450aa8aa9.m4a",
+   "xab": "e09db4c6d266.m4a"
+  },
+  {
+   "w": "generic",
+   "ipa": "/dʒəˈnerɪk/",
+   "pos": "형용사",
+   "ko": "일반적인, 무난한",
+   "ex": [
+    "Generally, you give little generic responses.",
+    "보통 짧고 무난한 대답을 해요."
+   ],
+   "i": 62,
+   "a": "b5917f70cd9f.m4a",
+   "xa": "0d26749fe734.m4a",
+   "ab": "ee6a493f0f78.m4a",
+   "xab": "b83315412094.m4a"
+  },
+  {
+   "w": "small talk",
+   "ipa": "/smɔːl tɔːk/",
+   "pos": "명사",
+   "ko": "가벼운 대화, 잡담",
+   "ex": [
+    "This is small talk.",
+    "이게 스몰토크예요."
+   ],
+   "i": 64,
+   "a": "db2215a45c07.m4a",
+   "xa": "7468812d948e.m4a",
+   "ab": "8e7d4da0c890.m4a",
+   "xab": "414b5ae2fbe5.m4a"
+  },
+  {
+   "w": "Have a good dinner.",
+   "ipa": "/hæv ə ɡʊd ˈdɪnər/",
+   "pos": "표현",
+   "ko": "저녁 맛있게 먹어",
+   "ex": [
+    "Alright, well, have a good dinner tonight.",
+    "그래, 오늘 저녁 맛있게 먹어."
+   ],
+   "find": "have a good dinner",
+   "i": 90,
+   "a": "5b3586ffc7d5.m4a",
+   "xa": "62526f7fb053.m4a",
+   "ab": "24f4d8c26e3d.m4a",
+   "xab": "7a5da80ef70f.m4a"
+  },
+  {
+   "w": "wrap up",
+   "ipa": "/ræp ʌp/",
+   "pos": "동사구",
+   "ko": "마무리하다",
+   "ex": [
+    "As you wrap up a conversation...",
+    "대화를 마무리할 때..."
+   ],
+   "find": "wrap up",
+   "i": 92,
+   "a": "7e9d00ae40ac.m4a",
+   "xa": "559f8602b68e.m4a",
+   "ab": "51060b5e23be.m4a",
+   "xab": "f985582271f9.m4a"
+  },
+  {
+   "w": "get off the phone",
+   "ipa": "/ɡet ɔːf ðə foʊn/",
+   "pos": "숙어",
+   "ko": "전화를 끊다",
+   "ex": [
+    "Phrases we use in getting off the phone.",
+    "전화를 끊을 때 쓰는 표현들."
+   ],
+   "find": "off the phone",
+   "i": 92,
+   "a": "c27dd85c6b17.m4a",
+   "xa": "c2de44bd206e.m4a",
+   "ab": "9a78eae80e03.m4a",
+   "xab": "7bc678666bd9.m4a"
+  },
+  {
+   "w": "Talk to you soon.",
+   "ipa": "/tɔːk tə jə suːn/",
+   "pos": "표현",
+   "ko": "또 통화해",
+   "ex": [
+    "Alright, talk to you guys soon.",
+    "그래, 또 통화해."
+   ],
+   "find": "talk to you guys soon",
+   "i": 128,
+   "a": "95e276b94650.m4a",
+   "xa": "56e133792dda.m4a",
+   "ab": "92991f9ae603.m4a",
+   "xab": "3d570c28da2e.m4a"
+  },
+  {
+   "w": "Enjoy ...",
+   "ipa": "/ɪnˈdʒɔɪ/",
+   "pos": "표현",
+   "ko": "~ 재밌게 보내",
+   "ex": [
+    "Enjoy New York.",
+    "뉴욕 재밌게 보내."
+   ],
+   "find": "enjoy New York",
+   "i": 129,
+   "a": "797ea17f5437.m4a",
+   "xa": "73cfe29418ee.m4a",
+   "ab": "0349345f9a8f.m4a",
+   "xab": "a654497f062c.m4a"
+  },
+  {
+   "w": "B-bye!",
+   "ipa": "/bəˈbaɪ/",
+   "pos": "표현",
+   "ko": "빠이!(친근한 작별 인사)",
+   "ex": [
+    "Okay, b-bye!",
+    "그래, 빠이!"
+   ],
+   "find": "b-bye",
+   "i": 155,
+   "a": "86717492443f.m4a",
+   "xa": "19f976cfc766.m4a",
+   "ab": "10a1e4ddb0e8.m4a",
+   "xab": "e8fd59a41c8a.m4a"
+  }
+ ]
+}

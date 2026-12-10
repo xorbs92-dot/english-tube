@@ -1,0 +1,158 @@
+{
+ "videoId": "m3g51xfopIE",
+ "words": [
+  {
+   "w": "native speaker",
+   "ipa": "/ˈneɪtɪv ˈspiːkər/",
+   "pos": "명사",
+   "ko": "원어민",
+   "ex": [
+    "Can you sound like a native speaker?",
+    "원어민처럼 말할 수 있을까요?"
+   ],
+   "i": 0,
+   "a": "62ddabdc7815.m4a",
+   "xa": "9c76907cedaa.m4a",
+   "ab": "9f379093b03d.m4a",
+   "xab": "8184c6fb2bb5.m4a"
+  },
+  {
+   "w": "depend entirely upon",
+   "ipa": "/dɪˈpend ɪnˈtaɪərli əˈpɑːn/",
+   "pos": "숙어",
+   "ko": "전적으로 ~에 달려 있다",
+   "ex": [
+    "That depends entirely upon the individual.",
+    "그건 전적으로 개인에게 달려 있어요."
+   ],
+   "find": "depends entirely upon",
+   "i": 0,
+   "a": "d29fe38a4946.m4a",
+   "xa": "1989b7b8b23c.m4a",
+   "ab": "ccbe3a83716e.m4a",
+   "xab": "4643f23a7433.m4a"
+  },
+  {
+   "w": "yield",
+   "ipa": "/jiːld/",
+   "pos": "동사",
+   "ko": "(결과를) 내다",
+   "ex": [
+    "Focused practice can yield great results.",
+    "집중 연습은 큰 성과를 낼 수 있어요."
+   ],
+   "i": 0,
+   "a": "7fc9c5d893a4.m4a",
+   "xa": "23ab6051f5aa.m4a",
+   "ab": "bf686d28ba61.m4a",
+   "xab": "db1d2306e13a.m4a"
+  },
+  {
+   "w": "go over",
+   "ipa": "/ɡoʊ ˈoʊvər/",
+   "pos": "동사구",
+   "ko": "살펴보다, 검토하다",
+   "ex": [
+    "I'm going to go over two ways to study.",
+    "공부법 두 가지를 살펴볼게요."
+   ],
+   "find": "go over",
+   "i": 1,
+   "a": "14095be6ec80.m4a",
+   "xa": "dfc291d80720.m4a",
+   "ab": "3047c680393f.m4a",
+   "xab": "488c8cbbba9d.m4a"
+  },
+  {
+   "w": "write down",
+   "ipa": "/raɪt daʊn/",
+   "pos": "동사구",
+   "ko": "적다",
+   "ex": [
+    "Write down everything you hear.",
+    "들리는 걸 전부 적으세요."
+   ],
+   "find": "write down",
+   "i": 3,
+   "a": "17d47cfc5b61.m4a",
+   "xa": "5198080c2950.m4a",
+   "ab": "2fc7ae9a016f.m4a",
+   "xab": "f7b9692ceb5c.m4a"
+  },
+  {
+   "w": "whether or not",
+   "ipa": "/ˈweðər ɔːr nɑːt/",
+   "pos": "표현",
+   "ko": "~인지 아닌지",
+   "ex": [
+    "Note whether or not words are linked.",
+    "단어가 이어지는지 아닌지 적으세요."
+   ],
+   "i": 3,
+   "a": "6ccd672e77b3.m4a",
+   "xa": "fc0542803649.m4a",
+   "ab": "3d99984837ee.m4a",
+   "xab": "1e5dee26e901.m4a"
+  },
+  {
+   "w": "analyze",
+   "ipa": "/ˈænəlaɪz/",
+   "pos": "동사",
+   "ko": "분석하다",
+   "ex": [
+    "Analyze what you hear.",
+    "들리는 걸 분석하세요."
+   ],
+   "i": 4,
+   "a": "dd8055333bb7.m4a",
+   "xa": "fea847e076a0.m4a",
+   "ab": "36d559fc26a5.m4a",
+   "xab": "ad9fa1c6582c.m4a"
+  },
+  {
+   "w": "imitate",
+   "ipa": "/ˈɪmɪteɪt/",
+   "pos": "동사",
+   "ko": "따라 하다",
+   "ex": [
+    "Imitate the speaker exactly.",
+    "화자를 그대로 따라 하세요."
+   ],
+   "find": "imitat",
+   "i": 18,
+   "a": "7cff090b6c55.m4a",
+   "xa": "e4eab0775156.m4a",
+   "ab": "9da036ad4c3c.m4a",
+   "xab": "b30d27952a0b.m4a"
+  },
+  {
+   "w": "get an idea of",
+   "ipa": "/ɡet ən aɪˈdiːə əv/",
+   "pos": "숙어",
+   "ko": "~을 대강 알다",
+   "ex": [
+    "This will help you get an idea of how to listen.",
+    "어떻게 들어야 하는지 감이 잡힐 거예요."
+   ],
+   "find": "get an idea of",
+   "a": "0aa1bc53415a.m4a",
+   "xa": "13675a3351cb.m4a",
+   "ab": "b66241c541df.m4a",
+   "xab": "135b2912ef24.m4a"
+  },
+  {
+   "w": "Let's keep going.",
+   "ipa": "/lets kiːp ˈɡoʊɪŋ/",
+   "pos": "표현",
+   "ko": "계속 가 봐요",
+   "ex": [
+    "Good. Let's keep going.",
+    "좋아요. 계속 가 봐요."
+   ],
+   "a": "6f560d326bf3.m4a",
+   "xa": "b030fddcbc16.m4a",
+   "ab": "5b26d1ff08de.m4a",
+   "xab": "1096d14947ae.m4a"
+  }
+ ]
+}

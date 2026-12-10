@@ -1,0 +1,184 @@
+{
+ "videoId": "EvhZPWJSub4",
+ "words": [
+  {
+   "w": "linking",
+   "ipa": "/ˈlɪŋkɪŋ/",
+   "pos": "명사",
+   "ko": "연음(단어 이어 말하기)",
+   "ex": [
+    "Linking makes your English sound smooth.",
+    "연음은 영어를 매끄럽게 들리게 해요."
+   ],
+   "i": 0,
+   "a": "cb72582b3376.m4a",
+   "xa": "d5708f6d2005.m4a",
+   "ab": "3d5ccdfd7de1.m4a",
+   "xab": "c2ba457786d0.m4a"
+  },
+  {
+   "w": "choppy",
+   "ipa": "/ˈtʃɑːpi/",
+   "pos": "형용사",
+   "ko": "뚝뚝 끊기는",
+   "ex": [
+    "Your speech sounds choppy.",
+    "말이 뚝뚝 끊겨 들려요."
+   ],
+   "i": 4,
+   "a": "c6ce1cdf00fa.m4a",
+   "xa": "baad48683962.m4a",
+   "ab": "faf848f423cb.m4a",
+   "xab": "cf28f0f02e22.m4a"
+  },
+  {
+   "w": "tell the difference",
+   "ipa": "/tel ðə ˈdɪfrəns/",
+   "pos": "숙어",
+   "ko": "차이를 구별하다",
+   "ex": [
+    "Can you tell the difference?",
+    "차이를 구별할 수 있어요?"
+   ],
+   "i": 11,
+   "a": "c108e554b653.m4a",
+   "xa": "33eeff427944.m4a",
+   "ab": "07fb20b87db7.m4a",
+   "xab": "1f74ee2d7ee5.m4a"
+  },
+  {
+   "w": "sloppy",
+   "ipa": "/ˈslɑːpi/",
+   "pos": "형용사",
+   "ko": "엉성한, 대충인",
+   "ex": [
+    "It might feel sloppy at first.",
+    "처음엔 대충 하는 것 같을 수도 있어요."
+   ],
+   "i": 17,
+   "a": "7c2962fa87f8.m4a",
+   "xa": "77751fe2b66d.m4a",
+   "ab": "94a12bcb7122.m4a",
+   "xab": "6cc9e8759d43.m4a"
+  },
+  {
+   "w": "reduction",
+   "ipa": "/rɪˈdʌkʃən/",
+   "pos": "명사",
+   "ko": "약화(소리를 줄여 말하기)",
+   "ex": [
+    "'Gonna' is a reduction of 'going to'.",
+    "'Gonna'는 'going to'를 줄인 거예요."
+   ],
+   "i": 21,
+   "a": "fbaf376071a2.m4a",
+   "xa": "698206b6660e.m4a",
+   "ab": "48bf33f46115.m4a",
+   "xab": "cf59f9f664bb.m4a"
+  },
+  {
+   "w": "unstressed",
+   "ipa": "/ʌnˈstrest/",
+   "pos": "형용사",
+   "ko": "강세가 없는",
+   "ex": [
+    "Unstressed words are said quickly.",
+    "강세 없는 단어는 빠르게 말해요."
+   ],
+   "i": 22,
+   "a": "c1e6cdf70549.m4a",
+   "xa": "c2d61840447e.m4a",
+   "ab": "d74ee700b62b.m4a",
+   "xab": "5619620011b0.m4a"
+  },
+  {
+   "w": "schwa",
+   "ipa": "/ʃwɑː/",
+   "pos": "명사",
+   "ko": "슈와(약한 '어' 모음)",
+   "ex": [
+    "The schwa is the most common vowel in English.",
+    "슈와는 영어에서 가장 흔한 모음이에요."
+   ],
+   "i": 29,
+   "a": "c2b0f0d8fc6d.m4a",
+   "xa": "03f45900042d.m4a",
+   "ab": "65129db84141.m4a",
+   "xab": "cb545b894423.m4a"
+  },
+  {
+   "w": "keep in mind",
+   "ipa": "/kiːp ɪn maɪnd/",
+   "pos": "숙어",
+   "ko": "명심하다",
+   "ex": [
+    "Keep this in mind when you listen.",
+    "들을 때 이걸 명심하세요."
+   ],
+   "find": "keep this in mind|keep in mind",
+   "i": 39,
+   "a": "f6ea62a00f00.m4a",
+   "xa": "2a0d3e19e256.m4a",
+   "ab": "e5868678f904.m4a",
+   "xab": "cf69ea542ce3.m4a"
+  },
+  {
+   "w": "imitate",
+   "ipa": "/ˈɪmɪteɪt/",
+   "pos": "동사",
+   "ko": "따라 하다",
+   "ex": [
+    "Do your best to imitate native speakers.",
+    "원어민을 최대한 따라 하세요."
+   ],
+   "i": 39,
+   "a": "7cff090b6c55.m4a",
+   "xa": "be656c066878.m4a",
+   "ab": "9da036ad4c3c.m4a",
+   "xab": "1cc235c823e7.m4a"
+  },
+  {
+   "w": "It's high time",
+   "ipa": "/ɪts haɪ taɪm/",
+   "pos": "숙어",
+   "ko": "이제 ~할 때가 됐다",
+   "ex": [
+    "It's high time we talked about this.",
+    "이제 이 얘기를 할 때가 됐어요."
+   ],
+   "a": "1372b1afa143.m4a",
+   "xa": "2daf1bfaa7d6.m4a",
+   "ab": "711687c9ba54.m4a",
+   "xab": "8e375db7adbf.m4a"
+  },
+  {
+   "w": "leave off",
+   "ipa": "/liːv ɔːf/",
+   "pos": "동사구",
+   "ko": "빼다, 생략하다",
+   "ex": [
+    "Native speakers often leave off the T.",
+    "원어민은 종종 T를 빼요."
+   ],
+   "a": "7dcaef0b8f04.m4a",
+   "xa": "9f18ac96d20a.m4a",
+   "ab": "7a69f3cacfb4.m4a",
+   "xab": "ede8c35fcc17.m4a"
+  },
+  {
+   "w": "Don't be shy.",
+   "ipa": "/doʊnt bi ʃaɪ/",
+   "pos": "표현",
+   "ko": "부끄러워하지 마",
+   "ex": [
+    "Don't be shy about that.",
+    "그것 때문에 부끄러워하지 마세요."
+   ],
+   "find": "don't be shy",
+   "a": "50f31eeb45b3.m4a",
+   "xa": "5de602593d2c.m4a",
+   "ab": "01515fa49fb1.m4a",
+   "xab": "9aa999faffa4.m4a"
+  }
+ ]
+}

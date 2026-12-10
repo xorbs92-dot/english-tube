@@ -1,0 +1,126 @@
+{
+ "videoId": "jCiE6PQbM2w",
+ "words": [
+  {
+   "w": "conflicting",
+   "ipa": "/kənˈflɪktɪŋ/",
+   "pos": "형용사",
+   "ko": "서로 상충하는",
+   "ex": [
+    "I heard conflicting information.",
+    "서로 다른 정보를 들었어요."
+   ],
+   "i": 12,
+   "a": "91e2f7ed82f4.m4a",
+   "xa": "39cf568a91e9.m4a",
+   "ab": "1dc8f1ab9c95.m4a",
+   "xab": "34b1b2cbb778.m4a"
+  },
+  {
+   "w": "precise",
+   "ipa": "/prɪˈsaɪs/",
+   "pos": "형용사",
+   "ko": "정확한",
+   "ex": [
+    "You'll have a more precise sound.",
+    "소리가 더 정확해질 거예요."
+   ],
+   "i": 17,
+   "a": "a41f73274aa0.m4a",
+   "xa": "fd83b9ae0f4a.m4a",
+   "ab": "3f0d8012b771.m4a",
+   "xab": "9340eb17c7c7.m4a"
+  },
+  {
+   "w": "trapped",
+   "ipa": "/træpt/",
+   "pos": "형용사",
+   "ko": "갇힌",
+   "ex": [
+    "It sounds like the R is trapped.",
+    "R이 갇힌 것처럼 들려요."
+   ],
+   "i": 23,
+   "a": "83be852a9c1d.m4a",
+   "xa": "ff4b6cf228d8.m4a",
+   "ab": "a3379389cdcb.m4a",
+   "xab": "88384d24c74d.m4a"
+  },
+  {
+   "w": "tension",
+   "ipa": "/ˈtenʃən/",
+   "pos": "명사",
+   "ko": "긴장",
+   "ex": [
+    "Avoid tension at the base of the tongue.",
+    "혀뿌리에 긴장을 주지 마세요."
+   ],
+   "i": 34,
+   "a": "306c9436564e.m4a",
+   "xa": "8880bf0b7d3b.m4a",
+   "ab": "b46b82a4421a.m4a",
+   "xab": "5b92beec6dfd.m4a"
+  },
+  {
+   "w": "forward flow",
+   "ipa": "/ˈfɔːrwərd floʊ/",
+   "pos": "명사",
+   "ko": "앞으로 흐르는 소리",
+   "ex": [
+    "Keep a forward flow of sound.",
+    "소리가 앞으로 흐르게 하세요."
+   ],
+   "i": 38,
+   "a": "f4391c8f4e70.m4a",
+   "xa": "9b6b50ccd43f.m4a",
+   "ab": "587c3903e78a.m4a",
+   "xab": "5e13e586edd8.m4a"
+  },
+  {
+   "w": "a delicate balance",
+   "ipa": "/ə ˈdelɪkət ˈbæləns/",
+   "pos": "숙어",
+   "ko": "미묘한 균형",
+   "ex": [
+    "It's a delicate balance.",
+    "미묘한 균형이에요."
+   ],
+   "i": 42,
+   "a": "f066ade312cf.m4a",
+   "xa": "2db1527bd22f.m4a",
+   "ab": "85166ed0d5eb.m4a",
+   "xab": "f00b2d982218.m4a"
+  },
+  {
+   "w": "syllabic consonant",
+   "ipa": "/sɪˈlæbɪk ˈkɑːnsənənt/",
+   "pos": "명사",
+   "ko": "성절 자음",
+   "ex": [
+    "The R in 'teacher' is a syllabic consonant.",
+    "'teacher'의 R은 성절 자음이에요."
+   ],
+   "i": 95,
+   "a": "eee588e247d5.m4a",
+   "xa": "0b1ad79e1e9b.m4a",
+   "ab": "bc04a4567908.m4a",
+   "xab": "a8f3ed9932e6.m4a"
+  },
+  {
+   "w": "That wraps up",
+   "ipa": "/ðæt ræps ʌp/",
+   "pos": "표현",
+   "ko": "이걸로 마무리해요",
+   "ex": [
+    "That wraps up my top 5 tips.",
+    "제 최고의 팁 5가지는 여기까지예요."
+   ],
+   "find": "wraps up",
+   "i": 111,
+   "a": "7d9c2c45ec4d.m4a",
+   "xa": "878936414da5.m4a",
+   "ab": "ddaa83321d18.m4a",
+   "xab": "913f873378ea.m4a"
+  }
+ ]
+}

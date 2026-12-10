@@ -1,0 +1,145 @@
+{
+ "videoId": "7tsljuK4f2E",
+ "words": [
+  {
+   "w": "vowel",
+   "ipa": "/ˈvaʊəl/",
+   "pos": "명사",
+   "ko": "모음",
+   "ex": [
+    "'A' and 'E' are vowels.",
+    "'A'와 'E'는 모음이에요."
+   ],
+   "i": 0,
+   "a": "6b31cbc92b9e.m4a",
+   "xa": "0538bf4d3882.m4a",
+   "ab": "ed12dfd6a2fc.m4a",
+   "xab": "e7584d4ea823.m4a"
+  },
+  {
+   "w": "consonant",
+   "ipa": "/ˈkɑːnsənənt/",
+   "pos": "명사",
+   "ko": "자음",
+   "ex": [
+    "'B' and 'T' are consonants.",
+    "'B'와 'T'는 자음이에요."
+   ],
+   "i": 1,
+   "a": "8bd01504ad3c.m4a",
+   "xa": "426f8745893a.m4a",
+   "ab": "70e519f3436d.m4a",
+   "xab": "5eced1ffe619.m4a"
+  },
+  {
+   "w": "connected",
+   "ipa": "/kəˈnektɪd/",
+   "pos": "형용사",
+   "ko": "이어진, 연결된",
+   "ex": [
+    "Your speech will sound more connected.",
+    "말이 더 이어져 들릴 거예요."
+   ],
+   "i": 5,
+   "a": "a610c8dc4d79.m4a",
+   "xa": "c9e09fa49b01.m4a",
+   "ab": "75ba9ace3207.m4a",
+   "xab": "ba70d63d8d63.m4a"
+  },
+  {
+   "w": "That's what I thought.",
+   "ipa": "/ðæts wʌt aɪ θɔːt/",
+   "pos": "표현",
+   "ko": "내 생각이 그거였어, 그럴 줄 알았어",
+   "ex": [
+    "He was late again. — That's what I thought.",
+    "그 사람 또 늦었어. — 그럴 줄 알았어."
+   ],
+   "find": "that's what I thought",
+   "i": 7,
+   "a": "eac323901685.m4a",
+   "xa": "50af345fa442.m4a",
+   "ab": "46ff82108b8a.m4a",
+   "xab": "30f5196e5207.m4a"
+  },
+  {
+   "w": "What is it?",
+   "ipa": "/wʌt ɪz ɪt/",
+   "pos": "표현",
+   "ko": "뭐야?, 무슨 일이야?",
+   "ex": [
+    "You look worried. What is it?",
+    "걱정스러워 보이네. 무슨 일이야?"
+   ],
+   "find": "what is it",
+   "i": 8,
+   "a": "fc794784920a.m4a",
+   "xa": "e06e40bcfd24.m4a",
+   "ab": "bb8b36d42cad.m4a",
+   "xab": "ca5b33c557d1.m4a"
+  },
+  {
+   "w": "anniversary",
+   "ipa": "/ˌænɪˈvɜːrsəri/",
+   "pos": "명사",
+   "ko": "기념일",
+   "ex": [
+    "It's his anniversary.",
+    "그의 기념일이에요."
+   ],
+   "i": 9,
+   "a": "96a2dbd5bfbf.m4a",
+   "xa": "ce8d8bcf2294.m4a",
+   "ab": "eaeec6a6cc92.m4a",
+   "xab": "21c20a8099f8.m4a"
+  },
+  {
+   "w": "I'm on the train.",
+   "ipa": "/aɪm ɑːn ðə treɪn/",
+   "pos": "표현",
+   "ko": "나 기차 안이야",
+   "ex": [
+    "Can I call you back? I'm on the train.",
+    "다시 전화해도 돼? 나 기차 안이야."
+   ],
+   "find": "I'm on the train",
+   "i": 10,
+   "a": "fa250b8230c8.m4a",
+   "xa": "22dc7bd52fc8.m4a",
+   "ab": "79008aed0f99.m4a",
+   "xab": "c722614e7ddd.m4a"
+  },
+  {
+   "w": "This is too much.",
+   "ipa": "/ðɪs ɪz tuː mʌtʃ/",
+   "pos": "표현",
+   "ko": "이건 너무해, 너무 과해",
+   "ex": [
+    "Ten hours a day? This is too much.",
+    "하루 10시간? 너무해."
+   ],
+   "find": "too much",
+   "i": 11,
+   "a": "40b4592e8170.m4a",
+   "xa": "4ef7f07407bb.m4a",
+   "ab": "783757f805f7.m4a",
+   "xab": "7e5fc18f9099.m4a"
+  },
+  {
+   "w": "Forget about it.",
+   "ipa": "/fərˈɡet əˈbaʊt ɪt/",
+   "pos": "표현",
+   "ko": "신경 쓰지 마, 잊어버려",
+   "ex": [
+    "Thanks for helping. — Forget about it.",
+    "도와줘서 고마워. — 신경 쓰지 마."
+   ],
+   "find": "forget about it",
+   "i": 12,
+   "a": "cf297e58d34d.m4a",
+   "xa": "21da7ac1cbdb.m4a",
+   "ab": "d8ae16b82062.m4a",
+   "xab": "e316c2424af3.m4a"
+  }
+ ]
+}

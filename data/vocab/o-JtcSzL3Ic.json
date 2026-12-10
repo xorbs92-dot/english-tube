@@ -1,0 +1,140 @@
+{
+ "videoId": "o-JtcSzL3Ic",
+ "words": [
+  {
+   "w": "connected speech",
+   "ipa": "/kəˈnektɪd spiːtʃ/",
+   "pos": "명사",
+   "ko": "이어 말하기",
+   "ex": [
+    "Connected speech helps you sound natural.",
+    "이어 말하기를 하면 자연스럽게 들려요."
+   ],
+   "i": 0,
+   "a": "4d337d2ea7ec.m4a",
+   "xa": "7025bb716b30.m4a",
+   "ab": "fc3086355fd4.m4a",
+   "xab": "5b08c3fc2c9e.m4a"
+  },
+  {
+   "w": "placement",
+   "ipa": "/ˈpleɪsmənt/",
+   "pos": "명사",
+   "ko": "(발성) 위치",
+   "ex": [
+    "American English has a forward placement.",
+    "미국 영어는 발성 위치가 앞쪽이에요."
+   ],
+   "i": 0,
+   "a": "d1515ae646b7.m4a",
+   "xa": "99c90e4f6801.m4a",
+   "ab": "b4f2cadcf076.m4a",
+   "xab": "41bef676e725.m4a"
+  },
+  {
+   "w": "intonation",
+   "ipa": "/ˌɪntəˈneɪʃən/",
+   "pos": "명사",
+   "ko": "억양",
+   "ex": [
+    "Your intonation sounds very natural.",
+    "억양이 아주 자연스럽게 들려요."
+   ],
+   "i": 0,
+   "a": "90d25743813d.m4a",
+   "xa": "de348be66db9.m4a",
+   "ab": "eff3df3081b9.m4a",
+   "xab": "2c610d89d836.m4a"
+  },
+  {
+   "w": "pause",
+   "ipa": "/pɔːz/",
+   "pos": "명사·동사",
+   "ko": "쉼; 잠시 멈추다",
+   "ex": [
+    "Put a little pause between thought groups.",
+    "의미 단위 사이에 살짝 쉬세요."
+   ],
+   "i": 8,
+   "a": "a377f6a6ba68.m4a",
+   "xa": "2d43dd281aeb.m4a",
+   "ab": "3a0a2e52e806.m4a",
+   "xab": "2b48625ce28b.m4a"
+  },
+  {
+   "w": "methodically",
+   "ipa": "/məˈθɑːdɪkli/",
+   "pos": "부사",
+   "ko": "체계적으로",
+   "ex": [
+    "We'll practice methodically.",
+    "체계적으로 연습할 거예요."
+   ],
+   "i": 21,
+   "a": "6b9318b1a7b4.m4a",
+   "xa": "c35ca8c3b072.m4a",
+   "ab": "47d3b987c025.m4a",
+   "xab": "1548e4e1808b.m4a"
+  },
+  {
+   "w": "chunk",
+   "ipa": "/tʃʌŋk/",
+   "pos": "명사",
+   "ko": "덩어리",
+   "ex": [
+    "Break the sentence into chunks.",
+    "문장을 덩어리로 나누세요."
+   ],
+   "i": 62,
+   "a": "f287938d7a8b.m4a",
+   "xa": "eda09b8c5585.m4a",
+   "ab": "2a956acb44f6.m4a",
+   "xab": "289361924a0b.m4a"
+  },
+  {
+   "w": "Chances are",
+   "ipa": "/ˈtʃænsɪz ɑːr/",
+   "pos": "숙어",
+   "ko": "아마 ~일 것이다",
+   "ex": [
+    "Chances are, you're already doing a good job.",
+    "아마 이미 잘하고 있을 거예요."
+   ],
+   "i": 66,
+   "a": "721476886ed5.m4a",
+   "xa": "10c1b532b976.m4a",
+   "ab": "f3d400765f00.m4a",
+   "xab": "84051af3245a.m4a"
+  },
+  {
+   "w": "intimidating",
+   "ipa": "/ɪnˈtɪmɪdeɪtɪŋ/",
+   "pos": "형용사",
+   "ko": "겁나는, 위축되게 하는",
+   "ex": [
+    "Speaking in public can be intimidating.",
+    "사람들 앞에서 말하는 건 겁날 수 있어요."
+   ],
+   "i": 67,
+   "a": "f83831791bde.m4a",
+   "xa": "a3bc9f54157f.m4a",
+   "ab": "a4fb0adca858.m4a",
+   "xab": "c847ae43d801.m4a"
+  },
+  {
+   "w": "Let's face it.",
+   "ipa": "/lets feɪs ɪt/",
+   "pos": "표현",
+   "ko": "솔직히 인정하자",
+   "ex": [
+    "Let's face it, we're not getting any younger.",
+    "솔직히 인정하자, 우리도 나이 들고 있어."
+   ],
+   "find": "let's face it",
+   "a": "0eb35e619a76.m4a",
+   "xa": "d71c69544b82.m4a",
+   "ab": "b9e31cbc53ce.m4a",
+   "xab": "dacbfc4540fd.m4a"
+  }
+ ]
+}

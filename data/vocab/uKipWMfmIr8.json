@@ -1,0 +1,130 @@
+{
+ "videoId": "uKipWMfmIr8",
+ "words": [
+  {
+   "w": "silent",
+   "ipa": "/ˈsaɪlənt/",
+   "pos": "형용사",
+   "ko": "묵음의",
+   "ex": [
+    "The L in 'could' is silent.",
+    "'could'의 L은 묵음이에요."
+   ],
+   "i": 1,
+   "a": "7f19900a24b3.m4a",
+   "xa": "8bb741a4cf07.m4a",
+   "ab": "1579f48200f5.m4a",
+   "xab": "4ae83f410ffe.m4a"
+  },
+  {
+   "w": "rhyme",
+   "ipa": "/raɪm/",
+   "pos": "동사",
+   "ko": "운이 맞다",
+   "ex": [
+    "'Could' rhymes with 'good'.",
+    "'Could'는 'good'과 운이 맞아요."
+   ],
+   "i": 1,
+   "a": "619cb2bda18a.m4a",
+   "xa": "6306686e6fa6.m4a",
+   "ab": "3ae7ea9e47fb.m4a",
+   "xab": "2561db7911df.m4a"
+  },
+  {
+   "w": "homophone",
+   "ipa": "/ˈhɑːməfoʊn/",
+   "pos": "명사",
+   "ko": "동음이의어",
+   "ex": [
+    "'Would' and 'wood' are homophones.",
+    "'Would'와 'wood'는 동음이의어예요."
+   ],
+   "find": "homophones?",
+   "i": 2,
+   "a": "60d33d5b01e5.m4a",
+   "xa": "1b494771f3f6.m4a",
+   "ab": "e15784844b0d.m4a",
+   "xab": "ca778ebb0b15.m4a"
+  },
+  {
+   "w": "stand out",
+   "ipa": "/stænd aʊt/",
+   "pos": "동사구",
+   "ko": "두드러지다",
+   "ex": [
+    "Reductions make important words stand out.",
+    "약화는 중요한 단어를 두드러지게 해요."
+   ],
+   "i": 4,
+   "a": "e8c2bf15a5a3.m4a",
+   "xa": "3cdb01a16df0.m4a",
+   "ab": "924da1e37a1f.m4a",
+   "xab": "650534efa421.m4a"
+  },
+  {
+   "w": "Should we get dinner?",
+   "ipa": "/ʃə wi ɡet ˈdɪnər/",
+   "pos": "표현",
+   "ko": "저녁 먹을까?",
+   "ex": [
+    "I'm hungry. Should we get dinner?",
+    "배고파. 저녁 먹을까?"
+   ],
+   "find": "should we get dinner",
+   "i": 7,
+   "a": "4d54b23aa78c.m4a",
+   "xa": "96ec4a7f7dd6.m4a",
+   "ab": "8ac637e7315e.m4a",
+   "xab": "a602a1abdedf.m4a"
+  },
+  {
+   "w": "Should I call him?",
+   "ipa": "/ʃʊd aɪ kɔːl hɪm/",
+   "pos": "표현",
+   "ko": "그에게 전화할까?",
+   "ex": [
+    "He hasn't texted. Should I call him?",
+    "문자가 없네. 전화해 볼까?"
+   ],
+   "find": "should I call him",
+   "i": 12,
+   "a": "abc98ab921f4.m4a",
+   "xa": "b1184f71bb59.m4a",
+   "ab": "80c63a08b91c.m4a",
+   "xab": "0d4dd4eff9c8.m4a"
+  },
+  {
+   "w": "Could I come back later?",
+   "ipa": "/kʊd aɪ kʌm bæk ˈleɪtər/",
+   "pos": "표현",
+   "ko": "나중에 다시 와도 될까요?",
+   "ex": [
+    "You're busy. Could I come back later?",
+    "바쁘시네요. 나중에 다시 와도 될까요?"
+   ],
+   "find": "could I come back later",
+   "i": 15,
+   "a": "c1540792d0ce.m4a",
+   "xa": "8d86bc24bf71.m4a",
+   "ab": "e2549ca64713.m4a",
+   "xab": "e004a868c907.m4a"
+  },
+  {
+   "w": "Where would I go?",
+   "ipa": "/wer wʊd aɪ ɡoʊ/",
+   "pos": "표현",
+   "ko": "내가 어디로 가겠어?",
+   "ex": [
+    "If I left, where would I go?",
+    "내가 떠나면 어디로 가겠어?"
+   ],
+   "find": "where would I go",
+   "i": 17,
+   "a": "fec00b30422b.m4a",
+   "xa": "fe2aaf4e7b71.m4a",
+   "ab": "4c1958d7e75d.m4a",
+   "xab": "0f0c965c98ae.m4a"
+  }
+ ]
+}

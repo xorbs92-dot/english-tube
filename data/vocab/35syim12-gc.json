@@ -1,0 +1,116 @@
+{
+ "videoId": "35syim12-gc",
+ "words": [
+  {
+   "w": "It's a good one.",
+   "ipa": "/ɪts ə ɡʊd wʌn/",
+   "pos": "표현",
+   "ko": "좋은 거야",
+   "ex": [
+    "I like that phrase. It's a good one.",
+    "그 표현 좋아. 좋은 거야."
+   ],
+   "find": "a good one",
+   "i": 0,
+   "a": "7d149fef865f.m4a",
+   "xa": "be000c05f948.m4a",
+   "ab": "c29d24775ae9.m4a",
+   "xab": "5b21884b4d17.m4a"
+  },
+  {
+   "w": "It's alright.",
+   "ipa": "/ɪts ɔːlˈraɪt/",
+   "pos": "표현",
+   "ko": "괜찮아",
+   "ex": [
+    "Don't worry, it's alright.",
+    "걱정 마, 괜찮아."
+   ],
+   "find": "it's alright",
+   "i": 6,
+   "a": "b3d2c3a57882.m4a",
+   "xa": "7a1eb06771b0.m4a",
+   "ab": "011d1161f6da.m4a",
+   "xab": "7fb889b18290.m4a"
+  },
+  {
+   "w": "What's going on?",
+   "ipa": "/wʌts ˈɡoʊɪŋ ɑːn/",
+   "pos": "표현",
+   "ko": "무슨 일이야?",
+   "ex": [
+    "Why is everyone here? What's going on?",
+    "왜 다 여기 있어? 무슨 일이야?"
+   ],
+   "find": "what's going on",
+   "i": 12,
+   "a": "228b0d6eea0c.m4a",
+   "xa": "94808809840c.m4a",
+   "ab": "d7a9903a06b8.m4a",
+   "xab": "646591e728fd.m4a"
+  },
+  {
+   "w": "That's nice.",
+   "ipa": "/ðæts naɪs/",
+   "pos": "표현",
+   "ko": "좋네",
+   "ex": [
+    "You got a new job? That's nice.",
+    "새 직장 구했어? 좋네."
+   ],
+   "find": "that's nice",
+   "i": 14,
+   "a": "b35d8dbc250f.m4a",
+   "xa": "2669226e5e37.m4a",
+   "ab": "d01c9efdbb87.m4a",
+   "xab": "fd6b8c366597.m4a"
+  },
+  {
+   "w": "contraction",
+   "ipa": "/kənˈtrækʃən/",
+   "pos": "명사",
+   "ko": "축약형",
+   "ex": [
+    "'It's' is a contraction of 'it is'.",
+    "'It's'는 'it is'의 축약형이에요."
+   ],
+   "i": 17,
+   "a": "409861996a60.m4a",
+   "xa": "cc0635c76f8d.m4a",
+   "ab": "d86a875a8f19.m4a",
+   "xab": "395a8381cd21.m4a"
+  },
+  {
+   "w": "It's good to know.",
+   "ipa": "/ɪts ɡʊd tə noʊ/",
+   "pos": "표현",
+   "ko": "알아 두면 좋아",
+   "ex": [
+    "It's good to know what's going on.",
+    "무슨 일인지 알아 두면 좋아요."
+   ],
+   "find": "good to know",
+   "i": 17,
+   "a": "e49af1eaf8d3.m4a",
+   "xa": "85c6bb991a2a.m4a",
+   "ab": "c8a4cb80e47e.m4a",
+   "xab": "a6636c5cc7cf.m4a"
+  },
+  {
+   "w": "That's it!",
+   "ipa": "/ðæts ɪt/",
+   "pos": "표현",
+   "ko": "그게 다야!, 바로 그거야!",
+   "ex": [
+    "That's it! You got it right.",
+    "바로 그거야! 맞혔어."
+   ],
+   "find": "that's it",
+   "i": 19,
+   "a": "db8f9c237dd3.m4a",
+   "xa": "954db606a7c7.m4a",
+   "ab": "7862ca4cac82.m4a",
+   "xab": "f998bfa5e2ae.m4a"
+  }
+ ]
+}

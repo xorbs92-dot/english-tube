@@ -1,0 +1,145 @@
+{
+ "videoId": "yWV6gMhMOyM",
+ "words": [
+  {
+   "w": "preposition",
+   "ipa": "/ˌprepəˈzɪʃən/",
+   "pos": "명사",
+   "ko": "전치사",
+   "ex": [
+    "'To' is a preposition.",
+    "'To'는 전치사예요."
+   ],
+   "i": 1,
+   "a": "194585b4279f.m4a",
+   "xa": "72b77fe8a02a.m4a",
+   "ab": "8e36a03a2e84.m4a",
+   "xab": "d5a102bfc4df.m4a"
+  },
+  {
+   "w": "We went to dinner.",
+   "ipa": "/wiː went tə ˈdɪnər/",
+   "pos": "표현",
+   "ko": "우리는 저녁 먹으러 갔어",
+   "ex": [
+    "We went to dinner after the movie.",
+    "영화 보고 저녁 먹으러 갔어."
+   ],
+   "find": "went to dinner",
+   "i": 5,
+   "a": "609b09fd0120.m4a",
+   "xa": "f558fd6fa71e.m4a",
+   "ab": "bdbbca83d680.m4a",
+   "xab": "36eee10dd323.m4a"
+  },
+  {
+   "w": "Come to my party.",
+   "ipa": "/kʌm tə maɪ ˈpɑːrti/",
+   "pos": "표현",
+   "ko": "내 파티에 와",
+   "ex": [
+    "Come to my party on Saturday!",
+    "토요일에 내 파티에 와!"
+   ],
+   "find": "come to my party",
+   "i": 6,
+   "a": "c05987ca9ba2.m4a",
+   "xa": "0405f79e42a4.m4a",
+   "ab": "7d62ce43ac01.m4a",
+   "xab": "71b5a63973d0.m4a"
+  },
+  {
+   "w": "Let's go to the store.",
+   "ipa": "/lets ɡoʊ tə ðə stɔːr/",
+   "pos": "표현",
+   "ko": "가게에 가자",
+   "ex": [
+    "We need milk. Let's go to the store.",
+    "우유가 필요해. 가게에 가자."
+   ],
+   "find": "go to the store",
+   "i": 7,
+   "a": "60126375c666.m4a",
+   "xa": "3c0a224c778a.m4a",
+   "ab": "60f76efe82c2.m4a",
+   "xab": "f3369507ace5.m4a"
+  },
+  {
+   "w": "I wanted to get more.",
+   "ipa": "/aɪ ˈwɑːnɪd tə ɡet mɔːr/",
+   "pos": "표현",
+   "ko": "더 사고 싶었어",
+   "ex": [
+    "They were so good I wanted to get more.",
+    "너무 맛있어서 더 사고 싶었어."
+   ],
+   "find": "wanted to get",
+   "i": 8,
+   "a": "a0bc7780a48d.m4a",
+   "xa": "97519fc95984.m4a",
+   "ab": "c3ad0ac2e480.m4a",
+   "xab": "426ecc7c8326.m4a"
+  },
+  {
+   "w": "wanted",
+   "ipa": "/ˈwɑːnɪd/",
+   "pos": "동사",
+   "ko": "원했다 ('워니드'처럼 발음)",
+   "ex": [
+    "I wanted to call you.",
+    "너한테 전화하고 싶었어."
+   ],
+   "i": 8,
+   "a": "76807ce9c223.m4a",
+   "xa": "dd0a4a7ef041.m4a",
+   "ab": "6f594d8b13b9.m4a",
+   "xab": "4814c356b9e6.m4a"
+  },
+  {
+   "w": "center",
+   "ipa": "/ˈsenər/",
+   "pos": "명사",
+   "ko": "중심 ('세너'처럼 T를 빼서 발음)",
+   "ex": [
+    "Meet me at the center of town.",
+    "시내 중심에서 만나."
+   ],
+   "i": 10,
+   "a": "b952c903c7c6.m4a",
+   "xa": "5c3b15a5a7de.m4a",
+   "ab": "b2d55feda883.m4a",
+   "xab": "b2c40652b1f0.m4a"
+  },
+  {
+   "w": "interview",
+   "ipa": "/ˈɪnərvjuː/",
+   "pos": "명사",
+   "ko": "면접 ('이너뷰'처럼 발음)",
+   "ex": [
+    "I have a job interview tomorrow.",
+    "내일 면접이 있어요."
+   ],
+   "i": 11,
+   "a": "282daf48928b.m4a",
+   "xa": "140add367e8d.m4a",
+   "ab": "e2b666af7d07.m4a",
+   "xab": "3d6caa409c28.m4a"
+  },
+  {
+   "w": "I thought to myself",
+   "ipa": "/aɪ θɔːt tə maɪˈself/",
+   "pos": "표현",
+   "ko": "속으로 생각했어",
+   "ex": [
+    "I thought to myself, 'This is a bad idea.'",
+    "속으로 '이건 별로야'라고 생각했어."
+   ],
+   "find": "thought to myself",
+   "i": 15,
+   "a": "7878c1260a1d.m4a",
+   "xa": "fbb959e84432.m4a",
+   "ab": "32465e84e147.m4a",
+   "xab": "4f17874d718a.m4a"
+  }
+ ]
+}

@@ -1,0 +1,173 @@
+{
+ "videoId": "-stGMAQTibc",
+ "words": [
+  {
+   "w": "ramen",
+   "ipa": "/ˈrɑːmən/",
+   "pos": "명사",
+   "ko": "라면",
+   "ex": [
+    "I love making ramen noodles.",
+    "라면 만드는 걸 정말 좋아해요."
+   ],
+   "i": 0,
+   "a": "ec5e460749d7.m4a",
+   "xa": "99e4bd6a0b5d.m4a",
+   "ab": "42cda12a639d.m4a",
+   "xab": "8392d9f68474.m4a"
+  },
+  {
+   "w": "gross",
+   "ipa": "/ɡroʊs/",
+   "pos": "형용사",
+   "ko": "역겨운, 별로인",
+   "ex": [
+    "She thought that was sort of gross.",
+    "그녀는 그게 좀 별로라고 생각했어요."
+   ],
+   "i": 1,
+   "a": "aaca8c4be753.m4a",
+   "xa": "2a41d1cf17f7.m4a",
+   "ab": "6819bbdc8da0.m4a",
+   "xab": "f567acc01a87.m4a"
+  },
+  {
+   "w": "It's got to be ...",
+   "ipa": "/ɪts ˈɡɑːrə bi/",
+   "pos": "표현",
+   "ko": "~여야 해(It has got to be)",
+   "ex": [
+    "It's got to be kind of big.",
+    "좀 커야 해."
+   ],
+   "find": "got to be",
+   "i": 9,
+   "a": "867a5db4a36a.m4a",
+   "xa": "052faa258730.m4a",
+   "ab": "1973750c8930.m4a",
+   "xab": "6906620b9b73.m4a"
+  },
+  {
+   "w": "chop",
+   "ipa": "/tʃɑːp/",
+   "pos": "동사",
+   "ko": "썰다, 다지다",
+   "ex": [
+    "I'm going to chop up my mushrooms.",
+    "버섯을 썰게요."
+   ],
+   "find": "chop(ped)?",
+   "i": 16,
+   "a": "329653c3a49c.m4a",
+   "xa": "4894f80f9670.m4a",
+   "ab": "b409e085d4a6.m4a",
+   "xab": "4c5739d85134.m4a"
+  },
+  {
+   "w": "garnish",
+   "ipa": "/ˈɡɑːrnɪʃ/",
+   "pos": "동사",
+   "ko": "(요리를) 장식하다",
+   "ex": [
+    "Garnish with a little cilantro.",
+    "고수를 조금 올려 장식하세요."
+   ],
+   "i": 16,
+   "a": "37ce99f66a56.m4a",
+   "xa": "d4fc6ef1225f.m4a",
+   "ab": "05962c0fec7f.m4a",
+   "xab": "8ea8acde9d5c.m4a"
+  },
+  {
+   "w": "on the diagonal",
+   "ipa": "/ɑːn ðə daɪˈæɡənəl/",
+   "pos": "숙어",
+   "ko": "비스듬히, 사선으로",
+   "ex": [
+    "Cut the carrots on the diagonal.",
+    "당근을 비스듬히 써세요."
+   ],
+   "i": 22,
+   "a": "b2e7b275340a.m4a",
+   "xa": "a6b87f463525.m4a",
+   "ab": "fc82b5ca804d.m4a",
+   "xab": "f166e6167b7a.m4a"
+  },
+  {
+   "w": "supplement",
+   "ipa": "/ˈsʌplɪment/",
+   "pos": "동사",
+   "ko": "보충하다",
+   "ex": [
+    "I supplement the soup with fish sauce.",
+    "국물에 액젓을 더해요."
+   ],
+   "i": 34,
+   "a": "b15ee1da5db5.m4a",
+   "xa": "bcedbf09f05c.m4a",
+   "ab": "ea63571ca145.m4a",
+   "xab": "d7c13f7e944c.m4a"
+  },
+  {
+   "w": "Can you see?",
+   "ipa": "/kən jə siː/",
+   "pos": "표현",
+   "ko": "보여?",
+   "ex": [
+    "Can you see the egg in there?",
+    "거기 달걀 보여?"
+   ],
+   "find": "can you see",
+   "i": 44,
+   "a": "e8a2bb8bc365.m4a",
+   "xa": "c2be9c3c896b.m4a",
+   "ab": "d887f43fd036.m4a",
+   "xab": "17d4c12af2d3.m4a"
+  },
+  {
+   "w": "runny yolk",
+   "ipa": "/ˈrʌni joʊk/",
+   "pos": "명사",
+   "ko": "흐르는 노른자(반숙)",
+   "ex": [
+    "I like eggs with a runny yolk.",
+    "저는 노른자가 흐르는 달걀이 좋아요."
+   ],
+   "i": 49,
+   "a": "a8883a37aca2.m4a",
+   "xa": "583132a17df2.m4a",
+   "ab": "1003a07b1554.m4a",
+   "xab": "e9bf38af1ebb.m4a"
+  },
+  {
+   "w": "I'm obsessed with",
+   "ipa": "/aɪm əbˈsest wɪð/",
+   "pos": "표현",
+   "ko": "~에 푹 빠져 있어",
+   "ex": [
+    "I'm obsessed with noodles right now.",
+    "요즘 면에 푹 빠져 있어요."
+   ],
+   "find": "obsessed with",
+   "i": 55,
+   "a": "e3135c85c3c9.m4a",
+   "xa": "9fb124cd866b.m4a",
+   "ab": "6e3206c737ae.m4a",
+   "xab": "037ee7f7b4c7.m4a"
+  },
+  {
+   "w": "Stay tuned.",
+   "ipa": "/steɪ tuːnd/",
+   "pos": "표현",
+   "ko": "채널 고정하세요, 기대하세요",
+   "ex": [
+    "Stay tuned for more videos.",
+    "다음 영상도 기대해 주세요."
+   ],
+   "a": "0a59cbd322e1.m4a",
+   "xa": "eeccc511e5c2.m4a",
+   "ab": "986135dae9d1.m4a",
+   "xab": "204af1869426.m4a"
+  }
+ ]
+}

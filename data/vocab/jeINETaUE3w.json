@@ -1,0 +1,193 @@
+{
+ "videoId": "jeINETaUE3w",
+ "words": [
+  {
+   "w": "introvert",
+   "ipa": "/ˈɪntrəvɜːrt/",
+   "pos": "명사",
+   "ko": "내향적인 사람",
+   "ex": [
+    "Even if you're an introvert, you have to talk to strangers.",
+    "내향적인 사람이라도 낯선 사람과 말해야 할 때가 있어요."
+   ],
+   "i": 0,
+   "a": "dd4c44c79203.m4a",
+   "xa": "11a217745ad4.m4a",
+   "ab": "b101c0d78cc4.m4a",
+   "xab": "e2cc44c909f3.m4a"
+  },
+  {
+   "w": "I think you're in my seat.",
+   "ipa": "/aɪ θɪŋk jʊr ɪn maɪ siːt/",
+   "pos": "표현",
+   "ko": "제 자리에 앉으신 것 같아요",
+   "ex": [
+    "Excuse me, I think you're in my seat.",
+    "실례합니다, 제 자리에 앉으신 것 같아요."
+   ],
+   "find": "in my seat",
+   "i": 0,
+   "a": "96065e93b5b4.m4a",
+   "xa": "26bdb4059480.m4a",
+   "ab": "e504cca6a1ea.m4a",
+   "xab": "6d6995495d71.m4a"
+  },
+  {
+   "w": "approach",
+   "ipa": "/əˈproʊtʃ/",
+   "pos": "동사",
+   "ko": "다가가다, 말을 걸다",
+   "ex": [
+    "You might need to approach a stranger.",
+    "낯선 사람에게 말을 걸어야 할 수도 있어요."
+   ],
+   "i": 1,
+   "a": "54693b788d56.m4a",
+   "xa": "a9203ca6b0fc.m4a",
+   "ab": "3395c0a336de.m4a",
+   "xab": "2129a2c789cd.m4a"
+  },
+  {
+   "w": "awkward",
+   "ipa": "/ˈɔːkwərd/",
+   "pos": "형용사",
+   "ko": "어색한",
+   "ex": [
+    "That awkward moment when someone is in your seat.",
+    "누가 내 자리에 앉아 있는 그 어색한 순간."
+   ],
+   "i": 3,
+   "a": "3f6d5fdf6ed9.m4a",
+   "xa": "359cc09dce61.m4a",
+   "ab": "13c4fd774530.m4a",
+   "xab": "4d80c4729f33.m4a"
+  },
+  {
+   "w": "settle in",
+   "ipa": "/ˈsetəl ɪn/",
+   "pos": "동사구",
+   "ko": "자리 잡다, 짐을 풀고 편히 있다",
+   "ex": [
+    "You're already settled in.",
+    "이미 자리 잡으셨잖아요."
+   ],
+   "find": "settled? in",
+   "i": 5,
+   "a": "47a3681455c9.m4a",
+   "xa": "5df70175329a.m4a",
+   "ab": "fc27b674d64b.m4a",
+   "xab": "f208519ce390.m4a"
+  },
+  {
+   "w": "It's not a problem.",
+   "ipa": "/ɪts nɑːt ə ˈprɑːbləm/",
+   "pos": "표현",
+   "ko": "괜찮아요, 문제없어요",
+   "ex": [
+    "Sorry! — It's not a problem.",
+    "죄송해요! — 괜찮아요."
+   ],
+   "find": "not a problem",
+   "i": 5,
+   "a": "932bf6851eb0.m4a",
+   "xa": "9c45c2e27a11.m4a",
+   "ab": "2585faa8ed32.m4a",
+   "xab": "cdfa419b4edf.m4a"
+  },
+  {
+   "w": "It's all the same to me.",
+   "ipa": "/ɪts ɔːl ðə seɪm tə miː/",
+   "pos": "표현",
+   "ko": "저는 어느 쪽이든 상관없어요",
+   "ex": [
+    "Window or aisle? It's all the same to me.",
+    "창가든 통로든 상관없어요."
+   ],
+   "find": "all the same to me",
+   "i": 6,
+   "a": "0aadab7ea5a6.m4a",
+   "xa": "b11dfa45d0e8.m4a",
+   "ab": "64c9ad149bcf.m4a",
+   "xab": "90b1fd0afff8.m4a"
+  },
+  {
+   "w": "Sorry about that.",
+   "ipa": "/ˈsɑːri əˈbaʊt ðæt/",
+   "pos": "표현",
+   "ko": "그 일은 죄송해요",
+   "ex": [
+    "Okay, thank you. Sorry about that.",
+    "네, 고마워요. 죄송했어요."
+   ],
+   "find": "sorry about that",
+   "i": 6,
+   "a": "e3f0d4590dee.m4a",
+   "xa": "92eba96afe90.m4a",
+   "ab": "53e9aee355cd.m4a",
+   "xab": "16870ea7d867.m4a"
+  },
+  {
+   "w": "get mixed up",
+   "ipa": "/ɡet mɪkst ʌp/",
+   "pos": "동사구",
+   "ko": "헷갈리다",
+   "ex": [
+    "The gate was D7 and I got mixed up.",
+    "게이트가 D7이라 헷갈렸어요."
+   ],
+   "find": "got mixed up",
+   "i": 8,
+   "a": "4b7ac2079992.m4a",
+   "xa": "fc037d341911.m4a",
+   "ab": "4f7a141e574b.m4a",
+   "xab": "2d3b25007629.m4a"
+  },
+  {
+   "w": "Excuse me",
+   "ipa": "/ɪkˈskjuːz miː/",
+   "pos": "표현",
+   "ko": "실례합니다(주의를 끌 때)",
+   "ex": [
+    "Excuse me, I missed my flight.",
+    "실례합니다, 비행기를 놓쳤어요."
+   ],
+   "find": "excuse me",
+   "i": 10,
+   "a": "0132d31b4099.m4a",
+   "xa": "bd27913c3290.m4a",
+   "ab": "1f880ffdf28e.m4a",
+   "xab": "7894a50aa036.m4a"
+  },
+  {
+   "w": "hassle",
+   "ipa": "/ˈhæsəl/",
+   "pos": "명사",
+   "ko": "번거로운 일",
+   "ex": [
+    "It would be a hassle to move.",
+    "옮기려면 번거로울 거예요."
+   ],
+   "i": 13,
+   "a": "e6b96acde1e8.m4a",
+   "xa": "15c422638162.m4a",
+   "ab": "80b6c70d9c86.m4a",
+   "xab": "e9c4df89c272.m4a"
+  },
+  {
+   "w": "miss a flight",
+   "ipa": "/mɪs ə flaɪt/",
+   "pos": "동사구",
+   "ko": "비행기를 놓치다",
+   "ex": [
+    "I missed my connecting flight.",
+    "연결 비행기를 놓쳤어요."
+   ],
+   "find": "missed",
+   "i": 18,
+   "a": "d630fa6fa84e.m4a",
+   "xa": "8a1178863bde.m4a",
+   "ab": "50677bdda331.m4a",
+   "xab": "1b2275a1a634.m4a"
+  }
+ ]
+}

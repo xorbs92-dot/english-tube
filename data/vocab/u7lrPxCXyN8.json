@@ -1,0 +1,114 @@
+{
+ "videoId": "u7lrPxCXyN8",
+ "words": [
+  {
+   "w": "relaxed",
+   "ipa": "/rɪˈlækst/",
+   "pos": "형용사",
+   "ko": "편안한, 힘을 뺀",
+   "ex": [
+    "Keep your tongue relaxed.",
+    "혀에 힘을 빼세요."
+   ],
+   "i": 3,
+   "a": "4ea5ff9d7d0e.m4a",
+   "xa": "85dbf62cd031.m4a",
+   "ab": "c23178980cd5.m4a",
+   "xab": "78c4c81299a6.m4a"
+  },
+  {
+   "w": "The movie that I saw was boring.",
+   "ipa": "/ðə ˈmuːvi ðæt aɪ sɔː wəz ˈbɔːrɪŋ/",
+   "pos": "표현",
+   "ko": "내가 본 영화는 지루했어",
+   "ex": [
+    "The movie that I saw was boring, so I left early.",
+    "본 영화가 지루해서 일찍 나왔어."
+   ],
+   "find": "movie that I saw",
+   "i": 7,
+   "a": "f8d9085c27ea.m4a",
+   "xa": "317ebf918ad9.m4a",
+   "ab": "c269adf095f1.m4a",
+   "xab": "d00936996fd8.m4a"
+  },
+  {
+   "w": "We thought that we could be there.",
+   "ipa": "/wiː θɔːt ðæt wiː kʊd bi ðer/",
+   "pos": "표현",
+   "ko": "우리가 갈 수 있을 줄 알았어",
+   "ex": [
+    "Sorry, we thought that we could be there.",
+    "미안, 우리가 갈 수 있을 줄 알았어."
+   ],
+   "find": "thought that we could",
+   "i": 8,
+   "a": "ce2c1b56635b.m4a",
+   "xa": "07816b0978c3.m4a",
+   "ab": "b18df2224a85.m4a",
+   "xab": "ac47e362d2d2.m4a"
+  },
+  {
+   "w": "I know that you're disappointed.",
+   "ipa": "/aɪ noʊ ðæt jʊr ˌdɪsəˈpɔɪntɪd/",
+   "pos": "표현",
+   "ko": "실망한 거 알아",
+   "ex": [
+    "I know that you're disappointed, but we'll try again.",
+    "실망한 거 알지만 다시 해 보자."
+   ],
+   "find": "know that you're disappointed",
+   "i": 9,
+   "a": "215ba21784e5.m4a",
+   "xa": "e8f3842658eb.m4a",
+   "ab": "98716c2541e1.m4a",
+   "xab": "2e552a8d6df4.m4a"
+  },
+  {
+   "w": "It wasn't that easy.",
+   "ipa": "/ɪt ˈwʌzənt ðæt ˈiːzi/",
+   "pos": "표현",
+   "ko": "그렇게 쉽진 않았어",
+   "ex": [
+    "It looked simple, but it wasn't that easy.",
+    "간단해 보였지만 그렇게 쉽진 않았어."
+   ],
+   "find": "wasn't that easy",
+   "i": 13,
+   "a": "4f50e39609f2.m4a",
+   "xa": "98a5a63a1bd1.m4a",
+   "ab": "736dc35ff8f6.m4a",
+   "xab": "8c89bd48db8a.m4a"
+  },
+  {
+   "w": "adverb",
+   "ipa": "/ˈædvɜːrb/",
+   "pos": "명사",
+   "ko": "부사",
+   "ex": [
+    "'Quickly' is an adverb.",
+    "'Quickly'는 부사예요."
+   ],
+   "i": 14,
+   "a": "aad82934cd1c.m4a",
+   "xa": "1d12c2a8d6ba.m4a",
+   "ab": "1c60cea274ba.m4a",
+   "xab": "31f49100d971.m4a"
+  },
+  {
+   "w": "contrast",
+   "ipa": "/ˈkɑːntræst/",
+   "pos": "명사",
+   "ko": "대비",
+   "ex": [
+    "Reductions create a nice rhythmic contrast.",
+    "약화는 멋진 리듬 대비를 만들어요."
+   ],
+   "i": 15,
+   "a": "0b6f979d7935.m4a",
+   "xa": "f674be6dcd2e.m4a",
+   "ab": "0ec524b6b049.m4a",
+   "xab": "7d2a29b1f27f.m4a"
+  }
+ ]
+}

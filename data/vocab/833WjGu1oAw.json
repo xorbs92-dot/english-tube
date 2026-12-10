@@ -1,0 +1,116 @@
+{
+ "videoId": "833WjGu1oAw",
+ "words": [
+  {
+   "w": "What did you say?",
+   "ipa": "/wʌt dɪd jə seɪ/",
+   "pos": "표현",
+   "ko": "뭐라고 했어?",
+   "ex": [
+    "Sorry, what did you say?",
+    "미안, 뭐라고 했어?"
+   ],
+   "find": "what did you say",
+   "i": 2,
+   "a": "52ce0658d0e8.m4a",
+   "xa": "9aecb84b8814.m4a",
+   "ab": "a06372746c07.m4a",
+   "xab": "b6a30b0da0e7.m4a"
+  },
+  {
+   "w": "get out of the way",
+   "ipa": "/ɡet aʊt əv ðə weɪ/",
+   "pos": "숙어",
+   "ko": "(빨리) 처리해 치우다, 비키다",
+   "ex": [
+    "Let's get the hard part out of the way first.",
+    "어려운 것부터 먼저 해치우자."
+   ],
+   "find": "out of the way",
+   "i": 31,
+   "a": "482915fae2b1.m4a",
+   "xa": "83fa5097a590.m4a",
+   "ab": "a1b43ca730f6.m4a",
+   "xab": "84614ca8a23d.m4a"
+  },
+  {
+   "w": "consistent",
+   "ipa": "/kənˈsɪstənt/",
+   "pos": "형용사",
+   "ko": "일관된",
+   "ex": [
+    "It's a very consistent reduction.",
+    "아주 일관된 약화예요."
+   ],
+   "i": 41,
+   "a": "59c32485308c.m4a",
+   "xa": "b6cf71818afc.m4a",
+   "ab": "a604b0d7a3c5.m4a",
+   "xab": "6065eab93232.m4a"
+  },
+  {
+   "w": "evolve",
+   "ipa": "/ɪˈvɑːlv/",
+   "pos": "동사",
+   "ko": "발전하다, 굳어지다",
+   "ex": [
+    "I'm not sure why that evolved.",
+    "왜 그렇게 굳어졌는지 모르겠어요."
+   ],
+   "find": "evolved",
+   "i": 41,
+   "a": "76a1ed1c8941.m4a",
+   "xa": "349ea22d7194.m4a",
+   "ab": "3b35b0f95aba.m4a",
+   "xab": "6ceba918dde9.m4a"
+  },
+  {
+   "w": "What did you do?",
+   "ipa": "/wʌt dɪd jə duː/",
+   "pos": "표현",
+   "ko": "뭐 했어?",
+   "ex": [
+    "What did you do at the weekend?",
+    "주말에 뭐 했어?"
+   ],
+   "find": "what did you do",
+   "i": 46,
+   "a": "b80071dde160.m4a",
+   "xa": "d3f5a6bdd0b6.m4a",
+   "ab": "c98e8b2915fd.m4a",
+   "xab": "fdc8759091b2.m4a"
+  },
+  {
+   "w": "What did they want?",
+   "ipa": "/wʌt dɪd ðeɪ wɑːnt/",
+   "pos": "표현",
+   "ko": "그들이 뭘 원했어?",
+   "ex": [
+    "They called you? What did they want?",
+    "그들이 전화했어? 뭘 원했대?"
+   ],
+   "find": "what did they want",
+   "i": 55,
+   "a": "eb3af3241f60.m4a",
+   "xa": "be76980d6102.m4a",
+   "ab": "3f668bdf5838.m4a",
+   "xab": "2c29f018c56b.m4a"
+  },
+  {
+   "w": "What did he need?",
+   "ipa": "/wʌt dɪd hiː niːd/",
+   "pos": "표현",
+   "ko": "그가 뭐가 필요했대?",
+   "ex": [
+    "Your brother came by? What did he need?",
+    "형이 왔었어? 뭐가 필요했대?"
+   ],
+   "find": "what did he need",
+   "i": 56,
+   "a": "359bb135e723.m4a",
+   "xa": "9845724c528b.m4a",
+   "ab": "9885df257e10.m4a",
+   "xab": "19f4b5c01770.m4a"
+  }
+ ]
+}

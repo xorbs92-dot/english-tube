@@ -1,0 +1,188 @@
+{
+ "videoId": "CVaUG9aUHlc",
+ "words": [
+  {
+   "w": "hang out",
+   "ipa": "/hæŋ aʊt/",
+   "pos": "동사구",
+   "ko": "같이 시간을 보내다",
+   "ex": [
+    "Let's hang out, just you and me.",
+    "우리 둘이 같이 놀아요."
+   ],
+   "find": "hang out",
+   "i": 0,
+   "a": "0688e2d7a68f.m4a",
+   "xa": "1b9746b7c917.m4a",
+   "ab": "1d2c092705f3.m4a",
+   "xab": "dd0cecce8e4e.m4a"
+  },
+  {
+   "w": "get in",
+   "ipa": "/ɡet ɪn/",
+   "pos": "동사구",
+   "ko": "도착하다",
+   "ex": [
+    "I got in kind of late last night.",
+    "어젯밤에 좀 늦게 도착했어요."
+   ],
+   "find": "got in",
+   "i": 1,
+   "a": "bb26b82221a5.m4a",
+   "xa": "259ab4b2d7dd.m4a",
+   "ab": "ae5e3669a43b.m4a",
+   "xab": "690729eb863c.m4a"
+  },
+  {
+   "w": "check in",
+   "ipa": "/tʃek ɪn/",
+   "pos": "동사구",
+   "ko": "체크인하다",
+   "ex": [
+    "I got myself checked in.",
+    "체크인했어요."
+   ],
+   "find": "checked in",
+   "i": 1,
+   "a": "f5972fa7080d.m4a",
+   "xa": "85f8240cc68e.m4a",
+   "ab": "1238d688c6f6.m4a",
+   "xab": "c8b599c6f60e.m4a"
+  },
+  {
+   "w": "room service",
+   "ipa": "/ruːm ˈsɜːrvɪs/",
+   "pos": "명사",
+   "ko": "룸서비스",
+   "ex": [
+    "Is there a menu for room service?",
+    "룸서비스 메뉴가 있나요?"
+   ],
+   "i": 2,
+   "a": "3015fbaffe3e.m4a",
+   "xa": "78ac6387bc22.m4a",
+   "ab": "8acc8ff1b6c7.m4a",
+   "xab": "18082dd024dd.m4a"
+  },
+  {
+   "w": "gym",
+   "ipa": "/dʒɪm/",
+   "pos": "명사",
+   "ko": "헬스장",
+   "ex": [
+    "What floor is the gym?",
+    "헬스장은 몇 층이에요?"
+   ],
+   "i": 3,
+   "a": "96edbac5efaa.m4a",
+   "xa": "69b752f9056a.m4a",
+   "ab": "0fd12a53ca5b.m4a",
+   "xab": "ab40e633cf6c.m4a"
+  },
+  {
+   "w": "iconic",
+   "ipa": "/aɪˈkɑːnɪk/",
+   "pos": "형용사",
+   "ko": "상징적인",
+   "ex": [
+    "The Empire State Building is iconic.",
+    "엠파이어 스테이트 빌딩은 상징적이에요."
+   ],
+   "i": 7,
+   "a": "2d4779a3be71.m4a",
+   "xa": "57bf6d4c77d3.m4a",
+   "ab": "4567b8259c49.m4a",
+   "xab": "05a1ddb31093.m4a"
+  },
+  {
+   "w": "icon",
+   "ipa": "/ˈaɪkɑːn/",
+   "pos": "명사",
+   "ko": "아이콘, 상징적 인물",
+   "ex": [
+    "That woman is an icon.",
+    "그 여자는 아이콘이에요."
+   ],
+   "i": 7,
+   "a": "399b2443ad92.m4a",
+   "xa": "1d2c783d52d4.m4a",
+   "ab": "a6ab6ce9e0e7.m4a",
+   "xab": "21a646902da3.m4a"
+  },
+  {
+   "w": "ubiquitous",
+   "ipa": "/juːˈbɪkwɪtəs/",
+   "pos": "형용사",
+   "ko": "어디에나 있는",
+   "ex": [
+    "Yellow taxis are ubiquitous in New York.",
+    "뉴욕엔 노란 택시가 어디에나 있어요."
+   ],
+   "i": 8,
+   "a": "e89356d7f45e.m4a",
+   "xa": "9446aca74d48.m4a",
+   "ab": "41e42e2bc843.m4a",
+   "xab": "76f64c3f280a.m4a"
+  },
+  {
+   "w": "veneration",
+   "ipa": "/ˌvenəˈreɪʃən/",
+   "pos": "명사",
+   "ko": "숭배, 존경",
+   "ex": [
+    "Worthy of veneration.",
+    "존경받을 만한."
+   ],
+   "i": 9,
+   "a": "45d9d2d8a84f.m4a",
+   "xa": "3186936c6cd9.m4a",
+   "ab": "3cf46c798e30.m4a",
+   "xab": "ab8affa7fa1d.m4a"
+  },
+  {
+   "w": "field",
+   "ipa": "/fiːld/",
+   "pos": "명사",
+   "ko": "분야",
+   "ex": [
+    "Who is an icon in your field?",
+    "당신 분야의 아이콘은 누구예요?"
+   ],
+   "i": 11,
+   "a": "76a433d2afa3.m4a",
+   "xa": "28aab43e34c9.m4a",
+   "ab": "d9d28831d89e.m4a",
+   "xab": "4f6750e6974b.m4a"
+  },
+  {
+   "w": "commanding",
+   "ipa": "/kəˈmændɪŋ/",
+   "pos": "형용사",
+   "ko": "위엄 있는, 압도적인",
+   "ex": [
+    "She's so commanding, so powerful.",
+    "정말 위엄 있고 강렬해요."
+   ],
+   "i": 12,
+   "a": "118a53275cba.m4a",
+   "xa": "aa41bae7353c.m4a",
+   "ab": "681ac4bebed4.m4a",
+   "xab": "0e4de33fbb0d.m4a"
+  },
+  {
+   "w": "skyline",
+   "ipa": "/ˈskaɪlaɪn/",
+   "pos": "명사",
+   "ko": "(도시의) 스카이라인",
+   "ex": [
+    "Water towers in the New York skyline.",
+    "뉴욕 스카이라인의 물탱크들."
+   ],
+   "i": 13,
+   "a": "45336cb54590.m4a",
+   "xa": "5db2e8719003.m4a",
+   "ab": "08c4328a868a.m4a",
+   "xab": "5efa4c69dbbf.m4a"
+  }
+ ]
+}

@@ -1,0 +1,157 @@
+{
+ "videoId": "YnQGO0b4Hv0",
+ "words": [
+  {
+   "w": "facts",
+   "ipa": "/fækts/",
+   "pos": "감탄(속어)",
+   "ko": "인정, 팩트야, 맞아",
+   "ex": [
+    "That's a dope sweater. — Facts.",
+    "그 스웨터 멋지다. — 인정."
+   ],
+   "i": 0,
+   "a": "76ed87ef39b0.m4a",
+   "xa": "8ba56e9a0fd0.m4a",
+   "ab": "d589f5eacbef.m4a",
+   "xab": "8bea7a85281a.m4a"
+  },
+  {
+   "w": "slang",
+   "ipa": "/slæŋ/",
+   "pos": "명사",
+   "ko": "속어",
+   "ex": [
+    "Today we're learning two slang terms.",
+    "오늘은 속어 두 개를 배워요."
+   ],
+   "i": 1,
+   "a": "a1bb8cfe1f38.m4a",
+   "xa": "74240df6f721.m4a",
+   "ab": "d3b42ddbdabc.m4a",
+   "xab": "ca9f28e0c0ec.m4a"
+  },
+  {
+   "w": "fam",
+   "ipa": "/fæm/",
+   "pos": "명사(속어)",
+   "ko": "가족 같은 친구들, 내 사람들",
+   "ex": [
+    "Hey fam! What are you doing tonight?",
+    "얘들아! 오늘 밤 뭐 해?"
+   ],
+   "i": 2,
+   "a": "b68549cbcdf5.m4a",
+   "xa": "fa89b534a6ba.m4a",
+   "ab": "9503cb3c9838.m4a",
+   "xab": "36b035e4b039.m4a"
+  },
+  {
+   "w": "consonant cluster",
+   "ipa": "/ˈkɑːnsənənt ˈklʌstər/",
+   "pos": "명사",
+   "ko": "자음군",
+   "ex": [
+    "'CTS' in 'facts' is a consonant cluster.",
+    "'facts'의 'cts'는 자음군이에요."
+   ],
+   "find": "consonant clusters?",
+   "i": 2,
+   "a": "1951fd7a5566.m4a",
+   "xa": "9f34d591721c.m4a",
+   "ab": "bb057f45fab8.m4a",
+   "xab": "e2ba503f570b.m4a"
+  },
+  {
+   "w": "stick with",
+   "ipa": "/stɪk wɪð/",
+   "pos": "동사구",
+   "ko": "~을 고수하다",
+   "ex": [
+    "Stick with just two syllables.",
+    "그냥 두 음절로 말하세요."
+   ],
+   "find": "stick with",
+   "i": 18,
+   "a": "328e383895fc.m4a",
+   "xa": "359ea5d8a50a.m4a",
+   "ab": "83292667d849.m4a",
+   "xab": "869983b70892.m4a"
+  },
+  {
+   "w": "affirmative",
+   "ipa": "/əˈfɜːrmətɪv/",
+   "pos": "형용사",
+   "ko": "긍정의, 동의하는",
+   "ex": [
+    "It's used as an affirmative response.",
+    "긍정의 대답으로 쓰여요."
+   ],
+   "i": 26,
+   "a": "475287aa19d1.m4a",
+   "xa": "f39401edc0b7.m4a",
+   "ab": "8b3978b2d395.m4a",
+   "xab": "8ee923b3f7e6.m4a"
+  },
+  {
+   "w": "dope",
+   "ipa": "/doʊp/",
+   "pos": "형용사(속어)",
+   "ko": "멋진, 끝내주는",
+   "ex": [
+    "That's a dope sweater.",
+    "그 스웨터 멋지다."
+   ],
+   "i": 27,
+   "a": "dae37a14cd11.m4a",
+   "xa": "691bf17d9907.m4a",
+   "ab": "e99f607025ff.m4a",
+   "xab": "4c1dce71446a.m4a"
+  },
+  {
+   "w": "definitive",
+   "ipa": "/dɪˈfɪnətɪv/",
+   "pos": "형용사",
+   "ko": "단정적인, 확정적인",
+   "ex": [
+    "It's used to be definitive.",
+    "단정적으로 말할 때 써요."
+   ],
+   "i": 31,
+   "a": "3ebbbff52e85.m4a",
+   "xa": "a05d76b91aba.m4a",
+   "ab": "1f6f1a5d4e4a.m4a",
+   "xab": "55a8d01d7c44.m4a"
+  },
+  {
+   "w": "defiance",
+   "ipa": "/dɪˈfaɪəns/",
+   "pos": "명사",
+   "ko": "반항, 맞섬",
+   "ex": [
+    "It can also show defiance.",
+    "반항을 나타낼 수도 있어요."
+   ],
+   "i": 33,
+   "a": "f59a053ba70c.m4a",
+   "xa": "d4354bd53ab0.m4a",
+   "ab": "fdb9283473a7.m4a",
+   "xab": "e102df4c5c73.m4a"
+  },
+  {
+   "w": "nuance",
+   "ipa": "/ˈnuːɑːns/",
+   "pos": "명사",
+   "ko": "미묘한 차이, 뉘앙스",
+   "ex": [
+    "Build nuance in your understanding.",
+    "뉘앙스를 익혀 보세요."
+   ],
+   "i": 38,
+   "a": "f993159d86af.m4a",
+   "xa": "3a6d4917b93a.m4a",
+   "ab": "7ad02677f1d7.m4a",
+   "xab": "edaf38160e29.m4a"
+  }
+ ]
+}

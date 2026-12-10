@@ -1,0 +1,284 @@
+{
+ "videoId": "XzjRsCTDn30",
+ "words": [
+  {
+   "w": "Don't sleep on",
+   "ipa": "/doʊnt sliːp ɑːn/",
+   "pos": "숙어(속어)",
+   "ko": "~을 얕보지 마",
+   "ex": [
+    "Don't sleep on this movie. It's great.",
+    "이 영화 얕보지 마. 정말 좋아."
+   ],
+   "find": "don.t sleep on",
+   "i": 0,
+   "a": "0dc0e729cc38.m4a",
+   "xa": "d13d68c66169.m4a",
+   "ab": "70bff8a4bd9a.m4a",
+   "xab": "e63d1b8e2965.m4a"
+  },
+  {
+   "w": "underestimate",
+   "ipa": "/ˌʌndərˈestɪmeɪt/",
+   "pos": "동사",
+   "ko": "과소평가하다",
+   "ex": [
+    "Don't underestimate how good it is.",
+    "얼마나 좋은지 과소평가하지 마."
+   ],
+   "i": 2,
+   "a": "6c4dbfaf2455.m4a",
+   "xa": "fdeb73ca4031.m4a",
+   "ab": "ab424f32f4b1.m4a",
+   "xab": "95db38df6a21.m4a"
+  },
+  {
+   "w": "in my bag",
+   "ipa": "/ɪn maɪ bæɡ/",
+   "pos": "숙어(속어)",
+   "ko": "① 우울한 ② 완전히 몰입한",
+   "ex": [
+    "I just got dumped. I'm in my bag.",
+    "방금 차였어. 우울해."
+   ],
+   "find": "in my bag",
+   "i": 15,
+   "a": "f4ba38f595c6.m4a",
+   "xa": "376147cd5477.m4a",
+   "ab": "4ac105210c8a.m4a",
+   "xab": "f6e807d4bec3.m4a"
+  },
+  {
+   "w": "get dumped",
+   "ipa": "/ɡet dʌmpt/",
+   "pos": "동사구",
+   "ko": "(연인에게) 차이다",
+   "ex": [
+    "I just got dumped.",
+    "방금 차였어."
+   ],
+   "find": "got dumped",
+   "i": 23,
+   "a": "579028f1ca13.m4a",
+   "xa": "e6fe5928d577.m4a",
+   "ab": "d09f7fbeee78.m4a",
+   "xab": "3be7d9da499e.m4a"
+  },
+  {
+   "w": "bummed out",
+   "ipa": "/bʌmd aʊt/",
+   "pos": "형용사",
+   "ko": "실망한, 우울한",
+   "ex": [
+    "Sad, bummed out, not a good thing.",
+    "슬프고 우울한, 좋지 않은 거예요."
+   ],
+   "find": "bummed out",
+   "i": 23,
+   "a": "ab0d149e1df8.m4a",
+   "xa": "1f7d1731618e.m4a",
+   "ab": "0cb15b790435.m4a",
+   "xab": "c7887af94ca7.m4a"
+  },
+  {
+   "w": "in the zone",
+   "ipa": "/ɪn ðə zoʊn/",
+   "pos": "숙어",
+   "ko": "완전히 몰입한",
+   "ex": [
+    "Are you feeling nice? In the zone?",
+    "기분 좋아? 몰입했어?"
+   ],
+   "i": 27,
+   "a": "9cff4bb9b25e.m4a",
+   "xa": "719e16da8913.m4a",
+   "ab": "153544024e7c.m4a",
+   "xab": "eb77148befd6.m4a"
+  },
+  {
+   "w": "gas up",
+   "ipa": "/ɡæs ʌp/",
+   "pos": "동사구(속어)",
+   "ko": "칭찬해 띄워 주다",
+   "ex": [
+    "Gas her up, y'all!",
+    "다들 그녀 좀 칭찬해 줘!"
+   ],
+   "find": "gas (me |her |you )?up",
+   "i": 31,
+   "a": "eb09a39e3fa0.m4a",
+   "xa": "45305087db06.m4a",
+   "ab": "07b800fc1487.m4a",
+   "xab": "819dc160aadd.m4a"
+  },
+  {
+   "w": "hype up",
+   "ipa": "/haɪp ʌp/",
+   "pos": "동사구",
+   "ko": "기를 살려 주다, 띄우다",
+   "ex": [
+    "Gas me up is like hype me up.",
+    "gas me up은 hype me up이랑 비슷해."
+   ],
+   "find": "hype me up",
+   "i": 37,
+   "a": "300156d41fdc.m4a",
+   "xa": "8553c6595aa6.m4a",
+   "ab": "b41fb0152364.m4a",
+   "xab": "fd69938b6b34.m4a"
+  },
+  {
+   "w": "sus",
+   "ipa": "/sʌs/",
+   "pos": "형용사(속어)",
+   "ko": "수상한",
+   "ex": [
+    "He turned his location off? That's so sus.",
+    "위치 공유를 껐다고? 완전 수상해."
+   ],
+   "i": 47,
+   "a": "61a993aa2dda.m4a",
+   "xa": "3d93531f4cb7.m4a",
+   "ab": "39bf246aabd6.m4a",
+   "xab": "3f3a9adfc376.m4a"
+  },
+  {
+   "w": "fishy",
+   "ipa": "/ˈfɪʃi/",
+   "pos": "형용사",
+   "ko": "수상쩍은",
+   "ex": [
+    "Something is fishy.",
+    "뭔가 수상해."
+   ],
+   "i": 51,
+   "a": "0e22fe1a477d.m4a",
+   "xa": "749478bcfb5f.m4a",
+   "ab": "d8188b9f0327.m4a",
+   "xab": "b08f5d02deda.m4a"
+  },
+  {
+   "w": "cagey",
+   "ipa": "/ˈkeɪdʒi/",
+   "pos": "형용사",
+   "ko": "말을 아끼는, 숨기는",
+   "ex": [
+    "He was cagey about his plans.",
+    "그는 계획에 대해 말을 아꼈어요."
+   ],
+   "i": 54,
+   "a": "2060ad558738.m4a",
+   "xa": "45eb41051e3e.m4a",
+   "ab": "701516f93799.m4a",
+   "xab": "765b14056126.m4a"
+  },
+  {
+   "w": "out of pocket",
+   "ipa": "/aʊt əv ˈpɑːkɪt/",
+   "pos": "숙어",
+   "ko": "① (속어) 선 넘은 ② 자기 부담의",
+   "ex": [
+    "That comment was out of pocket.",
+    "그 말은 선 넘었어."
+   ],
+   "find": "out.of.pocket",
+   "i": 60,
+   "a": "c63736b8b1d6.m4a",
+   "xa": "62851add7bd1.m4a",
+   "ab": "d59cf46e774a.m4a",
+   "xab": "30c031ba0782.m4a"
+  },
+  {
+   "w": "stan",
+   "ipa": "/stæn/",
+   "pos": "명사·동사(속어)",
+   "ko": "열성 팬; 열렬히 좋아하다",
+   "ex": [
+    "I stan Doritos.",
+    "나 도리토스 완전 좋아해."
+   ],
+   "i": 66,
+   "a": "c47e5a03d164.m4a",
+   "xa": "d54afd1ecb86.m4a",
+   "ab": "b102d0d98bce.m4a",
+   "xab": "37adf15baa2f.m4a"
+  },
+  {
+   "w": "basic",
+   "ipa": "/ˈbeɪsɪk/",
+   "pos": "형용사(속어)",
+   "ko": "뻔한, 개성 없는",
+   "ex": [
+    "You don't want to be called basic.",
+    "뻔하다는 말은 듣기 싫죠."
+   ],
+   "i": 73,
+   "a": "8d956761ee45.m4a",
+   "xa": "20d7674a8b65.m4a",
+   "ab": "814755ff35e7.m4a",
+   "xab": "43d3453fa565.m4a"
+  },
+  {
+   "w": "out of line",
+   "ipa": "/aʊt əv laɪn/",
+   "pos": "숙어",
+   "ko": "도를 넘은",
+   "ex": [
+    "Is it like out of line?",
+    "도를 넘었다는 거야?"
+   ],
+   "find": "out of line",
+   "i": 79,
+   "a": "eda89e8d509a.m4a",
+   "xa": "c95f51938142.m4a",
+   "ab": "c0c86baf656e.m4a",
+   "xab": "b9cbca521f74.m4a"
+  },
+  {
+   "w": "copay",
+   "ipa": "/ˈkoʊpeɪ/",
+   "pos": "명사",
+   "ko": "(의료) 본인 부담금",
+   "ex": [
+    "You might have a copay when you visit your doctor.",
+    "병원에 가면 본인 부담금이 있을 수 있어요."
+   ],
+   "i": 84,
+   "a": "6384aa2babbf.m4a",
+   "xa": "1396c3fc2541.m4a",
+   "ab": "3f9e6945daff.m4a",
+   "xab": "0ba40ab360b7.m4a"
+  },
+  {
+   "w": "simp",
+   "ipa": "/sɪmp/",
+   "pos": "명사·동사(속어)",
+   "ko": "(이성에게) 지나치게 잘해 주는 사람; 푹 빠지다",
+   "ex": [
+    "I'm simping so hard right now.",
+    "나 지금 완전 빠져 있어."
+   ],
+   "i": 86,
+   "a": "c74421ca58fd.m4a",
+   "xa": "2103f0487e48.m4a",
+   "ab": "9c87789c6b84.m4a",
+   "xab": "d637b9ab41c0.m4a"
+  },
+  {
+   "w": "cheugy",
+   "ipa": "/ˈtʃuːɡi/",
+   "pos": "형용사(속어)",
+   "ko": "촌스러운, 한물간",
+   "ex": [
+    "Help me find jeans that aren't cheugy.",
+    "촌스럽지 않은 청바지 좀 찾아 주세요."
+   ],
+   "find": "cheuggy",
+   "i": 117,
+   "a": "6b3634f835d6.m4a",
+   "xa": "81f604e4d066.m4a",
+   "ab": "0d00b6ed75ea.m4a",
+   "xab": "9051c4259154.m4a"
+  }
+ ]
+}
