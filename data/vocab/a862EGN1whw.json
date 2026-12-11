@@ -10,7 +10,7 @@
     "Are you a millionaire?",
     "백만장자세요?"
    ],
-   "i": 0,
+   "i": 3,
    "a": "e331369a0fd5.m4a",
    "xa": "fc37a793e7ff.m4a",
    "ab": "0d1acf73d52a.m4a",
@@ -26,7 +26,7 @@
     "부동산 개발업자요."
    ],
    "find": "real estate developer",
-   "i": 5,
+   "i": 9,
    "a": "68c8d42d2be7.m4a",
    "xa": "66abe29462a1.m4a",
    "ab": "f74f34fdc75e.m4a",
@@ -41,7 +41,7 @@
     "High school dropout.",
     "고등학교 중퇴자예요."
    ],
-   "i": 7,
+   "i": 14,
    "a": "bb41148079cf.m4a",
    "xa": "8324ca1bcc43.m4a",
    "ab": "5fa766e806ec.m4a",
@@ -56,7 +56,7 @@
     "I own a car dealership.",
     "자동차 대리점을 운영해요."
    ],
-   "i": 11,
+   "i": 25,
    "a": "1952db0b0896.m4a",
    "xa": "ab9537522347.m4a",
    "ab": "1a892a33ff3d.m4a",
@@ -72,7 +72,7 @@
     "우연히요."
    ],
    "find": "by\\s+accident|then by$",
-   "i": 14,
+   "i": 34,
    "a": "fe51e01c96d4.m4a",
    "xa": "65fb89072aa4.m4a",
    "ab": "8f0b23b0cfd1.m4a",
@@ -88,7 +88,7 @@
     "그다음 레지던트 과정 5년이요."
    ],
    "find": "residenc(y|ies)",
-   "i": 25,
+   "i": 57,
    "a": "26b2f74e8cc3.m4a",
    "xa": "15b77b44444a.m4a",
    "ab": "70182e011a1d.m4a",
@@ -104,7 +104,7 @@
     "벤처 캐피털에 대해 알아야 할 건, 가끔은 제가 맞힌다는 거예요."
    ],
    "find": "venture capital",
-   "i": 35,
+   "i": 78,
    "a": "ac07d2b12f88.m4a",
    "xa": "e73467a23910.m4a",
    "ab": "19c07966247d.m4a",
@@ -119,7 +119,7 @@
     "Diversification is the only free lunch in investing.",
     "분산 투자는 투자에서 유일한 공짜 점심이에요."
    ],
-   "i": 38,
+   "i": 84,
    "a": "f3cc8d711f6c.m4a",
    "xa": "ef4bd9420184.m4a",
    "ab": "4b306b7c3b6a.m4a",
@@ -134,7 +134,7 @@
     "Make sure you have a diversified portfolio.",
     "포트폴리오를 꼭 분산해 두세요."
    ],
-   "i": 40,
+   "i": 89,
    "a": "bf34076af3a0.m4a",
    "xa": "a0e7788fbdcc.m4a",
    "ab": "85f4e018764d.m4a",
@@ -149,7 +149,7 @@
     "It's the pursuit of personal freedom.",
     "개인의 자유를 추구하는 거예요."
    ],
-   "i": 46,
+   "i": 100,
    "a": "ae98db5ff948.m4a",
    "xa": "d97d4f8e0e5d.m4a",
    "ab": "e3febcc1966c.m4a",
@@ -164,7 +164,7 @@
     "It's a milestone in my life.",
     "제 인생의 이정표예요."
    ],
-   "i": 50,
+   "i": 106,
    "a": "0f412e6696c0.m4a",
    "xa": "58ec879f1c4a.m4a",
    "ab": "ba990e3f2958.m4a",
@@ -179,7 +179,7 @@
     "Never ever borrow money to buy a watch.",
     "시계를 사려고 절대 돈을 빌리지 마세요."
    ],
-   "i": 50,
+   "i": 107,
    "a": "caf376ccabf0.m4a",
    "xa": "7864fd241450.m4a",
    "ab": "a92fe7dc733b.m4a",
@@ -194,7 +194,7 @@
     "Abandon all fear, abandon all doubt.",
     "모든 두려움을 버리고, 모든 의심을 버리세요."
    ],
-   "i": 65,
+   "i": 136,
    "a": "0e2abee38050.m4a",
    "xa": "e45df383f8be.m4a",
    "ab": "e5b464292062.m4a",
@@ -209,12 +209,12 @@
     "We keep it low key.",
     "우리는 조용히 드러내지 않아요."
    ],
-   "find": "low\\s?key",
-   "i": 79,
+   "find": "low[-\\s]?key",
    "a": "41081602e3f9.m4a",
    "xa": "89265b22fabd.m4a",
    "ab": "3f79885c4b0c.m4a",
-   "xab": "b4e763d83f20.m4a"
+   "xab": "b4e763d83f20.m4a",
+   "i": 158
   }
  ]
 }

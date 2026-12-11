@@ -7,471 +7,646 @@
  "sentences": [
   {
    "s": 0.4,
-   "e": 7.92,
-   "en": "hi welcome to another episode of easy english i'm rebecca and today i'm taking you to the indigenous artisan marketplace here in toronto you'll be",
-   "ko": "안녕하세요, 이지 잉글리시의 또 다른 에피소드에 오신 걸 환영해요. 저는 레베카예요. 오늘은 여기 토론토의 원주민 공예 장터에 모시고 갈게요."
+   "e": 3.36,
+   "en": "Hi, welcome to another episode of Easy English. I'm Rebecca,",
+   "ko": "안녕하세요, 이지 잉글리시의 새 에피소드에 오신 걸 환영해요. 저는 레베카예요."
   },
   {
-   "s": 7.92,
+   "s": 3.36,
+   "e": 7.33,
+   "en": "and today I'm taking you to the Indigenous Artisan Marketplace here in Toronto.",
+   "ko": "오늘은 여기 토론토의 원주민 공예품 시장으로 안내해 드릴게요."
+  },
+  {
+   "s": 7.33,
    "e": 16.2,
-   "en": "able to see many different vendors from different indigenous communities in canada ready let's go",
-   "ko": "캐나다 여러 원주민 공동체에서 온 다양한 판매자들을 볼 수 있어요. 준비됐죠? 가 봐요."
+   "en": "You'll be able to see many different vendors from different Indigenous communities in Canada. Ready? Let's go!",
+   "ko": "캐나다 여러 원주민 공동체에서 온 다양한 판매자들을 볼 수 있어요. 준비됐나요? 가 봐요!"
   },
   {
    "s": 26.64,
-   "e": 34.32,
-   "en": "could you tell us a bit about what products you have here today or your involvement in the marketplace uh we are representatives of the toronto and york",
-   "ko": "오늘 어떤 물건을 가져오셨는지, 이 장터와 어떤 관계인지 좀 말씀해 주실래요? 어, 저희는 토론토·요크"
+   "e": 31.35,
+   "en": "Could you tell us a bit about what products you have here today, or your involvement in the marketplace?",
+   "ko": "오늘 어떤 물건을 가져오셨는지, 또는 이 시장에 어떻게 참여하고 계신지 조금 말씀해 주실래요?"
   },
   {
-   "s": 34.32,
-   "e": 41.04,
-   "en": "region metis council so we bring meaty themed goods which are a little bit different we were the voyagers in",
-   "ko": "지역 메티스 위원회 대표들이에요. 그래서 좀 색다른 메티스 테마 물건들을 가져왔어요. 저희는 캐나다가"
+   "s": 31.35,
+   "e": 35.68,
+   "en": "Uh, we are representatives of the Toronto and York Region Métis Council,",
+   "ko": "음, 저희는 토론토·요크 지역 메티스 협의회 대표예요."
   },
   {
-   "s": 41.04,
-   "e": 47.92,
-   "en": "the in the opening up of canada and so we have our sashes our traditional sashes and our hats and our wooden",
-   "ko": "개척될 때 '보야저(뱃사람 상인)'였어요. 그래서 저희 전통 띠(sash)와 모자, 그리고"
+   "s": 35.68,
+   "e": 39.44,
+   "en": "so we bring Métis-themed goods, which are a little bit different.",
+   "ko": "그래서 메티스를 주제로 한 물건들을 가져왔는데, 좀 달라요."
   },
   {
-   "s": 47.92,
-   "e": 54.08,
-   "en": "spoons that accompany our fiddling and some beading information and um just",
-   "ko": "피들 연주와 함께 쓰는 나무 숟가락, 구슬 공예 정보 같은 게 있어요."
+   "s": 39.44,
+   "e": 43.09,
+   "en": "We were the voyageurs in the, in the opening up of Canada,",
+   "ko": "저희는 캐나다가 개척될 때 '보야저(뱃사람 상인)'였어요."
   },
   {
-   "s": 54.08,
-   "e": 62.24,
-   "en": "metis themed goods in general that a little bit different than our first nations cousins well there's three indigenous groups in canada we have the",
-   "ko": "전반적으로 퍼스트 네이션 사촌들과는 조금 다른 메티스 테마 물건들이에요. 캐나다에는 세 원주민 집단이 있어요."
+   "s": 43.09,
+   "e": 50.39,
+   "en": "and so we have our sashes, our traditional sashes, and our hats, and our wooden spoons that accompany our fiddling,",
+   "ko": "그래서 전통 허리띠, 모자, 그리고 바이올린 연주에 곁들이는 나무 숟가락이 있어요."
   },
   {
-   "s": 62.24,
-   "e": 68.72,
-   "en": "first nations we have the inui and we have the metis the metis are traditionally called the mixed blood",
-   "ko": "퍼스트 네이션, 이누이트, 그리고 메티스예요. 메티스는 전통적으로 혼혈"
+   "s": 50.39,
+   "e": 59.23,
+   "en": "and some beading information, and, um, just Métis-themed goods in general, that are a little bit different than our First Nations cousins.",
+   "ko": "그리고 구슬 공예 자료, 음, 우리 퍼스트 네이션 사촌들 것과 조금 다른 메티스 물건들이에요."
   },
   {
-   "s": 68.72,
-   "e": 77.2,
-   "en": "people uh in history uh the explorers and the settlers who first came over from europe um",
-   "ko": "사람들이라고 불려요. 역사적으로 유럽에서 처음 건너온 탐험가와 정착민들이"
+   "s": 59.23,
+   "e": 65.28,
+   "en": "Well, there's three Indigenous groups in Canada. We have the First Nations, we have the Inuit, and we have the Métis.",
+   "ko": "음, 캐나다에는 원주민 집단이 세 개 있어요. 퍼스트 네이션, 이누이트, 그리고 메티스예요."
   },
   {
-   "s": 77.2,
-   "e": 83.28,
-   "en": "had relationships and marriages with the native women that they found here and that when they lived together in a",
-   "ko": "여기서 만난 원주민 여성들과 관계를 맺고 결혼했는데, 그들이 함께"
+   "s": 65.68,
+   "e": 69.26,
+   "en": "The Métis are traditionally called the \"mixed-blood people.\"",
+   "ko": "메티스는 전통적으로 '혼혈 민족'이라고 불려요."
   },
   {
-   "s": 83.28,
-   "e": 90.48,
-   "en": "community that formed a meteor mixed blood nation we're from withoxing first nation",
-   "ko": "공동체를 이루고 살면서 메티스, 즉 혼혈 민족이 생겼어요. 저희는 위코싱 퍼스트 네이션 출신이에요."
+   "s": 69.26,
+   "e": 75.76,
+   "en": "Uh, in history, uh, the explorers and the settlers who first came over from Europe,",
+   "ko": "음, 역사적으로, 음, 유럽에서 처음 건너온 탐험가와 정착민들이"
   },
   {
-   "s": 90.48,
-   "e": 98.72,
-   "en": "and this is my mother margaret miner and my name is deborah and we are here at the annual native canadian center of",
-   "ko": "이분은 제 어머니 마거릿 마이너이고 제 이름은 데버라예요. 저희는 매년 열리는 토론토 원주민 캐나다 센터의"
+   "s": 75.76,
+   "e": 80.71,
+   "en": "um, had relationships and marriages with the native women that they found here,",
+   "ko": "음, 여기서 만난 원주민 여성들과 관계를 맺고 결혼했어요."
   },
   {
-   "s": 98.72,
-   "e": 106.64,
-   "en": "toronto indigenous mark artisan marketplace it's an annual event that's held where local artisans",
-   "ko": "원주민 공예 장터에 와 있어요. 매년 열리는 행사인데, 사실 주 전역에서 온 지역 공예가들이"
+   "s": 80.71,
+   "e": 88.01,
+   "en": "and that, when they lived together in a community, that formed a Métis, or mixed-blood, nation.",
+   "ko": "그리고 그들이 공동체를 이루어 함께 살면서 메티스, 즉 혼혈 민족이 생겨났어요."
   },
   {
-   "s": 106.64,
-   "e": 114.88,
-   "en": "from across actually the province are here showcasing their artwork and our communities from toronto and surrounding",
-   "ko": "작품을 선보이고 있어요. 토론토와 주변 지역 공동체들이요."
+   "s": 88.01,
+   "e": 94.61,
+   "en": "We're from Wasauksing First Nation, and this is my mother, Margaret Miner, and my name is Deborah.",
+   "ko": "저희는 와사욱싱 퍼스트 네이션에서 왔어요. 이분은 제 어머니 마거릿 마이너이고, 저는 데버라예요."
   },
   {
-   "s": 114.88,
-   "e": 123.68,
-   "en": "areas the reservation i'm from is uh called georgina island first nations uh that's up at lake simcoe ontario which is about an hour and a half north of",
-   "ko": "제가 태어난 보호구역은 조지나 아일랜드 퍼스트 네이션이에요. 온타리오 심코 호수에 있는데 여기서 북쪽으로 한 시간 반쯤 걸려요."
+   "s": 94.61,
+   "e": 102.36,
+   "en": "And we are here at the annual Native Canadian Centre of Toronto Indigenous Artisan Marketplace.",
+   "ko": "저희는 토론토 원주민 센터가 매년 여는 원주민 공예품 시장에 와 있어요."
   },
   {
-   "s": 123.68,
-   "e": 132.0,
-   "en": "here but yeah i grew up in toronto all my life this to me was like like my journey sort of thing because i don't know too much about my",
-   "ko": "그런데 저는 평생 토론토에서 자랐어요. 이건 저한테 일종의 여정 같은 거예요. 제"
+   "s": 102.36,
+   "e": 109.07,
+   "en": "It's an annual event that's held where local artisans from across, actually, the province are here,",
+   "ko": "매년 열리는 행사인데, 사실 온 주에서 온 지역 공예가들이 여기 모여서"
   },
   {
-   "s": 132.0,
-   "e": 139.28,
-   "en": "culture i've used my art to go around to markets like this or powwows and stuff so that i can learn more about my",
-   "ko": "문화에 대해 잘 몰라서 제 작품을 들고 이런 장터나 파우와우(원주민 축제) 같은 데를 다니면서 제"
+   "s": 109.07,
+   "e": 115.25,
+   "en": "showcasing their artwork and our communities from Toronto and surrounding areas.",
+   "ko": "자기 작품과 토론토 및 주변 지역의 공동체를 소개해요."
   },
   {
-   "s": 139.28,
-   "e": 147.28,
-   "en": "culture learn and understand about what's going on in these things and uh to me i feel like it's kind of helped me out you know so it's",
-   "ko": "문화를 더 배우고 이해하려고 해요. 그게 저한테 도움이 된 것 같아요."
+   "s": 115.25,
+   "e": 119.44,
+   "en": "The reservation I'm from is, uh, called Georgina Island First Nations.",
+   "ko": "제가 온 보호구역은, 음, 조지나 아일랜드 퍼스트 네이션이에요."
   },
   {
-   "s": 147.28,
-   "e": 154.88,
-   "en": "you know i'm getting a little spiritual healing in a sense by doing this and sharing it with everybody else and i love seeing people's faces like smile",
-   "ko": "어떤 의미에서는 이걸 하면서, 그리고 다른 사람들과 나누면서 영적인 치유를 조금 받는 거죠. 사람들이 웃는 얼굴을 보는 게 정말 좋아요."
+   "s": 119.44,
+   "e": 125.44,
+   "en": "Uh, that's up at Lake Simcoe, Ontario, which is about an hour and a half north of here.",
+   "ko": "음, 온타리오주 심코 호수에 있는데, 여기서 북쪽으로 한 시간 반 정도 거리예요."
   },
   {
-   "s": 154.88,
-   "e": 163.2,
-   "en": "and stuff like that everybody gets to enjoy my artwork hello there um i'm a beekeeper and so i keep bees in toronto",
-   "ko": "모두가 제 작품을 즐길 수 있잖아요. 안녕하세요. 음, 저는 양봉가예요. 토론토와 시골 지역에서 벌을 쳐요."
+   "s": 125.44,
+   "e": 127.36,
+   "en": "But, yeah, I grew up in Toronto all my life.",
+   "ko": "그래도, 네, 저는 평생 토론토에서 자랐어요."
   },
   {
-   "s": 163.2,
-   "e": 170.32,
-   "en": "and in the country areas um my wife's a first nation she's nishnab and so we've been connected to the",
-   "ko": "음, 제 아내가 퍼스트 네이션, 아니시나베 사람이라서 저희는 아주 오랫동안"
+   "s": 127.36,
+   "e": 132.31,
+   "en": "This, to me, was like, like my journey, sort of thing, because I don't know too much about my culture.",
+   "ko": "이건 저한테 일종의 여정 같은 거였어요. 제 문화에 대해 잘 몰랐거든요."
   },
   {
-   "s": 170.32,
-   "e": 177.84,
-   "en": "native center for many many years and we usually join in on this celebration here for the christmas market we work with a lot of",
-   "ko": "원주민 센터와 인연이 있었어요. 보통 여기 크리스마스 장터 행사에 참여해요. 저희는"
+   "s": 132.31,
+   "e": 137.44,
+   "en": "I've used my art to go around to markets like this, or powwows and stuff,",
+   "ko": "제 작품을 들고 이런 시장이나 파우와우 같은 데를 다녔어요."
   },
   {
-   "s": 177.84,
-   "e": 184.72,
-   "en": "people from peru from the mountain sign a lot of the stuff also are made by people",
-   "ko": "페루 산악 지역 사람들과 많이 일해요. 이 물건들도 대부분 페루"
+   "s": 137.44,
+   "e": 143.44,
+   "en": "so that I can learn more about my culture, learn and understand about what's going on in these things.",
+   "ko": "제 문화에 대해 더 배우고, 거기서 무슨 일이 일어나는지 배우고 이해하려고요."
   },
   {
-   "s": 184.72,
-   "e": 191.92,
-   "en": "from the mountains in peru and they're also like indigenous the older background it's inca",
-   "ko": "산악 지역 사람들이 만든 거예요. 그들도 원주민이에요. 오래된 뿌리는 잉카예요."
+   "s": 143.44,
+   "e": 146.66,
+   "en": "And, uh, to me, I feel like it's kind of helped me out, you know.",
+   "ko": "그리고, 음, 그게 저한테 도움이 된 것 같아요."
   },
   {
-   "s": 191.92,
-   "e": 200.72,
-   "en": "that's inca people and all the fabrics that they use they come from alpaca and the llama do",
-   "ko": "잉카 사람들이요. 그들이 쓰는 천은 모두 알파카와 라마에서 나와요."
+   "s": 146.66,
+   "e": 152.47,
+   "en": "So it's, you know, I'm getting a little spiritual healing, in a sense, by doing this and sharing it with everybody else.",
+   "ko": "그러니까, 이걸 하고 모두와 나누면서 어떤 의미에서는 영적인 치유를 받고 있어요."
   },
   {
-   "s": 200.72,
-   "e": 208.64,
-   "en": "you speak any indigenous language well my dad speaks the language it's called quechua that's from the mountain side but actually",
-   "ko": "원주민 언어를 하세요? 음, 저희 아버지가 그 언어를 하세요. 케추아어라고 산악 지역 언어예요. 그런데 사실"
+   "s": 152.47,
+   "e": 158.66,
+   "en": "And I love seeing people's faces, like, smile and stuff like that. Everybody gets to enjoy my artwork.",
+   "ko": "그리고 사람들이 웃는 얼굴을 보는 게 정말 좋아요. 모두가 제 작품을 즐길 수 있잖아요."
   },
   {
-   "s": 208.64,
-   "e": 215.52,
-   "en": "there are many languages in peru it's not like that's people from the mountains speak cache we have the jungle site that we share",
-   "ko": "페루엔 언어가 많아요. 산악 지역 사람들만 케추아어를 하는 게 아니에요. 브라질과 맞닿은"
+   "s": 158.66,
+   "e": 164.8,
+   "en": "Hello there. Um, I'm a beekeeper, and so I keep bees in Toronto and in the country areas.",
+   "ko": "안녕하세요. 음, 저는 양봉가예요. 토론토와 시골 지역에서 벌을 키워요."
   },
   {
-   "s": 215.52,
-   "e": 224.48,
-   "en": "with brazil the amazons so they speak a language that is called aymara and in the coast we speak all the spanish i mean everybody knows spanish",
-   "ko": "아마존 정글 지역에선 아이마라어라는 언어를 하고, 해안에선 다 스페인어를 해요. 그러니까 다들 스페인어를 알지만"
+   "s": 164.8,
+   "e": 168.0,
+   "en": "Um, my wife's First Nation. She's Anishinaabe.",
+   "ko": "음, 제 아내가 퍼스트 네이션이에요. 아니시나베족이에요."
   },
   {
-   "s": 224.48,
-   "e": 231.28,
-   "en": "but it you know it's just they have their own languages too do you see any similarities or differences between",
-   "ko": "그들만의 언어도 있는 거예요. 토론토와 페루의 원주민 공동체 사이에"
+   "s": 168.64,
+   "e": 172.64,
+   "en": "And so we've been connected to the Native Centre for many, many years,",
+   "ko": "그래서 원주민 센터와 아주 오랫동안 인연을 맺어 왔어요."
   },
   {
-   "s": 231.28,
-   "e": 240.16,
-   "en": "indigenous communities in toronto and in peru well they have their own kind of culture but",
-   "ko": "비슷한 점이나 다른 점이 보이세요? 음, 각자 고유한 문화가 있지만"
+   "s": 172.64,
+   "e": 176.06,
+   "en": "and we usually join in on this celebration here for the Christmas market.",
+   "ko": "그리고 보통 여기 크리스마스 마켓 행사에 함께해요."
   },
   {
-   "s": 240.16,
-   "e": 248.48,
-   "en": "at the end um i felt like um they were very like artisan people they use all everything",
-   "ko": "결국엔, 음, 둘 다 장인 같은 사람들이라고 느꼈어요. 자기들에게서 나오는"
+   "s": 176.06,
+   "e": 179.69,
+   "en": "We work with a lot of people from Peru, from the mountain side.",
+   "ko": "저희는 페루 산악 지역 사람들과 많이 일해요."
   },
   {
-   "s": 248.48,
+   "s": 180.0,
+   "e": 188.45,
+   "en": "A lot of the stuff also are made by people from the mountains in Peru, and they're also, like, Indigenous.",
+   "ko": "많은 물건들이 페루 산악 지역 사람들이 만든 건데, 그분들도 원주민이에요."
+  },
+  {
+   "s": 188.45,
+   "e": 194.24,
+   "en": "The older background, it's Inca. That's Inca people.",
+   "ko": "오래된 뿌리는 잉카예요. 잉카 사람들이죠."
+  },
+  {
+   "s": 194.24,
+   "e": 200.3,
+   "en": "And all the fabrics that they use, they come from alpaca and the llama.",
+   "ko": "그리고 그분들이 쓰는 원단은 모두 알파카와 라마에서 나와요."
+  },
+  {
+   "s": 200.3,
+   "e": 203.04,
+   "en": "Do you speak any Indigenous language?",
+   "ko": "원주민 언어를 하세요?"
+  },
+  {
+   "s": 203.04,
+   "e": 208.03,
+   "en": "Well, my dad speaks the language. It's called Quechua. That's from the mountain side.",
+   "ko": "음, 저희 아빠가 그 언어를 하세요. 케추아어라고 해요. 산악 지역 언어예요."
+  },
+  {
+   "s": 208.03,
+   "e": 213.28,
+   "en": "But actually, there are many languages in Peru. It's not like... that's people from the mountains speak Quechua.",
+   "ko": "그런데 사실 페루엔 언어가 많아요. 산악 지역 사람들이 케추아어를 쓰는 거고요."
+  },
+  {
+   "s": 214.0,
+   "e": 220.4,
+   "en": "We have the jungle side that we share with Brazil, the Amazon, so they speak a language that is called Aymara.",
+   "ko": "브라질과 맞닿은 정글 지역, 아마존이 있는데, 거기선 아이마라어라는 언어를 써요."
+  },
+  {
+   "s": 220.4,
+   "e": 222.61,
+   "en": "And in the coast, we speak all Spanish.",
+   "ko": "그리고 해안 지역에선 다 스페인어를 써요."
+  },
+  {
+   "s": 222.61,
+   "e": 227.96,
+   "en": "I mean, everybody knows Spanish, but it, you know, it's just, they have their own languages too.",
+   "ko": "그러니까, 다들 스페인어는 알지만, 각자 자기 언어도 있어요."
+  },
+  {
+   "s": 227.96,
+   "e": 234.88,
+   "en": "Do you see any similarities or differences between Indigenous communities in Toronto and in Peru?",
+   "ko": "토론토와 페루의 원주민 공동체 사이에 비슷한 점이나 다른 점이 보여요?"
+  },
+  {
+   "s": 234.88,
+   "e": 246.4,
+   "en": "Well, they have their own kind of culture, but at the end, um, I felt like, um, they were very, like, artisan people.",
+   "ko": "음, 각자 고유한 문화가 있지만, 결국, 음, 둘 다 공예에 능한 사람들이라고 느꼈어요."
+  },
+  {
+   "s": 246.4,
    "e": 256.08,
-   "en": "that comes comes from them you know from daily animal they use everything kind of",
-   "ko": "모든 걸 써요. 일상에서 쓰는 동물에서 나오는 것도 거의 다 쓰고요."
+   "en": "They use all, everything that comes, comes from them, you know, from daily, animal. They use everything, kind of.",
+   "ko": "자기들에게서 나오는 모든 걸, 일상에서, 동물에게서 나오는 걸 다 활용해요."
   },
   {
    "s": 256.08,
-   "e": 264.4,
-   "en": "so they are very um artistic people i let me make everything myself this artwork is made out of fabrics for",
-   "ko": "그래서 정말, 음, 예술적인 사람들이에요. 저는 모든 걸 직접 만들어요. 이 작품은 제 친구를 위해 천으로 만든 거예요."
+   "e": 259.62,
+   "en": "So they are very, um, artistic people.",
+   "ko": "그래서 정말, 음, 예술적인 사람들이에요."
   },
   {
-   "s": 264.4,
+   "s": 259.62,
+   "e": 266.12,
+   "en": "I make everything myself. This artwork is made out of fabrics, for a friend of mine.",
+   "ko": "저는 모든 걸 직접 만들어요. 이 작품은 원단으로 만든 건데, 친구를 위한 거예요."
+  },
+  {
+   "s": 266.12,
    "e": 272.72,
-   "en": "a friend of mine but my primarily um geography designer i make necklaces bolo ties like one here",
-   "ko": "그런데 저는 주로, 음, 기하학 디자이너예요. 목걸이랑 볼로 타이를 만들어요. 여기 있는 것처럼요."
+   "en": "But I'm primarily a jewelry designer. I make necklaces, bolo ties, like one here.",
+   "ko": "그런데 저는 주로 주얼리 디자이너예요. 목걸이, 여기 있는 것 같은 볼로 타이를 만들어요."
   },
   {
    "s": 272.72,
-   "e": 280.64,
-   "en": "i am a clothing designer as well a photographer and a jeweler i love doing this work it's kind of like",
-   "ko": "저는 옷 디자이너이기도 하고 사진작가이자 보석 공예가예요. 이 일이 정말 좋아요."
+   "e": 278.24,
+   "en": "I am a clothing designer as well, a photographer, and a jeweler.",
+   "ko": "의류 디자이너이기도 하고, 사진작가이자 보석 세공사이기도 해요."
   },
   {
-   "s": 280.64,
-   "e": 288.64,
-   "en": "people say it's therapy for me i guess i guess it is i only work on it when i'm in a good state of mind yeah so i feel i",
-   "ko": "사람들이 그러는데 이게 저한테 치료 같은 거래요. 아마 그런 것 같아요. 저는 마음 상태가 좋을 때만 작업해요. 네, 그래서"
+   "s": 278.24,
+   "e": 283.36,
+   "en": "I love doing this work. It's kind of like, people say it's therapy for me. I guess, I guess it is.",
+   "ko": "이 일을 정말 좋아해요. 사람들이 저한테 치료 같은 거라고 하는데, 그런 것 같아요."
   },
   {
-   "s": 288.64,
-   "e": 297.44,
-   "en": "think my energy my positive energy goes on to the jewelry and goes on to people i'm i grew up in the niagara area originally my reserve",
-   "ko": "제 에너지, 긍정적인 에너지가 보석에 담겨서 사람들에게 전해진다고 생각해요. 저는 원래 나이아가라 지역에서 자랐고, 제 보호구역은"
+   "s": 283.36,
+   "e": 287.42,
+   "en": "I only work on it when I'm in a good state of mind. Yeah.",
+   "ko": "기분이 좋을 때만 작업해요. 네."
   },
   {
-   "s": 297.44,
-   "e": 305.28,
-   "en": "is six nations of the grand river i um i studied school of art school up in sudbury and i lived in mount chile for",
-   "ko": "그랜드 리버의 식스 네이션스예요. 저는 서드베리에 있는 미술 학교에서 공부했고, 25년쯤"
+   "s": 287.42,
+   "e": 293.8,
+   "en": "So I feel, I think my energy, my positive energy, goes on to the jewelry, and goes on to people.",
+   "ko": "그래서 제 에너지, 긍정적인 에너지가 장신구에 담기고, 사람들에게 전해진다고 생각해요."
   },
   {
-   "s": 305.28,
-   "e": 312.88,
-   "en": "like 25 years i just recently back to toronto it's totally different from where i grew up and um well my my culture is six nations which is the",
-   "ko": "다른 곳에 살다가 최근에 토론토로 돌아왔어요. 제가 자란 곳과는 완전히 달라요. 음, 제 문화는 식스 네이션스, 즉"
+   "s": 293.8,
+   "e": 300.08,
+   "en": "I'm, I grew up in the Niagara area, originally. My reserve is Six Nations of the Grand River.",
+   "ko": "저는 원래 나이아가라 지역에서 자랐어요. 제 보호구역은 그랜드 리버 식스 네이션스예요."
   },
   {
-   "s": 312.88,
-   "e": 319.84,
-   "en": "longhouse people they um they do their ceremonies through the moon ceremonies throughout",
-   "ko": "롱하우스 사람들이에요. 그들은 일 년 내내 달 의식을 통해"
+   "s": 300.08,
+   "e": 305.97,
+   "en": "I, um, I studied at school, at art school up in Sudbury, and I lived in Manitoulin for, like, 25 years.",
+   "ko": "저는, 음, 서드버리에 있는 미술 학교에서 공부했고, 매니툴린에서 25년쯤 살았어요."
   },
   {
-   "s": 319.84,
-   "e": 328.48,
-   "en": "the year and different um different times of the year um i live in when i lived in manitoulin um it's a totally different",
-   "ko": "의식을 치러요. 시기마다 다른 의식이요. 음, 제가 매니툴린에 살 때는 거기도 완전히 다른"
+   "s": 305.97,
+   "e": 310.04,
+   "en": "I just recently came back to Toronto. It's totally different from where I grew up.",
+   "ko": "최근에야 토론토로 돌아왔어요. 제가 자란 곳과는 완전히 달라요."
   },
   {
-   "s": 328.48,
-   "e": 334.08,
-   "en": "way up there too the client system is different too down here where i'm from it's the mother that um we follow the",
-   "ko": "방식이었어요. 씨족 제도도 달라요. 제가 온 곳에선 어머니,"
+   "s": 310.04,
+   "e": 314.48,
+   "en": "And, um, well, my, my culture is Six Nations, which is the Longhouse people.",
+   "ko": "그리고, 음, 제 문화는 식스 네이션스, 롱하우스 사람들이에요."
   },
   {
-   "s": 334.08,
+   "s": 314.48,
+   "e": 323.42,
+   "en": "They, um, they do their ceremonies through the moon, ceremonies throughout the year, and different, um, different times of the year.",
+   "ko": "그들은, 음, 달에 따라 의식을 치러요. 1년 내내, 음, 여러 시기마다 의식이 있어요."
+  },
+  {
+   "s": 323.42,
+   "e": 329.52,
+   "en": "Um, I live in, when I lived in Manitoulin, um, it's a totally different way up there too.",
+   "ko": "음, 제가 매니툴린에 살 때 보니, 음, 거기도 방식이 완전히 달라요."
+  },
+  {
+   "s": 329.52,
+   "e": 331.02,
+   "en": "The clan system is different too.",
+   "ko": "씨족 제도도 달라요."
+  },
+  {
+   "s": 331.02,
+   "e": 335.74,
+   "en": "Down here, where I'm from, it's the mother that, um, we follow the mother's line.",
+   "ko": "제가 온 이쪽에서는, 음, 어머니 쪽 혈통을 따라요."
+  },
+  {
+   "s": 335.74,
    "e": 341.52,
-   "en": "mother's line the mother's females are the leaders clan leaders",
-   "ko": "어머니의 혈통을 따라요. 어머니 쪽 여성들이 씨족 지도자예요."
+   "en": "The mother's, females are the leaders, clan leaders.",
+   "ko": "어머니들, 여성들이 지도자, 씨족 지도자예요."
   },
   {
    "s": 350.72,
-   "e": 356.72,
-   "en": "my mother is known for her pine needle baskets which we have on display here as",
-   "ko": "제 어머니는 솔잎 바구니로 유명해요. 여기 전시해 놨어요."
+   "e": 356.3,
+   "en": "My mother is known for her pine needle baskets, which we have on display here,",
+   "ko": "제 어머니는 솔잎 바구니로 유명한데, 여기 전시해 두었어요."
   },
   {
-   "s": 356.72,
-   "e": 364.32,
-   "en": "well as our dream catchers and shakers and sweet grass circles signifying straight and the wonderful",
-   "ko": "드림캐처와 셰이커, 그리고 곧음을 뜻하는 향모(sweetgrass) 고리도 있어요. 그리고 멋진"
+   "s": 356.3,
+   "e": 362.59,
+   "en": "as well as our dream catchers and shakers, and sweetgrass circles signifying strength.",
+   "ko": "그리고 드림캐처, 셰이커, 힘을 상징하는 향모 고리도 있어요."
   },
   {
-   "s": 364.32,
-   "e": 371.2,
-   "en": "thing is the comfy babies as well and the comfy babies are great for anyone going through trauma",
-   "ko": "것은 '컴피 베이비' 인형이에요. 컴피 베이비는 트라우마나"
+   "s": 363.02,
+   "e": 366.88,
+   "en": "And the wonderful thing is the comfy babies as well.",
+   "ko": "그리고 멋진 건 '컴피 베이비' 인형이에요."
   },
   {
-   "s": 371.2,
-   "e": 378.4,
-   "en": "agitation but also for our older adults as they age in the communities as well with dementia and alzheimer's as well as",
-   "ko": "불안을 겪는 사람에게 좋고, 공동체에서 나이가 들면서 치매나 알츠하이머를 겪는 어르신들께도 좋아요."
+   "s": 366.88,
+   "e": 371.6,
+   "en": "And the comfy babies are great for anyone going through trauma, agitation,",
+   "ko": "컴피 베이비는 트라우마나 불안을 겪는 사람에게 아주 좋아요."
   },
   {
-   "s": 378.4,
-   "e": 386.24,
-   "en": "you know notice we've got some name tags here in our ojibwe language and then i've also put the uh language in english",
-   "ko": "그리고 보시면 여기 오지브웨어로 된 이름표가 있고, 영어로도"
+   "s": 371.6,
+   "e": 377.3,
+   "en": "but also for our older adults as they age in the communities as well, with dementia and Alzheimer's.",
+   "ko": "그리고 공동체에서 나이 들어가는 어르신들, 치매나 알츠하이머를 앓는 분들에게도요."
   },
   {
-   "s": 386.24,
-   "e": 393.44,
-   "en": "as well we say for hello is on in bozo my initials are mm so i'm the mountain",
-   "ko": "써 놨어요. 안녕은 '아니인' 비슷하게 말해요. 제 이니셜이 MM이라서 이건 산이고,"
+   "s": 377.3,
+   "e": 382.24,
+   "en": "As well as, you know, notice we've got some name tags here in our Ojibwe language,",
+   "ko": "그리고 여기 오지브웨어로 된 이름표가 있는 것도 보이실 거예요."
   },
   {
-   "s": 393.44,
-   "e": 401.36,
-   "en": "and that's the sun and it rises around my five children so the designs that i got here are all",
-   "ko": "이건 해예요. 해가 제 다섯 아이들 주위로 떠올라요. 여기 있는 디자인은 전부"
+   "s": 382.24,
+   "e": 387.09,
+   "en": "and then I've also put the, uh, language in English as well.",
+   "ko": "그리고 제가, 음, 영어로도 적어 두었어요."
   },
   {
-   "s": 401.36,
-   "e": 409.28,
-   "en": "designed on adobe illustrator the word here is a mohawk word and it means where the water comes out of the trees it's the it's the word that",
-   "ko": "어도비 일러스트레이터로 디자인했어요. 여기 이 단어는 모호크어인데 '물이 나무 사이로 흘러나오는 곳'이라는 뜻이에요."
+   "s": 387.09,
+   "e": 389.21,
+   "en": "We say for \"hello\" is \"aanii boozhoo.\"",
+   "ko": "'안녕하세요'를 '아니 부주'라고 해요."
   },
   {
-   "s": 409.28,
-   "e": 417.6,
-   "en": "they used to use for when they um were first in the area so this is what we would use to describe toronto this one's",
-   "ko": "그들이 이 지역에 처음 왔을 때 쓰던 말이에요. 그래서 토론토를 이렇게 불렀어요. 이건"
+   "s": 390.48,
+   "e": 399.04,
+   "en": "My initials are MM, so I'm the mountain, and that's the sun, and it rises around my five children.",
+   "ko": "제 이니셜이 MM이라서 제가 산이고, 저건 해예요. 그 해가 제 다섯 아이들 주위로 떠올라요."
   },
   {
-   "s": 417.6,
-   "e": 426.08,
-   "en": "like a little uh native emoji guy and it says cha on here so if you ever go around to a powwow and stuff and you hear some people laughing",
-   "ko": "작은 원주민 이모지 캐릭터인데 '차'라고 쓰여 있어요. 파우와우 같은 데 가서 사람들이 웃거나"
+   "s": 399.04,
+   "e": 402.75,
+   "en": "So the designs that I got here are all designed on Adobe Illustrator.",
+   "ko": "여기 있는 디자인은 전부 어도비 일러스트레이터로 만들었어요."
   },
   {
-   "s": 426.08,
-   "e": 432.8,
-   "en": "or something or telling a joke you might hear somebody go cha so it's kind of like a laugh you know that's why he's like crying laughing sort of thing you",
-   "ko": "농담하는 걸 들으면 누가 '차!' 하는 걸 들을 수 있어요. 일종의 웃음소리예요. 그래서 이 캐릭터가 울면서 웃고 있는 거예요."
+   "s": 402.75,
+   "e": 408.05,
+   "en": "The word here is a Mohawk word, and it means \"where the water comes out of the trees.\"",
+   "ko": "여기 있는 단어는 모호크어인데, '물이 나무 사이로 흘러나오는 곳'이라는 뜻이에요."
   },
   {
-   "s": 432.8,
+   "s": 408.05,
+   "e": 413.27,
+   "en": "It's the, it's the word that they used to use for when they, um, were first in the area.",
+   "ko": "그들이, 음, 처음 이 지역에 살 때 쓰던 말이에요."
+  },
+  {
+   "s": 413.27,
+   "e": 416.15,
+   "en": "So this is what we would use to describe Toronto.",
+   "ko": "그래서 우리는 이 말로 토론토를 표현해요."
+  },
+  {
+   "s": 416.15,
+   "e": 422.56,
+   "en": "This one's like a little, uh, Native emoji guy, and it says \"Ha\" on here.",
+   "ko": "이건, 음, 원주민 이모티콘 캐릭터 같은 건데, 여기 '하'라고 써 있어요."
+  },
+  {
+   "s": 422.56,
+   "e": 427.16,
+   "en": "So if you ever go around to a powwow and stuff, and you hear some people laughing, or something, or telling a joke,",
+   "ko": "파우와우 같은 데 가서 사람들이 웃거나 농담하는 걸 들으면"
+  },
+  {
+   "s": 427.16,
+   "e": 428.24,
+   "en": "you might hear somebody go \"Ha!\"",
+   "ko": "누군가 \"하!\" 하는 소리를 들을 수 있어요."
+  },
+  {
+   "s": 428.48,
    "e": 435.8,
-   "en": "know",
-   "ko": "아시죠?"
+   "en": "So it's kind of like a laugh, you know. That's why he's like crying-laughing, sort of thing, you know.",
+   "ko": "그러니까 웃음소리 같은 거예요. 그래서 이 캐릭터가 울면서 웃고 있는 거예요."
   },
   {
    "s": 445.92,
-   "e": 453.52,
-   "en": "i have here we've put together a smudge kit and the smudge kit in our little package here we have our",
-   "ko": "여기 스머지(정화 의식) 키트를 만들어 놨어요. 이 작은 꾸러미에는"
+   "e": 449.32,
+   "en": "I have here, we've put together a smudge kit.",
+   "ko": "여기, 저희가 스머지 키트를 만들었어요."
   },
   {
-   "s": 453.52,
-   "e": 461.84,
-   "en": "four traditional medicines that we use we have sage sweet grass cedar and tobacco and it's a raw tobacco it's not",
-   "ko": "우리가 쓰는 네 가지 전통 약초가 있어요. 세이지, 향모, 삼나무, 담배요. 가공 안 한 담배예요."
+   "s": 449.32,
+   "e": 456.48,
+   "en": "And the smudge kit, in our little package here, we have our four traditional medicines that we use.",
+   "ko": "이 작은 꾸러미 안에 저희가 쓰는 네 가지 전통 약초가 들어 있어요."
   },
   {
-   "s": 461.84,
-   "e": 470.16,
-   "en": "tobacco that we use from for people that use in cigarettes we also have a wild turkey feather and",
-   "ko": "사람들이 피우는 담배가 아니에요. 야생 칠면조 깃털도 있어요. 그리고"
+   "s": 456.48,
+   "e": 459.67,
+   "en": "We have sage, sweetgrass, cedar, and tobacco.",
+   "ko": "세이지, 향모, 삼나무, 그리고 담배예요."
   },
   {
-   "s": 470.16,
-   "e": 477.92,
-   "en": "we put the four medicines into our abalone shell or you can use a wooden bowl or a glass bowl and you put your medicines in",
-   "ko": "네 가지 약초를 전복 껍데기에 넣어요. 나무 그릇이나 유리 그릇을 써도 돼요. 약초를 넣고"
+   "s": 459.67,
+   "e": 465.4,
+   "en": "And it's a raw tobacco. It's not tobacco that we use from, for people that use in cigarettes.",
+   "ko": "이건 생담배예요. 사람들이 피우는 궐련 담배가 아니에요."
   },
   {
-   "s": 477.92,
-   "e": 485.44,
-   "en": "you'd light it and then you would start smudging using fanning with your feather our similar history is that a lot of us",
-   "ko": "불을 붙인 다음 깃털로 부채질하면서 정화를 시작해요. 우리 역사의 비슷한 점은 많은 사람이"
+   "s": 465.4,
+   "e": 468.96,
+   "en": "We also have a wild turkey feather.",
+   "ko": "야생 칠면조 깃털도 있어요."
   },
   {
-   "s": 485.44,
-   "e": 494.16,
-   "en": "went underground in the past because of the prejudice and the um persecution of the",
-   "ko": "과거에 숨어 지냈다는 거예요. 이 나라에 정착하던 사람들의 편견과"
+   "s": 468.96,
+   "e": 476.24,
+   "en": "And we put the four medicines into our abalone shell, or you can use a wooden bowl or a glass bowl,",
+   "ko": "네 가지 약초를 전복 껍데기에 넣어요. 나무 그릇이나 유리 그릇을 써도 돼요."
   },
   {
-   "s": 494.16,
-   "e": 502.64,
-   "en": "people who were settling the country because they were trying to do away with our culture and do away with the people that were already living",
-   "ko": "박해 때문에요. 그들은 우리 문화를 없애고 이미 여기 살던 사람들을"
+   "s": 476.24,
+   "e": 483.2,
+   "en": "and you put your medicines in, you'd light it, and then you would start smudging, using, fanning with your feather.",
+   "ko": "약초를 넣고 불을 붙인 다음, 깃털로 부채질하면서 연기로 정화하기 시작해요."
   },
   {
-   "s": 502.64,
-   "e": 509.92,
-   "en": "here i didn't know from being young that i was metis and my mother was the youngest in her family",
-   "ko": "없애려고 했으니까요. 저는 어릴 때 제가 메티스라는 걸 몰랐어요. 어머니는 집안의 막내였는데"
+   "s": 483.2,
+   "e": 488.32,
+   "en": "Our similar history is that a lot of us went underground in the past,",
+   "ko": "우리의 비슷한 역사는, 과거에 많은 사람들이 숨어 지내야 했다는 거예요."
   },
   {
-   "s": 509.92,
-   "e": 518.32,
-   "en": "and her older sisters would have been in their 20s in the 1920s so around the georgian bay area it was",
-   "ko": "이모들은 1920년대에 20대였어요. 그래서 조지아만 지역에선"
+   "s": 488.32,
+   "e": 495.76,
+   "en": "because of the prejudice and the, um, persecution of the people who were settling the country,",
+   "ko": "이 나라에 정착하던 사람들의 편견과, 음, 박해 때문에요."
   },
   {
-   "s": 518.32,
-   "e": 527.04,
-   "en": "if you can speak english without an accent you're suddenly accepted if they know you're french you're level down if they know you have indigenous blood",
-   "ko": "억양 없이 영어를 하면 바로 받아들여졌어요. 프랑스계라는 걸 알면 한 단계 낮게 보고, 원주민 피가 섞인 걸 알면"
+   "s": 495.76,
+   "e": 503.07,
+   "en": "because they were trying to do away with our culture, and do away with the people that were already living here.",
+   "ko": "그들이 우리 문화를 없애고, 이미 여기 살던 사람들을 없애려고 했거든요."
   },
   {
-   "s": 527.04,
-   "e": 534.72,
-   "en": "you're another level down so they they fought anybody getting involved in this we found out a little",
-   "ko": "또 한 단계 낮게 봤어요. 그래서 다들 그런 데 엮이지 않으려고 했어요. 저희는 좀"
+   "s": 503.07,
+   "e": 506.92,
+   "en": "I didn't know, from being young, that I was Métis.",
+   "ko": "저는 어릴 때 제가 메티스라는 걸 몰랐어요."
   },
   {
-   "s": 534.72,
-   "e": 543.36,
-   "en": "later like after the older ones had passed on and then it started to come out and it's very interesting because then you",
-   "ko": "나중에, 윗세대 분들이 돌아가신 다음에야 알게 됐어요. 그때 이야기가 나오기 시작했죠. 정말 흥미로운 게,"
+   "s": 507.34,
+   "e": 514.0,
+   "en": "And my mother was the youngest in her family, and her older sisters would have been in their 20s in the 1920s.",
+   "ko": "제 어머니는 집안의 막내였고, 이모들은 1920년대에 20대였을 거예요."
   },
   {
-   "s": 543.36,
-   "e": 552.32,
-   "en": "can look back and you can see things that you didn't know why but they were kind of hidden it wasn't stressed and underlined",
-   "ko": "돌이켜 보면 이유는 몰랐던 것들이 보이는데, 그게 숨겨져 있었던 거예요. 강조되거나 드러나지 않았죠."
+   "s": 514.0,
+   "e": 522.21,
+   "en": "So, around the Georgian Bay area, it was, if you can speak English without an accent, you're suddenly accepted.",
+   "ko": "그래서 조지안 베이 지역에서는, 억양 없이 영어를 하면 바로 받아들여졌어요."
   },
   {
-   "s": 552.32,
+   "s": 522.21,
+   "e": 529.34,
+   "en": "If they know you're French, you're a level down. If they know you have Indigenous blood, you're another level down.",
+   "ko": "프랑스계라는 걸 알면 한 단계 아래로, 원주민 피가 섞였다는 걸 알면 또 한 단계 아래로 봤어요."
+  },
+  {
+   "s": 529.34,
+   "e": 533.22,
+   "en": "So they, they fought anybody getting involved in this.",
+   "ko": "그래서 그분들은 누구든 이 일에 엮이는 걸 막았어요."
+  },
+  {
+   "s": 533.22,
+   "e": 540.8,
+   "en": "We found out a little later, like, after the older ones had passed on, and then it started to come out.",
+   "ko": "저희는 나중에야 알게 됐어요. 어르신들이 돌아가시고 나서 그 이야기가 나오기 시작했죠."
+  },
+  {
+   "s": 540.8,
+   "e": 549.57,
+   "en": "And it's very interesting, because then you can look back, and you can see things that you didn't know why, but they were kind of hidden.",
+   "ko": "그리고 정말 흥미로운 게, 돌아보면 왜 그랬는지 몰랐던 일들이 보여요. 숨겨져 있었던 거죠."
+  },
+  {
+   "s": 549.57,
    "e": 559.44,
-   "en": "and so you often hear these stories about finding out later",
-   "ko": "그래서 나중에 알게 됐다는 이야기를 자주 들어요."
+   "en": "It wasn't stressed and underlined. And so you often hear these stories about finding out later.",
+   "ko": "강조되거나 드러나지 않았어요. 그래서 나중에 알게 됐다는 이야기를 자주 들어요."
   },
   {
    "s": 559.44,
-   "e": 566.8,
-   "en": "just to add to it what jim was saying my grandfather had a job with the city of toronto and if he had ever after world",
-   "ko": "짐이 한 말에 덧붙이자면, 제 할아버지는 토론토시에서 일하셨는데, 1차 세계"
+   "e": 564.49,
+   "en": "Just to add to what Jim was saying, my grandfather had a job with the City of Toronto,",
+   "ko": "짐이 한 말에 덧붙이자면, 제 할아버지는 토론토시에서 일하셨어요."
   },
   {
-   "s": 566.8,
-   "e": 575.6,
-   "en": "war one when he came home ever gave any information about his history he would have lost that job quite quickly and he had that job because he",
-   "ko": "대전 후 돌아와서 자기 혈통에 대해 조금이라도 말했다면 금방 그 일자리를 잃었을 거예요. 할아버지가 그 일을 할 수 있었던 건"
+   "s": 564.49,
+   "e": 572.08,
+   "en": "and if he had ever, after World War One, when he came home, ever gave any information about his history,",
+   "ko": "1차 세계대전 후 돌아와서 자기 혈통에 대해 조금이라도 밝혔다면"
   },
   {
-   "s": 575.6,
-   "e": 583.04,
-   "en": "hid who he was unfortunately and i'm so glad that the world has opened up a little bit more now so that we can be",
-   "ko": "안타깝게도 자기가 누군지 숨겼기 때문이에요. 이제 세상이 조금 더 열려서 우리가"
+   "s": 572.08,
+   "e": 574.2,
+   "en": "he would have lost that job quite quickly.",
+   "ko": "금방 그 일자리를 잃었을 거예요."
   },
   {
-   "s": 583.04,
-   "e": 589.68,
-   "en": "who we are and be proud of it we are a country of people who come from everywhere else my father was from",
-   "ko": "우리 모습 그대로 자랑스럽게 살 수 있어서 정말 기뻐요. 우리는 세계 곳곳에서 온 사람들의 나라예요. 제 아버지는"
+   "s": 574.2,
+   "e": 577.5,
+   "en": "And he had that job because he hid who he was, unfortunately.",
+   "ko": "안타깝게도 그분은 자신이 누구인지 숨겼기 때문에 그 일을 할 수 있었어요."
   },
   {
-   "s": 589.68,
-   "e": 597.44,
-   "en": "denmark um i'm a real mongrel as far as my history goes and i'm proud of that because we came here for a different",
-   "ko": "덴마크 출신이고, 음, 저는 혈통으로 보면 진짜 이것저것 섞였어요. 그게 자랑스러워요. 우리는 다른"
+   "s": 577.5,
+   "e": 585.6,
+   "en": "And I'm so glad that the world has opened up a little bit more now, so that we can be who we are and be proud of it.",
+   "ko": "이제 세상이 조금 더 열려서 우리가 우리 자신으로 살고, 그걸 자랑스러워할 수 있게 돼서 정말 다행이에요."
   },
   {
-   "s": 597.44,
+   "s": 585.6,
+   "e": 588.45,
+   "en": "We are a country of people who come from everywhere else.",
+   "ko": "우리는 세계 곳곳에서 온 사람들로 이루어진 나라예요."
+  },
+  {
+   "s": 588.45,
+   "e": 595.2,
+   "en": "My father was from Denmark. Um, I'm a real mongrel, as far as my history goes, and I'm proud of that,",
+   "ko": "제 아버지는 덴마크 출신이었어요. 음, 저는 혈통으로 보면 완전 잡종이고, 그게 자랑스러워요."
+  },
+  {
+   "s": 595.2,
+   "e": 599.24,
+   "en": "because we came here for a different life, and for a better life.",
+   "ko": "우리는 다른 삶, 더 나은 삶을 위해 여기 왔으니까요."
+  },
+  {
+   "s": 599.24,
    "e": 605.84,
-   "en": "life and for a better life and and i'm glad that in this country we can be proud of who we are",
-   "ko": "삶, 더 나은 삶을 위해 여기 왔으니까요. 이 나라에선 우리가 누구인지 자랑스러워할 수 있어서 기뻐요."
+   "en": "And, and I'm glad that in this country we can be proud of who we are.",
+   "ko": "그리고 이 나라에서는 우리 자신을 자랑스러워할 수 있어서 다행이에요."
   },
   {
    "s": 609.36,
-   "e": 618.24,
-   "en": "thanks so much for joining us today we hope you learned something new about indigenous cultures in canada in the comments please let us know what indigenous cultures exist in your",
-   "ko": "오늘 함께해 주셔서 정말 고마워요. 캐나다 원주민 문화에 대해 새로운 걸 배우셨길 바라요. 여러분 나라에는 어떤 원주민 문화가 있는지,"
+   "e": 614.29,
+   "en": "Thanks so much for joining us today. We hope you learned something new about Indigenous cultures in Canada.",
+   "ko": "오늘 함께해 주셔서 정말 고마워요. 캐나다 원주민 문화에 대해 새로운 걸 배우셨길 바라요."
   },
   {
-   "s": 618.24,
+   "s": 614.29,
+   "e": 622.56,
+   "en": "In the comments, please let us know what Indigenous cultures exist in your countries, what languages they speak, and what cultural traditions they have.",
+   "ko": "여러분 나라에는 어떤 원주민 문화가 있는지, 어떤 언어를 쓰는지, 어떤 문화 전통이 있는지 댓글로 알려 주세요."
+  },
+  {
+   "s": 622.56,
    "e": 637.06,
-   "en": "countries what languages they speak and what cultural traditions they have thanks for watching and see you next time",
-   "ko": "어떤 언어를 쓰고 어떤 문화 전통이 있는지 댓글로 알려 주세요. 봐 주셔서 고마워요. 다음에 만나요."
-  },
-  {
-   "s": 639.76,
-   "e": 641.84,
-   "en": "you",
-   "ko": "안녕."
+   "en": "Thanks for watching, and see you next time!",
+   "ko": "봐 주셔서 고마워요. 다음에 또 만나요!"
   }
- ]
+ ],
+ "enFixed": true
 }

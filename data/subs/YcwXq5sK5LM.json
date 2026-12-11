@@ -7,297 +7,400 @@
  "sentences": [
   {
    "s": 0.72,
-   "e": 7.6,
-   "en": "hello everyone I'm here with easy languages and we're going to ask the people today what they think about being smart we're here at the world famous",
-   "ko": "안녕하세요 여러분, 이지 랭귀지와 함께 왔어요. 오늘은 사람들에게 똑똑하다는 게 뭐라고 생각하는지 물어볼 거예요. 우리는 세계적으로 유명한"
+   "e": 5.64,
+   "en": "Hello, everyone! I'm here with Easy Languages, and we're going to ask the people today what they think about being smart.",
+   "ko": "안녕하세요, 여러분! 이지 랭귀지와 함께 왔어요. 오늘은 사람들에게 '똑똑하다'는 게 뭐라고 생각하는지 물어볼 거예요."
   },
   {
-   "s": 7.6,
-   "e": 16.12,
-   "en": "smithonian Institute behind me is the Natural History Museum and we're going to ask some of the people going in and out in this uh very good location for",
-   "ko": "스미스소니언 협회에 와 있어요. 뒤에 자연사 박물관이 있어요. 드나드는 사람들 몇 명에게 물어볼 거예요. 이런 질문하기에 아주 좋은 장소죠."
+   "s": 5.64,
+   "e": 10.74,
+   "en": "We're here at the world-famous Smithsonian Institution. Behind me is the Natural History Museum.",
+   "ko": "세계적으로 유명한 스미스소니언 협회에 와 있어요. 제 뒤에 있는 건 자연사 박물관이에요."
   },
   {
-   "s": 16.12,
+   "s": 10.74,
+   "e": 16.34,
+   "en": "And we're going to ask some of the people going in and out, in this, uh, very good location for that,",
+   "ko": "그리고 여기 드나드는 사람들에게, 음, 이런 질문 하기에 딱 좋은 장소죠,"
+  },
+  {
+   "s": 16.34,
    "e": 22.6,
-   "en": "that what they think smart is if they think they're smart let's go",
-   "ko": "똑똑하다는 게 뭐라고 생각하는지, 자기가 똑똑하다고 생각하는지요. 가 봐요."
+   "en": "what they think smart is, if they think they're smart. Let's go!",
+   "ko": "똑똑하다는 게 뭔지, 자기가 똑똑하다고 생각하는지 물어볼게요. 가 봐요!"
   },
   {
    "s": 32.28,
-   "e": 40.44,
-   "en": "first question is what do you think being smart is um being aware of the world and your",
-   "ko": "첫 질문은, 똑똑하다는 게 뭐라고 생각해요? 음, 세상과 주변을"
+   "e": 37.6,
+   "en": "First question is: what do you think being smart is?",
+   "ko": "첫 번째 질문이에요. 똑똑하다는 게 뭐라고 생각해요?"
   },
   {
-   "s": 40.44,
-   "e": 48.44,
-   "en": "surroundings and I don't know having knowledge about where you live and where you're from oh man",
-   "ko": "잘 알고, 음, 자기가 사는 곳과 출신지에 대해 아는 거요. 아 이런,"
+   "s": 37.6,
+   "e": 40.92,
+   "en": "Um, being aware of the world and your surroundings,",
+   "ko": "음, 세상과 주변을 잘 알고 있는 거요."
   },
   {
-   "s": 48.44,
-   "e": 56.44,
-   "en": "uh um being smart is being articulate being uh globally knowledgeable um",
-   "ko": "어, 음, 똑똑하다는 건 말을 조리 있게 하고, 세계적인 지식이 있는 거예요. 음,"
+   "s": 40.92,
+   "e": 47.04,
+   "en": "and, I don't know, having knowledge about where you live and where you're from.",
+   "ko": "그리고, 글쎄요, 자기가 사는 곳과 출신지에 대해 아는 거요."
   },
   {
-   "s": 56.44,
-   "e": 64.52,
-   "en": "and uh just being able to do what I'm not doing right now which is convey your thoughts uh in a cohesive sense for",
-   "ko": "그리고 제가 지금 못 하고 있는 걸 할 수 있는 거요. 생각을 일관성 있게 전달하는 거요. 지성이라면"
+   "s": 47.04,
+   "e": 55.45,
+   "en": "Oh, man. Uh, um, being smart is being articulate, being, uh, globally knowledgeable,",
+   "ko": "아, 이런. 음, 똑똑하다는 건 말을 조리 있게 하고, 음, 세상일에 두루 밝은 거예요."
   },
   {
-   "s": 64.52,
-   "e": 72.44,
-   "en": "intelligence I look for a um a vast array of uh topics that they're",
-   "ko": "저는 아는 주제가 아주 다양한지를 봐요."
+   "s": 55.45,
+   "e": 64.08,
+   "en": "um, and, uh, just being able to do what I'm not doing right now, which is convey your thoughts, uh, in a cohesive sense.",
+   "ko": "음, 그리고, 음, 제가 지금 못 하고 있는 것, 그러니까 생각을, 음, 조리 있게 전달하는 거요."
   },
   {
-   "s": 72.44,
-   "e": 81.28,
-   "en": "knowledgeable of not necessarily just one specific topic that they may be able to dive deep on and be really smart on but more a be knowledgeable of a whole",
-   "ko": "꼭 한 가지 주제를 깊이 파고 그것만 잘 아는 게 아니라, 아주 여러 가지를"
+   "s": 64.08,
+   "e": 73.11,
+   "en": "For intelligence, I look for a, um, a vast array of, uh, topics that they're knowledgeable of,",
+   "ko": "지성이라면, 저는, 음, 그 사람이 아는, 음, 다양한 주제의 폭을 봐요."
   },
   {
-   "s": 81.28,
-   "e": 90.12,
-   "en": "bunch of different things I think is a well I think uh part of it is being educated part of it is uh having",
-   "ko": "아는 거라고 생각해요. 음, 일부는 교육을 받는 거고, 일부는"
+   "s": 73.11,
+   "e": 78.52,
+   "en": "not necessarily just one specific topic that they may be able to dive deep on and be really smart on,",
+   "ko": "깊이 파고들어서 정말 잘 아는 한 가지 특정 주제가 아니라"
   },
   {
-   "s": 90.12,
-   "e": 98.84,
-   "en": "experience of your surroundings and knowing what's going on and thinking a little bit what they call outside of the box because history repeats itself if",
-   "ko": "주변 경험이 있고 무슨 일이 일어나는지 알고, 소위 틀에서 벗어나 생각하는(outside the box) 거예요. 역사는 반복되니까"
+   "s": 78.52,
+   "e": 83.96,
+   "en": "but more, be knowledgeable of a whole bunch of different things, I think, is a...",
+   "ko": "오히려 온갖 다양한 것들을 아는 게, 제 생각엔..."
   },
   {
-   "s": 98.84,
-   "e": 106.56,
-   "en": "you know what's happened in other times and areas then it helps you in the current time but I'm an engineer so I've",
-   "ko": "다른 시대와 지역에서 무슨 일이 있었는지 알면 지금 도움이 돼요. 그런데 저는 엔지니어라서"
+   "s": 83.96,
+   "e": 86.66,
+   "en": "Well, I think, uh, part of it is being educated.",
+   "ko": "음, 제 생각엔, 음, 일부는 교육을 받는 거예요."
   },
   {
-   "s": 106.56,
-   "e": 115.0,
-   "en": "learned to look at things in many ways so several different variations of it I guess I mean yeah so there's book smart",
-   "ko": "여러 방식으로 보는 법을 배웠어요. 여러 가지 유형이 있는 것 같아요. 그러니까 공부머리(book smart)도 있고"
+   "s": 86.66,
+   "e": 93.58,
+   "en": "Part of it is, uh, having experience of your surroundings and knowing what's going on,",
+   "ko": "일부는, 음, 주변을 경험하고 무슨 일이 일어나는지 아는 거고요."
   },
   {
-   "s": 115.0,
-   "e": 123.72,
-   "en": "there's uh you know life smart there's all kinds of things being intelligent very well knowledge well",
-   "ko": "삶의 지혜(life smart)도 있고, 온갖 게 있어요. 지적이라는 건, 지식이 많고 박식한"
+   "s": 93.58,
+   "e": 96.61,
+   "en": "and thinking a little bit what they call outside of the box.",
+   "ko": "그리고 흔히 말하는 '틀을 벗어난 생각'을 조금 하는 거요."
   },
   {
-   "s": 123.72,
-   "e": 132.04,
-   "en": "knowledgeable yeah I would say um just have an overall knowledge of a different array of topics okay what do you think",
-   "ko": "거요. 네, 음, 다양한 주제에 대한 전반적인 지식이 있는 거라고 하겠어요. 그렇군요. 당신은 똑똑하다는 게 뭐라고 생각해요?"
+   "s": 96.61,
+   "e": 104.82,
+   "en": "Because history repeats itself. If you know what's happened in other times and areas, then it helps you in the current time.",
+   "ko": "역사는 반복되니까요. 다른 시대나 지역에서 무슨 일이 있었는지 알면 지금 도움이 돼요."
   },
   {
-   "s": 132.04,
-   "e": 139.6,
-   "en": "smart is well I think smart is when you look you know most stu okay you know most things",
-   "ko": "음, 똑똑하다는 건, 그러니까 대부분을 아는 거요. 대부분의 것을요."
+   "s": 104.82,
+   "e": 111.81,
+   "en": "But I'm an engineer, so I've learned to look at things in many ways. So, several different variations of it, I guess.",
+   "ko": "그런데 저는 엔지니어라서 여러 방식으로 보는 법을 배웠어요. 그러니까 여러 가지 버전이 있는 것 같아요."
   },
   {
-   "s": 139.6,
-   "e": 148.0,
-   "en": "okay uh Common Sense number one and um um",
-   "ko": "그렇군요. 어, 첫째는 상식이고, 음,"
+   "s": 111.81,
+   "e": 120.52,
+   "en": "I mean, yeah, so there's book smart, there's, uh, you know, life smart, there's all kinds of things.",
+   "ko": "그러니까, 공부머리가 있고, 음, 생활 지혜가 있고, 온갖 종류가 있어요."
   },
   {
-   "s": 148.0,
-   "e": 156.8,
-   "en": "consideration pride in your work uh has a lot of meanings definitely not me but uh smart",
-   "ko": "배려, 자기 일에 대한 자부심. 뜻이 많아요. 저는 확실히 아니지만, 어, 똑똑하다는 건"
+   "s": 120.52,
+   "e": 124.36,
+   "en": "Being intelligent. Very well knowledge. Well knowledgeable. Yeah.",
+   "ko": "지적인 거요. 아는 게 많은 거요. 박식한 거요. 네."
   },
   {
-   "s": 156.8,
-   "e": 164.04,
-   "en": "uh to me is an overall uh knowledge of just uh of I I don't know just life in",
-   "ko": "제게는 그냥 삶 전반에 대한"
+   "s": 124.36,
+   "e": 130.66,
+   "en": "I would say, um, just have an overall knowledge of a different array of topics. Okay.",
+   "ko": "음, 다양한 주제에 대해 전반적인 지식이 있는 거라고 하겠어요. 그렇군요."
   },
   {
-   "s": 164.04,
-   "e": 168.8,
-   "en": "general uh um and other things like that I don't know it's hard to explain kind",
-   "ko": "전반적인 지식이요. 그리고 그런 다른 것들. 모르겠어요, 설명하기 좀"
+   "s": 130.66,
+   "e": 132.76,
+   "en": "What do you think smart is?",
+   "ko": "똑똑하다는 게 뭐라고 생각해요?"
   },
   {
-   "s": 168.8,
-   "e": 177.68,
-   "en": "of okay it means that you're able to I guess perform well be able to do everything you're you know what's going",
-   "ko": "어려워요. 그렇군요. 그러니까 일을 잘 해낼 수 있는 거, 뭐든 할 수 있는 거요. 무슨 일이 일어나는지"
+   "s": 132.76,
+   "e": 140.46,
+   "en": "Well, I think smart is when you, you know most stuff. Okay. You know most things. Okay.",
+   "ko": "음, 똑똑하다는 건 대부분의 걸 아는 거예요. 그렇군요. 대부분의 걸 아는 거요. 그렇군요."
   },
   {
-   "s": 177.68,
-   "e": 184.8,
-   "en": "on you know how to help people ni yeah you got to be able to make uh",
-   "ko": "알고, 사람들을 어떻게 도울지 아는 거요. 네, 그리고"
+   "s": 140.46,
+   "e": 151.08,
+   "en": "Uh, common sense, number one. And, um, um, consideration. Pride in your work.",
+   "ko": "음, 첫째는 상식이요. 그리고, 음, 배려요. 자기 일에 대한 자부심이요."
   },
   {
-   "s": 184.8,
-   "e": 190.84,
-   "en": "logical and rational decisions okay yeah good choices and all the above they said",
-   "ko": "논리적이고 합리적인 결정을 내릴 수 있어야 해요. 그렇군요. 네, 좋은 선택들, 그리고 위의 전부요."
+   "s": 151.08,
+   "e": 154.88,
+   "en": "Uh, has a lot of meanings. Definitely not me.",
+   "ko": "음, 의미가 많아요. 확실히 저는 아니에요."
   },
   {
-   "s": 190.84,
-   "e": 198.92,
-   "en": "okay smart is a combination of academic knowledge and your personal intuition",
-   "ko": "그렇군요. 똑똑함은 학문적 지식과 개인의 직관이"
+   "s": 154.88,
+   "e": 164.48,
+   "en": "But, uh, smart, uh, to me, is an overall, uh, knowledge of just, uh, of, I, I don't know, just life in general,",
+   "ko": "그런데, 음, 저한테 똑똑하다는 건, 음, 그냥, 음, 잘 모르겠지만, 삶 전반에 대한 지식이에요."
   },
   {
-   "s": 198.92,
-   "e": 205.4,
-   "en": "all combined um um knowing how to ask the right",
-   "ko": "합쳐진 거예요. 음, 음, 올바른 질문을 할 줄 아는"
+   "s": 164.48,
+   "e": 169.74,
+   "en": "uh, um, and other things like that. I don't know, it's hard to explain, kind of. Okay.",
+   "ko": "음, 그리고 그런 것들이요. 모르겠어요, 설명하기 좀 어렵네요. 그렇군요."
   },
   {
-   "s": 205.4,
+   "s": 169.74,
+   "e": 175.71,
+   "en": "It means that you're able to, I guess, perform well. Be able to do everything.",
+   "ko": "일을 잘 해낼 수 있다는 뜻 같아요. 모든 걸 할 수 있다는 거요."
+  },
+  {
+   "s": 175.71,
+   "e": 180.6,
+   "en": "You're, you know what's going on. You know how to help people. Nice.",
+   "ko": "무슨 일이 일어나는지 알고, 사람들을 도울 줄 아는 거요. 좋네요."
+  },
+  {
+   "s": 181.02,
+   "e": 187.4,
+   "en": "Yeah, you got to be able to make, uh, logical and rational decisions. Okay.",
+   "ko": "네, 논리적이고 합리적인 결정을 내릴 수 있어야 해요. 그렇군요."
+  },
+  {
+   "s": 187.4,
+   "e": 191.45,
+   "en": "Yeah. Good choices, and all the above they said. Okay.",
+   "ko": "네. 좋은 선택이요. 그리고 다른 사람들이 말한 거 전부요. 그렇군요."
+  },
+  {
+   "s": 191.45,
+   "e": 202.96,
+   "en": "Smart is a combination of academic knowledge and your personal intuition, all combined.",
+   "ko": "똑똑함은 학문적 지식과 개인적인 직관이 합쳐진 거예요."
+  },
+  {
+   "s": 202.96,
    "e": 208.4,
-   "en": "questions",
-   "ko": "거요."
+   "en": "Um, um, knowing how to ask the right questions.",
+   "ko": "음, 음, 올바른 질문을 할 줄 아는 거요."
   },
   {
    "s": 223.84,
    "e": 229.88,
-   "en": "have you ever seen someone do something that you think was not smart",
-   "ko": "누가 똑똑하지 않다고 생각되는 행동을 하는 걸 본 적 있어요?"
+   "en": "Have you ever seen someone do something that you think was not smart?",
+   "ko": "누군가 똑똑하지 않다고 생각되는 행동을 하는 걸 본 적 있어요?"
   },
   {
    "s": 229.88,
-   "e": 238.28,
-   "en": "definitely um I don't know anybody that drives drunk or steals things or I guess",
-   "ko": "물론이죠. 음, 음주 운전하거나 물건을 훔치는 사람은 모르지만,"
+   "e": 236.82,
+   "en": "Definitely. Um, I don't know. Anybody that drives drunk, or steals things,",
+   "ko": "당연하죠. 음, 글쎄요. 음주운전하거나 물건을 훔치는 사람이요."
   },
   {
-   "s": 238.28,
-   "e": 246.08,
-   "en": "just breaking the law I think usually isn't that smart well if you know like I watched some boy scouts and they were chopping down a tree there was six or",
-   "ko": "법을 어기는 건 대개 똑똑하지 않은 것 같아요. 음, 예를 들어 보이스카우트 아이들을 봤는데 나무를 베고 있었어요. 여섯인가"
+   "s": 236.82,
+   "e": 240.57,
+   "en": "or, I guess, just breaking the law, I think, usually isn't that smart.",
+   "ko": "아니면, 그냥 법을 어기는 건 보통 그렇게 똑똑한 일은 아니죠."
   },
   {
-   "s": 246.08,
-   "e": 253.32,
-   "en": "seven of them I said that's dangerous a tree could fall out them and when the tree fell down they all went running in different directions they had the goal",
-   "ko": "일곱 명이었는데, 제가 '위험해, 나무가 너희 쪽으로 쓰러질 수 있어' 했어요. 나무가 쓰러지자 다들 사방으로 도망쳤어요. 놀랄 작정이었던 거죠."
+   "s": 240.57,
+   "e": 244.86,
+   "en": "Well, if you know, like, I watched some Boy Scouts, and they were chopping down a tree.",
+   "ko": "음, 보이스카우트 아이들을 본 적이 있는데, 나무를 베고 있었어요."
   },
   {
-   "s": 253.32,
-   "e": 261.24,
-   "en": "to be surprised yes so you see that you know people aren't doing the right thing",
-   "ko": "네, 그러니까 사람들이 옳은 일을 안 하는 걸 보죠."
+   "s": 244.86,
+   "e": 248.7,
+   "en": "There was six or seven of them. I said, \"That's dangerous. A tree could fall on them.\"",
+   "ko": "예닐곱 명이었어요. 제가 \"위험해. 나무가 쓰러질 수도 있어\"라고 했죠."
   },
   {
-   "s": 261.24,
-   "e": 269.24,
-   "en": "uh crime anything like that cross the road while traffic is coming faking falling down a museum and",
-   "ko": "어, 범죄 같은 거요. 차가 오는데 길을 건너는 거요. 박물관에서 넘어진 척하면서"
+   "s": 248.7,
+   "e": 252.12,
+   "en": "And when the tree fell down, they all went running in different directions.",
+   "ko": "그리고 나무가 쓰러지니까 다들 사방으로 도망갔어요."
   },
   {
-   "s": 269.24,
-   "e": 275.28,
-   "en": "acting like you broke your arm saw that earlier well you actually know the",
-   "ko": "팔이 부러진 척하는 거요. 아까 봤어요. 음, 사실 답을 아는데"
+   "s": 252.12,
+   "e": 254.9,
+   "en": "They had the goal to be surprised? Yes.",
+   "ko": "놀라는 게 목표였나 봐요? 네."
   },
   {
-   "s": 275.28,
-   "e": 284.16,
-   "en": "answer but you just don't say it um walk out in front of a truck um um uh you",
-   "ko": "그냥 말을 안 하는 거요. 음, 트럭 앞으로 걸어 나가는 거요. 음,"
+   "s": 254.9,
+   "e": 263.58,
+   "en": "So you see that, you know, people aren't doing the right thing. Uh, crime, anything like that.",
+   "ko": "그러니까 사람들이 옳지 않은 일을 하는 걸 보는 거죠. 음, 범죄 같은 거요."
   },
   {
-   "s": 284.16,
-   "e": 291.4,
-   "en": "know use the wrong material for the wrong project uh the right tool for the wrong you know the there's a tool for",
-   "ko": "엉뚱한 작업에 엉뚱한 재료를 쓰는 거요. 엉뚱한 일에 맞는 도구라든지. 모든 일에는"
+   "s": 263.58,
+   "e": 267.01,
+   "en": "Cross the road while traffic is coming.",
+   "ko": "차가 오는데 길을 건너는 거요."
   },
   {
-   "s": 291.4,
-   "e": 300.2,
-   "en": "every project and seeing a lot of silly things tying a mattress on top of your car driving down the road yeah could go on and on okay",
-   "ko": "맞는 도구가 있잖아요. 웃긴 걸 많이 봐요. 차 지붕에 매트리스를 묶고 도로를 달리는 거요. 네, 끝도 없어요. 그렇군요."
+   "s": 267.01,
+   "e": 272.98,
+   "en": "Faking falling down in a museum and acting like you broke your arm. Saw that earlier.",
+   "ko": "박물관에서 넘어진 척하면서 팔이 부러진 척하는 거요. 아까 봤어요."
   },
   {
-   "s": 300.2,
-   "e": 308.68,
-   "en": "all right so not smart maybe it'd be like I don't know trying to get into the",
-   "ko": "좋아요, 똑똑하지 않은 거라면, 음, 모르겠어요, 저기"
+   "s": 272.98,
+   "e": 278.61,
+   "en": "Well, you actually know the answer, but you just don't say it.",
+   "ko": "음, 사실 답을 알면서 말을 안 하는 거요."
   },
   {
-   "s": 308.68,
-   "e": 314.52,
-   "en": "White House Gates right there that wasn't smart uh when you see someone",
-   "ko": "백악관 문으로 들어가려는 거요. 그건 똑똑하지 않았어요. 어, 누가"
+   "s": 278.61,
+   "e": 282.32,
+   "en": "Um, walk out in front of a truck.",
+   "ko": "음, 트럭 앞으로 걸어 나가는 거요."
   },
   {
-   "s": 314.52,
-   "e": 320.92,
-   "en": "stealing stuff on the streets or someone going up to other people and asking for",
-   "ko": "길에서 물건을 훔치는 걸 볼 때나 다른 사람들에게 가서"
+   "s": 282.32,
+   "e": 287.53,
+   "en": "Um, um, uh, you know, use the wrong material for the wrong project.",
+   "ko": "음, 음, 그러니까, 엉뚱한 작업에 엉뚱한 재료를 쓰는 거요."
   },
   {
-   "s": 320.92,
-   "e": 328.12,
-   "en": "things that they shouldn't be asking for people bully at school yeah and like when people cross the road without",
-   "ko": "부탁하면 안 되는 걸 부탁하는 거요. 학교에서 괴롭히는 사람들이요. 네, 그리고 사람들이"
+   "s": 287.53,
+   "e": 292.01,
+   "en": "Uh, the right tool for the wrong, you know, the, there's a tool for every project.",
+   "ko": "음, 맞는 도구를 엉뚱한, 그러니까, 모든 작업엔 맞는 도구가 있잖아요."
   },
   {
-   "s": 328.12,
-   "e": 335.48,
-   "en": "looking both ways you know just not thinking yeah crossing the street without looking",
-   "ko": "양쪽을 안 보고 길을 건널 때요. 그냥 생각을 안 하는 거죠. 네, 먼저 안 보고 길을 건너는 거요."
+   "s": 292.01,
+   "e": 297.36,
+   "en": "And seeing a lot of silly things. Tying a mattress on top of your car, driving down the road.",
+   "ko": "그리고 바보 같은 걸 많이 봐요. 차 지붕에 매트리스를 묶고 도로를 달리는 거요."
   },
   {
-   "s": 335.48,
-   "e": 343.16,
-   "en": "first um repeating a mistake yeah so do you think you're",
-   "ko": "음, 같은 실수를 반복하는 거요. 네, 그럼 자기가"
+   "s": 297.36,
+   "e": 301.22,
+   "en": "Yeah, could go on and on. Okay. All right.",
+   "ko": "네, 끝도 없이 말할 수 있어요. 그렇군요. 좋아요."
   },
   {
-   "s": 343.16,
-   "e": 351.92,
-   "en": "smart uh I did okay on my SATs so I guess by stand in a standardized way that yes would you consider yourself",
-   "ko": "똑똑하다고 생각해요? 어, SAT를 괜찮게 봤으니까 표준화된 기준으로는 그렇겠죠. 자신이"
+   "s": 301.22,
+   "e": 312.15,
+   "en": "So, not smart, maybe it'd be like, I don't know, trying to get into the White House gates right there. That wasn't smart.",
+   "ko": "그러니까 똑똑하지 않은 건, 글쎄요, 저기 백악관 정문으로 들어가려는 거요. 그건 똑똑하지 않았죠."
   },
   {
-   "s": 351.92,
-   "e": 359.76,
-   "en": "smart no no so I was say I'm so so I'm well-rounded",
-   "ko": "똑똑하다고 생각해요? 아니요, 아니요. 그냥 그럭저럭이에요. 저는 두루두루 아는 편이에요."
+   "s": 312.15,
+   "e": 317.32,
+   "en": "Uh, when you see someone stealing stuff on the streets,",
+   "ko": "음, 길에서 누가 물건을 훔치는 걸 볼 때요."
   },
   {
-   "s": 359.76,
-   "e": 367.04,
-   "en": "I'm kind of smart I would yeah yeah to a certain extent yeah I guess yeah some sometimes",
-   "ko": "좀 똑똑한 편이에요. 네, 네, 어느 정도는요. 네, 그런 것 같아요. 가끔은요."
+   "s": 317.32,
+   "e": 323.68,
+   "en": "or someone going up to other people and asking for things that they shouldn't be asking for.",
+   "ko": "아니면 다른 사람한테 다가가서 요구하면 안 되는 걸 요구하는 사람이요."
   },
   {
-   "s": 367.04,
-   "e": 375.72,
-   "en": "somewhat yeah all right absolutely okay sometimes sometimes depends like what type of smart yeah okay so there's",
-   "ko": "어느 정도요. 네. 물론이죠. 그렇군요. 가끔, 가끔. 어떤 종류의 똑똑함이냐에 따라 달라요. 네, 그렇군요. 그러니까"
+   "s": 323.68,
+   "e": 325.42,
+   "en": "People bully at school. Yeah.",
+   "ko": "학교에서 괴롭히는 사람들이요. 네."
   },
   {
-   "s": 375.72,
-   "e": 384.2,
-   "en": "different kinds of smart yeah I would say so okay guys that was our easy English episode for today I hope you learn",
-   "ko": "똑똑함에도 여러 종류가 있네요. 네, 그렇다고 할게요. 좋아요 여러분, 오늘의 이지 잉글리시 에피소드였어요. 뭔가"
+   "s": 325.42,
+   "e": 331.22,
+   "en": "And, like, when people cross the road without looking both ways. You know, just not thinking. Yeah.",
+   "ko": "그리고 양쪽을 안 보고 길을 건너는 사람들이요. 그냥 생각을 안 하는 거죠. 네."
   },
   {
-   "s": 384.2,
-   "e": 389.88,
-   "en": "something if you have any questions or comments write them in the commentary below and uh we'll be looking forward to",
-   "ko": "배우셨길 바라요. 질문이나 의견이 있으면 아래 댓글에 써 주세요. 다음에"
+   "s": 331.22,
+   "e": 336.38,
+   "en": "Crossing the street without looking first.",
+   "ko": "먼저 살피지 않고 길을 건너는 거요."
   },
   {
-   "s": 389.88,
+   "s": 336.38,
+   "e": 340.25,
+   "en": "Um, repeating a mistake. Yeah.",
+   "ko": "음, 같은 실수를 반복하는 거요. 네."
+  },
+  {
+   "s": 340.25,
+   "e": 343.59,
+   "en": "So, do you think you're smart?",
+   "ko": "그럼, 자기가 똑똑하다고 생각해요?"
+  },
+  {
+   "s": 343.59,
+   "e": 350.45,
+   "en": "Uh, I did okay on my SATs, so I guess, by standard, in a standardized way, then yes.",
+   "ko": "음, SAT를 꽤 잘 봤으니까, 표준적인 기준으로는 그렇다고 할 수 있겠네요."
+  },
+  {
+   "s": 350.45,
+   "e": 353.62,
+   "en": "Would you consider yourself smart? No. No.",
+   "ko": "자신이 똑똑하다고 생각해요? 아뇨. 아니요."
+  },
+  {
+   "s": 353.62,
+   "e": 361.09,
+   "en": "So, I would say I'm so-so. I'm well-rounded. I'm kind of smart.",
+   "ko": "그러니까, 그저 그런 것 같아요. 두루두루 해요. 좀 똑똑한 편이에요."
+  },
+  {
+   "s": 361.09,
+   "e": 366.12,
+   "en": "I would, yeah. Yeah, to a certain extent. Yeah, I guess. Yeah.",
+   "ko": "그렇다고 할게요. 네, 어느 정도는요. 네, 그런 것 같아요. 네."
+  },
+  {
+   "s": 366.12,
+   "e": 371.4,
+   "en": "Some, sometimes. Somewhat, yeah. All right. Absolutely. Okay.",
+   "ko": "가끔은요. 어느 정도요, 네. 좋아요. 당연하죠. 그렇군요."
+  },
+  {
+   "s": 371.4,
+   "e": 374.73,
+   "en": "Sometimes. Sometimes. Depends, like, what type of smart. Yeah.",
+   "ko": "가끔요. 가끔. 어떤 종류의 똑똑함이냐에 따라 달라요. 네."
+  },
+  {
+   "s": 374.73,
+   "e": 379.9,
+   "en": "Okay, so there's different kinds of smart? Yeah, I would say so. Okay.",
+   "ko": "그럼 똑똑함에도 여러 종류가 있다는 거죠? 네, 그렇다고 봐요. 그렇군요."
+  },
+  {
+   "s": 379.9,
+   "e": 384.43,
+   "en": "Guys, that was our Easy English episode for today. I hope you learned something.",
+   "ko": "여러분, 오늘의 이지 잉글리시 에피소드였어요. 뭔가 배우셨길 바라요."
+  },
+  {
+   "s": 384.43,
+   "e": 388.16,
+   "en": "If you have any questions or comments, write them in the comments below,",
+   "ko": "질문이나 의견이 있으면 아래 댓글에 남겨 주세요."
+  },
+  {
+   "s": 388.16,
    "e": 393.82,
-   "en": "seeing you next time bye",
-   "ko": "또 만나요. 안녕."
+   "en": "and, uh, we'll be looking forward to seeing you next time. Bye!",
+   "ko": "그리고, 음, 다음에 또 만나길 기대할게요. 안녕!"
   }
- ]
+ ],
+ "enFixed": true
 }

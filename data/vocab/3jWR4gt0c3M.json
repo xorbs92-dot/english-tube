@@ -11,7 +11,7 @@
     "추수감사절 기대돼요?"
    ],
    "find": "looking forward to",
-   "i": 1,
+   "i": 2,
    "a": "164b076de1c9.m4a",
    "xa": "2947f9e3b876.m4a",
    "ab": "ebd488f18332.m4a",
@@ -26,7 +26,7 @@
     "Thanksgiving means family and food.",
     "추수감사절은 가족과 음식이에요."
    ],
-   "i": 1,
+   "i": 4,
    "a": "732e57888150.m4a",
    "xa": "3af3e020a4e6.m4a",
    "ab": "af3dd424e0be.m4a",
@@ -42,7 +42,7 @@
     "며칠 쉬는 게 신나요."
    ],
    "find": "days off",
-   "i": 5,
+   "i": 11,
    "a": "7f6c362ec456.m4a",
    "xa": "225811cebcf6.m4a",
    "ab": "74169f1e97e9.m4a",
@@ -58,26 +58,11 @@
     "그것만 넘기면 재밌을 거예요."
    ],
    "find": "get over",
-   "i": 7,
+   "i": 15,
    "a": "ed60a9db7040.m4a",
    "xa": "1afb319aa506.m4a",
    "ab": "482f881a81d7.m4a",
    "xab": "20ecfe5e01e3.m4a"
-  },
-  {
-   "w": "tradition",
-   "ipa": "/trəˈdɪʃən/",
-   "pos": "명사",
-   "ko": "전통",
-   "ex": [
-    "We don't like breaking tradition.",
-    "우리는 전통 깨는 걸 싫어해요."
-   ],
-   "i": 9,
-   "a": "b654b561f131.m4a",
-   "xa": "341bda8c2e63.m4a",
-   "ab": "1eb31f06296b.m4a",
-   "xab": "8a74397ecec0.m4a"
   },
   {
    "w": "step up",
@@ -89,7 +74,7 @@
     "이모가 나서서 요리하기로 했어요."
    ],
    "find": "stepped up",
-   "i": 11,
+   "i": 22,
    "a": "86c6649fd97a.m4a",
    "xa": "4ca9a92527b7.m4a",
    "ab": "cd92a4d2ca08.m4a",
@@ -104,11 +89,26 @@
     "A homemade Thanksgiving dinner.",
     "직접 만든 추수감사절 저녁."
    ],
-   "i": 12,
+   "i": 23,
    "a": "7704fa675345.m4a",
    "xa": "6bddb134ea88.m4a",
    "ab": "eba1503325e8.m4a",
    "xab": "4600369334cc.m4a"
+  },
+  {
+   "w": "tradition",
+   "ipa": "/trəˈdɪʃən/",
+   "pos": "명사",
+   "ko": "전통",
+   "ex": [
+    "We don't like breaking tradition.",
+    "우리는 전통 깨는 걸 싫어해요."
+   ],
+   "i": 26,
+   "a": "b654b561f131.m4a",
+   "xa": "341bda8c2e63.m4a",
+   "ab": "1eb31f06296b.m4a",
+   "xab": "8a74397ecec0.m4a"
   },
   {
    "w": "sleep it off",
@@ -120,7 +120,7 @@
     "그러고 집에 가서 자면서 풀어요."
    ],
    "find": "sleep it all off",
-   "i": 21,
+   "i": 38,
    "a": "c66c990d7125.m4a",
    "xa": "05d937753d41.m4a",
    "ab": "6e48959bf7ee.m4a",
@@ -135,7 +135,7 @@
     "Leftover turkey sandwiches are the best.",
     "남은 칠면조 샌드위치가 최고예요."
    ],
-   "i": 22,
+   "i": 41,
    "a": "c51be5c09dc8.m4a",
    "xa": "8794dc17d422.m4a",
    "ab": "5eaae39e1bd3.m4a",
@@ -150,7 +150,7 @@
     "My favorite food is stuffing.",
     "제일 좋아하는 음식은 스터핑이에요."
    ],
-   "i": 22,
+   "i": 47,
    "a": "d8e02ea09937.m4a",
    "xa": "67800a135cd5.m4a",
    "ab": "40e55443d2e6.m4a",
@@ -166,7 +166,7 @@
     "스터핑은 늘 한 번 더 먹어요."
    ],
    "find": "second helping",
-   "i": 27,
+   "i": 49,
    "a": "386974469bf1.m4a",
    "xa": "bc071d2ea5bb.m4a",
    "ab": "a6ed9a6aef8d.m4a",
@@ -182,27 +182,11 @@
     "스터핑은 추수감사절의 인기 메뉴예요."
    ],
    "find": "hot commodity",
-   "i": 28,
+   "i": 52,
    "a": "1c7b9b51b422.m4a",
    "xa": "9f0922596759.m4a",
    "ab": "f0901639a410.m4a",
    "xab": "c0e3bea8a921.m4a"
-  },
-  {
-   "w": "cliché",
-   "ipa": "/kliːˈʃeɪ/",
-   "pos": "형용사·명사",
-   "ko": "진부한 (것)",
-   "ex": [
-    "Turkey is just too cliché.",
-    "칠면조는 너무 뻔해요."
-   ],
-   "find": "cliche",
-   "i": 30,
-   "a": "82dec21fb4e6.m4a",
-   "xa": "453c90f459a3.m4a",
-   "ab": "d6d8ebbfeba1.m4a",
-   "xab": "6a7b1df7f38e.m4a"
   },
   {
    "w": "switch it up",
@@ -214,11 +198,27 @@
     "다들 뭔가 바꿔 보려 해요."
    ],
    "find": "switch it up",
-   "i": 31,
+   "i": 56,
    "a": "129d54688a7f.m4a",
    "xa": "0492a2f6a1f9.m4a",
    "ab": "a54cebfeaa9b.m4a",
    "xab": "28439089ff7b.m4a"
+  },
+  {
+   "w": "cliché",
+   "ipa": "/kliːˈʃeɪ/",
+   "pos": "형용사·명사",
+   "ko": "진부한 (것)",
+   "ex": [
+    "Turkey is just too cliché.",
+    "칠면조는 너무 뻔해요."
+   ],
+   "find": "clich[eé]",
+   "a": "82dec21fb4e6.m4a",
+   "xa": "453c90f459a3.m4a",
+   "ab": "d6d8ebbfeba1.m4a",
+   "xab": "6a7b1df7f38e.m4a",
+   "i": 56
   }
  ]
 }

@@ -7,165 +7,244 @@
  "sentences": [
   {
    "s": 0.76,
-   "e": 9.68,
-   "en": "hello Li by easy German easy English hi welcome to a",
-   "ko": "안녕하세요, 이지 저먼, 이지 잉글리시예요. 안녕하세요,"
+   "e": 7.16,
+   "en": "Hello! Easy English!",
+   "ko": "안녕하세요! 이지 잉글리시!"
   },
   {
-   "s": 9.68,
-   "e": 16.04,
-   "en": "episode of easy English we are here in the great Minneapolis",
-   "ko": "이지 잉글리시에 오신 걸 환영해요. 우리는 멋진 미니애폴리스,"
+   "s": 7.16,
+   "e": 16.39,
+   "en": "Hi, welcome to an episode of Easy English. We are here in the great Minneapolis, Minnesota.",
+   "ko": "안녕하세요, 이지 잉글리시에 오신 걸 환영해요. 저희는 멋진 도시, 미네소타주 미니애폴리스에 와 있어요."
   },
   {
-   "s": 16.04,
+   "s": 16.39,
    "e": 23.24,
-   "en": "Minnesota and uh I know that uh not a lot of people know where Minnesota is",
-   "ko": "미네소타에 와 있어요. 음, 미네소타가 어디 있는지 모르는 사람이 많다는 걸 알아요."
+   "en": "And, uh, I know that, uh, not a lot of people know where Minnesota is.",
+   "ko": "그리고, 음, 미네소타가 어디 있는지 아는 사람이 많지 않다는 걸 알아요."
   },
   {
    "s": 23.24,
-   "e": 32.0,
-   "en": "and uh there's a person in the river cut all this out we're going to just ask",
-   "ko": "그리고 어, 강에 사람이 있네요. 이건 다 편집해 주세요. 몇 사람한테"
+   "e": 30.93,
+   "en": "And, uh, there's a person in the river. Cut all this out.",
+   "ko": "그리고, 음, 강에 사람이 있네요. 이건 다 잘라 주세요."
   },
   {
-   "s": 32.0,
-   "e": 39.24,
-   "en": "a few people uh what their favorite part of Minnesota is and then also uh they do",
-   "ko": "미네소타에서 제일 좋아하는 게 뭔지 물어볼 거예요. 그리고 또"
+   "s": 30.93,
+   "e": 36.6,
+   "en": "We're going to just ask a few people, uh, what their favorite part of Minnesota is.",
+   "ko": "몇 사람한테, 음, 미네소타에서 제일 좋아하는 게 뭔지 물어볼 거예요."
   },
   {
-   "s": 39.24,
-   "e": 46.8,
-   "en": "say we have a bit of a different accent here in Minnesota and so we are going to ask a couple people to see if they can",
-   "ko": "여기 미네소타엔 억양이 좀 다르다고들 해서, 몇 사람한테"
+   "s": 36.6,
+   "e": 42.63,
+   "en": "And then also, uh, they do say we have a bit of a different accent here in Minnesota,",
+   "ko": "그리고, 음, 여기 미네소타는 억양이 좀 다르다고들 하거든요."
   },
   {
-   "s": 46.8,
+   "s": 42.63,
    "e": 53.68,
-   "en": "do their best Minnesotan accent so let's go",
-   "ko": "최대한 미네소타 억양을 흉내 내 달라고 해 볼게요. 가 봐요."
+   "en": "and so we are going to ask a couple people to see if they can do their best Minnesotan accent. So let's go!",
+   "ko": "그래서 몇 사람한테 미네소타 억양을 최대한 흉내 내 달라고 해 볼게요. 가 봐요!"
   },
   {
    "s": 62.4,
-   "e": 70.08,
-   "en": "what do you like about Minnesota honestly Mall of America being the go-to mall like you like if you just say yo I'm going to go to the mall like it's",
-   "ko": "미네소타의 어떤 점이 좋아요? 솔직히 몰 오브 아메리카가 단골 쇼핑몰이라는 거요. '나 쇼핑몰 간다' 하면 그건"
+   "e": 63.84,
+   "en": "What do you like about Minnesota?",
+   "ko": "미네소타의 어떤 점이 좋아요?"
   },
   {
-   "s": 70.08,
-   "e": 77.84,
-   "en": "the Mall of America a good old boating in the in the Summers and then some nice ice hockey in the in the winter my favorite place is here on the River",
-   "ko": "몰 오브 아메리카예요. 여름엔 보트 타기, 겨울엔 아이스하키죠. 제가 제일 좋아하는 곳은 여기 강가예요."
+   "s": 63.84,
+   "e": 66.73,
+   "en": "Honestly, Mall of America being the go-to mall.",
+   "ko": "솔직히, 몰 오브 아메리카가 단골 쇼핑몰이라는 거요."
   },
   {
-   "s": 77.84,
-   "e": 85.84,
-   "en": "Mississippi River I'm enjoying walking around I think it's a magnificent area here what are some of your favorite places that you like to",
-   "ko": "미시시피강이요. 산책하는 게 즐거워요. 여기 정말 멋진 곳 같아요. 즐겨 가는 곳은 어디예요?"
+   "s": 66.73,
+   "e": 71.0,
+   "en": "Like, you, like, if you just say, \"Yo, I'm going to go to the mall,\" like, it's the Mall of America.",
+   "ko": "그러니까, \"야, 나 쇼핑몰 간다\" 하면 그게 몰 오브 아메리카예요."
   },
   {
-   "s": 85.84,
-   "e": 93.64,
-   "en": "go um uptown Uptown in Minneapolis I'm originally from St Louis Missouri so",
-   "ko": "음, 업타운이요. 미니애폴리스 업타운. 저는 원래 미주리주 세인트루이스 출신이라서"
+   "s": 71.0,
+   "e": 75.79,
+   "en": "A good old boating in the, in the summers, and then some nice ice hockey in the, in the winter.",
+   "ko": "여름엔 보트 타기, 그리고 겨울엔 멋진 아이스하키죠."
   },
   {
-   "s": 93.64,
-   "e": 100.16,
-   "en": "here on the Stone Arch Bridge is one of my favorite places to go well you know I like to uh go boating on the Lakes every",
-   "ko": "여기 스톤 아치 다리가 제일 좋아하는 곳 중 하나예요. 음, 저는 주말에 가끔 호수에서 보트 타는 걸 좋아해요."
+   "s": 75.79,
+   "e": 78.62,
+   "en": "My favorite place is here on the river, Mississippi River.",
+   "ko": "제가 제일 좋아하는 곳은 여기 강가, 미시시피강이에요."
   },
   {
-   "s": 100.16,
-   "e": 107.48,
-   "en": "once in a while on the weekends uh I really don't like being in the city much but I do like going north for the weekends don't you know I like walk",
-   "ko": "도시에 있는 건 별로 안 좋아하는데 주말에 북쪽으로 가는 건 좋아해요. 그렇잖아요(don't you know). 저는"
+   "s": 78.62,
+   "e": 82.49,
+   "en": "I'm enjoying walking around. I think it's a magnificent area here.",
+   "ko": "걸어 다니는 게 좋아요. 여기 정말 멋진 곳 같아요."
   },
   {
-   "s": 107.48,
-   "e": 113.76,
-   "en": "around on the lakes on the Lakes okay hiking and everything yeah there's a lot of hiking trails in the area okay like",
-   "ko": "호수 주변을 걷는 게 좋아요. 호수에서요. 그렇군요. 하이킹 같은 것도요. 네, 이 지역엔 하이킹 코스가 많아요. 그렇군요."
+   "s": 82.49,
+   "e": 86.61,
+   "en": "What are some of your favorite places that you like to go?",
+   "ko": "즐겨 가는 곳은 어디예요?"
   },
   {
-   "s": 113.76,
-   "e": 121.68,
-   "en": "it a lot you're you professors no no it's like no we just came over here we were at a",
-   "ko": "정말 좋아요. 교수님들이세요? 아니요, 그냥 여기 왔어요."
+   "s": 86.61,
+   "e": 90.44,
+   "en": "Um, Uptown. Uptown in Minneapolis.",
+   "ko": "음, 업타운이요. 미니애폴리스에 있는 업타운이요."
   },
   {
-   "s": 121.68,
-   "e": 130.56,
-   "en": "play at the mixed blood it was an Arab American play okay and we're going over to 421 for dinner okay so what do you",
-   "ko": "믹스드 블러드 극장에서 연극을 봤어요. 아랍계 미국인 연극이었어요. 그렇군요. 그리고 421에 저녁 먹으러 가요. 그럼"
+   "s": 90.44,
+   "e": 96.48,
+   "en": "I'm originally from St. Louis, Missouri, so here on the Stone Arch Bridge is one of my favorite places to go.",
+   "ko": "저는 원래 미주리주 세인트루이스 출신인데, 여기 스톤 아치 브리지가 제가 즐겨 오는 곳 중 하나예요."
   },
   {
-   "s": 130.56,
-   "e": 139.32,
-   "en": "guys like doing in Minnesota I like going on bike rides on the the green trail okay um have you heard any Minnesota accent have you noticed it you",
-   "ko": "미네소타에서 뭘 하는 걸 좋아해요? 그린 트레일에서 자전거 타는 거요. 그렇군요. 음, 미네소타 억양 들어 봤어요? 알아챘어요?"
+   "s": 96.48,
+   "e": 102.18,
+   "en": "Well, you know, I like to, uh, go boating on the lakes every once in a while on the weekends.",
+   "ko": "음, 저는 주말에 가끔, 음, 호수에서 보트 타는 걸 좋아해요."
   },
   {
-   "s": 139.32,
-   "e": 146.6,
-   "en": "beta oh yeah I say the whole bag and yeah yeah I'm from here originally and we're like you know we're going to go",
-   "ko": "당연하지(you betcha). 아 그럼요, 전부 다 그렇게 말해요. 네, 저는 원래 여기 출신이라 '있잖아, 우리"
+   "s": 102.18,
+   "e": 106.67,
+   "en": "Uh, I really don't like being in the city much, but I do like going north for the weekends, don't you know.",
+   "ko": "음, 도시에 있는 건 별로 안 좋아하지만, 주말에 북쪽으로 가는 건 좋아해요, 그렇잖아요."
   },
   {
-   "s": 146.6,
-   "e": 152.8,
-   "en": "canoeing you know and go play some hockey but and since I say sorry sorry",
-   "ko": "카누 타러 가고 하키 하러 갈 거야' 이래요. 그리고 sorry를 (소-리) 이렇게 말해요. 쏘리 쏘리"
+   "s": 106.67,
+   "e": 110.83,
+   "en": "I like to walk around on the lakes. On the lakes, okay. Hiking and everything.",
+   "ko": "호숫가를 걸어 다니는 게 좋아요. 호숫가요, 네. 하이킹이랑 이것저것이요."
   },
   {
-   "s": 152.8,
-   "e": 161.44,
-   "en": "sorry do you hear the Minnesota accent oh yes apart from the rest of it okay yes every state you go to in America has",
-   "ko": "쏘리. 미네소타 억양이 들려요? 아 그럼요, 다른 것들이랑 구별돼요. 그렇군요. 네, 미국은 어느 주에 가든"
+   "s": 110.83,
+   "e": 115.15,
+   "en": "Yeah, there's a lot of hiking trails in the area. Okay. Like it a lot.",
+   "ko": "네, 이 근처엔 하이킹 코스가 많아요. 그렇군요. 정말 좋아요."
   },
   {
-   "s": 161.44,
+   "s": 115.15,
+   "e": 120.13,
+   "en": "You're, you're professors? No, no, it's like, no.",
+   "ko": "혹시 교수님들이세요? 아뇨, 아니에요."
+  },
+  {
+   "s": 120.13,
+   "e": 126.09,
+   "en": "We just came over here. We were at a play at the Mixed Blood. It was an Arab American play. Okay.",
+   "ko": "그냥 여기 왔어요. 믹스드 블러드 극장에서 연극을 봤어요. 아랍계 미국인 연극이었어요. 그렇군요."
+  },
+  {
+   "s": 126.09,
+   "e": 129.32,
+   "en": "And we're going over to 4 Bells for dinner. Okay.",
+   "ko": "그리고 저녁 먹으러 '4 벨스'에 가는 중이에요. 그렇군요."
+  },
+  {
+   "s": 129.32,
+   "e": 131.87,
+   "en": "So what do you guys like doing in Minnesota?",
+   "ko": "그럼 미네소타에서 뭐 하는 걸 좋아해요?"
+  },
+  {
+   "s": 131.87,
+   "e": 135.21,
+   "en": "I like going on bike rides on the, the Greenway trail. Okay.",
+   "ko": "그린웨이 트레일에서 자전거 타는 걸 좋아해요. 그렇군요."
+  },
+  {
+   "s": 135.21,
+   "e": 138.99,
+   "en": "Um, have you heard any Minnesota accent? Have you noticed it?",
+   "ko": "음, 미네소타 억양 들어 본 적 있어요? 눈치챈 적 있어요?"
+  },
+  {
+   "s": 138.99,
+   "e": 142.77,
+   "en": "You betcha! Oh yeah, I say \"the whole bag.\"",
+   "ko": "당연하죠! 아 네, 저는 \"the whole bag\"이라고 말해요."
+  },
+  {
+   "s": 142.77,
+   "e": 149.51,
+   "en": "And yeah, yeah, I'm from here originally, and we're like, you know, we're going to go canoeing, you know, and go play some hockey.",
+   "ko": "네, 저는 원래 여기 출신이에요. 우리는 그러니까, 카누 타러 가고, 하키 하러 가고 그래요."
+  },
+  {
+   "s": 149.51,
+   "e": 153.3,
+   "en": "But, and I say \"sorry,\" \"sorry,\" \"sorry.\"",
+   "ko": "그리고 \"쏘-리, 쏘-리, 쏘-리\"라고 말해요."
+  },
+  {
+   "s": 153.3,
+   "e": 159.4,
+   "en": "Do you hear the Minnesota accent? Oh, yes, apart from the rest of it. Okay.",
+   "ko": "미네소타 억양이 들려요? 아, 네, 다른 지역이랑 달라요. 그렇군요."
+  },
+  {
+   "s": 159.4,
+   "e": 165.44,
+   "en": "Yes, every state you go to in America has their own different, um, accents. It's like a different country. Okay.",
+   "ko": "네, 미국은 어느 주에 가든 각자 다른, 음, 억양이 있어요. 다른 나라 같아요. 그렇군요."
+  },
+  {
+   "s": 165.44,
    "e": 168.36,
-   "en": "their own different um accents it's like a different country okay yeah man I like to play a little hockey don't you know",
-   "ko": "주마다 억양이 달라요. 다른 나라 같아요. 그렇군요. 네, 하키 좀 하는 거 좋아하지, 그렇잖아(don't you know)."
+   "en": "Yeah, man, I like to play a little hockey, don't you know.",
+   "ko": "그럼요, 저는 하키 좀 하는 걸 좋아하죠, 그렇잖아요."
   },
   {
    "s": 168.36,
-   "e": 175.72,
-   "en": "yeah I like to uh pop open a a pop every now and then and watch a wild game and uh maybe some wolves games yeah you",
-   "ko": "그래, 가끔 탄산음료(pop) 하나 따서 와일드 경기 보는 거 좋아해. 울브스 경기도 좀 보고. 당연하지(you"
+   "e": 174.83,
+   "en": "Yeah, I like to, uh, pop open a, a pop every now and then and watch a Wild game, and, uh, maybe some Wolves games.",
+   "ko": "네, 가끔, 음, 탄산음료 하나 따서 와일드 경기 보는 걸 좋아해요. 그리고, 음, 울브스 경기도요."
   },
   {
-   "s": 175.72,
-   "e": 182.24,
-   "en": "bet that was real good you guys almost as good as when McDonald scored that game winning goal but uh you guys have a",
-   "ko": "bet). 정말 잘했어요 여러분. 맥도널드가 결승 골 넣었던 그 경기만큼 좋았어요. 아무튼 좋은"
+   "s": 174.83,
+   "e": 177.82,
+   "en": "Yeah, you bet. That was real good, you guys.",
+   "ko": "네, 그럼요. 정말 좋았어요, 여러분."
   },
   {
-   "s": 182.24,
-   "e": 191.2,
-   "en": "good one okay all right guys well that was it for today thanks for tuning in uh soong",
-   "ko": "하루 보내세요. 네, 좋아요 여러분, 오늘은 여기까지예요. 봐 주셔서 고마워요. 또 만나요,"
+   "s": 177.82,
+   "e": 180.43,
+   "en": "Almost as good as when McDonald scored that game-winning goal.",
+   "ko": "맥도널드가 결승골을 넣었을 때만큼 좋았어요."
   },
   {
-   "s": 191.2,
-   "e": 207.96,
-   "en": "again from Minneapolis and I hope you learned a little bit about Minnesota and learn a little bit of",
-   "ko": "미니애폴리스에서였어요. 미네소타에 대해 조금 알게 되고 영어도 조금"
+   "s": 180.43,
+   "e": 185.55,
+   "en": "But, uh, you guys have a good one. Okay.",
+   "ko": "아무튼, 음, 좋은 하루 보내요. 네."
   },
   {
-   "s": 207.96,
-   "e": 211.76,
-   "en": "English you got this",
-   "ko": "배우셨길 바라요. 할 수 있어요!"
+   "s": 185.55,
+   "e": 190.31,
+   "en": "All right, guys, well, that was it for today. Thanks for tuning in.",
+   "ko": "좋아요, 여러분, 오늘은 여기까지예요. 시청해 주셔서 고마워요."
   },
   {
-   "s": 218.92,
-   "e": 225.41,
-   "en": "yeah it's a lot of all this",
-   "ko": "네, 이게 다예요."
+   "s": 190.31,
+   "e": 192.26,
+   "en": "Uh, see you soon again from Minneapolis.",
+   "ko": "음, 미니애폴리스에서 또 만나요."
+  },
+  {
+   "s": 192.26,
+   "e": 208.91,
+   "en": "And I hope you learned a little bit about Minnesota and learned a little bit of English.",
+   "ko": "미네소타에 대해 조금, 그리고 영어도 조금 배우셨길 바라요."
+  },
+  {
+   "s": 208.91,
+   "e": 219.85,
+   "en": "You got this! Yeah!",
+   "ko": "할 수 있어요! 좋아요!"
   }
- ]
+ ],
+ "enFixed": true
 }

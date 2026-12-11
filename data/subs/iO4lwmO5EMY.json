@@ -7,273 +7,382 @@
  "sentences": [
   {
    "s": 1.04,
-   "e": 7.96,
-   "en": "hi guys in the last episode you saw me in Washington DC in the National Mall I was asking everyone what they think",
-   "ko": "안녕하세요 여러분, 지난 에피소드에서 워싱턴 DC 내셔널 몰에 있는 저를 보셨죠. 모두에게 똑똑하다는 게 뭐라고"
+   "e": 5.84,
+   "en": "Hi, guys! In the last episode, you saw me in Washington, D.C., in the National Mall.",
+   "ko": "안녕하세요, 여러분! 지난 에피소드에서 저는 워싱턴 D.C. 내셔널 몰에 있었어요."
   },
   {
-   "s": 7.96,
-   "e": 14.68,
-   "en": "smart is if they think they're smart well while I was there I filmed a whole other set of questions these these",
-   "ko": "생각하는지, 자기가 똑똑하다고 생각하는지 물었어요. 그런데 거기 있는 동안 질문 세트를 하나 더 찍었어요. 이"
+   "s": 5.84,
+   "e": 10.64,
+   "en": "I was asking everyone what they think smart is, if they think they're smart.",
+   "ko": "사람들에게 똑똑하다는 게 뭔지, 자기가 똑똑하다고 생각하는지 물어봤죠."
   },
   {
-   "s": 14.68,
-   "e": 22.64,
-   "en": "questions are trick questions um they're made to fool you they're a lot of fun we had a lot of fun with it had a lot of laughs so hopefully you'll learn some",
-   "ko": "질문들은 함정 질문이에요. 속이려고 만든 거예요. 정말 재밌어요. 우리도 정말 재밌었고 많이 웃었어요. 그러니 뭔가"
+   "s": 10.64,
+   "e": 14.07,
+   "en": "Well, while I was there, I filmed a whole other set of questions.",
+   "ko": "그런데 거기 있는 동안 완전히 다른 질문들도 찍었어요."
   },
   {
-   "s": 22.64,
-   "e": 28.36,
-   "en": "stuff with it and see if you can get some right let's do it",
-   "ko": "배우시고, 몇 개나 맞히는지 보세요. 해 봐요."
+   "s": 14.07,
+   "e": 17.97,
+   "en": "These, these questions are trick questions. Um, they're made to fool you.",
+   "ko": "이 질문들은 함정 문제예요. 음, 사람을 속이려고 만든 거예요."
   },
   {
-   "s": 40.84,
+   "s": 17.97,
+   "e": 20.71,
+   "en": "They're a lot of fun. We had a lot of fun with it. Had a lot of laughs.",
+   "ko": "정말 재밌어요. 저희도 정말 재밌게 찍었어요. 많이 웃었어요."
+  },
+  {
+   "s": 20.71,
    "e": 50.63,
-   "en": "let's see",
-   "ko": "어디 보자."
+   "en": "So hopefully you'll learn some stuff with it, and see if you can get some right. Let's do it! Let's see.",
+   "ko": "그러니 이걸로 뭔가 배우시고, 몇 개나 맞히는지 보세요. 해 봐요! 볼까요."
   },
   {
-   "s": 51.64,
-   "e": 58.72,
-   "en": "a uh what's the highest mountain in the world M AE okay say it again sorry M",
-   "ko": "어, 세계에서 가장 높은 산은 뭐예요? 에… 네? 다시 말해 줄래요? 죄송해요. 에"
+   "s": 52.02,
+   "e": 55.16,
+   "en": "Uh, what's the highest mountain in the world?",
+   "ko": "음, 세계에서 가장 높은 산은 뭐예요?"
   },
   {
-   "s": 58.72,
-   "e": 65.88,
-   "en": "averse um I don't know but I think it's not Everest it's not Everest it's one in",
-   "ko": "베레… 음, 모르겠는데 에베레스트는 아닌 것 같아요. 에베레스트가 아니라"
+   "s": 56.05,
+   "e": 58.27,
+   "en": "Mount Everest. Okay, say it again, sorry. Mount Everest.",
+   "ko": "에베레스트산이요. 네, 다시 한번 말해 주세요, 죄송해요. 에베레스트산이요."
   },
   {
-   "s": 65.88,
-   "e": 71.48,
-   "en": "Japan I believe I think it's supposed to be Everest but we'll just go with yeah we'll go with",
-   "ko": "일본에 있는 산인 것 같아요. 에베레스트일 것 같은데, 그냥 네, 에베레스트로"
+   "s": 60.32,
+   "e": 66.78,
+   "en": "Um, I don't know, but I think it's not Everest. It's not Everest. It's one in Japan, I believe.",
+   "ko": "음, 모르겠는데, 에베레스트는 아닌 것 같아요. 에베레스트가 아니에요. 일본에 있는 산인 것 같아요."
   },
   {
-   "s": 71.48,
-   "e": 80.44,
-   "en": "Everest Mount Everest M Everest Everest okay Mount Everest okay the world's tallest",
-   "ko": "할게요. 에베레스트산. 에베레스트. 에베레스트. 그렇군요, 에베레스트산. 그렇군요. 세계에서 가장 높은"
+   "s": 66.78,
+   "e": 72.05,
+   "en": "I think it's supposed to be Everest, but we'll just go with, yeah, we'll go with Everest.",
+   "ko": "에베레스트일 것 같긴 한데, 그냥, 네, 에베레스트로 할게요."
   },
   {
-   "s": 80.44,
-   "e": 88.2,
-   "en": "mountain I have no idea I think kilamanjaro okay so Mount Everest is the highest before they",
-   "ko": "산이요? 전혀 모르겠어요. 킬리만자로 같아요. 그렇군요. 그럼 에베레스트산이 제일 높은데,"
+   "s": 72.05,
+   "e": 76.91,
+   "en": "Mount Everest. Mount Everest. Everest. Okay. Mount Everest. Okay.",
+   "ko": "에베레스트산. 에베레스트산. 에베레스트. 네. 에베레스트산. 네."
   },
   {
-   "s": 88.2,
+   "s": 76.91,
+   "e": 85.43,
+   "en": "The world's tallest mountain? I have no idea. I think Kilimanjaro. Okay.",
+   "ko": "세계에서 가장 높은 산이요? 전혀 모르겠어요. 킬리만자로 같아요. 그렇군요."
+  },
+  {
+   "s": 85.43,
+   "e": 87.65,
+   "en": "So Mount Everest is the highest.",
+   "ko": "그러니까 에베레스트산이 가장 높잖아요."
+  },
+  {
+   "s": 87.65,
    "e": 93.2,
-   "en": "discovered Mount Everest what was the highest mount in the world",
-   "ko": "에베레스트산을 발견하기 전엔 세계에서 가장 높은 산이 뭐였을까요?"
+   "en": "Before they discovered Mount Everest, what was the highest mountain in the world?",
+   "ko": "에베레스트산이 발견되기 전에는 세계에서 가장 높은 산이 뭐였을까요?"
   },
   {
-   "s": 97.12,
-   "e": 106.48,
-   "en": "Karo think that's it I'm not sure yeah M Karo I'm in a guess Mount",
-   "ko": "킬리만자로? 그런 것 같아요. 잘 모르겠어요. 킬리만자로. 찍어 볼게요."
+   "s": 98.05,
+   "e": 104.15,
+   "en": "Kilimanjaro. I think that's it. I'm not sure. Yeah. Mount Kilimanjaro.",
+   "ko": "킬리만자로요. 그런 것 같아요. 확실하진 않아요. 네. 킬리만자로산이요."
   },
   {
-   "s": 106.48,
-   "e": 113.08,
-   "en": "McKinley uh the one that was discovered before Mount Everest well I guess it depends on what",
-   "ko": "매킨리산. 어, 에베레스트산 전에 발견된 산이요? 음, 언제냐에 따라 다를 것 같은데"
+   "s": 104.81,
+   "e": 106.73,
+   "en": "I'm going to guess Mount McKinley.",
+   "ko": "매킨리산이라고 해 볼게요."
   },
   {
-   "s": 113.08,
-   "e": 121.36,
-   "en": "time but still Mount Everest got it uh it was still Mount Everest they just haven't discovered it yet you know",
-   "ko": "그래도 에베레스트산이죠. 맞혔어요! 어, 그래도 에베레스트산이었어요. 아직 발견을 안 했을 뿐이죠. 있잖아요,"
+   "s": 106.73,
+   "e": 116.55,
+   "en": "Uh, the one that was discovered before Mount Everest? Well, I guess it depends on what time. But still Mount Everest.",
+   "ko": "음, 에베레스트산보다 먼저 발견된 거요? 음, 언제냐에 따라 다르겠지만, 그래도 에베레스트산이에요."
   },
   {
-   "s": 121.36,
-   "e": 129.04,
-   "en": "what I hate that kind of logical you know what seriously don't you laugh okay",
-   "ko": "저 그런 논리 문제 정말 싫어요. 진짜로, 웃지 마세요. 알았어요."
+   "s": 116.55,
+   "e": 120.77,
+   "en": "Got it! Uh, it was still Mount Everest. They just hadn't discovered it yet.",
+   "ko": "맞혔어요! 음, 그래도 에베레스트산이었어요. 아직 발견을 못 했을 뿐이죠."
   },
   {
-   "s": 132.0,
-   "e": 140.08,
-   "en": "so okay yeah okay so the next one said it was still M Everest they just didn't",
-   "ko": "그러니까, 네, 다음 사람이 그래도 에베레스트산이었다고, 그냥 아직 발견 안 했을"
+   "s": 120.77,
+   "e": 128.32,
+   "en": "You know what? I hate that kind of logic. You know what? Seriously, don't you laugh.",
+   "ko": "있잖아요, 저런 논리 정말 싫어요. 진짜, 웃지 마세요."
   },
   {
-   "s": 140.08,
+   "s": 128.32,
    "e": 145.0,
-   "en": "yet yeah yeah yeah",
-   "ko": "뿐이라고 했어요. 네 네 네."
+   "en": "Okay, so, okay, yeah. Okay, so the next one said it was still Mount Everest. They just didn't, yet. Yeah, yeah, yeah.",
+   "ko": "좋아요, 그러니까, 네. 다음 분은 그래도 에베레스트산이었다고 했어요. 아직 발견을 안 했을 뿐이라고요. 네, 네, 네."
   },
   {
    "s": 159.08,
-   "e": 167.0,
-   "en": "let's see you you see a taxi driver he's going the wrong way down a oneway street two policemen see him but they don't stop him why wouldn't they stop",
-   "ko": "어디 보자. 택시 기사가 일방통행 길을 거꾸로 가고 있어요. 경찰 두 명이 그를 봤는데 세우지 않아요. 왜 세우지"
+   "e": 163.08,
+   "en": "Let's see. You see a taxi driver. He's going the wrong way down a one-way street.",
+   "ko": "볼까요. 택시 기사가 있어요. 일방통행 길을 거꾸로 가고 있어요."
   },
   {
-   "s": 167.0,
-   "e": 175.32,
-   "en": "him maybe the police officer directed them to go that way police officer saw him but they",
-   "ko": "않았을까요? 경찰이 그쪽으로 가라고 안내했을 수도 있죠. 경찰이 봤는데"
+   "s": 163.08,
+   "e": 167.47,
+   "en": "Two policemen see him, but they don't stop him. Why wouldn't they stop him?",
+   "ko": "경찰 두 명이 그를 봤는데 세우지 않아요. 왜 안 세웠을까요?"
   },
   {
-   "s": 175.32,
-   "e": 182.6,
-   "en": "didn't say anything didn't say anything are we sure we're going down to one way street are we going the wrong direction going the wrong direction not",
-   "ko": "아무 말도 안 했어요. 아무 말도 안 했다고요? 확실히 일방통행 길로 가는 거예요? 반대 방향으로 가고 있는 거예요? 반대 방향이요. 일방통행"
+   "s": 167.47,
+   "e": 173.26,
+   "en": "Maybe the police officer directed them to go that way.",
+   "ko": "경찰관이 그쪽으로 가라고 안내했을 수도 있죠."
   },
   {
-   "s": 182.6,
-   "e": 190.16,
-   "en": "a oneway street he's a taxi driver I have no idea cuz if they're driving the wrong",
-   "ko": "길이 아니라. 택시 기사인데요. 전혀 모르겠어요. 왜냐하면 경찰도 반대로"
+   "s": 173.26,
+   "e": 177.93,
+   "en": "Police officer saw him, but they didn't say anything? Didn't say anything.",
+   "ko": "경찰이 봤는데 아무 말도 안 했다고요? 아무 말도 안 했어요."
   },
   {
-   "s": 190.16,
+   "s": 177.93,
+   "e": 181.23,
+   "en": "Are we sure we're going down a one-way street? Are we going the wrong direction?",
+   "ko": "일방통행 길이 확실해요? 반대 방향으로 가고 있는 거예요?"
+  },
+  {
+   "s": 181.23,
+   "e": 187.72,
+   "en": "Going the wrong direction, not a one-way street. He's a taxi driver. I have no idea.",
+   "ko": "반대 방향으로요, 일방통행이 아니라. 택시 기사잖아요. 전혀 모르겠어요."
+  },
+  {
+   "s": 188.13,
+   "e": 191.43,
+   "en": "'Cause if they're driving the wrong way too? I don't know.",
+   "ko": "경찰도 반대로 가고 있어서요? 모르겠어요."
+  },
+  {
+   "s": 191.43,
    "e": 197.08,
-   "en": "way too I don't know oh then they would drive the wrong way if they were chasing him",
-   "ko": "달리고 있었다면… 모르겠어요. 아, 그를 쫓고 있었다면 경찰도 반대로 달리겠죠."
+   "en": "Oh, then they would drive the wrong way if they were chasing him.",
+   "ko": "아, 그를 쫓고 있었다면 경찰도 반대로 갔겠네요."
   },
   {
    "s": 197.08,
-   "e": 205.36,
-   "en": "um that is a good question but I actually have had that happen to me I was going the wrong way and the police officer went one way I went the other",
-   "ko": "음, 좋은 질문이에요. 그런데 사실 저한테 그런 일이 있었어요. 제가 반대로 가고 있었는데 경찰은 한쪽으로 가고 저는 다른"
+   "e": 202.08,
+   "en": "Um, that is a good question, but I actually have had that happen to me.",
+   "ko": "음, 좋은 질문인데, 사실 저한테 그런 일이 있었어요."
   },
   {
-   "s": 205.36,
-   "e": 213.44,
-   "en": "way and he never stopped me that would be lucky at night you were a kidding drive going the wrong way down a oneway street to police office see him and they",
-   "ko": "쪽으로 갔는데 절 세우지 않았어요. 운이 좋았네요. 밤에요. 농담이죠? 일방통행 길을 거꾸로 가는데 경찰 두 명이 보고도"
+   "s": 202.08,
+   "e": 206.92,
+   "en": "I was going the wrong way, and the police officer went one way, I went the other way, and he never stopped me.",
+   "ko": "제가 반대로 가고 있었는데, 경찰은 한쪽으로 가고 저는 다른 쪽으로 갔는데 안 세우더라고요."
   },
   {
-   "s": 213.44,
-   "e": 221.32,
-   "en": "don't stop him why not H Taxi Driver going down the street wrong way two",
-   "ko": "세우지 않아요. 왜일까요? 음, 택시 기사가 길을 거꾸로 가는데 경찰 두"
+   "s": 206.92,
+   "e": 208.66,
+   "en": "That would be lucky. At night.",
+   "ko": "운이 좋았네요. 밤이었어요."
   },
   {
-   "s": 221.32,
-   "e": 229.04,
-   "en": "policemen see him but they don't stop him I don't I don't get it so anyway uh that's a good question why wouldn't he",
-   "ko": "명이 보고도 안 세워요. 모르겠어요. 모르겠네요. 아무튼, 좋은 질문이에요. 왜 안 세웠을까요?"
+   "s": 209.57,
+   "e": 216.69,
+   "en": "You're kidding. Driver going the wrong way down a one-way street. Two police officers see him, and they don't stop him. Why not?",
+   "ko": "농담이죠. 기사가 일방통행 길을 거꾸로 가요. 경찰 두 명이 보는데 안 세워요. 왜죠?"
   },
   {
-   "s": 229.04,
+   "s": 217.34,
+   "e": 224.62,
+   "en": "Hmm. Taxi driver going down the street the wrong way. Two policemen see him, but they don't stop him.",
+   "ko": "흠. 택시 기사가 길을 거꾸로 가요. 경찰 두 명이 봤는데 안 세워요."
+  },
+  {
+   "s": 224.62,
+   "e": 227.34,
+   "en": "I don't, I don't get it. So, anyway.",
+   "ko": "모르겠어요, 이해가 안 돼요. 아무튼요."
+  },
+  {
+   "s": 227.34,
+   "e": 231.17,
+   "en": "Uh, that's a good question. Why wouldn't he stop him? Um, I don't know.",
+   "ko": "음, 좋은 질문이네요. 왜 안 세웠을까요? 음, 모르겠어요."
+  },
+  {
+   "s": 231.17,
+   "e": 234.12,
+   "en": "Thought he might have an Uzi in the car?",
+   "ko": "차에 기관총이 있을까 봐서요?"
+  },
+  {
+   "s": 234.12,
    "e": 237.96,
-   "en": "stop him um I don't know thought he might have a Uzi in the car or because he's walking not you got it you got it",
-   "ko": "음, 모르겠어요. 차에 우지 기관총이 있을까 봐? 아니면 걸어가고 있어서? 맞혔어요! 맞혔어요."
+   "en": "Or because he's walking? Not... You got it! You got it!",
+   "ko": "아니면 걸어가고 있어서요? 아니... 맞혔어요! 맞혔어요!"
   },
   {
    "s": 237.96,
-   "e": 244.44,
-   "en": "all right he's walking we assume he's driving driving",
-   "ko": "좋아요, 그는 걷고 있어요. 우리가 운전한다고 생각한 거죠. 운전한다고요."
+   "e": 244.9,
+   "en": "All right. He's walking. We assume he's driving. Driving, yeah.",
+   "ko": "좋아요. 걸어가고 있었어요. 우리는 운전하고 있다고 생각하잖아요. 운전이요, 네."
   },
   {
-   "s": 244.44,
-   "e": 252.52,
-   "en": "yeah okay so do you all great questions he not in a car you got it he not a car I hate this",
-   "ko": "네, 그렇군요. 좋은 질문들이에요. 그는 차에 없었어요. 맞혔어요. 차에 없었어요. 저 이런"
+   "s": 244.9,
+   "e": 248.14,
+   "en": "Okay, so, do you all, great questions.",
+   "ko": "좋아요, 다들, 좋은 질문이에요."
   },
   {
-   "s": 252.52,
-   "e": 258.52,
-   "en": "kind of stuff I hate it ah okay okay okay so let's say you have a hole it's",
-   "ko": "거 싫어요. 정말 싫어요. 아, 좋아요 좋아요. 구덩이가 있다고 해요. 크기가"
+   "s": 248.61,
+   "e": 256.46,
+   "en": "He's not in a car. You got it. He's not in a car. I hate this kind of stuff. I hate it. Ah. Okay, okay, okay.",
+   "ko": "차에 안 타고 있었어요. 맞혔어요. 차에 없었던 거예요. 이런 거 싫어요. 정말 싫어요. 아. 네, 네, 네."
   },
   {
-   "s": 258.52,
+   "s": 256.46,
+   "e": 259.5,
+   "en": "So, let's say you have a hole. It's two by four by two.",
+   "ko": "자, 구덩이가 하나 있다고 해 봐요. 2×4×2 크기예요."
+  },
+  {
+   "s": 259.5,
+   "e": 262.4,
+   "en": "Uh, and how much dirt would be in it?",
+   "ko": "음, 그 안에 흙이 얼마나 있을까요?"
+  },
+  {
+   "s": 263.0,
    "e": 265.4,
-   "en": "2x 4X two uh and how much dirt would be in it 2x 4 by two so that's 2 * 4 * 2 so",
-   "ko": "2 곱하기 4 곱하기 2예요. 그 안에 흙이 얼마나 있을까요? 2 곱하기 4 곱하기 2니까 2×4×2,"
+   "en": "Two by four by two. So that's two times four times two. So eight times two, sixteen.",
+   "ko": "2×4×2. 그러니까 2 곱하기 4 곱하기 2. 8 곱하기 2니까 16이요."
   },
   {
-   "s": 265.4,
-   "e": 274.16,
-   "en": "8 * 2 16 no it's no dirt in the hole oh okay don't have dirt okay thank you yeah to by well it",
-   "ko": "8×2는 16. 아니에요, 구덩이엔 흙이 없어요. 아, 그렇군요, 흙이 없죠. 고마워요. 네, 음,"
+   "s": 266.33,
+   "e": 271.94,
+   "en": "No, there's no dirt in the hole. Oh, okay. Don't have dirt. Okay, thank you.",
+   "ko": "아니에요, 구덩이엔 흙이 없어요. 아, 그렇군요. 흙이 없네요. 네, 고마워요."
   },
   {
-   "s": 274.16,
-   "e": 282.36,
-   "en": "wouldn't be any dirt in it if it's a hole if it's empty yeah see now I got you if you have an empty backpack and you want to fill it with books how many",
-   "ko": "구덩이라면 흙이 없겠죠. 비어 있으니까요. 네, 이번엔 제가 이겼네요. 빈 배낭이 있는데 책으로 채우고 싶어요. 빈 배낭에"
+   "s": 272.83,
+   "e": 278.41,
+   "en": "Two by... Well, there wouldn't be any dirt in it if it's a hole. If it's empty. Yeah. See, now I got you.",
+   "ko": "2×... 음, 구덩이면 흙이 없겠죠. 비어 있으면요. 네. 봐요, 이번엔 제가 맞혔죠."
   },
   {
-   "s": 282.36,
-   "e": 289.84,
-   "en": "books can you get in the empty backpack um if it were empty then you",
-   "ko": "책을 몇 권 넣을 수 있을까요? 음, 비어 있다면"
+   "s": 278.41,
+   "e": 286.94,
+   "en": "If you have an empty backpack and you want to fill it with books, how many books can you get in the empty backpack?",
+   "ko": "빈 배낭이 있고 거기에 책을 채우려고 해요. 빈 배낭에 책을 몇 권 넣을 수 있을까요?"
   },
   {
-   "s": 289.84,
+   "s": 286.94,
+   "e": 291.25,
+   "en": "Um, if it were empty, then you wouldn't put any books in it.",
+   "ko": "음, 비어 있다면 책을 하나도 안 넣은 거겠죠."
+  },
+  {
+   "s": 291.25,
    "e": 297.4,
-   "en": "wouldn't put any books in it okay well let's say you wanted to fill it how many books would you fill it with before it wasn't empty",
-   "ko": "책을 하나도 안 넣었겠죠. 좋아요, 채우고 싶다고 해 봐요. 더 이상 비어 있지 않게 되기 전까지 몇 권 넣을 수 있어요?"
+   "en": "Okay, well, let's say you wanted to fill it. How many books would you fill it with before it wasn't empty?",
+   "ko": "네, 그럼 채우고 싶다고 해 봐요. 몇 권을 넣으면 더 이상 비어 있지 않게 될까요?"
   },
   {
    "s": 297.4,
-   "e": 305.72,
-   "en": "zero maybe five maybe five okay how many can fit an empty backpack it's empty",
-   "ko": "0권. 다섯 권? 다섯 권이요. 그렇군요. 빈 배낭에 몇 권 들어가요? 비어 있는데요."
+   "e": 301.12,
+   "en": "Zero? Maybe five. Maybe five. Okay.",
+   "ko": "0권이요? 아마 다섯 권이요. 다섯 권쯤이요. 그렇군요."
   },
   {
-   "s": 305.72,
-   "e": 311.56,
-   "en": "okay matter so so how many could you fit in the empty backpack none cuz it wouldn't be empty",
-   "ko": "그렇군요, 상관없어요. 그럼 빈 배낭에 몇 권 넣을 수 있어요? 0권이요, 넣으면 더 이상"
+   "s": 301.12,
+   "e": 306.14,
+   "en": "How many can fit in an empty backpack? It's empty. Okay. Matter.",
+   "ko": "빈 배낭에 몇 권 들어갈까요? 비어 있어요. 네. 상관없어요."
   },
   {
-   "s": 311.56,
+   "s": 306.14,
+   "e": 308.42,
+   "en": "So, so how many could you fit in the empty backpack?",
+   "ko": "그러니까 빈 배낭에 몇 권 넣을 수 있어요?"
+  },
+  {
+   "s": 308.42,
+   "e": 314.25,
+   "en": "None, 'cause it wouldn't be empty anymore. Another trick question.",
+   "ko": "하나도요. 넣으면 더 이상 비어 있지 않을 테니까요. 또 함정 문제네요."
+  },
+  {
+   "s": 314.25,
    "e": 317.44,
-   "en": "anymore another trick question empty backpack I'm going to say",
-   "ko": "비어 있지 않으니까요. 또 함정 질문이네. 빈 배낭이라… 저는"
+   "en": "Empty backpack. I'm going to say twelve.",
+   "ko": "빈 배낭이요. 열두 권이라고 할게요."
   },
   {
-   "s": 317.44,
-   "e": 326.2,
-   "en": "12 does it depend on the books like how big they are um no it's kind of a general question oh one one then it's",
-   "ko": "12권이요. 책 크기에 따라 달라요? 음, 아니요, 그냥 일반적인 질문이에요. 아, 한 권, 한 권. 그럼"
+   "s": 317.8,
+   "e": 324.09,
+   "en": "Does it depend on the books, like how big they are? Um, no, it's kind of a general question.",
+   "ko": "책 크기에 따라 다른가요? 음, 아뇨, 그냥 일반적인 질문이에요."
   },
   {
-   "s": 326.2,
-   "e": 332.44,
-   "en": "not empty anymore he's got two for two look at that you you can only get one and then it's not empty",
-   "ko": "더 이상 비어 있지 않죠. 이분 두 문제 다 맞혔어요. 보세요. 한 권만 넣을 수 있고 그다음엔"
+   "s": 324.09,
+   "e": 328.44,
+   "en": "Oh, one. One, then it's not empty anymore. He's got two for two.",
+   "ko": "아, 한 권이요. 한 권 넣으면 더 이상 비어 있지 않죠. 두 문제 다 맞혔네요."
   },
   {
-   "s": 332.44,
-   "e": 341.32,
-   "en": "anymore one yeah there you go one okay okay all right guys that was it so did you get any right did we fool you yeah",
-   "ko": "더 이상 비어 있지 않아요. 한 권. 네, 바로 그거예요. 한 권. 좋아요, 좋아요 여러분, 여기까지예요. 몇 개 맞혔어요? 우리한테 속았어요? 네,"
+   "s": 328.44,
+   "e": 332.86,
+   "en": "Look at that. You, you can only get one, and then it's not empty anymore.",
+   "ko": "보세요. 한 권만 넣을 수 있어요. 그러면 더 이상 비어 있지 않으니까요."
   },
   {
-   "s": 341.32,
-   "e": 349.4,
-   "en": "they're designed that way so doesn't really matter as long as you had some fun and we had fun making it um so that's all for this video and if you",
-   "ko": "그렇게 만든 문제니까 상관없어요. 재밌으셨으면 됐어요. 우리도 만들면서 재밌었어요. 음, 이 영상은 여기까지예요. 이"
+   "s": 332.86,
+   "e": 336.11,
+   "en": "One. Yeah, there you go. One. Okay, okay.",
+   "ko": "한 권. 네, 맞아요. 한 권. 네, 네."
   },
   {
-   "s": 349.4,
-   "e": 356.76,
-   "en": "would like to have translations of this video um I have Spanish and German that I've done so if you want to see those",
-   "ko": "영상의 번역을 보고 싶으시면, 음, 제가 스페인어랑 독일어 번역을 해 놨어요. 보고 싶으시면"
+   "s": 336.11,
+   "e": 341.01,
+   "en": "All right, guys, that was it. So, did you get any right? Did we fool you?",
+   "ko": "좋아요, 여러분, 여기까지예요. 몇 개나 맞혔어요? 속으셨어요?"
   },
   {
-   "s": 356.76,
-   "e": 364.36,
-   "en": "just click the CC button down at the bottom there and uh you'll be able to see those so if you have any questions or comments put it in the comments below",
-   "ko": "아래쪽 CC 버튼을 누르시면 볼 수 있어요. 질문이나 의견이 있으면 아래 댓글에 남겨 주세요."
+   "s": 341.01,
+   "e": 346.83,
+   "en": "Yeah, they're designed that way, so it doesn't really matter, as long as you had some fun. And we had fun making it.",
+   "ko": "네, 원래 그렇게 만든 문제라 상관없어요. 재밌으셨으면 됐어요. 저희도 재밌게 만들었어요."
   },
   {
-   "s": 364.36,
+   "s": 346.83,
+   "e": 348.73,
+   "en": "Um, so that's all for this video.",
+   "ko": "음, 이번 영상은 여기까지예요."
+  },
+  {
+   "s": 348.73,
+   "e": 354.77,
+   "en": "And if you would like to have translations of this video, um, I have Spanish and German that I've done.",
+   "ko": "이 영상의 번역을 보고 싶으시면, 음, 스페인어와 독일어 번역을 만들어 뒀어요."
+  },
+  {
+   "s": 354.77,
+   "e": 361.08,
+   "en": "So if you want to see those, just click the CC button down at the bottom there, and, uh, you'll be able to see those.",
+   "ko": "보고 싶으시면 아래쪽에 있는 CC 버튼을 누르시면, 음, 볼 수 있어요."
+  },
+  {
+   "s": 361.08,
    "e": 370.58,
-   "en": "I appreciate it till next time",
-   "ko": "고마워요. 다음에 또 만나요."
+   "en": "So if you have any questions or comments, put it in the comments below. I appreciate it. Till next time!",
+   "ko": "질문이나 의견이 있으면 아래 댓글에 남겨 주세요. 고마워요. 다음에 또 만나요!"
   }
- ]
+ ],
+ "enFixed": true
 }

@@ -7,315 +7,562 @@
  "sentences": [
   {
    "s": 0.32,
-   "e": 16.32,
-   "en": "Hey everyone, and welcome to Understandable English :) Today, I have four street interviews for you. In these interviews, Americans are going to tell you about how they spent their summer vacations or holidays. These are the questions I'm going to ask them:",
-   "ko": "안녕하세요 여러분, 언더스탠더블 잉글리시에 오신 걸 환영해요 :) 오늘은 길거리 인터뷰 네 개를 준비했어요. 이 인터뷰에서 미국인들이 여름휴가를 어떻게 보냈는지 이야기해 줄 거예요. 제가 할 질문은 이거예요."
+   "e": 7.13,
+   "en": "Hey everyone, and welcome to Understandable English :) Today, I have four street interviews for you.",
+   "ko": "안녕하세요, 여러분. '언더스탠더블 잉글리시'에 오신 걸 환영해요 :) 오늘은 길거리 인터뷰 네 편을 준비했어요."
   },
   {
-   "s": 16.32,
+   "s": 7.13,
+   "e": 12.81,
+   "en": "In these interviews, Americans are going to tell you about how they spent their summer vacations or holidays.",
+   "ko": "이 인터뷰에서 미국인들이 여름휴가를 어떻게 보냈는지 이야기해 줄 거예요."
+  },
+  {
+   "s": 12.81,
    "e": 21.68,
-   "en": "Where did you go this summer on vacation? What is your dream summer vacation?",
-   "ko": "이번 여름휴가에 어디 갔어요? 꿈의 여름휴가는 뭐예요?"
+   "en": "These are the questions I'm going to ask them: Where did you go this summer on vacation? What is your dream summer vacation?",
+   "ko": "제가 할 질문은 이거예요. 이번 여름휴가는 어디로 갔어요? 꿈꾸는 여름휴가는 뭐예요?"
   },
   {
    "s": 21.68,
-   "e": 24.92,
-   "en": "Do you prefer a mountain or a beach vacation?",
-   "ko": "산과 바다 중 어느 휴가가 더 좋아요?"
-  },
-  {
-   "s": 24.92,
    "e": 28.32,
-   "en": "Do you have any cherished memories from a vacation you've taken?",
-   "ko": "지난 휴가 중 소중한 추억이 있어요?"
+   "en": "Do you prefer a mountain or a beach vacation? Do you have any cherished memories from a vacation you've taken?",
+   "ko": "산 휴가가 좋아요, 바다 휴가가 좋아요? 지난 휴가에서 소중한 추억이 있어요?"
   },
   {
    "s": 28.32,
-   "e": 42.64,
-   "en": "Remember, vacation is like holiday in the United States; we say vacation. In the UK, they say holiday. Also, cherished memories are like good and happy memories. Let's listen to interview 3,",
-   "ko": "기억하세요. vacation은 미국에서 쓰는 말로 holiday와 같아요. 미국에선 vacation, 영국에선 holiday라고 해요. 그리고 cherished memories는 좋고 행복한 추억이에요. 세 번째 인터뷰를 들어 보고,"
+   "e": 35.66,
+   "en": "Remember, vacation is like holiday. In the United States, we say vacation. In the UK, they say holiday.",
+   "ko": "기억하세요, vacation은 holiday와 같아요. 미국에선 vacation, 영국에선 holiday라고 해요."
   },
   {
-   "s": 42.64,
+   "s": 35.66,
+   "e": 40.15,
+   "en": "Also, cherished memories are like good and happy memories.",
+   "ko": "그리고 cherished memories는 좋고 행복한 추억이라는 뜻이에요."
+  },
+  {
+   "s": 40.15,
    "e": 47.83,
-   "en": "then I'll explain some of the difficult words and phrases to help you understand better.",
-   "ko": "그다음에 이해를 돕기 위해 어려운 단어와 표현을 설명할게요."
+   "en": "Let's listen to interview 3, then I'll explain some of the difficult words and phrases to help you understand better.",
+   "ko": "세 번째 인터뷰를 듣고, 더 잘 이해할 수 있게 어려운 단어와 표현을 설명해 드릴게요."
   },
   {
    "s": 47.83,
-   "e": 51.08,
-   "en": "Interview 3: \"Where did you guys go on vacation this summer?\"",
-   "ko": "인터뷰 3: \"이번 여름휴가에 어디 갔어요?\""
-  },
-  {
-   "s": 51.08,
    "e": 53.36,
-   "en": "\"Florida.\" \"Yeah, we went to Florida.\"",
-   "ko": "\"플로리다요.\" \"네, 플로리다에 갔어요.\""
+   "en": "Interview 3: \"Where did you guys go on vacation this summer?\" \"Florida.\" \"Yeah, we went to Florida.\"",
+   "ko": "인터뷰 3: \"이번 여름휴가는 어디로 갔어요?\" \"플로리다요.\" \"네, 플로리다에 갔어요.\""
   },
   {
    "s": 53.36,
-   "e": 55.52,
-   "en": "\"So you guys were together?\" \"Yes.\"",
-   "ko": "\"그럼 두 분이 같이 갔어요?\" \"네.\""
+   "e": 59.57,
+   "en": "\"So you guys were together?\" \"Yes.\" \"What brought you to Florida? What made you choose Florida?\" \"Mutual friend.\"",
+   "ko": "\"두 분이 같이 갔어요?\" \"네.\" \"플로리다엔 왜 갔어요? 왜 플로리다를 골랐어요?\" \"둘 다 아는 친구 때문에요.\""
   },
   {
-   "s": 55.52,
-   "e": 58.4,
-   "en": "\"What brought you to Florida? What made you choose Florida?\"",
-   "ko": "\"왜 플로리다에 갔어요? 플로리다를 고른 이유가 뭐예요?\""
+   "s": 59.57,
+   "e": 67.39,
+   "en": "\"And what is your dream vacation? You can go anywhere with anyone. What would it be?\"",
+   "ko": "\"꿈꾸는 휴가는 뭐예요? 누구랑 어디든 갈 수 있어요. 어디로 가겠어요?\""
   },
   {
-   "s": 58.4,
-   "e": 72.56,
-   "en": "\"Mutual friend\" \"And what is your dream vacation? You can go anywhere with anyone. What would it be?\" \"Iceland, to see the aurora borealis, the Northern Lights.\" \"Wonderful! Do you guys",
-   "ko": "\"둘 다 아는 친구(mutual friend) 때문에요.\" \"그럼 꿈의 휴가는 뭐예요? 누구와 어디든 갈 수 있다면요.\" \"아이슬란드요. 오로라, 북극광을 보러요.\" \"멋지네요! 두 분"
+   "s": 67.39,
+   "e": 75.24,
+   "en": "\"Iceland, to see the aurora borealis, the Northern Lights.\" \"Wonderful! Do you guys share that interest, or a different one?\"",
+   "ko": "\"아이슬란드요. 오로라, 북극광을 보러요.\" \"멋지네요! 두 분 다 그래요, 아니면 다른 곳이에요?\""
   },
   {
-   "s": 72.56,
-   "e": 87.12,
-   "en": "share that interest or a different one?\" \"If you had to choose between mountains and beaches, so mountains is more of an adventurous vacation, beaches for relaxing, what would you choose and why? \"Beaches. Mountains\"",
-   "ko": "관심사가 같아요, 달라요?\" \"산과 해변 중 골라야 한다면, 산은 모험하는 휴가고 해변은 쉬는 휴가인데, 뭘 고르겠어요? 이유는요?\" \"해변.\" \"산.\""
+   "s": 75.24,
+   "e": 85.92,
+   "en": "\"If you had to choose between mountains and beaches, so mountains is more of an adventurous vacation, beaches for relaxing, what would you choose, and why?\"",
+   "ko": "\"산과 바다 중 골라야 한다면, 산은 좀 더 모험적인 휴가고 바다는 쉬는 휴가인데, 뭘 고르겠어요? 왜요?\""
   },
   {
-   "s": 87.12,
+   "s": 85.92,
    "e": 88.8,
-   "en": "\"So, why mountains and why beaches?\"",
-   "ko": "\"그럼 왜 산이고 왜 해변이에요?\""
+   "en": "\"Beaches.\" \"Mountains.\" \"So, why mountains, and why beaches?\"",
+   "ko": "\"바다요.\" \"산이요.\" \"그럼 왜 산이고, 왜 바다예요?\""
   },
   {
    "s": 88.8,
    "e": 93.4,
-   "en": "\"I hate sand, and I like winter. I like the sun and the heat.\"",
-   "ko": "\"저는 모래가 싫고 겨울이 좋아요.\" \"저는 햇빛이랑 더위가 좋아요.\""
+   "en": "\"I hate sand, and I like winter.\" \"I like the sun and the heat.\"",
+   "ko": "\"저는 모래가 싫고 겨울이 좋아요.\" \"저는 햇볕이랑 더위가 좋아요.\""
   },
   {
    "s": 95.44,
-   "e": 110.8,
-   "en": "\"And do you guys have any cherished memories from being young, having a family vacation, or going somewhere with friends or something like that?\" \"I mean, Christmas was always a fun time\"",
-   "ko": "\"어릴 때 가족 휴가나 친구들과 어디 갔던 소중한 추억이 있어요?\" \"음, 크리스마스가 항상 재밌었어요.\""
+   "e": 105.27,
+   "en": "\"And do you guys have any cherished memories from being young, having a family vacation, or going somewhere with friends, or something like that?\"",
+   "ko": "\"어릴 때 가족 휴가나 친구들과 어딘가 갔던 소중한 추억이 있어요?\""
   },
   {
-   "s": 110.8,
+   "s": 105.27,
    "e": 112.92,
-   "en": "\"Did you travel somewhere specifically for that or just--?\"",
-   "ko": "\"그때 특별히 어디로 여행을 갔어요, 아니면 그냥...?\""
+   "en": "\"I mean, Christmas was always a fun time.\" \"Did you travel somewhere specifically for that, or just...?\"",
+   "ko": "\"음, 크리스마스는 늘 즐거웠어요.\" \"그때 어디 여행을 갔어요, 아니면 그냥...?\""
   },
   {
    "s": 112.92,
+   "e": 114.65,
+   "en": "\"No, it was just when everybody would get together.",
+   "ko": "\"아뇨, 그냥 다들 모이는 때였어요."
+  },
+  {
+   "s": 114.65,
    "e": 119.52,
-   "en": "\"No, it was just when everybody would get together. I have, like, my dad has nine brothers and sisters, so we would just get the whole family together and be a good time.\"",
-   "ko": "\"아뇨, 그냥 다들 모이는 때였어요. 아빠가 형제자매가 아홉 명이라서 온 가족이 다 모이면 즐거웠어요.\""
+   "en": "I have, like, my dad has nine brothers and sisters, so we would just get the whole family together, and it'd be a good time.\"",
+   "ko": "저희 아빠가 9남매라서, 온 가족이 모이면 정말 즐거웠어요.\""
   },
   {
    "s": 120.64,
+   "e": 123.97,
+   "en": "\"Mine's maybe not that exciting. I just like going to get ice cream and playing mini-golf.",
+   "ko": "\"제 건 그렇게 신나진 않아요. 그냥 아이스크림 먹으러 가고 미니 골프 치는 걸 좋아했어요."
+  },
+  {
+   "s": 123.97,
    "e": 127.24,
-   "en": "Mine's maybe not that exciting. I just like going to get ice cream and playing mini-golf. That's what I did all the time as a kid with my grandparents.",
-   "ko": "\"제 건 그렇게 신나진 않을 거예요. 그냥 아이스크림 먹으러 가고 미니 골프 치는 게 좋았어요. 어릴 때 조부모님이랑 항상 그랬거든요.\""
+   "en": "That's what I did all the time as a kid with my grandparents.\"",
+   "ko": "어릴 때 할머니 할아버지랑 늘 그렇게 놀았어요.\""
   },
   {
    "s": 131.72,
-   "e": 135.56,
-   "en": "Are you guys both locals from the Madison area?\" \"I'm from Green Bay and Milwaukee.\"",
-   "ko": "\"두 분 다 매디슨 지역 토박이예요?\" \"저는 그린베이랑 밀워키 출신이에요.\""
-  },
-  {
-   "s": 136.24,
    "e": 138.48,
-   "en": "\"Michigan.\" \"Okay. Wonderful. Thank you guys very much.\"",
-   "ko": "\"미시간이요.\" \"그렇군요. 좋아요. 정말 고마워요.\""
+   "en": "\"Are you guys both locals from the Madison area?\" \"I'm from Green Bay and Milwaukee.\" \"Michigan.\" \"Okay. Wonderful. Thank you guys very much.\"",
+   "ko": "\"두 분 다 매디슨 지역 토박이예요?\" \"저는 그린베이랑 밀워키 출신이에요.\" \"미시간이요.\" \"그렇군요. 좋아요. 정말 고마워요.\""
   },
   {
    "s": 138.48,
-   "e": 156.48,
-   "en": "First of all, we have Florida. We talked about this in the last part too; this is a state in the southern part of the United States. He mentioned a mutual friend; a mutual friend is a friend of both you and someone else. If you are both friends with one person,",
-   "ko": "먼저 플로리다가 나왔어요. 지난 편에서도 이야기했는데, 미국 남부에 있는 주예요. 그는 mutual friend를 말했는데, mutual friend는 나와 다른 누군가가 같이 아는 친구예요. 두 사람 다 어떤 한 사람과 친구라면"
+   "e": 147.53,
+   "en": "First of all, we have Florida. We talked about this in the last part too; this is a state in the southern part of the United States.",
+   "ko": "먼저 플로리다요. 지난 편에서도 말했는데, 미국 남부에 있는 주예요."
   },
   {
-   "s": 156.48,
-   "e": 174.52,
-   "en": "it's a mutual friend. The Aurora Borealis or the Northern Lights, as we typically call them, are a beautiful part of the sky in the Northern parts of the world. They typically look green and are very beautiful. Sand is the brown part of the earth that you see on a beach. To get",
-   "ko": "그게 mutual friend예요. 오로라(Aurora Borealis), 흔히 Northern Lights라고 부르는 건 세계 북쪽 지역의 하늘에 나타나는 아름다운 빛이에요. 보통 초록색이고 정말 아름다워요. sand는 해변에서 보는 갈색 흙, 모래예요. get"
+   "s": 147.53,
+   "e": 153.73,
+   "en": "He mentioned a mutual friend; a mutual friend is a friend of both you and someone else.",
+   "ko": "그는 mutual friend를 말했어요. 나와 다른 사람 모두의 친구라는 뜻이에요."
   },
   {
-   "s": 174.52,
-   "e": 190.16,
-   "en": "together with the family or to get together with someone means to meet up and have a good time together. To go for ice cream just means to go somewhere and eat ice cream. Mini-golf is a fun game where you play golf, but on a very small level; it's miniature. Green",
-   "ko": "together with the family, 또는 누군가와 get together한다는 건 만나서 함께 즐거운 시간을 보낸다는 뜻이에요. go for ice cream은 그냥 어디 가서 아이스크림을 먹는다는 뜻이에요. 미니 골프는 아주 작은 규모로 치는 재밌는 골프 게임이에요. 그린"
+   "s": 153.73,
+   "e": 158.11,
+   "en": "If you are both friends with one person, it's a mutual friend.",
+   "ko": "두 사람이 모두 한 사람과 친구라면, 그 사람이 mutual friend예요."
   },
   {
-   "s": 190.16,
+   "s": 158.11,
+   "e": 167.17,
+   "en": "The aurora borealis, or the Northern Lights, as we typically call them, are a beautiful part of the sky in the northern parts of the world.",
+   "ko": "오로라, 흔히 Northern Lights라고 부르는 건 세계의 북쪽 지역 하늘에 나타나는 아름다운 현상이에요."
+  },
+  {
+   "s": 167.17,
+   "e": 169.59,
+   "en": "They typically look green and are very beautiful.",
+   "ko": "보통 초록색이고 정말 아름다워요."
+  },
+  {
+   "s": 169.59,
+   "e": 173.9,
+   "en": "Sand is the brown part of the earth that you see on a beach.",
+   "ko": "sand는 해변에서 보는 갈색 흙이에요."
+  },
+  {
+   "s": 173.9,
+   "e": 180.1,
+   "en": "To get together with the family, or to get together with someone, means to meet up and have a good time together.",
+   "ko": "get together with the family, 누군가와 get together 한다는 건 만나서 함께 즐거운 시간을 보낸다는 뜻이에요."
+  },
+  {
+   "s": 180.1,
+   "e": 184.41,
+   "en": "To go for ice cream just means to go somewhere and eat ice cream.",
+   "ko": "go for ice cream은 어딘가 가서 아이스크림을 먹는다는 뜻이에요."
+  },
+  {
+   "s": 184.41,
+   "e": 189.84,
+   "en": "Mini-golf is a fun game where you play golf, but on a very small level; it's miniature.",
+   "ko": "미니 골프는 아주 작은 규모로 하는 재밌는 골프 게임이에요. 축소판이죠."
+  },
+  {
+   "s": 189.84,
    "e": 196.84,
-   "en": "Bay and Milwaukee are both cities in Wisconsin. Michigan is another state in the United States.",
-   "ko": "베이와 밀워키는 둘 다 위스콘신주의 도시예요. 미시간은 미국의 또 다른 주예요."
+   "en": "Green Bay and Milwaukee are both cities in Wisconsin. Michigan is another state in the United States.",
+   "ko": "그린베이와 밀워키는 둘 다 위스콘신주의 도시예요. 미시간은 미국의 또 다른 주예요."
   },
   {
    "s": 196.84,
-   "e": 208.32,
-   "en": "Now, go back and listen again. Now, let's take a look at interview 4. These are the questions that I'm going to ask them: Where did you go this summer on summer vacation?",
-   "ko": "이제 다시 돌아가서 들어 보세요. 이제 인터뷰 4를 볼게요. 제가 할 질문은 이거예요. 이번 여름휴가에 어디 갔어요?"
+   "e": 199.45,
+   "en": "Now, go back and listen again.",
+   "ko": "이제 돌아가서 다시 들어 보세요."
   },
   {
-   "s": 208.32,
+   "s": 199.45,
+   "e": 205.12,
+   "en": "Now, let's take a look at interview 4. These are the questions that I'm going to ask them:",
+   "ko": "이제 네 번째 인터뷰를 볼게요. 제가 할 질문은 이거예요."
+  },
+  {
+   "s": 205.12,
    "e": 214.12,
-   "en": "What was the song of the trip? What is your dream summer vacation?",
-   "ko": "여행 주제곡(song of the trip)은 뭐였어요? 꿈의 여름휴가는 뭐예요?"
+   "en": "Where did you go this summer on summer vacation? What was the song of the trip? What is your dream summer vacation?",
+   "ko": "이번 여름휴가는 어디로 갔어요? 여행의 노래는 뭐였어요? 꿈꾸는 여름휴가는 뭐예요?"
   },
   {
    "s": 214.12,
    "e": 219.88,
    "en": "Are there any specific cities you'd like to go to? Do you prefer a mountain or a beach vacation?",
-   "ko": "꼭 가 보고 싶은 도시가 있어요? 산과 바다 중 어느 휴가가 더 좋아요?"
+   "ko": "가 보고 싶은 특정 도시가 있어요? 산 휴가가 좋아요, 바다 휴가가 좋아요?"
   },
   {
    "s": 219.88,
+   "e": 225.36,
+   "en": "The song of the trip just means that it's a special song that you listen to many times on this trip.",
+   "ko": "song of the trip은 여행 중에 여러 번 들은 특별한 노래라는 뜻이에요."
+  },
+  {
+   "s": 225.36,
+   "e": 229.26,
+   "en": "So now, when you listen to the song, you think about your travels.",
+   "ko": "그래서 지금 그 노래를 들으면 그 여행이 떠오르는 거죠."
+  },
+  {
+   "s": 229.26,
    "e": 234.79,
-   "en": "The song of the trip just means that it's a special song that you listen to many times on this trip. So now when you listen to the song, you think about your travels. Let's listen to this interview, then I'll explain some more of the difficult words and phrases that they use.",
-   "ko": "song of the trip은 여행 중에 여러 번 들은 특별한 노래를 말해요. 그래서 지금 그 노래를 들으면 여행이 떠오르는 거죠. 이 인터뷰를 듣고, 그다음에 그들이 쓴 어려운 단어와 표현을 더 설명할게요."
+   "en": "Let's listen to this interview, then I'll explain some more of the difficult words and phrases that they use.",
+   "ko": "이 인터뷰를 듣고, 그들이 쓴 어려운 단어와 표현을 더 설명해 드릴게요."
   },
   {
    "s": 234.79,
-   "e": 250.28,
-   "en": "Interview 4: \"Where did you guys go on summer vacation this year?\" \"Oh, actually, yeah. We went on a vacation together, and we went-- we started in Indianapolis and visited a friend there, and then we went down to Nashville and visited more friends there, and then we went to New",
-   "ko": "인터뷰 4: \"올여름 휴가는 어디로 갔어요?\" \"아, 네. 같이 휴가를 갔는데, 인디애나폴리스에서 시작해서 거기 사는 친구를 만나고, 그다음에 내슈빌로 내려가서 다른 친구들을 만나고, 그다음에 뉴"
+   "e": 237.91,
+   "en": "Interview 4: \"Where did you guys go on summer vacation this year?\"",
+   "ko": "인터뷰 4: \"올해 여름휴가는 어디로 갔어요?\""
   },
   {
-   "s": 250.28,
+   "s": 237.91,
+   "e": 246.6,
+   "en": "\"Oh, actually, yeah. We went on a vacation together, and we went... we started in Indianapolis and visited a friend there,",
+   "ko": "\"아, 사실, 네. 같이 휴가를 갔는데... 인디애나폴리스에서 시작해서 거기 친구를 만났고,"
+  },
+  {
+   "s": 246.6,
+   "e": 252.69,
+   "en": "and then we went down to Nashville and visited more friends there, and then we went to New Orleans. Had a time there, yes.",
+   "ko": "그다음 내슈빌로 내려가서 친구들을 더 만났고, 그다음 뉴올리언스에 갔어요. 거기서 신나게 놀았죠, 네."
+  },
+  {
+   "s": 252.69,
+   "e": 261.85,
+   "en": "And then down to Austin and went to a wedding and explored the city, and I flew back up, and he drove back.",
+   "ko": "그리고 오스틴으로 내려가서 결혼식에 가고 도시를 구경했어요. 저는 비행기로 올라왔고 이 사람은 차로 돌아왔어요."
+  },
+  {
+   "s": 261.85,
    "e": 265.0,
-   "en": "Orleans. Had a time there, yes. And then down to Austin and went to a wedding and explored the city, and I flew back up and he drove back. Yeah, a little bit of an adventure, yeah.",
-   "ko": "올리언스에 갔어요. 거기서 신나게 놀았죠(had a time). 그리고 오스틴으로 내려가서 결혼식에 가고 도시를 구경했어요. 저는 비행기로 올라오고 이 친구는 운전해서 돌아왔어요. 네, 작은 모험이었어요.\""
+   "en": "Yeah, a little bit of an adventure, yeah.\"",
+   "ko": "네, 작은 모험이었어요, 네.\""
   },
   {
    "s": 265.0,
-   "e": 281.12,
-   "en": "\"So, so it was the first part of it just a classic American road trip, or were you guys flying, or what was-- \"I mean a classic American road trip through and through. Um, she had to get back to a dress sizing, yeah, for another wedding. Um, but yeah, like a classic",
-   "ko": "\"그럼 첫 부분은 전형적인 미국식 자동차 여행이었어요? 아니면 비행기로 다녔어요?\" \"완전히(through and through) 전형적인 미국식 자동차 여행이었어요. 음, 이 친구는 다른 결혼식 드레스 치수를 재러 돌아가야 했어요. 그래도 네, 완전"
+   "e": 269.08,
+   "en": "\"So, so was the first part of it just a classic American road trip, or were you guys flying, or what was...?\"",
+   "ko": "\"그럼 처음엔 전형적인 미국식 자동차 여행이었어요, 아니면 비행기로 다녔어요?\""
   },
   {
-   "s": 281.12,
+   "s": 269.08,
+   "e": 271.92,
+   "en": "\"I mean, a classic American road trip through and through.",
+   "ko": "\"완전히 전형적인 미국식 자동차 여행이었어요."
+  },
+  {
+   "s": 271.92,
+   "e": 278.3,
+   "en": "Um, she had to get back for a dress sizing, yeah, for another wedding.",
+   "ko": "음, 이 사람은 다른 결혼식 때문에 드레스 치수를 재러 돌아가야 했어요."
+  },
+  {
+   "s": 278.3,
+   "e": 283.47,
+   "en": "Um, but yeah, like a classic American road trip all the way down.",
+   "ko": "음, 그래도 네, 내려가는 내내 전형적인 미국식 자동차 여행이었어요."
+  },
+  {
+   "s": 283.47,
+   "e": 287.5,
+   "en": "Kind of just, like, meandered, actually. No real, um, like, definite plans,",
+   "ko": "사실 그냥 이리저리 돌아다녔어요. 음, 확실한 계획은 없었어요."
+  },
+  {
+   "s": 287.5,
    "e": 292.92,
-   "en": "American road trip all the way down, kind of just like meandered actually, no real, um, like definite plans besides like a do-back-by date and like a loose idea of what we wanted to do.\"",
-   "ko": "전형적인 미국식 자동차 여행으로 쭉 내려갔어요. 사실 그냥 여기저기 느긋하게 돌아다녔어요(meandered). 돌아와야 하는 날짜랑 하고 싶은 것에 대한 대략적인 생각 말고는 확실한 계획이 없었어요.\""
+   "en": "besides, like, a due-back-by date, and, like, a loose idea of what we wanted to do.\"",
+   "ko": "돌아와야 하는 날짜랑, 하고 싶은 것에 대한 대략적인 생각 말고는요.\""
   },
   {
    "s": 292.92,
    "e": 296.52,
    "en": "\"I'm holding this way over here. I should hold this right here.\"",
-   "ko": "\"이걸 너무 멀리 들고 있네. 여기 들어야겠다.\""
+   "ko": "\"제가 이걸 너무 멀리 들고 있네요. 여기 들어야겠어요.\""
   },
   {
    "s": 296.52,
    "e": 301.52,
-   "en": "It was just like a planned day-by-day. We booked hotels the day of, and it was fun.\"",
-   "ko": "\"그냥 그날그날 계획하는 식이었어요. 호텔도 당일에(the day of) 예약했고요. 재밌었어요.\""
+   "en": "\"It was just, like, planned day-by-day. We booked hotels the day of, and it was fun.\"",
+   "ko": "\"그냥 하루하루 계획했어요. 호텔도 당일에 예약했는데 재밌었어요.\""
   },
   {
    "s": 302.44,
-   "e": 318.68,
-   "en": "\"So, what was the song of the trip? Whenever you're in the car, you got to have the song of the trip. What was it?\" \"That's a tough one. We listened to a lot of stuff. I mean, a lot of creepy stuff, like 'Creep'-- like, for New Orleans, yeah. Yeah, we had a lot of, like, spooky jazzy stuff for New Orleans. There's a",
-   "ko": "\"그럼 여행 주제곡은 뭐였어요? 차에 타면 여행 주제곡이 있어야죠. 뭐였어요?\" \"어려운 질문이네요. 많이 들었거든요. 그러니까 으스스한 노래를 많이 들었어요. 'Creep' 같은 거요. 뉴올리언스 갈 때요. 네, 뉴올리언스 갈 땐 으스스한 재즈풍 노래를 많이 들었어요."
+   "e": 307.62,
+   "en": "\"So, what was the song of the trip? Whenever you're in the car, you got to have the song of the trip. What was it?\"",
+   "ko": "\"그럼 여행의 노래는 뭐였어요? 차에 있으면 여행의 노래가 있어야 하잖아요. 뭐였어요?\""
   },
   {
-   "s": 318.68,
+   "s": 307.62,
+   "e": 309.84,
+   "en": "\"That's a tough one. We listened to a lot of stuff.",
+   "ko": "\"어려운 질문이네요. 이것저것 많이 들었어요."
+  },
+  {
+   "s": 309.84,
+   "e": 314.78,
+   "en": "I mean, a lot of creepy stuff, like, 'Creep'... like, for New Orleans, yeah.",
+   "ko": "그러니까 으스스한 노래를 많이 들었어요. 'Creep' 같은... 뉴올리언스 가는 길에요, 네."
+  },
+  {
+   "s": 314.78,
+   "e": 318.16,
+   "en": "Yeah, we had a lot of, like, spooky, jazzy stuff for New Orleans.",
+   "ko": "네, 뉴올리언스 때문에 으스스한 재즈 같은 걸 많이 들었어요."
+  },
+  {
+   "s": 318.16,
    "e": 328.84,
-   "en": "song called 'Lake Pon a Train' that we listened to. Yeah, it was fun, yeah, there we go, okay.\"",
-   "ko": "'Lake Pontchartrain'이라는 노래도 들었어요. 네, 재밌었어요. 네, 바로 그거예요.\""
+   "en": "There's a song called 'Lake Pontchartrain' that we listened to. Yeah, it was fun.\" \"Yeah, there we go. Okay.\"",
+   "ko": "'Lake Pontchartrain'이라는 노래를 들었어요. 네, 재밌었어요.\" \"네, 그거네요. 좋아요.\""
   },
   {
    "s": 330.32,
    "e": 334.12,
-   "en": "\"If you had a dream certification, where would it be, with who would it be?\"",
-   "ko": "\"꿈의 휴가가 있다면 어디로, 누구와 가고 싶어요?\""
+   "en": "\"If you had a dream vacation, where would it be, with who would it be?\"",
+   "ko": "\"꿈의 휴가를 간다면 어디로, 누구와 가겠어요?\""
   },
   {
    "s": 334.12,
-   "e": 351.48,
-   "en": "\"Oh, like a train traveling trip through Europe for me, for sure. Just take, like, the whole summer and just train travel through Europe. Similar thing, no plan, just kind of go as we want to.\" \"Are there any specific cities on the list, places on the list you'd like to see?\" \"Like, a lot of nature, so cities wouldn't",
-   "ko": "\"아, 저는 무조건 기차로 유럽 여행이요. 여름 내내 기차로 유럽을 여행하는 거요. 비슷하게 계획 없이 그냥 가고 싶은 대로요.\" \"목록에 꼭 보고 싶은 도시나 장소가 있어요?\" \"자연을 많이 보고 싶어서 도시는"
+   "e": 338.23,
+   "en": "\"Oh, like a train traveling trip through Europe, for me, for sure.",
+   "ko": "\"아, 저는 확실히 기차로 유럽을 여행하는 거요."
   },
   {
-   "s": 351.48,
-   "e": 368.36,
-   "en": "be like my top priority, but I would want to see, like, castles and nature and stuff like that. A lot of historical stuff. And yeah, I'd say mine would probably be Philippines or Italy, one of the two, so those would be like the two big ones for me. Philippines because it seems",
-   "ko": "최우선(top priority)은 아니지만 성이랑 자연 같은 걸 보고 싶어요. 역사적인 것들이요.\" \"네, 저는 아마 필리핀이나 이탈리아, 둘 중 하나일 거예요. 그 둘이 제일 큰 후보예요. 필리핀은"
+   "s": 338.23,
+   "e": 341.19,
+   "en": "Just take, like, the whole summer and just train travel through Europe.",
+   "ko": "여름 내내 기차로 유럽을 돌아다니는 거요."
   },
   {
-   "s": 368.36,
+   "s": 341.19,
+   "e": 344.2,
+   "en": "Similar thing, no plan, just kind of go as we want to.\"",
+   "ko": "비슷하게, 계획 없이 그냥 가고 싶은 대로 가는 거요.\""
+  },
+  {
+   "s": 344.2,
+   "e": 348.86,
+   "en": "\"Are there any specific cities on the list, places on the list you'd like to see?\"",
+   "ko": "\"가 보고 싶은 특정 도시나 장소가 목록에 있어요?\""
+  },
+  {
+   "s": 348.86,
+   "e": 353.08,
+   "en": "\"Like, a lot of nature, so cities wouldn't be, like, my top priority,",
+   "ko": "\"자연을 많이 보고 싶어서 도시가 최우선은 아니에요."
+  },
+  {
+   "s": 353.08,
+   "e": 359.19,
+   "en": "but I would want to see, like, castles and nature and stuff like that. A lot of historical stuff.\"",
+   "ko": "그래도 성이랑 자연 같은 걸 보고 싶어요. 역사적인 것들도 많이요.\""
+  },
+  {
+   "s": 359.19,
+   "e": 367.18,
+   "en": "\"And yeah, I'd say mine would probably be Philippines or Italy, one of the two, so those would be, like, the two big ones for me.",
+   "ko": "\"그리고 네, 저는 아마 필리핀이나 이탈리아 중 하나예요. 그 두 곳이 제일 가고 싶은 곳이에요."
+  },
+  {
+   "s": 367.18,
+   "e": 374.88,
+   "en": "Philippines, because it seems just like Hawaii, but maybe with, like, not quite the price tag attached to Hawaii.",
+   "ko": "필리핀은 하와이랑 비슷한데, 하와이만큼 비싸진 않은 것 같아서요."
+  },
+  {
+   "s": 374.88,
    "e": 380.2,
-   "en": "just like Hawaii, but maybe with, like, not quite the price tag attached to Hawaii. Um, and then Italy because, I mean, Venice, that'd be the big one. Don't you want to see Venice?",
-   "ko": "하와이 같은데 하와이만큼 비싸지는(price tag) 않을 것 같아서요. 음, 그리고 이탈리아는, 그러니까 베네치아죠. 그게 제일 커요. 베네치아 보고 싶지 않아요?"
+   "en": "Um, and then Italy because, I mean, Venice, that'd be the big one. Don't you want to see Venice?",
+   "ko": "음, 그리고 이탈리아는 베네치아 때문이에요. 베네치아 보고 싶지 않아요?"
   },
   {
    "s": 380.2,
    "e": 386.0,
-   "en": "And it's going to sink before we, like, too much longer, so yeah. Wonderful. Very good.\"",
-   "ko": "얼마 안 가서 가라앉을 테니까요. 네.\" \"좋네요. 아주 좋아요.\""
+   "en": "And it's going to sink before, like, too much longer, so, yeah.\" \"Wonderful. Very good.\"",
+   "ko": "머지않아 가라앉을 거래요. 그러니까요.\" \"멋지네요. 아주 좋아요.\""
   },
   {
    "s": 387.08,
    "e": 395.76,
-   "en": "\"You kind of already answered this, but if you had to choose between the mountain adventures or the beaches and relaxing, what would you choose and why?\"",
-   "ko": "\"이미 대답한 것 같지만, 산에서 모험하는 것과 해변에서 쉬는 것 중 골라야 한다면 뭘 고르겠어요? 이유는요?\""
+   "en": "\"You kind of already answered this, but if you had to choose between the mountain adventures or the beaches and relaxing, what would you choose, and why?\"",
+   "ko": "\"이미 좀 대답하셨지만, 산에서의 모험과 바다에서의 휴식 중 골라야 한다면 뭘 고르겠어요? 왜요?\""
   },
   {
    "s": 395.76,
-   "e": 409.8,
-   "en": "\"That's a tough one. I wish I could do both, but I think right now I'd rather do mountains. I, uh, I don't know. I mean, I swim like a stone, but there's, like, pretty mountain lakes too. Yeah,",
-   "ko": "\"어려운 질문이네요. 둘 다 하면 좋겠는데, 지금은 산이 더 좋을 것 같아요. 저는, 어, 모르겠어요. 저는 수영을 돌처럼 해요(swim like a stone). 그래도 예쁜 산속 호수도 있잖아요.\" \"네,"
+   "e": 402.24,
+   "en": "\"That's a tough one. I wish I could do both, but I think right now I'd rather do mountains.",
+   "ko": "\"어렵네요. 둘 다 하고 싶지만, 지금은 산이 더 좋을 것 같아요."
   },
   {
-   "s": 409.8,
+   "s": 402.24,
+   "e": 409.42,
+   "en": "I, uh, I don't know. I mean, I swim like a stone, but there's, like, pretty mountain lakes too.\"",
+   "ko": "저는, 음, 모르겠어요. 저는 돌처럼 가라앉는 맥주병이지만, 산에도 예쁜 호수가 있잖아요.\""
+  },
+  {
+   "s": 409.42,
+   "e": 415.08,
+   "en": "\"Yeah, there's pretty mountain lakes too. But then, like, you know, on the beach, you're, like, you know, your feet don't stink.",
+   "ko": "\"네, 산에도 예쁜 호수가 있죠. 그런데 해변에선 발 냄새가 안 나잖아요."
+  },
+  {
+   "s": 415.08,
+   "e": 420.84,
+   "en": "Like, take off the hiking boots, your feet kind of smell.\" \"True.\"",
+   "ko": "등산화를 벗으면 발 냄새가 좀 나거든요.\" \"맞아요.\""
+  },
+  {
+   "s": 420.84,
    "e": 427.8,
-   "en": "there's pretty mountain lakes too. But then, like, you know, on the beach, you're like, you know, your feet don't stink, like, take off the hiking boots, your feet kind of smell, true? Uh, I don't know, that'd be a tough one. I just-- I'm going to go with beaches, actually. Okay.\"",
-   "ko": "예쁜 산속 호수도 있죠. 그런데 해변에선 발에서 냄새가 안 나잖아요. 등산화를 벗으면 발에서 냄새가 좀 나잖아요, 그렇죠?\" \"어, 모르겠어요, 어렵네요. 저는... 사실 해변으로 할게요.\" \"좋아요.\""
+   "en": "\"Uh, I don't know, that'd be a tough one. I just... I'm going to go with beaches, actually.\" \"Okay.\"",
+   "ko": "\"음, 모르겠어요, 어렵네요. 그냥... 저는 바다로 할게요.\" \"좋아요.\""
   },
   {
    "s": 427.8,
-   "e": 448.2,
-   "en": "Indianapolis is a city in the United States. She talked about going down to Nashville; Nashville is another city in the United States. And as I said before, Americans love to use up and down to talk about direction; down is south and up is north. New Orleans is another city in the southern part",
-   "ko": "인디애나폴리스는 미국의 도시예요. 그녀는 내슈빌로 내려갔다고 했는데, 내슈빌도 미국의 도시예요. 앞서 말했듯 미국인들은 방향을 말할 때 up과 down을 정말 좋아해요. down은 남쪽, up은 북쪽이에요. 뉴올리언스는 미국 남부의"
+   "e": 430.94,
+   "en": "Indianapolis is a city in the United States.",
+   "ko": "인디애나폴리스는 미국의 도시예요."
   },
   {
-   "s": 448.2,
-   "e": 467.88,
-   "en": "of the United States. He mentioned that they had a time there; this is a slang phrase that means had a very fun, crazy party time there. Austin is a city in the state of Texas in the southern part of the United States. She said she flew back up, which means she flew back north to her home in",
-   "ko": "도시예요. 그는 거기서 had a time이라고 했는데, 아주 신나고 정신없이 놀았다는 뜻의 속어예요. 오스틴은 미국 남부 텍사스주의 도시예요. 그녀는 비행기로 올라왔다(flew back up)고 했는데, 북쪽에 있는"
+   "s": 430.94,
+   "e": 436.42,
+   "en": "She talked about going down to Nashville; Nashville is another city in the United States.",
+   "ko": "그녀는 내슈빌로 내려갔다고 했어요. 내슈빌은 미국의 또 다른 도시예요."
   },
   {
-   "s": 467.88,
-   "e": 483.72,
-   "en": "Wisconsin. Through and through just means 100% or completely. To meander is to go slowly back and forth like a river; it goes left and right, back and forth. A due back date is a day or a date when",
-   "ko": "위스콘신 집으로 비행기를 타고 돌아왔다는 뜻이에요. through and through는 100%, 완전히라는 뜻이에요. meander는 강처럼 이리저리 천천히 굽이굽이 가는 거예요. due back date는"
+   "s": 436.42,
+   "e": 444.58,
+   "en": "And as I said before, Americans love to use up and down to talk about direction; down is south, and up is north.",
+   "ko": "앞에서 말했듯이 미국인들은 방향을 말할 때 up과 down을 즐겨 써요. down은 남쪽, up은 북쪽이에요."
   },
   {
-   "s": 483.72,
-   "e": 501.64,
-   "en": "you must be back home. When you do something the day of, like book a hotel the day of, it means you do it on that day, not before. A top priority is a thing that you really, really want to do out of all things. He says he would prefer the Philippines to Hawaii because",
-   "ko": "집에 꼭 돌아와야 하는 날짜예요. 뭔가를 the day of에 한다는 건, 예를 들어 호텔을 당일에 예약한다는 건 미리가 아니라 그날 한다는 뜻이에요. top priority는 모든 것 중 정말정말 하고 싶은 거예요. 그는 하와이보다 필리핀이 좋다고 했는데,"
+   "s": 444.58,
+   "e": 449.53,
+   "en": "New Orleans is another city in the southern part of the United States.",
+   "ko": "뉴올리언스는 미국 남부의 또 다른 도시예요."
   },
   {
-   "s": 501.64,
-   "e": 519.56,
-   "en": "of the price tag attached; this means that one of them, Hawaii, is more expensive, so he wants to go to the Philippines. He says he swims like a stone; this is a phrase we say which means that we don't know how to swim or we swim badly. He talked about his feet stinking, which means",
-   "ko": "price tag attached 때문이에요. 하와이가 더 비싸서 필리핀에 가고 싶다는 뜻이에요. 그는 돌처럼 수영한다(swims like a stone)고 했는데, 수영을 못하거나 아주 못한다는 뜻의 표현이에요. 그는 발에서 냄새가 난다(stinking)고 했는데,"
+   "s": 449.53,
+   "e": 457.14,
+   "en": "He mentioned that they had a time there; this is a slang phrase that means had a very fun, crazy party time there.",
+   "ko": "그는 거기서 'had a time'이라고 했는데, 정말 재밌고 신나게 놀았다는 속어 표현이에요."
   },
   {
-   "s": 519.56,
+   "s": 457.14,
+   "e": 462.7,
+   "en": "Austin is a city in the state of Texas, in the southern part of the United States.",
+   "ko": "오스틴은 미국 남부 텍사스주에 있는 도시예요."
+  },
+  {
+   "s": 462.7,
+   "e": 468.36,
+   "en": "She said she flew back up, which means she flew back north to her home in Wisconsin.",
+   "ko": "그녀는 'flew back up'이라고 했는데, 비행기로 북쪽에 있는 위스콘신 집으로 돌아갔다는 뜻이에요."
+  },
+  {
+   "s": 468.36,
+   "e": 472.16,
+   "en": "Through and through just means 100%, or completely.",
+   "ko": "through and through는 100%, 완전히라는 뜻이에요."
+  },
+  {
+   "s": 472.16,
+   "e": 480.01,
+   "en": "To meander is to go slowly back and forth, like a river; it goes left and right, back and forth.",
+   "ko": "meander는 강처럼 이리저리 천천히 움직이는 거예요. 왼쪽 오른쪽으로 왔다 갔다 하죠."
+  },
+  {
+   "s": 480.01,
+   "e": 485.23,
+   "en": "A due-back date is a day, or a date, when you must be back home.",
+   "ko": "due-back date는 집에 돌아와야 하는 날짜예요."
+  },
+  {
+   "s": 485.23,
+   "e": 492.85,
+   "en": "When you do something the day of, like book a hotel the day of, it means you do it on that day, not before.",
+   "ko": "무언가를 the day of에 한다는 건, 예를 들어 호텔을 당일에 예약한다는 건, 미리가 아니라 그날 한다는 뜻이에요."
+  },
+  {
+   "s": 492.85,
+   "e": 498.46,
+   "en": "A top priority is a thing that you really, really want to do, out of all things.",
+   "ko": "top priority는 모든 것 중에서 정말 정말 하고 싶은 거예요."
+  },
+  {
+   "s": 498.46,
+   "e": 503.33,
+   "en": "He says he would prefer the Philippines to Hawaii because of the price tag attached;",
+   "ko": "그는 가격 때문에 하와이보다 필리핀이 더 좋다고 했어요."
+  },
+  {
+   "s": 503.33,
+   "e": 509.35,
+   "en": "this means that one of them, Hawaii, is more expensive, so he wants to go to the Philippines.",
+   "ko": "하와이가 더 비싸서 필리핀에 가고 싶다는 뜻이에요."
+  },
+  {
+   "s": 509.35,
+   "e": 517.27,
+   "en": "He says he swims like a stone; this is a phrase we say which means that we don't know how to swim, or we swim badly.",
+   "ko": "그는 'swim like a stone'이라고 했는데, 수영을 못하거나 아주 못한다는 뜻의 표현이에요."
+  },
+  {
+   "s": 517.27,
+   "e": 521.24,
+   "en": "He talked about his feet stinking, which means that they smell very badly.",
+   "ko": "그는 발이 stink 한다고 했는데, 냄새가 아주 심하다는 뜻이에요."
+  },
+  {
+   "s": 521.24,
    "e": 525.6,
-   "en": "that they smell very badly. Hiking boots are the shoes that you wear when hiking in the mountains.",
-   "ko": "아주 고약한 냄새가 난다는 뜻이에요. hiking boots는 산에서 하이킹할 때 신는 신발이에요."
+   "en": "Hiking boots are the shoes that you wear when hiking in the mountains.",
+   "ko": "hiking boots는 산에서 하이킹할 때 신는 신발이에요."
   },
   {
    "s": 525.6,
-   "e": 540.76,
-   "en": "Now, go back and listen again and see how much more you can understand. Well, this is the end of part two; part one was out last week, so you can go watch two more interviews there if you want. As always, have a wonderful day!",
-   "ko": "이제 다시 돌아가서 들어 보고 얼마나 더 이해되는지 보세요. 2부는 여기까지예요. 1부는 지난주에 올라왔으니 원하시면 거기서 인터뷰 두 개를 더 보실 수 있어요. 늘 그렇듯 좋은 하루 보내세요!"
+   "e": 530.75,
+   "en": "Now, go back and listen again, and see how much more you can understand.",
+   "ko": "이제 돌아가서 다시 들어 보고, 얼마나 더 알아듣는지 확인해 보세요."
   },
   {
-   "s": 540.76,
+   "s": 530.75,
+   "e": 538.92,
+   "en": "Well, this is the end of part two; part one was out last week, so you can go watch two more interviews there if you want.",
+   "ko": "2부는 여기까지예요. 1부는 지난주에 올라왔으니, 원하시면 거기서 인터뷰 두 편을 더 보세요."
+  },
+  {
+   "s": 538.92,
    "e": 551.81,
-   "en": "Toodles :)",
-   "ko": "안녕~ :)"
+   "en": "As always, have a wonderful day! Toodles :)",
+   "ko": "언제나처럼 좋은 하루 보내세요! 안녕 :)"
   }
- ]
+ ],
+ "enFixed": true
 }

@@ -11,7 +11,7 @@
     "2억 5천만 달러에 막 매물로 나온, 이 나라에서 가장 비싼 집이요."
    ],
    "find": "listed",
-   "i": 0,
+   "i": 1,
    "a": "94b8ee27f5b4.m4a",
    "xa": "2f2cdc133c35.m4a",
    "ab": "02d579e30fbd.m4a",
@@ -26,7 +26,7 @@
     "Trying to see how they could afford living here.",
     "어떻게 여기 살 여유가 있는지 알아보려고요."
    ],
-   "i": 1,
+   "i": 2,
    "a": "3f420c29c570.m4a",
    "xa": "1e5a103983e1.m4a",
    "ab": "9a0a5258f567.m4a",
@@ -42,7 +42,7 @@
     "무슨 일 하세요?"
    ],
    "find": "for a living",
-   "i": 1,
+   "i": 3,
    "a": "fd135d2a5de9.m4a",
    "xa": "2d3cc6101b8e.m4a",
    "ab": "6e80ae5b5597.m4a",
@@ -58,7 +58,7 @@
     "조금만 열심히 뛰면 5만에서 10만 달러를 벌 수 있어요."
    ],
    "find": "hustl(e|ing)",
-   "i": 2,
+   "i": 5,
    "a": "ceb2c7d62221.m4a",
    "xa": "130cb2ff6234.m4a",
    "ab": "d2f14c99bb5c.m4a",
@@ -73,7 +73,7 @@
     "What's the range of salary that someone can make?",
     "사람들이 벌 수 있는 연봉 범위는 얼마예요?"
    ],
-   "i": 2,
+   "i": 26,
    "a": "6d0cf6158d1a.m4a",
    "xa": "5b91cdc3fa5c.m4a",
    "ab": "a0dc559b7a0d.m4a",
@@ -88,7 +88,7 @@
     "What's your biggest expense for living here?",
     "여기 사는 데 가장 큰 지출은 뭐예요?"
    ],
-   "i": 13,
+   "i": 27,
    "a": "74fa180b5585.m4a",
    "xa": "88cce76b8d28.m4a",
    "ab": "5e4468b69788.m4a",
@@ -104,7 +104,7 @@
     "저는 서빙 직원 자리까지 차근차근 올라갔어요."
    ],
    "find": "worked my way up",
-   "i": 19,
+   "i": 37,
    "a": "c9cb1129012f.m4a",
    "xa": "e9baca3f5a7c.m4a",
    "ab": "634dc9c0fb36.m4a",
@@ -120,7 +120,7 @@
     "거기서 거의 10만 달러를 벌었어요."
    ],
    "find": "six figures?",
-   "i": 19,
+   "i": 38,
    "a": "f2b757b5f6c8.m4a",
    "xa": "921ae4217b15.m4a",
    "ab": "51fa326545cd.m4a",
@@ -136,7 +136,7 @@
     "저는 고등학교를 중퇴했어요."
    ],
    "find": "dropped out of",
-   "i": 21,
+   "i": 41,
    "a": "666cf0dd9106.m4a",
    "xa": "e76f323b897f.m4a",
    "ab": "e02e8e57e649.m4a",
@@ -151,7 +151,7 @@
     "Those are confidential.",
     "그건 기밀이에요."
    ],
-   "i": 23,
+   "i": 44,
    "a": "c05f659e914e.m4a",
    "xa": "2f9bbdab4ddf.m4a",
    "ab": "0c5bbdf0acb8.m4a",
@@ -167,7 +167,7 @@
     "룸메이트가 있어야 해요."
    ],
    "find": "roommates?",
-   "i": 35,
+   "i": 71,
    "a": "03820f55ede7.m4a",
    "xa": "9ce5bf86f64c.m4a",
    "ab": "422134d36df2.m4a",
@@ -183,7 +183,7 @@
     "다른 사람의 자존심을 다루는 법을 배우면 인생에서 크게 성공해요."
    ],
    "find": "egos?",
-   "i": 41,
+   "i": 83,
    "a": "2baf0a4de60e.m4a",
    "xa": "98c1f764b6f8.m4a",
    "ab": "2c6775608a30.m4a",
@@ -199,7 +199,7 @@
     "돈을 좇으세요."
    ],
    "find": "follow the money trail",
-   "i": 56,
+   "i": 114,
    "a": "61159f3178d6.m4a",
    "xa": "7c3ed6e73bb5.m4a",
    "ab": "24560e0f06bc.m4a",
@@ -214,7 +214,7 @@
     "To eventually fulfill your passion.",
     "결국 열정을 실현하기 위해서요."
    ],
-   "i": 58,
+   "i": 116,
    "a": "5024a3980da3.m4a",
    "xa": "725dc3f3762b.m4a",
    "ab": "b3d51db559f2.m4a",
@@ -229,7 +229,7 @@
     "You can make more than six figures if you do overtime.",
     "초과 근무를 하면 10만 달러 넘게 벌 수 있어요."
    ],
-   "i": 61,
+   "i": 124,
    "a": "617dcbd38f52.m4a",
    "xa": "2cd3c42e7ed4.m4a",
    "ab": "38e05bc03288.m4a",

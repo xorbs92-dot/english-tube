@@ -10,27 +10,11 @@
     "Going up to luxury store buyers.",
     "명품 매장 손님들에게 다가가서요."
    ],
-   "i": 3,
+   "i": 6,
    "a": "9877e7a277dc.m4a",
    "xa": "95fb86cb80ad.m4a",
    "ab": "f477b7398e90.m4a",
    "xab": "2e6e171c3bc7.m4a"
-  },
-  {
-   "w": "designer brand",
-   "ipa": "/dɪˈzaɪnər brænd/",
-   "pos": "명사",
-   "ko": "명품 브랜드",
-   "ex": [
-    "Do you think buying designer brands is worth the money?",
-    "명품 브랜드를 사는 게 그만한 가치가 있다고 생각해요?"
-   ],
-   "find": "designer brands?",
-   "i": 5,
-   "a": "5c2a96b1c040.m4a",
-   "xa": "063a00d17a8f.m4a",
-   "ab": "50971792baa9.m4a",
-   "xab": "ae4daaf8680b.m4a"
   },
   {
    "w": "annually",
@@ -41,7 +25,7 @@
     "You mean annually or monthly?",
     "1년 기준이요, 한 달 기준이요?"
    ],
-   "i": 8,
+   "i": 17,
    "a": "120fefb138f3.m4a",
    "xa": "d70e5e03975d.m4a",
    "ab": "08fc88242486.m4a",
@@ -56,7 +40,7 @@
     "I'm a surgical assistant.",
     "저는 수술 보조원이에요."
    ],
-   "i": 10,
+   "i": 21,
    "a": "5b403d44177c.m4a",
    "xa": "5a32c30a2b98.m4a",
    "ab": "f8e16b63c2ca.m4a",
@@ -71,7 +55,7 @@
     "I have a publisher and they give me money in advance.",
     "출판사가 있어서 돈을 미리 줘요."
    ],
-   "i": 13,
+   "i": 26,
    "a": "edc5e90f1e39.m4a",
    "xa": "edfe35c43e1a.m4a",
    "ab": "ba5d13ab9d29.m4a",
@@ -87,7 +71,7 @@
     "돈을 미리 줘요."
    ],
    "find": "in advance",
-   "i": 13,
+   "i": 26,
    "a": "012a43fe5ad8.m4a",
    "xa": "5629d6ca55c1.m4a",
    "ab": "0a6b9ced656f.m4a",
@@ -102,7 +86,7 @@
     "Always be determined.",
     "항상 단단히 마음먹으세요."
    ],
-   "i": 17,
+   "i": 36,
    "a": "60f307838f32.m4a",
    "xa": "13b5a08302c7.m4a",
    "ab": "4471c682991b.m4a",
@@ -118,7 +102,7 @@
     "거절당해도 포기하지 마세요."
    ],
    "find": "take no for an answer",
-   "i": 17,
+   "i": 36,
    "a": "88f1fe97c18e.m4a",
    "xa": "789a9ba8fb96.m4a",
    "ab": "364354830712.m4a",
@@ -133,7 +117,7 @@
     "I'm about to enlist.",
     "곧 입대하려고 해요."
    ],
-   "i": 34,
+   "i": 67,
    "a": "e782d09117ed.m4a",
    "xa": "a1b98f7d1d79.m4a",
    "ab": "68a6737ed61d.m4a",
@@ -148,7 +132,7 @@
     "What sets you apart from your competition?",
     "경쟁자들과 무엇이 다른가요?"
    ],
-   "i": 35,
+   "i": 69,
    "a": "dc30604f3ad5.m4a",
    "xa": "fd084c4a7268.m4a",
    "ab": "3a039c8d9aac.m4a",
@@ -164,11 +148,27 @@
     "무엇이 당신을 경쟁자들과 구별 짓나요?"
    ],
    "find": "sets you apart",
-   "i": 35,
+   "i": 69,
    "a": "e7e068f93b33.m4a",
    "xa": "fd084c4a7268.m4a",
    "ab": "999fa0acbb6b.m4a",
    "xab": "90f2d8057f76.m4a"
+  },
+  {
+   "w": "designer brand",
+   "ipa": "/dɪˈzaɪnər brænd/",
+   "pos": "명사",
+   "ko": "명품 브랜드",
+   "ex": [
+    "Do you think buying designer brands is worth the money?",
+    "명품 브랜드를 사는 게 그만한 가치가 있다고 생각해요?"
+   ],
+   "find": "designer brands?",
+   "i": 77,
+   "a": "5c2a96b1c040.m4a",
+   "xa": "063a00d17a8f.m4a",
+   "ab": "50971792baa9.m4a",
+   "xab": "ae4daaf8680b.m4a"
   },
   {
    "w": "splashy",
@@ -179,7 +179,7 @@
     "Just trying to be splashy.",
     "그냥 화려하게 과시하려는 거요."
    ],
-   "i": 42,
+   "i": 87,
    "a": "50470ddfca67.m4a",
    "xa": "2f9d3976a304.m4a",
    "ab": "8c4759b36002.m4a",
@@ -195,7 +195,7 @@
     "신용카드를 쓰지 마세요."
    ],
    "find": "credit cards?",
-   "i": 52,
+   "i": 105,
    "a": "e2205bd86f2a.m4a",
    "xa": "c9fd30c688ed.m4a",
    "ab": "e5bcdd137d9b.m4a",
@@ -211,7 +211,7 @@
     "제 성공의 많은 부분은 그녀가 지지해 준 덕분이에요."
    ],
    "find": "attribute",
-   "i": 55,
+   "i": 113,
    "a": "b1bc8c735504.m4a",
    "xa": "078430cffc80.m4a",
    "ab": "deab971a06c0.m4a",
@@ -226,7 +226,7 @@
     "A lot of people say it's a distraction.",
     "많은 사람들이 그게 방해가 된다고 해요."
    ],
-   "i": 56,
+   "i": 115,
    "a": "bfe5e80a86e1.m4a",
    "xa": "77d2fa664d57.m4a",
    "ab": "64badb653cf1.m4a",

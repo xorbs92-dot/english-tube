@@ -7,165 +7,268 @@
  "sentences": [
   {
    "s": 0.6,
-   "e": 8.44,
-   "en": "oh my name is Steve and I'm David we're here at the Mall of America and we're asking people today for easy American",
-   "ko": "제 이름은 스티브고, 저는 데이비드예요. 우리는 몰 오브 아메리카에 와 있어요. 오늘은 이지 아메리칸"
+   "e": 2.91,
+   "en": "Oh, my name is Steve. And I'm David.",
+   "ko": "제 이름은 스티브예요. 저는 데이비드예요."
   },
   {
-   "s": 8.44,
-   "e": 14.96,
-   "en": "English uh what's your favorite season all right let's do",
-   "ko": "잉글리시를 위해 사람들에게 제일 좋아하는 계절을 물어볼 거예요. 좋아요, 해 봐요."
+   "s": 2.91,
+   "e": 11.68,
+   "en": "We're here at the Mall of America, and we're asking people today for Easy American English, uh, what's your favorite season.",
+   "ko": "저희는 몰 오브 아메리카에 와 있어요. 오늘 이지 미국 영어를 위해 사람들한테, 음, 제일 좋아하는 계절이 뭔지 물어볼 거예요."
   },
   {
-   "s": 23.04,
-   "e": 30.48,
-   "en": "it and the question of the day is um what's your favorite season of the year just came into fall",
-   "ko": "오늘의 질문은, 음, 일 년 중 제일 좋아하는 계절이 뭐예요? 막 가을이 됐어요."
+   "s": 11.68,
+   "e": 23.4,
+   "en": "All right, let's do it!",
+   "ko": "좋아요, 해 봐요!"
   },
   {
-   "s": 30.48,
-   "e": 37.4,
-   "en": "some of my favorite seasons summer okay I think summer is the best summer summer yeah what do you like to do in the",
-   "ko": "제가 좋아하는 계절은 여름이에요. 그렇군요. 여름이 최고인 것 같아요. 여름. 여름. 네. 여름엔"
+   "s": 23.4,
+   "e": 28.44,
+   "en": "And the question of the day is, um, what's your favorite season of the year?",
+   "ko": "오늘의 질문은, 음, 1년 중 제일 좋아하는 계절이 뭐예요?"
   },
   {
-   "s": 37.4,
-   "e": 45.84,
-   "en": "summer time go to the lake I mean everything is uh fun in the summer you know clubs fun in the summer summer just",
-   "ko": "뭘 하는 걸 좋아해요? 호수에 가요. 그러니까 여름엔 다 재밌잖아요. 클럽도 여름엔 재밌고요. 여름엔 그냥"
+   "s": 28.44,
+   "e": 33.44,
+   "en": "Just came into fall. Some of my favorite seasons. Summer. Okay.",
+   "ko": "이제 막 가을이 됐네요. 제가 좋아하는 계절 중 하나예요. 여름이요. 그렇군요."
   },
   {
-   "s": 45.84,
-   "e": 53.84,
-   "en": "hanging outside swan in the summer okay something you like to do in the summertime go to the beach riding a bike in the summer Swan Summer's the best",
-   "ko": "밖에서 놀고 수영하고요. 그렇군요. 여름에 하고 싶은 거요? 해변에 가요. 여름엔 자전거 타기. 수영. 여름이 최고예요."
+   "s": 33.44,
+   "e": 36.4,
+   "en": "I think summer is the best. Summer. Summer, yeah.",
+   "ko": "여름이 최고인 것 같아요. 여름이요. 여름, 네."
   },
   {
-   "s": 53.84,
-   "e": 61.56,
-   "en": "because it's warm and you can go out in shorts and t-shirts and yeah yeah I live up I live in in Canada up north you live",
-   "ko": "따뜻해서 반바지랑 티셔츠 입고 나갈 수 있으니까요. 네, 네. 저는 북쪽 캐나다에 살아요. 캐나다에"
+   "s": 36.4,
+   "e": 39.89,
+   "en": "What do you like to do in the summertime? Go to the lake.",
+   "ko": "여름에는 뭐 하는 걸 좋아해요? 호수에 가요."
   },
   {
-   "s": 61.56,
-   "e": 70.0,
-   "en": "in Canada yeah so so all right yeah you guys hockey fans yeah we are all right all right um how about you what season",
-   "ko": "사세요? 네. 그렇군요. 좋아요. 다들 하키 팬이에요? 네 맞아요. 좋아요. 음, 당신은 어떤 계절을"
+   "s": 39.89,
+   "e": 45.01,
+   "en": "I mean, everything is, uh, fun in the summer, you know. Clubs. Fun in the summer.",
+   "ko": "여름엔 다, 음, 재밌잖아요. 클럽도요. 여름엔 재밌어요."
   },
   {
-   "s": 70.0,
-   "e": 76.32,
-   "en": "do you like uh I think I like summer as well know sum summer overall that's the",
-   "ko": "좋아해요? 어, 저도 여름이 좋은 것 같아요. 여름, 전반적으로 여름이 최고의"
+   "s": 45.01,
+   "e": 47.6,
+   "en": "Summer. Just hanging outside. Swim in the summer. Okay.",
+   "ko": "여름이요. 그냥 밖에서 노는 거요. 여름엔 수영이요. 그렇군요."
   },
   {
-   "s": 76.32,
-   "e": 85.28,
-   "en": "best season okay um I don't know there's just a lot more to do hunting fishing okay it's called",
-   "ko": "계절이에요. 그렇군요. 음, 그냥 할 게 훨씬 많아요. 사냥, 낚시. 그렇군요. 이건"
+   "s": 47.6,
+   "e": 52.79,
+   "en": "Something you like to do in the summertime? Go to the beach. Riding a bike in the summer. Swim.",
+   "ko": "여름에 좋아하는 거 있어요? 해변에 가요. 여름에 자전거 타기요. 수영이요."
   },
   {
-   "s": 85.28,
-   "e": 92.36,
-   "en": "easy languages and it's for people that are learning English and so what we're asking people today is what their",
-   "ko": "이지 랭귀지라는 건데, 영어를 배우는 사람들을 위한 거예요. 그래서 오늘 사람들에게"
+   "s": 53.05,
+   "e": 58.11,
+   "en": "Summer's the best because it's warm and you can go out in shorts and t-shirts, and, yeah.",
+   "ko": "여름이 최고예요. 따뜻해서 반바지에 티셔츠 입고 나갈 수 있거든요."
   },
   {
-   "s": 92.36,
-   "e": 100.48,
-   "en": "favorite season is of the year uh my favorite season is fall it's do you want to tell you because why yeah okay um",
-   "ko": "제일 좋아하는 계절을 묻고 있어요. 어, 제가 제일 좋아하는 계절은 가을이에요. 이유를 말해 줄래요? 네, 좋아요. 음,"
+   "s": 58.11,
+   "e": 63.89,
+   "en": "Yeah, I live up, I live in, in Canada, up north. You live in Canada? Yeah. So, so.",
+   "ko": "네, 저는 북쪽 캐나다에 살아요. 캐나다에 살아요? 네. 그래서요."
   },
   {
-   "s": 100.48,
-   "e": 108.0,
-   "en": "because of all the different colors and the the leaves changing and all the um coffee especially going off for coffee",
-   "ko": "온갖 색깔과 단풍이 드는 것, 그리고 커피요. 특히 친구들이랑 커피 마시러 가는 게"
+   "s": 63.89,
+   "e": 68.16,
+   "en": "All right, yeah. You guys hockey fans? Yeah, we are. All right.",
+   "ko": "좋아요. 다들 하키 팬이에요? 네, 맞아요. 좋아요."
   },
   {
-   "s": 108.0,
-   "e": 117.52,
-   "en": "with your friends is awesome 1 2 3 very much fall fall just sightseeing",
-   "ko": "최고예요. 하나, 둘, 셋, 가을! 가을. 그냥 구경하고"
+   "s": 68.16,
+   "e": 71.28,
+   "en": "All right, um, how about you? What season do you like?",
+   "ko": "좋아요, 음, 당신은요? 어떤 계절이 좋아요?"
   },
   {
-   "s": 117.52,
-   "e": 124.84,
-   "en": "and Hiking sightseing see leaves change yep how about you I like summer but I'll be different I'll say winter just get",
-   "ko": "하이킹하고요. 구경하고 단풍 드는 거 보고. 네. 당신은요? 저는 여름이 좋은데 좀 다르게 겨울이라고 할게요. 그냥"
+   "s": 71.28,
+   "e": 79.52,
+   "en": "Uh, I think I like summer as well. Summer overall, that's the best season. Okay.",
+   "ko": "음, 저도 여름이 좋은 것 같아요. 전체적으로 여름이 제일 좋은 계절이에요. 그렇군요."
   },
   {
-   "s": 124.84,
-   "e": 131.08,
-   "en": "your dress warm and P around the fire I guess well it's the only time you can get out on the lakes and play some Puck",
-   "ko": "옷 따뜻하게 입고 불가에 둘러앉는 거요. 음, 호수에 나가서 하키(puck)를 할 수 있는 유일한 때잖아요."
+   "s": 79.52,
+   "e": 84.24,
+   "en": "Um, I don't know, there's just a lot more to do. Hunting, fishing. Okay.",
+   "ko": "음, 모르겠어요, 그냥 할 게 훨씬 많아요. 사냥, 낚시요. 그렇군요."
   },
   {
-   "s": 131.08,
-   "e": 138.0,
-   "en": "yeah exactly best time I like winter winter time what do you like to do in the winter snowboard snowboarder all",
-   "ko": "네, 맞아요. 최고의 때예요. 저는 겨울이 좋아요. 겨울에 뭘 하는 걸 좋아해요? 스노보드요. 스노보더군요. 좋아요."
+   "s": 84.24,
+   "e": 88.7,
+   "en": "It's called Easy Languages, and it's for people that are learning English.",
+   "ko": "이지 랭귀지라는 채널인데, 영어를 배우는 사람들을 위한 거예요."
   },
   {
-   "s": 138.0,
-   "e": 145.0,
-   "en": "right and then what about winter time winter time is fun even though it is kind of it is pretty cold you get to make the best of it and you can go out",
-   "ko": "그럼 겨울은요? 겨울은 좀, 꽤 춥긴 해도 재밌어요. 최대한 즐기면 돼요. 나가서"
+   "s": 88.7,
+   "e": 94.67,
+   "en": "And so what we're asking people today is what their favorite season is of the year.",
+   "ko": "그래서 오늘은 사람들한테 1년 중 제일 좋아하는 계절이 뭔지 묻고 있어요."
   },
   {
-   "s": 145.0,
-   "e": 152.72,
-   "en": "and you can go sledding coffee with your friends you can go um I I love skating for personally I think that's really awesome but walking around the city is",
-   "ko": "썰매 타고 친구들이랑 커피 마시고, 음, 저는 개인적으로 스케이트를 정말 좋아해요. 진짜 멋져요. 도시를 걸어 다니는 것도"
+   "s": 94.67,
+   "e": 100.21,
+   "en": "Uh, my favorite season is fall. It's, do you want to tell you because why? Yeah. Okay.",
+   "ko": "음, 제가 제일 좋아하는 계절은 가을이에요. 왜인지 말해 줄까요? 네. 좋아요."
   },
   {
-   "s": 152.72,
-   "e": 161.24,
-   "en": "also really really fun in the winter time chill that's all you can do snuggle up somewhere get out of cold that's about",
-   "ko": "겨울엔 정말 재밌어요. 쉬는 거죠. 할 수 있는 건 그것뿐이에요. 어딘가에 웅크리고 추위를 피하는 거요. 그게"
+   "s": 100.21,
+   "e": 104.26,
+   "en": "Um, because of all the different colors, and the, the leaves changing,",
+   "ko": "음, 여러 가지 색깔들이랑, 나뭇잎이 물드는 것 때문에요."
   },
   {
-   "s": 161.24,
-   "e": 170.12,
-   "en": "it CH chill us and hang out not well and chill and be cold no both stay in the house you're from Norway you should like",
-   "ko": "다예요. 쉬고 놀고, 아니, 그냥 쉬면서 추워하는 거요. 아니, 둘 다 집에 있어요. 노르웨이에서 오셨으면"
+   "s": 104.26,
+   "e": 111.26,
+   "en": "and all the, um, coffee, especially going out for coffee with your friends, is awesome.",
+   "ko": "그리고, 음, 커피요. 특히 친구들이랑 커피 마시러 나가는 게 정말 좋아요."
   },
   {
-   "s": 170.12,
-   "e": 176.6,
-   "en": "you should like the winter time yeah but no I'm not that fan of a cold cold",
-   "ko": "겨울을 좋아해야죠. 네, 그런데 아니에요. 저는 추운"
+   "s": 111.26,
+   "e": 113.85,
+   "en": "One, two, three. Fall!",
+   "ko": "하나, 둘, 셋. 가을!"
   },
   {
-   "s": 176.6,
-   "e": 185.56,
-   "en": "places so the winter Ser yeah yeah I like to Winter you like the winter what do you can go skiing skiing okay I play",
-   "ko": "곳을 그다지 좋아하지 않아요. 그래서 겨울은, 네 네. 저는 겨울이 좋아요. 겨울을 좋아한다고요? 뭘 할 수 있죠? 스키요. 스키, 그렇군요. 저는"
+   "s": 113.85,
+   "e": 116.3,
+   "en": "Very much fall. Fall.",
+   "ko": "완전 가을이요. 가을."
   },
   {
-   "s": 185.56,
-   "e": 193.88,
-   "en": "hockey so that's my that's your my big thing for winter I'm from Chicago okay it's cold there too it's windier no my",
-   "ko": "하키를 해서 그게 제 겨울의 큰 낙이에요. 저는 시카고 출신이에요. 그렇군요. 거기도 춥죠. 바람이 더 세요. 아니, 저는"
+   "s": 116.3,
+   "e": 120.75,
+   "en": "Just sightseeing and hiking. Sightseeing, see leaves change. Yep.",
+   "ko": "그냥 구경하고 하이킹하는 거요. 구경하면서 단풍 드는 걸 봐요. 네."
   },
   {
-   "s": 193.88,
-   "e": 201.48,
-   "en": "first my first one was last year y'all got- 46 I've never had that before all right well thanks for watching that was",
-   "ko": "작년이 처음이었는데 영하 46도까지 내려갔잖아요. 그런 건 처음 겪었어요. 좋아요, 봐 주셔서 고마워요. 이지"
+   "s": 120.75,
+   "e": 124.29,
+   "en": "How about you? I like summer, but I'll be different. I'll say winter.",
+   "ko": "당신은요? 여름이 좋지만, 다르게 말할게요. 겨울이요."
   },
   {
-   "s": 201.48,
-   "e": 211.68,
-   "en": "easy American English and that's it right that's it okay bye I",
-   "ko": "아메리칸 잉글리시였어요. 이게 다예요, 맞죠? 이게 다예요. 좋아요, 안녕."
+   "s": 124.29,
+   "e": 127.65,
+   "en": "Just get dressed warm and play around the fire, I guess.",
+   "ko": "그냥 따뜻하게 입고 불가에서 노는 거요."
   },
   {
-   "s": 236.04,
-   "e": 239.04,
-   "en": "all",
-   "ko": "다들."
+   "s": 127.65,
+   "e": 133.09,
+   "en": "Well, it's the only time you can get out on the lakes and play some puck. Yeah, exactly. Best time.",
+   "ko": "음, 호수에 나가서 하키를 할 수 있는 유일한 때잖아요. 네, 맞아요. 최고의 때예요."
+  },
+  {
+   "s": 133.09,
+   "e": 134.87,
+   "en": "I like winter. Winter time.",
+   "ko": "저는 겨울이 좋아요. 겨울이요."
+  },
+  {
+   "s": 134.87,
+   "e": 138.3,
+   "en": "What do you like to do in the winter? Snowboard. Snowboarder. All right.",
+   "ko": "겨울엔 뭐 하는 걸 좋아해요? 스노보드요. 스노보더군요. 좋아요."
+  },
+  {
+   "s": 138.3,
+   "e": 140.08,
+   "en": "And then what about winter time?",
+   "ko": "그럼 겨울은 어때요?"
+  },
+  {
+   "s": 140.08,
+   "e": 144.2,
+   "en": "Winter time is fun. Even though it is kind of, it is pretty cold, you get to make the best of it.",
+   "ko": "겨울은 재밌어요. 꽤 춥긴 하지만 최대한 즐길 수 있어요."
+  },
+  {
+   "s": 144.2,
+   "e": 147.42,
+   "en": "And you can go out, and you can go sledding, coffee with your friends.",
+   "ko": "밖에 나가서 썰매를 탈 수도 있고, 친구들이랑 커피도 마시고요."
+  },
+  {
+   "s": 147.42,
+   "e": 151.42,
+   "en": "You can go, um, I, I love skating, personally. I think that's really awesome.",
+   "ko": "그리고, 음, 저는 개인적으로 스케이트를 정말 좋아해요. 정말 멋진 것 같아요."
+  },
+  {
+   "s": 151.42,
+   "e": 153.85,
+   "en": "But walking around the city is also really, really fun in the wintertime.",
+   "ko": "그런데 겨울에 도시를 걸어 다니는 것도 정말 정말 재밌어요."
+  },
+  {
+   "s": 156.24,
+   "e": 161.53,
+   "en": "Chill. That's all you can do. Snuggle up somewhere, get out of the cold. That's about it.",
+   "ko": "쉬는 거요. 그것밖에 할 게 없어요. 어딘가에 웅크리고 추위를 피하는 거요. 그게 다예요."
+  },
+  {
+   "s": 161.82,
+   "e": 168.03,
+   "en": "Chill out and hang out. Not well. And chill and be cold. No. Both stay in the house.",
+   "ko": "쉬면서 노는 거요. 별로요. 쉬면서 추워하는 거요. 아뇨. 둘 다 집에 있어요."
+  },
+  {
+   "s": 168.03,
+   "e": 171.93,
+   "en": "You're from Norway, you should like, you should like the wintertime.",
+   "ko": "노르웨이 출신이시니까 겨울을 좋아하셔야죠."
+  },
+  {
+   "s": 172.83,
+   "e": 177.07,
+   "en": "Yeah, but no, I'm not that fan of cold, cold places.",
+   "ko": "네, 근데 아뇨, 저는 추운 곳을 그렇게 좋아하진 않아요."
+  },
+  {
+   "s": 177.07,
+   "e": 181.03,
+   "en": "So the winter, sir? Yeah, yeah. I like the winter.",
+   "ko": "그럼 겨울이에요? 네, 네. 저는 겨울이 좋아요."
+  },
+  {
+   "s": 181.03,
+   "e": 184.79,
+   "en": "You like the winter? What do you, you can go skiing? Skiing. Okay.",
+   "ko": "겨울이 좋아요? 뭐 해요, 스키 타요? 스키요. 그렇군요."
+  },
+  {
+   "s": 184.79,
+   "e": 190.02,
+   "en": "I play hockey, so that's my, that's my big thing for winter.",
+   "ko": "저는 하키를 해서, 그게 겨울에 제일 큰 낙이에요."
+  },
+  {
+   "s": 190.02,
+   "e": 193.31,
+   "en": "I'm from Chicago. Okay. It's cold there too. It's windier.",
+   "ko": "저는 시카고 출신이에요. 그렇군요. 거기도 춥죠. 바람이 더 많이 불어요."
+  },
+  {
+   "s": 193.31,
+   "e": 199.37,
+   "en": "No, my first, my first one was last year. Y'all got minus 46. I've never had that before.",
+   "ko": "아뇨, 제 첫 겨울은 작년이었어요. 영하 46도까지 내려갔잖아요. 그런 건 처음이었어요."
+  },
+  {
+   "s": 199.37,
+   "e": 211.08,
+   "en": "All right, well, thanks for watching. That was Easy American English, and that's it. Right? That's it. Okay. Bye!",
+   "ko": "좋아요, 시청해 주셔서 고마워요. 이지 미국 영어였어요. 이게 다예요. 그렇죠? 끝이에요. 좋아요. 안녕!"
   }
- ]
+ ],
+ "enFixed": true
 }

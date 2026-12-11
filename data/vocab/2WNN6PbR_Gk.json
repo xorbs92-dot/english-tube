@@ -10,7 +10,7 @@
     "Which may seem somewhat derogatory.",
     "좀 비하하는 말처럼 보일 수도 있어요."
    ],
-   "i": 13,
+   "i": 17,
    "a": "26e10a91b136.m4a",
    "xa": "239bee56151a.m4a",
    "ab": "1ed496b7bd4d.m4a",
@@ -26,26 +26,11 @@
     "맥락 없이 받아들여진다면요."
    ],
    "find": "out of context",
-   "i": 13,
+   "i": 17,
    "a": "08f4db65e2d1.m4a",
    "xa": "7d36253e4f93.m4a",
    "ab": "bbef9e5ec685.m4a",
    "xab": "7eef5a8ab907.m4a"
-  },
-  {
-   "w": "evocative",
-   "ipa": "/ɪˈvɑːkətɪv/",
-   "pos": "형용사",
-   "ko": "감정·기억을 강하게 불러일으키는",
-   "ex": [
-    "That smell for me is very evocative.",
-    "그 냄새는 저에게 많은 기억을 불러일으켜요."
-   ],
-   "i": 14,
-   "a": "f3c22bc961d4.m4a",
-   "xa": "17e62f5bb667.m4a",
-   "ab": "f361009fe50c.m4a",
-   "xab": "ca4afa2f15f9.m4a"
   },
   {
    "w": "slur",
@@ -56,7 +41,7 @@
     "It was a pretty big slur to throw at somebody.",
     "누군가에게 던지기엔 꽤 심한 모욕이었어요."
    ],
-   "i": 14,
+   "i": 19,
    "a": "656418b6b7c2.m4a",
    "xa": "a22be131adc9.m4a",
    "ab": "ff2725dc696b.m4a",
@@ -72,26 +57,11 @@
     "그 캐릭터에 대해 깊이 파고들고 싶어요."
    ],
    "find": "delve into",
-   "i": 15,
+   "i": 22,
    "a": "8f1b27d3f967.m4a",
    "xa": "4741ee53eea1.m4a",
    "ab": "074d6d7a5924.m4a",
    "xab": "f271e3a6763b.m4a"
-  },
-  {
-   "w": "persona",
-   "ipa": "/pərˈsoʊnə/",
-   "pos": "명사",
-   "ko": "(대외적으로 보이는) 모습, 캐릭터",
-   "ex": [
-    "You are seeing my public persona.",
-    "여러분은 저의 공적인 모습을 보고 있는 거예요."
-   ],
-   "i": 16,
-   "a": "dd8526b8c23a.m4a",
-   "xa": "9c49463326cd.m4a",
-   "ab": "06fee19f7039.m4a",
-   "xab": "1affcac36336.m4a"
   },
   {
    "w": "for lack of a better word",
@@ -103,7 +73,7 @@
     "더 나은 표현이 없어서 그냥 캐릭터라고 할게요."
    ],
    "find": "for lack of a better word",
-   "i": 16,
+   "i": 22,
    "a": "02c9cc208f79.m4a",
    "xa": "30d4aee2a15c.m4a",
    "ab": "325ac7dfa1f3.m4a",
@@ -118,7 +88,7 @@
     "Languages was something that you wanted to pursue.",
     "언어는 당신이 추구하고 싶었던 거였죠."
    ],
-   "i": 17,
+   "i": 23,
    "a": "c0a08107f5fa.m4a",
    "xa": "b305990f1aaf.m4a",
    "ab": "e6645498cdc5.m4a",
@@ -134,7 +104,7 @@
     "그 이름은 언제 생각해 냈어요?"
    ],
    "find": "come up with",
-   "i": 18,
+   "i": 26,
    "a": "b8e8c4199862.m4a",
    "xa": "505a3ef5b7f6.m4a",
    "ab": "52f3ea240f7e.m4a",
@@ -149,11 +119,72 @@
     "I really am obsessed with my name.",
     "저는 제 이름에 정말 푹 빠져 있어요."
    ],
-   "i": 22,
+   "i": 31,
    "a": "98a4206ddf37.m4a",
    "xa": "4a246363e0a8.m4a",
    "ab": "a4292f4a5804.m4a",
    "xab": "d6a404a1d633.m4a"
+  },
+  {
+   "w": "draw someone in",
+   "ipa": "/drɔː ˈsʌmwʌn ɪn/",
+   "pos": "구동사",
+   "ko": "~의 관심을 끌다",
+   "ex": [
+    "It's enough to draw them in.",
+    "그 사람들의 관심을 끌기엔 충분해요."
+   ],
+   "find": "draw (them|someone|you) in",
+   "i": 41,
+   "a": "236180dd677d.m4a",
+   "xa": "6239e6e23a42.m4a",
+   "ab": "73615a41e3e8.m4a",
+   "xab": "8e1993fa8e59.m4a"
+  },
+  {
+   "w": "insult",
+   "ipa": "/ɪnˈsʌlt/",
+   "pos": "동사",
+   "ko": "모욕하다",
+   "ex": [
+    "It's a word that we use to insult them.",
+    "그 사람들을 모욕할 때 쓰는 단어예요."
+   ],
+   "i": 54,
+   "a": "961639d1da6e.m4a",
+   "xa": "32edf7d76e02.m4a",
+   "ab": "465d7ef01b96.m4a",
+   "xab": "2df352e0e254.m4a"
+  },
+  {
+   "w": "evocative",
+   "ipa": "/ɪˈvɑːkətɪv/",
+   "pos": "형용사",
+   "ko": "감정·기억을 강하게 불러일으키는",
+   "ex": [
+    "That smell for me is very evocative.",
+    "그 냄새는 저에게 많은 기억을 불러일으켜요."
+   ],
+   "i": 67,
+   "a": "f3c22bc961d4.m4a",
+   "xa": "17e62f5bb667.m4a",
+   "ab": "f361009fe50c.m4a",
+   "xab": "ca4afa2f15f9.m4a"
+  },
+  {
+   "w": "persona",
+   "ipa": "/pərˈsoʊnə/",
+   "pos": "명사",
+   "ko": "(대외적으로 보이는) 모습, 캐릭터",
+   "ex": [
+    "You are seeing my public persona.",
+    "여러분은 저의 공적인 모습을 보고 있는 거예요."
+   ],
+   "i": 100,
+   "a": "dd8526b8c23a.m4a",
+   "xa": "9c49463326cd.m4a",
+   "ab": "06fee19f7039.m4a",
+   "xab": "1affcac36336.m4a"
   },
   {
    "w": "genius",
@@ -164,7 +195,7 @@
     "A genius is someone who's very very smart.",
     "천재는 아주 아주 똑똑한 사람이에요."
    ],
-   "i": 23,
+   "i": 119,
    "a": "9fed164c1885.m4a",
    "xa": "41a3d1a5128b.m4a",
    "ab": "f3438a560350.m4a",
@@ -180,42 +211,11 @@
     "게다가 건강에도 좋아요."
    ],
    "find": "on top of that",
-   "i": 25,
+   "i": 128,
    "a": "d0983df984e6.m4a",
    "xa": "c809817b4885.m4a",
    "ab": "81829907ca54.m4a",
    "xab": "75a1fd3266f9.m4a"
-  },
-  {
-   "w": "draw someone in",
-   "ipa": "/drɔː ˈsʌmwʌn ɪn/",
-   "pos": "구동사",
-   "ko": "~의 관심을 끌다",
-   "ex": [
-    "It's enough to draw them in.",
-    "그 사람들의 관심을 끌기엔 충분해요."
-   ],
-   "find": "draw (them|someone|you) in",
-   "i": 27,
-   "a": "236180dd677d.m4a",
-   "xa": "6239e6e23a42.m4a",
-   "ab": "73615a41e3e8.m4a",
-   "xab": "8e1993fa8e59.m4a"
-  },
-  {
-   "w": "insult",
-   "ipa": "/ɪnˈsʌlt/",
-   "pos": "동사",
-   "ko": "모욕하다",
-   "ex": [
-    "It's a word that we use to insult them.",
-    "그 사람들을 모욕할 때 쓰는 단어예요."
-   ],
-   "i": 38,
-   "a": "961639d1da6e.m4a",
-   "xa": "32edf7d76e02.m4a",
-   "ab": "465d7ef01b96.m4a",
-   "xab": "2df352e0e254.m4a"
   }
  ]
 }

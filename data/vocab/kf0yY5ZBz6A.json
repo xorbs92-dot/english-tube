@@ -11,7 +11,7 @@
     "복권에 당첨되면 뭘 하겠어요?"
    ],
    "find": "won the lottery",
-   "i": 2,
+   "i": 3,
    "a": "e05156424fb5.m4a",
    "xa": "3df13b5da3ff.m4a",
    "ab": "96adf87f78e8.m4a",
@@ -58,7 +58,7 @@
     "특수 교육이 필요한 아이들을 위한 학교."
    ],
    "find": "special needs",
-   "i": 11,
+   "i": 10,
    "a": "c6851c72c712.m4a",
    "xa": "ccad56f43796.m4a",
    "ab": "165df0fd2a9a.m4a",
@@ -73,7 +73,7 @@
     "I'd donate money to different causes.",
     "여러 좋은 일에 기부할 거예요."
    ],
-   "i": 15,
+   "i": 13,
    "a": "c6676255b20d.m4a",
    "xa": "ab169a593dbd.m4a",
    "ab": "bdcd210a1e5f.m4a",
@@ -89,7 +89,7 @@
     "여러 좋은 일에 기부하세요."
    ],
    "find": "causes",
-   "i": 16,
+   "i": 13,
    "a": "d8132d63e018.m4a",
    "xa": "dc78761852b8.m4a",
    "ab": "c611b75d26de.m4a",
@@ -105,7 +105,7 @@
     "학자금 빚을 다 갚을 거예요."
    ],
    "find": "pay off",
-   "i": 28,
+   "i": 22,
    "a": "4c697e7ba475.m4a",
    "xa": "79b992158b26.m4a",
    "ab": "f0009592ab3d.m4a",
@@ -121,7 +121,7 @@
     "학자금 대출이 없어요."
    ],
    "find": "student loans?",
-   "i": 30,
+   "i": 22,
    "a": "f4584b85d018.m4a",
    "xa": "23b21c6d73ed.m4a",
    "ab": "ca50f5fbd0b0.m4a",
@@ -137,7 +137,7 @@
     "사람들이 갑자기 나타날 거예요."
    ],
    "find": "outta nowhere|out of nowhere",
-   "i": 52,
+   "i": 34,
    "a": "c93a0952661c.m4a",
    "xa": "1ef4ffb6f2ee.m4a",
    "ab": "f7a1c4886e9c.m4a",
@@ -152,12 +152,12 @@
     "I wouldn't worry about my mortgage.",
     "주택 대출 걱정을 안 할 거예요."
    ],
-   "find": "morgage",
-   "i": 63,
+   "find": "mortgage",
    "a": "db6c80db8838.m4a",
    "xa": "1c1770a5e8d0.m4a",
    "ab": "a19361de9103.m4a",
-   "xab": "9200151c4a2f.m4a"
+   "xab": "9200151c4a2f.m4a",
+   "i": 41
   },
   {
    "w": "get carried away",
@@ -169,7 +169,7 @@
     "사람들은 돈 때문에 들떠요."
    ],
    "find": "carried away",
-   "i": 66,
+   "i": 43,
    "a": "a7fa92feee83.m4a",
    "xa": "7ede1042139b.m4a",
    "ab": "26aedb077805.m4a",
@@ -185,7 +185,7 @@
     "친척들이 우르르 나타날 거예요."
    ],
    "find": "out of the woodwork",
-   "i": 78,
+   "i": 51,
    "a": "36181d5be89a.m4a",
    "xa": "4c709d841a4a.m4a",
    "ab": "6596b4d69fbc.m4a",
@@ -201,7 +201,7 @@
     "조용히 지내려고 숨어 지낼 거예요."
    ],
    "find": "keep a low profile",
-   "i": 81,
+   "i": 53,
    "a": "3e583ae97b1c.m4a",
    "xa": "2144cde7767a.m4a",
    "ab": "5820f6c719b6.m4a",

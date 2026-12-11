@@ -11,7 +11,7 @@
     "우리는 여기 캘거리의 공유 오피스에 와 있어요."
    ],
    "find": "co-?working space",
-   "i": 1,
+   "i": 2,
    "a": "494f877428d0.m4a",
    "xa": "c5d027168af3.m4a",
    "ab": "6f3fa0c9ddea.m4a",
@@ -27,27 +27,11 @@
     "지금 여기에, 이 순간에 푹 빠져 있는 거예요."
    ],
    "find": "in the moment",
-   "i": 7,
+   "i": 11,
    "a": "c5c5813c4d7d.m4a",
    "xa": "3d8ad8f506ad.m4a",
    "ab": "adcf1c395169.m4a",
    "xab": "cbcf95f9f857.m4a"
-  },
-  {
-   "w": "struggle with",
-   "ipa": "/ˈstrʌɡəl wɪð/",
-   "pos": "구동사",
-   "ko": "~로 힘들어하다, 애먹다",
-   "ex": [
-    "What I struggle with the most is worrying about what is about to happen.",
-    "제가 가장 힘들어하는 건 곧 일어날 일을 걱정하는 거예요."
-   ],
-   "find": "struggle with",
-   "i": 8,
-   "a": "8876b4b37cf9.m4a",
-   "xa": "f343dbf90a69.m4a",
-   "ab": "27fbb85bc566.m4a",
-   "xab": "eeabd9e1135c.m4a"
   },
   {
    "w": "be about to",
@@ -59,7 +43,7 @@
     "곧 일어날 일을 걱정하는 거요."
    ],
    "find": "about to happen",
-   "i": 8,
+   "i": 13,
    "a": "9c9052e72cef.m4a",
    "xa": "846342ea6af9.m4a",
    "ab": "cb0e775ed69f.m4a",
@@ -75,7 +59,7 @@
     "그럼 익숙한 범위를 넘어서려고 하면 안 된다고 생각해요?"
    ],
    "find": "push(ing)? past (our|your) comfort zones?",
-   "i": 10,
+   "i": 17,
    "a": "18a97acb61df.m4a",
    "xa": "85048b5c5d8b.m4a",
    "ab": "accfc52fd97d.m4a",
@@ -90,7 +74,7 @@
     "Its main thesis or main theme is that sometimes it's okay to be angry.",
     "그 영화의 핵심 주제는 가끔은 화가 나도 괜찮다는 거예요."
    ],
-   "i": 12,
+   "i": 20,
    "a": "0bee060b689e.m4a",
    "xa": "af36bab23337.m4a",
    "ab": "1acad4a737c0.m4a",
@@ -105,7 +89,7 @@
     "Sometimes it's okay to be envious.",
     "가끔은 부러워해도 괜찮아요."
    ],
-   "i": 13,
+   "i": 21,
    "a": "c5eeb7a3ab6a.m4a",
    "xa": "5499317ee95f.m4a",
    "ab": "4a3f73ca5719.m4a",
@@ -120,7 +104,7 @@
     "You have to acknowledge that's what's happening.",
     "그런 일이 일어나고 있다는 걸 인정해야 해요."
    ],
-   "i": 14,
+   "i": 23,
    "a": "12687fd408b2.m4a",
    "xa": "900395791ff2.m4a",
    "ab": "48bf57d4edee.m4a",
@@ -136,7 +120,7 @@
     "긍정적인 방식으로 대처할 수 있도록요."
    ],
    "find": "deal with",
-   "i": 14,
+   "i": 24,
    "a": "8875b0d6acfc.m4a",
    "xa": "76bcdadf1624.m4a",
    "ab": "8084bbb6b981.m4a",
@@ -152,7 +136,7 @@
     "잠시 그 감정에 머물다가 털고 넘어가세요."
    ],
    "find": "move on",
-   "i": 16,
+   "i": 26,
    "a": "f4e9babb36da.m4a",
    "xa": "f18202d4e7c9.m4a",
    "ab": "361c08b0fd85.m4a",
@@ -167,11 +151,27 @@
     "It's when we're trying to suppress those emotions too much.",
     "그런 감정을 너무 억누르려고 할 때예요."
    ],
-   "i": 16,
+   "i": 27,
    "a": "34df682cefd6.m4a",
    "xa": "a57bf490f92f.m4a",
    "ab": "9f158cde986c.m4a",
    "xab": "8196c715c8d9.m4a"
+  },
+  {
+   "w": "struggle with",
+   "ipa": "/ˈstrʌɡəl wɪð/",
+   "pos": "구동사",
+   "ko": "~로 힘들어하다, 애먹다",
+   "ex": [
+    "What I struggle with the most is worrying about what is about to happen.",
+    "제가 가장 힘들어하는 건 곧 일어날 일을 걱정하는 거예요."
+   ],
+   "find": "struggle with",
+   "i": 34,
+   "a": "8876b4b37cf9.m4a",
+   "xa": "f343dbf90a69.m4a",
+   "ab": "27fbb85bc566.m4a",
+   "xab": "eeabd9e1135c.m4a"
   },
   {
    "w": "put effort into",
@@ -183,7 +183,7 @@
     "그 숙제에 많은 노력을 들여야 했어요."
    ],
    "find": "put a lot of\\s+effort into|put a lot of$",
-   "i": 25,
+   "i": 39,
    "a": "156d81f212b8.m4a",
    "xa": "af49e303c630.m4a",
    "ab": "5d66049a0e02.m4a",
@@ -199,7 +199,7 @@
     "다시 말해, 그는 앞으로 일어날 일을 걱정하느라 힘들어해요."
    ],
    "find": "in other words",
-   "i": 28,
+   "i": 42,
    "a": "891e73299f73.m4a",
    "xa": "5b8d6fd3a16e.m4a",
    "ab": "61300d82d678.m4a",

@@ -10,26 +10,11 @@
     "What's your favorite season of the year?",
     "일 년 중 제일 좋아하는 계절은?"
    ],
-   "i": 1,
+   "i": 3,
    "a": "b7f39afa8604.m4a",
    "xa": "c4e55c9a7326.m4a",
    "ab": "e07abc957a90.m4a",
    "xab": "ee2ed32b0343.m4a"
-  },
-  {
-   "w": "fall",
-   "ipa": "/fɔːl/",
-   "pos": "명사",
-   "ko": "(미국) 가을",
-   "ex": [
-    "My favorite season is fall.",
-    "제일 좋아하는 계절은 가을이에요."
-   ],
-   "i": 2,
-   "a": "53084318602c.m4a",
-   "xa": "a8b00994260b.m4a",
-   "ab": "17584d59e83a.m4a",
-   "xab": "2e07bc01e23e.m4a"
   },
   {
    "w": "hang out",
@@ -41,11 +26,26 @@
     "여름엔 그냥 밖에서 놀아요."
    ],
    "find": "hanging out",
-   "i": 5,
+   "i": 8,
    "a": "0688e2d7a68f.m4a",
    "xa": "d12979fa7dd2.m4a",
    "ab": "1d2c092705f3.m4a",
    "xab": "757b17bf2410.m4a"
+  },
+  {
+   "w": "fall",
+   "ipa": "/fɔːl/",
+   "pos": "명사",
+   "ko": "(미국) 가을",
+   "ex": [
+    "My favorite season is fall.",
+    "제일 좋아하는 계절은 가을이에요."
+   ],
+   "i": 18,
+   "a": "53084318602c.m4a",
+   "xa": "a8b00994260b.m4a",
+   "ab": "17584d59e83a.m4a",
+   "xab": "2e07bc01e23e.m4a"
   },
   {
    "w": "the leaves changing",
@@ -57,7 +57,7 @@
     "가을에 단풍 드는 게 좋아요."
    ],
    "find": "leaves changing",
-   "i": 12,
+   "i": 19,
    "a": "1cb91f3b8245.m4a",
    "xa": "1701a18d9b5b.m4a",
    "ab": "5cf0b281e246.m4a",
@@ -72,7 +72,7 @@
     "Fall is great for sightseeing.",
     "가을은 구경 다니기 좋아요."
    ],
-   "i": 13,
+   "i": 23,
    "a": "1e9a7989f49f.m4a",
    "xa": "c9253d94406c.m4a",
    "ab": "2e787afe5452.m4a",
@@ -88,7 +88,7 @@
     "춥지만 최대한 즐기는 거죠."
    ],
    "find": "make the best of it",
-   "i": 17,
+   "i": 30,
    "a": "dcc43ee61a00.m4a",
    "xa": "08b54bf27d0f.m4a",
    "ab": "546b7abb99b1.m4a",
@@ -103,7 +103,7 @@
     "You can go sledding in winter.",
     "겨울엔 썰매를 탈 수 있어요."
    ],
-   "i": 18,
+   "i": 31,
    "a": "bbeccf8f3ead.m4a",
    "xa": "16127e23ee94.m4a",
    "ab": "7c1dca49fae2.m4a",
@@ -119,7 +119,7 @@
     "따뜻한 데서 웅크리고 있어요."
    ],
    "find": "snuggle up",
-   "i": 19,
+   "i": 34,
    "a": "b88ab211df58.m4a",
    "xa": "3bf00f87a8e7.m4a",
    "ab": "83ab66ff5158.m4a",
@@ -134,7 +134,7 @@
     "In winter I just chill.",
     "겨울엔 그냥 쉬어요."
    ],
-   "i": 19,
+   "i": 35,
    "a": "d1d4a8b0774b.m4a",
    "xa": "6a468373d725.m4a",
    "ab": "54335142c95f.m4a",
@@ -150,7 +150,7 @@
     "시카고는 춥고 바람이 세요."
    ],
    "find": "windier|windy",
-   "i": 23,
+   "i": 41,
    "a": "889ba11e069b.m4a",
    "xa": "95d176c0eb25.m4a",
    "ab": "2a0d198e743e.m4a",

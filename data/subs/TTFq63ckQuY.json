@@ -7,615 +7,958 @@
  "sentences": [
   {
    "s": 5.6,
-   "e": 12.96,
-   "en": "100 uncensored okay this is america after all yeah i'm saying so what's your name key okay all right so the first question we got for you is when you hear",
-   "ko": "100% 무검열이요. 좋아요, 여긴 결국 미국이니까요. 네, 그러니까요. 이름이 뭐예요? 키요. 좋아요. 첫 번째 질문은, '아메리칸 드림'이라는 말을"
+   "e": 9.18,
+   "en": "100% uncensored? Okay, this is America, after all. Yeah, I'm saying.",
+   "ko": "100% 무검열이요? 좋아요, 여긴 결국 미국이니까요. 네, 그러니까요."
   },
   {
-   "s": 12.96,
-   "e": 21.2,
-   "en": "the term the american dream what comes to mind what does that mean to you it's kind of antiquated it depends on the person the dream is a dream",
-   "ko": "들으면 뭐가 떠올라요? 당신에게 그건 어떤 의미예요? 좀 낡은 말이에요. 사람마다 달라요. 꿈은 꿈이에요."
+   "s": 9.18,
+   "e": 10.94,
+   "en": "So what's your name? Kiki. Okay. All right.",
+   "ko": "이름이 뭐예요? 키키요. 그렇군요. 좋아요."
   },
   {
-   "s": 21.2,
-   "e": 29.28,
-   "en": "it's just a dream it's not necessarily a reality it's a dream to most to most who who you referring to when you say to most people",
-   "ko": "그냥 꿈이에요. 꼭 현실은 아니에요. 대부분에게는 꿈이에요. '대부분'이라고 할 때 누구를 말하는 거예요?"
+   "s": 10.94,
+   "e": 16.52,
+   "en": "So the first question we got for you is: when you hear the term \"the American Dream,\" what comes to mind? What does that mean to you?",
+   "ko": "첫 번째 질문은요: '아메리칸 드림'이라는 말을 들으면 뭐가 떠올라요? 당신에게 그건 어떤 의미예요?"
   },
   {
-   "s": 29.28,
-   "e": 37.44,
-   "en": "regular people not the dream is only two people that can attain it like people with money people with memes those are the only people that can really truly",
-   "ko": "평범한 사람들이요. 그 꿈을 이룰 수 있는 사람은 두 종류뿐이에요. 돈 있는 사람, 수단 있는 사람이요. 그 사람들만 진짜로"
+   "s": 16.52,
+   "e": 18.67,
+   "en": "It's kind of antiquated. It depends on the person.",
+   "ko": "좀 낡은 말이에요. 사람마다 달라요."
   },
   {
-   "s": 37.44,
-   "e": 46.0,
-   "en": "attain that american dream most of the people are going to be normal right yeah so is that really a dream was that just living now when you think of the dream are you",
-   "ko": "아메리칸 드림을 이룰 수 있어요. 대부분은 평범하게 살 거잖아요. 그렇죠? 네. 그럼 그게 진짜 꿈이에요, 그냥 사는 거예요? 그 꿈을 생각하면"
+   "s": 18.67,
+   "e": 25.84,
+   "en": "The dream is a dream. It's just a dream. It's not necessarily a reality. It's a dream to most.",
+   "ko": "꿈은 꿈이에요. 그냥 꿈이죠. 꼭 현실은 아니에요. 대부분에게는 꿈이에요."
   },
   {
-   "s": 46.0,
+   "s": 25.84,
+   "e": 29.96,
+   "en": "To most? Who, who are you referring to when you say \"to most\"? People. Regular people.",
+   "ko": "대부분이요? '대부분'이라고 할 때 누구를 말하는 거예요? 사람들이요. 평범한 사람들이요."
+  },
+  {
+   "s": 30.3,
+   "e": 34.95,
+   "en": "The dream is only... two people that can attain it: like, people with money, people with means.",
+   "ko": "그 꿈은... 이룰 수 있는 사람이 두 종류뿐이에요. 돈 있는 사람, 수단이 있는 사람이요."
+  },
+  {
+   "s": 35.25,
+   "e": 39.44,
+   "en": "Those are the only people that can really, truly attain that American Dream.",
+   "ko": "그 사람들만 진짜로 아메리칸 드림을 이룰 수 있어요."
+  },
+  {
+   "s": 39.44,
+   "e": 44.8,
+   "en": "Most of the people are going to be normal, right? Yeah. So is that really a dream? Or is that just living?",
+   "ko": "대부분의 사람들은 평범하게 살잖아요, 그렇죠? 네. 그럼 그게 정말 꿈일까요? 아니면 그냥 사는 걸까요?"
+  },
+  {
+   "s": 44.8,
+   "e": 50.59,
+   "en": "Now, when you think of the dream, are you thinking about, like, possessions, about status, money? What does the dream actually mean?",
+   "ko": "그 꿈을 생각할 때 소유물, 지위, 돈 같은 걸 생각해요? 그 꿈은 실제로 어떤 의미예요?"
+  },
+  {
+   "s": 51.12,
    "e": 53.92,
-   "en": "thinking about like possessions about status money what does the dream actually mean is being able to control your life and control how you live it",
-   "ko": "소유물이나 지위, 돈 같은 걸 생각해요? 그 꿈이 실제로 뜻하는 건 뭐예요? 자기 삶을 통제하고, 어떻게 살지 스스로 정할 수 있는 거요."
+   "en": "It's being able to control your life, and control how you live it.",
+   "ko": "자기 삶을 통제하고, 어떻게 살지 스스로 정할 수 있는 거요."
   },
   {
    "s": 53.92,
-   "e": 61.2,
-   "en": "most of the time you're being controlled by work or something else yeah yeah i think the american dream or the american dream to",
-   "ko": "대부분은 일이나 다른 것에 통제당하잖아요. 네, 네. 저한테 아메리칸 드림은"
+   "e": 58.07,
+   "en": "Most of the time, you're being controlled by work or something else. Yeah. Yeah.",
+   "ko": "대부분의 시간엔 일이나 다른 무언가에 통제당하잖아요. 네. 네."
   },
   {
-   "s": 61.2,
-   "e": 69.84,
-   "en": "me means being able to have generational wealth for your family having assets property things that you",
-   "ko": "가족을 위해 대대로 물려줄 부를 가질 수 있는 거예요. 자산, 부동산, 여러 세대에"
+   "s": 58.07,
+   "e": 67.04,
+   "en": "I think the American Dream, or the American Dream to me, means being able to have generational wealth for your family.",
+   "ko": "제게 아메리칸 드림은 가족을 위해 대대로 물려줄 재산을 갖는 거예요."
   },
   {
-   "s": 69.84,
+   "s": 67.04,
+   "e": 73.12,
+   "en": "Having assets, property, things that you can pass along to multiple generations.",
+   "ko": "자산, 부동산, 여러 세대에 물려줄 수 있는 것들을 갖는 거요."
+  },
+  {
+   "s": 73.12,
    "e": 77.52,
-   "en": "can pass along to multiple generations um yeah i mean that's the ultimate american dream right",
-   "ko": "물려줄 수 있는 것들이요. 음, 네, 그게 궁극적인 아메리칸 드림이죠, 그렇죠?"
+   "en": "Um, yeah, I mean, that's the ultimate American Dream, right?",
+   "ko": "음, 네, 그게 궁극의 아메리칸 드림이잖아요?"
   },
   {
    "s": 77.52,
-   "e": 85.68,
-   "en": "for me i feel like the american dream has always been just like the standard right like that used to be the standard of how life was supposed to be you got a",
-   "ko": "저한테 아메리칸 드림은 항상 일종의 기준 같은 거였어요. 예전엔 삶이 그래야 한다는 기준이었죠. 아내가 있고,"
+   "e": 82.22,
+   "en": "For me, I feel like the American Dream has always been just, like, the standard, right?",
+   "ko": "저한테 아메리칸 드림은 늘 그냥 기본 같은 거였어요, 그렇죠?"
   },
   {
-   "s": 85.68,
-   "e": 93.68,
-   "en": "wife you got a kid you know two kids even a dog a car and all that and you can afford all that you know working a basic nine to five but",
-   "ko": "아이가 있고, 아이 둘에 개 한 마리, 차까지, 그런 걸 평범한 9시 출근 5시 퇴근 일로 다 감당할 수 있는 거요. 그런데"
+   "s": 82.22,
+   "e": 85.1,
+   "en": "Like, that used to be the standard of how life was supposed to be.",
+   "ko": "그게 원래 삶이 그래야 하는 기준이었어요."
   },
   {
-   "s": 93.68,
-   "e": 102.64,
-   "en": "with all the changes that have happened it's it's no longer the same dream you know what i'm saying there's a lot more that you have to achieve now and it's it's harder to achieve the dream than",
-   "ko": "많은 게 바뀌면서 더 이상 같은 꿈이 아니에요. 무슨 말인지 알죠? 이제 이뤄야 할 게 훨씬 많고, 그 꿈을 이루기가 어느 때보다"
+   "s": 85.1,
+   "e": 89.41,
+   "en": "You got a wife, you got a kid, you know, two kids, even a dog, a car, and all that,",
+   "ko": "아내가 있고, 아이가, 그러니까 둘쯤 있고, 개도 있고, 차도 있고, 그런 거요."
   },
   {
-   "s": 102.64,
-   "e": 110.96,
-   "en": "ever so but what do you what do you think the change was that made it so much harder for people to achieve that american dream i feel like",
-   "ko": "어려워요. 그럼 사람들이 아메리칸 드림을 이루기가 훨씬 어려워진 변화가 뭐라고 생각해요? 제 생각엔"
+   "s": 89.41,
+   "e": 91.95,
+   "en": "and you can afford all that, you know, working a basic nine-to-five.",
+   "ko": "그리고 평범하게 9시부터 5시까지 일해서 그걸 다 감당할 수 있는 거요."
   },
   {
-   "s": 110.96,
-   "e": 119.12,
-   "en": "it started with an outsourcing of jobs and it was a lot of promises that kind of fell apart for the generation that came",
-   "ko": "일자리를 해외로 돌리면서 시작된 것 같아요. 그리고 우리 이전 세대에게 했던 많은 약속이"
+   "s": 93.25,
+   "e": 98.76,
+   "en": "But with all the changes that have happened, it's, it's no longer the same dream, you know what I'm saying?",
+   "ko": "그런데 많은 변화가 생기면서 더 이상 같은 꿈이 아니에요, 무슨 말인지 알죠?"
   },
   {
-   "s": 119.12,
-   "e": 126.56,
-   "en": "before us right because gen z we already we graduated into some [ __ ] we graduated into a pandemic and we've graduated with",
-   "ko": "무너졌죠. Z세대는 졸업하자마자 엉망인 상황을 맞았어요. 졸업하니 팬데믹이었고, 졸업했는데"
+   "s": 98.76,
+   "e": 104.24,
+   "en": "There's a lot more that you have to achieve now, and it's, it's harder to achieve the dream than ever. So.",
+   "ko": "이제 이뤄야 할 게 훨씬 많고, 그 꿈을 이루기가 그 어느 때보다 어려워요. 그래서요."
   },
   {
-   "s": 126.56,
+   "s": 104.24,
+   "e": 109.22,
+   "en": "But what do you, what do you think the change was that made it so much harder for people to achieve that American Dream?",
+   "ko": "그럼 사람들이 아메리칸 드림을 이루기 훨씬 어려워진 변화가 뭐라고 생각해요?"
+  },
+  {
+   "s": 109.22,
+   "e": 114.4,
+   "en": "I feel like it started with an outsourcing of jobs,",
+   "ko": "일자리가 해외로 빠져나가면서 시작된 것 같아요."
+  },
+  {
+   "s": 114.4,
+   "e": 120.26,
+   "en": "and it was a lot of promises that kind of fell apart for the generation that came before us, right?",
+   "ko": "그리고 우리 이전 세대에게 했던 많은 약속들이 무너졌죠, 그렇죠?"
+  },
+  {
+   "s": 120.26,
+   "e": 123.44,
+   "en": "Because Gen Z, we already, we graduated into some [ __ ].",
+   "ko": "Z세대인 우리는 졸업하자마자 엉망인 상황을 만났어요."
+  },
+  {
+   "s": 123.44,
+   "e": 128.72,
+   "en": "We graduated into a pandemic, and we've graduated with less job opportunity, and [ __ ] like that.",
+   "ko": "팬데믹 때 졸업했고, 일자리 기회도 적었고, 그런 거지 같은 일들이 있었죠."
+  },
+  {
+   "s": 128.72,
    "e": 133.44,
-   "en": "less job opportunity and [ __ ] like that but when you look at like what our parents graduated from they graduated like after",
-   "ko": "일자리 기회도 적고 그런 거요. 그런데 우리 부모님이 졸업할 때를 보면, 9·11 직후에 졸업했어요."
+   "en": "But when you look at, like, what our parents graduated from, they graduated, like, after 9/11.",
+   "ko": "그런데 우리 부모 세대를 보면, 9·11 이후에 졸업했어요."
   },
   {
-   "s": 133.44,
-   "e": 142.0,
-   "en": "9 11 they graduated when the heart the housing bubble had crashed so they faced the recession too so it's kind of a repeat you know we've gotten some shitty",
-   "ko": "주택 거품이 꺼졌을 때 졸업해서 경기 침체도 겪었어요. 그러니까 반복인 셈이에요. 우리는 꽤 별로인"
+   "s": 134.08,
+   "e": 138.67,
+   "en": "They graduated when the, the housing bubble had crashed, so they faced the recession too.",
+   "ko": "주택 거품이 꺼졌을 때 졸업해서 그분들도 불황을 겪었어요."
   },
   {
-   "s": 142.0,
-   "e": 150.48,
-   "en": "circumstances to work with but it's all us kind of maneuvering to see how we can make it work so what do you think of when you hear the american dream what does that mean to you when i hear the",
-   "ko": "상황을 받았지만, 다들 어떻게든 해 보려고 요리조리 움직이는 거예요. 아메리칸 드림이라는 말을 들으면 뭐가 떠올라요? 어떤 의미예요? 저는"
+   "s": 138.67,
+   "e": 143.01,
+   "en": "So it's kind of a repeat, you know. We've gotten some shitty circumstances to work with,",
+   "ko": "그러니까 반복되는 거예요. 우리도 형편없는 상황에서 시작했지만"
   },
   {
-   "s": 150.48,
-   "e": 158.56,
-   "en": "american dream i think of opportunity really just the opportunity to go get it man you know we live out here in this this great place we have so many uh so",
-   "ko": "아메리칸 드림 하면 기회가 떠올라요. 정말 그냥 가서 잡을 수 있는 기회요. 우리는 이 멋진 곳에 살고 있고,"
+   "s": 143.01,
+   "e": 146.11,
+   "en": "but it's all us kind of maneuvering to see how we can make it work.",
+   "ko": "어떻게든 해내려고 다들 이리저리 애쓰고 있어요."
   },
   {
-   "s": 158.56,
-   "e": 166.56,
-   "en": "many uh so many resources available to us that people in other countries just simply don't have so i feel like we take that for granted a lot give me some",
-   "ko": "다른 나라 사람들은 아예 갖지 못한 자원이 정말 많아요. 그래서 우리가 그걸 당연하게 여기는 경우가 많은 것 같아요. 다른 나라엔 없고"
+   "s": 146.11,
+   "e": 149.8,
+   "en": "So what do you think of when you hear \"the American Dream\"? What does that mean to you?",
+   "ko": "'아메리칸 드림'을 들으면 뭐가 떠올라요? 당신에게 어떤 의미예요?"
   },
   {
-   "s": 166.56,
-   "e": 173.68,
-   "en": "examples of the resources you think we have but other countries don't well for instance i mean dude we got clean water we got public schools we got public",
-   "ko": "우리한테 있는 자원의 예를 들어 줄래요? 예를 들면, 깨끗한 물이 있고, 공립 학교가 있고, 대중"
+   "s": 149.8,
+   "e": 154.91,
+   "en": "When I hear \"the American Dream,\" I think of opportunity. Really, just the opportunity to go get it, man, you know.",
+   "ko": "아메리칸 드림을 들으면 기회가 떠올라요. 정말로 가서 쟁취할 수 있는 기회요."
   },
   {
-   "s": 173.68,
-   "e": 182.4,
-   "en": "transit i mean you can go on and on bro i mean this is the place of opportunity so why do you think because i hear that a lot why do you think that we as americans in general take it for granted",
-   "ko": "교통이 있어요. 끝도 없이 말할 수 있어요. 여긴 기회의 땅이에요. 그 말을 많이 듣는데, 왜 미국인들이 대체로 그걸 당연하게 여기거나"
+   "s": 154.91,
+   "e": 157.01,
+   "en": "We live out here in this, this great place.",
+   "ko": "우리는 이렇게 멋진 곳에 살고 있잖아요."
   },
   {
-   "s": 182.4,
-   "e": 190.56,
-   "en": "or we don't really realize the opportunities that we have i feel like sometimes we just kind of get like almost lost in the sauce you know what i mean like",
-   "ko": "우리가 가진 기회를 잘 모른다고 생각해요? 가끔 우리가 그냥 '소스 속에서 길을 잃는' 것 같아요. 무슨 말인지 알죠?"
+   "s": 157.01,
+   "e": 163.23,
+   "en": "We have so many, uh, so many, uh, so many resources available to us that people in other countries just simply don't have.",
+   "ko": "다른 나라 사람들은 갖지 못한 자원을, 음, 정말 많이 누리고 있어요."
   },
   {
-   "s": 190.56,
-   "e": 199.12,
-   "en": "what do you mean by that for anybody listening what does lost in the sauce mean it's like you get too caught up in what you're doing you get too caught up in your own little bubble you know you don't take the time to consider other",
-   "ko": "듣는 사람들을 위해, 'lost in the sauce'가 무슨 뜻이에요? 자기가 하는 일에 너무 빠지는 거예요. 자기만의 작은 거품에 너무 빠져서 다른"
+   "s": 163.23,
+   "e": 165.87,
+   "en": "So I feel like we take that for granted a lot.",
+   "ko": "그래서 우리가 그걸 너무 당연하게 여기는 것 같아요."
   },
   {
-   "s": 199.12,
-   "e": 206.96,
-   "en": "people's other people's thoughts and feelings where they're coming from maybe so i feel like if you just stop and take a second and remind yourself to kind of think of",
-   "ko": "사람들의 생각과 감정, 그 사람이 어떤 입장인지 생각할 시간을 안 갖는 거요. 그래서 잠깐 멈추고, 다른 사람의"
+   "s": 165.87,
+   "e": 169.26,
+   "en": "Give me some examples of the resources you think we have, but other countries don't.",
+   "ko": "우리에겐 있고 다른 나라엔 없다고 생각하는 자원의 예를 들어 줄래요?"
   },
   {
-   "s": 206.96,
-   "e": 213.12,
-   "en": "where someone else is coming from step in their shoes for a minute i feel like that's a good practice so when you hear the american dream what",
-   "ko": "입장을 생각해 보자고 스스로 상기시키는 거요. 잠깐 그 사람 입장이 되어 보는 거. 그게 좋은 습관인 것 같아요. 아메리칸 드림이라는 말을 들으면"
+   "s": 169.26,
+   "e": 173.88,
+   "en": "Well, for instance, I mean, dude, we got clean water, we got public schools, we got public transit.",
+   "ko": "음, 예를 들어, 깨끗한 물도 있고, 공립학교도 있고, 대중교통도 있잖아요."
   },
   {
-   "s": 213.12,
+   "s": 173.88,
+   "e": 177.68,
+   "en": "I mean, you can go on and on, bro. I mean, this is the place of opportunity.",
+   "ko": "끝도 없이 말할 수 있어요. 여긴 기회의 땅이에요."
+  },
+  {
+   "s": 177.68,
+   "e": 179.72,
+   "en": "So why do you think... because I hear that a lot.",
+   "ko": "그럼 왜... 그 말을 많이 듣거든요."
+  },
+  {
+   "s": 179.72,
+   "e": 184.73,
+   "en": "Why do you think that we, as Americans in general, take it for granted, or we don't really realize the opportunities that we have?",
+   "ko": "왜 우리 미국인들은 대체로 그걸 당연하게 여기거나, 우리가 가진 기회를 잘 모를까요?"
+  },
+  {
+   "s": 184.73,
+   "e": 189.2,
+   "en": "I feel like sometimes we just kind of get, like, almost lost in the sauce, you know what I mean?",
+   "ko": "가끔 우리가 거의 '소스에 빠져서 길을 잃는' 것 같아요, 무슨 말인지 알죠?"
+  },
+  {
+   "s": 189.2,
+   "e": 193.26,
+   "en": "Like, what do you mean by that? For anybody listening, what does \"lost in the sauce\" mean?",
+   "ko": "그게 무슨 뜻이에요? 듣는 분들을 위해서, 'lost in the sauce'가 무슨 뜻이에요?"
+  },
+  {
+   "s": 193.26,
+   "e": 197.68,
+   "en": "It's like you get too caught up in what you're doing. You get too caught up in your own little bubble, you know.",
+   "ko": "하는 일에 너무 빠져 있는 거예요. 자기만의 작은 세계에 너무 갇혀 있는 거죠."
+  },
+  {
+   "s": 197.68,
+   "e": 202.32,
+   "en": "You don't take the time to consider other people's, other people's thoughts and feelings, where they're coming from, maybe.",
+   "ko": "다른 사람들의 생각과 감정, 그 사람들의 배경을 생각해 볼 시간을 갖지 않는 거예요."
+  },
+  {
+   "s": 202.32,
+   "e": 207.99,
+   "en": "So I feel like if you just stop and take a second, and remind yourself to kind of think of where someone else is coming from,",
+   "ko": "그래서 잠깐 멈춰서 다른 사람이 어떤 상황에서 왔는지 생각해 보고"
+  },
+  {
+   "s": 207.99,
+   "e": 211.52,
+   "en": "step in their shoes for a minute, I feel like that's a good practice.",
+   "ko": "잠시 그 사람 입장이 되어 보는 게 좋은 습관이라고 생각해요."
+  },
+  {
+   "s": 211.52,
    "e": 216.56,
-   "en": "comes to mind what does that mean to you",
-   "ko": "뭐가 떠올라요? 당신에게 어떤 의미예요?"
+   "en": "So when you hear \"the American Dream,\" what comes to mind? What does that mean to you?",
+   "ko": "'아메리칸 드림'을 들으면 뭐가 떠올라요? 당신에게 어떤 의미예요?"
   },
   {
    "s": 218.64,
-   "e": 226.4,
-   "en": "i don't want to be biased really um i i'll really just be thinking about like military being free that whole little",
-   "ko": "편향되고 싶진 않은데, 음, 저는 군대, 자유로운 것, 그런"
+   "e": 224.8,
+   "en": "I don't want to be biased, really. Um, I, I'll really just be thinking about, like, military, being free,",
+   "ko": "편향되고 싶진 않아요. 음, 저는 그냥 군대, 자유 같은 게 떠올라요."
   },
   {
-   "s": 226.4,
+   "s": 224.8,
+   "e": 231.18,
+   "en": "that whole little, you know, thing, Founding Fathers. I'm not really good with history and politics, you know.",
+   "ko": "그 건국의 아버지들 같은 거요. 제가 역사랑 정치를 잘 몰라서요."
+  },
+  {
+   "s": 231.18,
    "e": 233.92,
-   "en": "you know thing found in fathers i'm not really good with history and politics you know they had a cameo excuse me um",
-   "ko": "건국의 아버지들 이야기 같은 게 떠올라요. 저는 역사랑 정치는 잘 몰라요. 아, 누가 카메오로 나왔네요. 죄송해요. 음,"
+   "en": "They had a cameo. Excuse me. Um...",
+   "ko": "카메오가 있었네요. 실례합니다. 음..."
   },
   {
    "s": 233.92,
-   "e": 242.08,
-   "en": "i don't know not really the being free being free working and being able to vote all that that's",
-   "ko": "모르겠어요. 딱히요. 자유로운 것, 일하는 것, 투표할 수 있는 것, 그런 거요. 그게"
+   "e": 242.61,
+   "en": "I don't know. Not really the... being free. Being free, working, and being able to vote, all that. That's what I think.",
+   "ko": "모르겠어요. 그러니까... 자유요. 자유롭게 일하고, 투표할 수 있는 거, 그런 거요. 그렇게 생각해요."
   },
   {
-   "s": 242.08,
-   "e": 250.08,
-   "en": "what i think so what do you think when you hear the american dream what comes to mind what does that mean to you well not only like freedom like she said",
-   "ko": "제 생각이에요. 당신은 아메리칸 드림이라는 말을 들으면 뭐가 떠올라요? 어떤 의미예요? 음, 이 친구 말처럼 자유만이 아니라,"
+   "s": 242.61,
+   "e": 247.28,
+   "en": "So what do you think when you hear \"the American Dream\"? What comes to mind? What does that mean to you?",
+   "ko": "당신은 '아메리칸 드림'을 들으면 뭐가 떠올라요? 어떤 의미예요?"
   },
   {
-   "s": 250.08,
-   "e": 261.2,
-   "en": "freedom but i don't know i don't want to sound mean either so i feel like the american dream",
-   "ko": "모르겠어요, 못되게 들리고 싶진 않은데, 아메리칸 드림은"
+   "s": 247.28,
+   "e": 256.32,
+   "en": "Well, not only, like, freedom, like she said, freedom, but, I don't know, I don't want to sound mean either.",
+   "ko": "음, 이 친구 말처럼 자유도 있지만, 모르겠어요, 못되게 들리고 싶진 않아요."
   },
   {
-   "s": 261.2,
+   "s": 257.04,
+   "e": 264.63,
+   "en": "So I feel like the American Dream, in this day and age, it's not really going to happen.",
+   "ko": "요즘 같은 시대엔 아메리칸 드림이 실제로 이뤄지진 않을 것 같아요."
+  },
+  {
+   "s": 264.63,
    "e": 268.24,
-   "en": "is with this day and age it's not really going to happen i mean because everybody wants equality everybody wants freedom",
-   "ko": "요즘 같은 시대엔 이뤄지지 않을 것 같아요. 다들 평등을 원하고, 다들 자유를 원하고,"
+   "en": "I mean, because everybody wants equality, everybody wants freedom,",
+   "ko": "그러니까 다들 평등을 원하고, 자유를 원하고,"
   },
   {
    "s": 268.24,
-   "e": 274.08,
-   "en": "everybody wants reparation for this you know for our melanated skin but with the",
-   "ko": "다들 우리 검은 피부에 대한 배상을 원하는데,"
+   "e": 272.4,
+   "en": "everybody wants reparations for this, you know, for our melanated skin.",
+   "ko": "다들 우리 검은 피부에 대한 배상을 원하잖아요."
   },
   {
-   "s": 274.08,
-   "e": 278.96,
-   "en": "government acting up biting acting up",
-   "ko": "정부는 제멋대로 굴고, 바이든도 제멋대로 굴고,"
+   "s": 272.4,
+   "e": 285.52,
+   "en": "But with the government acting up, Biden acting up, acting up, I'm just saying.",
+   "ko": "그런데 정부가 엉망이고, 바이든도 엉망이고... 그냥 하는 말이에요."
   },
   {
-   "s": 280.24,
-   "e": 283.72,
-   "en": "acting up",
-   "ko": "제멋대로 굴고..."
+   "s": 285.52,
+   "e": 289.86,
+   "en": "We as a people need to just learn to love, and [ __ ], all the other stuff can come later.",
+   "ko": "우리는 그냥 사랑하는 법부터 배워야 해요. 다른 건 다 나중 문제예요."
   },
   {
-   "s": 284.96,
+   "s": 289.86,
    "e": 293.76,
-   "en": "i'm just saying we as a people need to just learn the love and [ __ ] all the other stuff can come later that american dream is [ __ ] done with this new generation",
-   "ko": "제 말은, 우리가 사람으로서 사랑부터 배워야 한다는 거예요. 나머지는 나중에 와도 돼요. 이 새 세대에겐 아메리칸 드림은 끝났어요."
+   "en": "That American Dream is [ __ ] done with this new generation.",
+   "ko": "아메리칸 드림은 이번 세대에선 완전히 끝났어요."
   },
   {
    "s": 293.76,
-   "e": 301.36,
-   "en": "i feel like the american dream should be love i feel like the american dream should be raising the younger kids the",
-   "ko": "아메리칸 드림은 사랑이어야 한다고 생각해요. 아이들을 올바르게 키우는 게"
+   "e": 295.91,
+   "en": "I feel like the American Dream should be love.",
+   "ko": "아메리칸 드림은 사랑이어야 한다고 생각해요."
   },
   {
-   "s": 301.36,
-   "e": 309.44,
-   "en": "right way that's what i feel like the american dream should be i feel like we was kinder you know we would be living the american dream if",
-   "ko": "아메리칸 드림이어야 한다고 생각해요. 우리가 더 친절했다면 아메리칸 드림을 살고 있을 거예요."
+   "s": 295.91,
+   "e": 304.32,
+   "en": "I feel like the American Dream should be raising the younger kids the right way. That's what I feel like the American Dream should be.",
+   "ko": "아메리칸 드림은 아이들을 올바르게 키우는 거여야 한다고 생각해요. 그게 아메리칸 드림이어야 해요."
   },
   {
-   "s": 309.44,
-   "e": 316.88,
-   "en": "people weren't you know so biased to everything and want to cancel everything you know i feel like",
-   "ko": "사람들이 모든 걸 그렇게 편향되게 보고 모든 걸 '캔슬'하려고 하지 않았다면요. 제 생각엔"
+   "s": 304.32,
+   "e": 309.18,
+   "en": "I feel like if we was kinder, you know, we would be living the American Dream,",
+   "ko": "우리가 더 친절했다면 아메리칸 드림을 살고 있을 거예요."
   },
   {
-   "s": 316.88,
-   "e": 324.4,
-   "en": "with a little love we all can live the dream that we want but we living in a world where there's not really much of it what",
-   "ko": "사랑이 조금만 있으면 우리 모두 원하는 꿈을 살 수 있어요. 그런데 우리는 사랑이 별로 없는 세상에 살아요."
+   "s": 309.18,
+   "e": 315.44,
+   "en": "if people weren't, you know, so biased to everything, and want to cancel everything, you know.",
+   "ko": "사람들이 모든 것에 그렇게 편견을 갖고, 모든 걸 '캔슬'하려고 하지 않는다면요."
   },
   {
-   "s": 324.4,
-   "e": 332.0,
-   "en": "does the american dream mean to you i'll be honest here 100 minutes an american dream a [ __ ] joke for black",
-   "ko": "당신에게 아메리칸 드림은 어떤 의미예요? 솔직히 말할게요, 100%. 아메리칸 드림은 흑인에겐 웃기는 농담이에요."
+   "s": 315.44,
+   "e": 319.59,
+   "en": "I feel like with a little love, we all can live the dream that we want.",
+   "ko": "조금만 사랑이 있으면 다들 원하는 꿈을 살 수 있을 것 같아요."
   },
   {
-   "s": 332.0,
-   "e": 339.68,
-   "en": "people bro on some real [ __ ] now obviously this frozen console i understand that me being a black man within this country i'm sorry let me let me let me start off this way i",
-   "ko": "진심이에요. 물론, 이해해요. 이 나라에서 흑인 남성으로서, 미안해요, 이렇게 시작할게요."
+   "s": 319.59,
+   "e": 324.09,
+   "en": "But we living in a world where there's not really much of it.",
+   "ko": "그런데 우리는 사랑이 별로 없는 세상에 살고 있어요."
   },
   {
-   "s": 339.68,
+   "s": 324.09,
+   "e": 328.56,
+   "en": "What does the American Dream mean to you?",
+   "ko": "당신에게 아메리칸 드림은 어떤 의미예요?"
+  },
+  {
+   "s": 328.56,
+   "e": 333.2,
+   "en": "I'll be honest here, 100%: the American Dream is a [ __ ] joke for Black people, bro. On some real [ __ ].",
+   "ko": "솔직하게 100% 말할게요. 아메리칸 드림은 흑인한테는 완전 농담이에요. 진짜로요."
+  },
+  {
+   "s": 333.2,
+   "e": 334.11,
+   "en": "Now, obviously, this is a nuanced conversation.",
+   "ko": "물론 이건 미묘한 이야기예요."
+  },
+  {
+   "s": 334.78,
+   "e": 339.54,
+   "en": "I understand that me being a Black man within this country... I'm sorry, let me, let me, let me start off this way.",
+   "ko": "이 나라에서 흑인 남성으로서... 죄송해요, 이렇게 시작해 볼게요."
+  },
+  {
+   "s": 339.54,
+   "e": 343.6,
+   "en": "I understand that me being a man within this country, there's some things that I can just do that other people cannot do,",
+   "ko": "이 나라에서 남자라서 다른 사람들은 못 하는 걸 저는 그냥 할 수 있는 게 있다는 걸 알아요."
+  },
+  {
+   "s": 343.6,
    "e": 348.08,
-   "en": "understand that me being a man within this country there's something that i can just do that other people cannot do whether they be you know saying like just pay this off with how the patriarchy is set up right that's all",
-   "ko": "이 나라에서 남성으로서 다른 사람들이 못 하는 걸 제가 할 수 있다는 건 이해해요. 가부장제가 짜인 방식 때문이죠. 그건"
+   "en": "whether they be, you know, just based off of how the patriarchy is set up, right? That's all well.",
+   "ko": "가부장제가 짜여 있는 방식 때문이죠, 그렇죠? 그건 그렇고요."
   },
   {
-   "s": 348.08,
-   "e": 354.8,
-   "en": "for it now me being black it adds another feature to my existence um which some might say is great others might say",
-   "ko": "그렇고, 그런데 제가 흑인이라는 건 제 존재에 또 하나의 특징을 더해요. 어떤 사람은 멋지다고 하고, 어떤 사람은"
+   "s": 348.58,
+   "e": 352.19,
+   "en": "Now, me being Black, it adds another feature to my existence,",
+   "ko": "그런데 제가 흑인이라는 건 제 존재에 또 다른 특징을 더해요."
   },
   {
-   "s": 354.8,
-   "e": 362.96,
-   "en": "it's treacherous i it's honestly both so in terms of my own perception of the american dream i believe it's obtainable but i believe it's a lot harder for me",
-   "ko": "위험하다고 하겠죠. 솔직히 둘 다예요. 그래서 제 생각에 아메리칸 드림은 이룰 수는 있지만, 제가 이루기엔 훨씬 어려워요."
+   "s": 352.19,
+   "e": 358.24,
+   "en": "um, which some might say is great, others might say it's treacherous. It's honestly both.",
+   "ko": "음, 어떤 사람은 멋지다고 하고, 어떤 사람은 위험하다고 할 거예요. 솔직히 둘 다예요."
   },
   {
-   "s": 362.96,
+   "s": 358.24,
+   "e": 361.52,
+   "en": "So, in terms of my own perception of the American Dream, I believe it's obtainable,",
+   "ko": "그래서 제가 생각하는 아메리칸 드림은 이룰 수 있는 거라고 믿어요."
+  },
+  {
+   "s": 361.52,
+   "e": 365.86,
+   "en": "but I believe it's a lot harder for me to obtain because of who I am and how I look within this country.",
+   "ko": "하지만 이 나라에서 제가 누구고 어떻게 생겼는지 때문에 이루기가 훨씬 어렵다고 생각해요."
+  },
+  {
+   "s": 365.86,
    "e": 371.76,
-   "en": "to obtain because of who i am and how i look within this country okay so how would you describe the american dream if you had to explain it to somebody who had never heard the concept before",
-   "ko": "이 나라에서 제가 누구이고 어떻게 생겼는지 때문에요. 그렇군요. 그럼 그 개념을 한 번도 못 들어 본 사람에게 아메리칸 드림을 설명한다면 어떻게 하겠어요?"
+   "en": "Okay, so how would you describe the American Dream, if you had to explain it to somebody who had never heard the concept before?",
+   "ko": "그럼 이 개념을 한 번도 들어 본 적 없는 사람에게 아메리칸 드림을 설명한다면 어떻게 하겠어요?"
   },
   {
    "s": 371.76,
+   "e": 374.31,
+   "en": "The American Dream is basically hustling, grind culture.",
+   "ko": "아메리칸 드림은 기본적으로 악착같이 일하는 문화, 그라인드 문화예요."
+  },
+  {
+   "s": 374.31,
    "e": 380.72,
-   "en": "the american dream is basically hustling ryan culture it's the reason why you're worried more about how much money you're making versus how much time you spend with your damn kids on some real [ __ ]",
-   "ko": "아메리칸 드림은 기본적으로 '허슬', 쉬지 않고 일하는 문화예요. 자기 아이들과 보내는 시간보다 돈을 얼마나 버는지를 더 걱정하게 만드는 이유죠. 진심이에요."
+   "en": "It's the reason why you're worried more about how much money you're making versus how much time you spend with your damn kids. On some real [ __ ].",
+   "ko": "그것 때문에 아이들과 보내는 시간보다 돈을 얼마나 버는지를 더 걱정하게 되는 거예요. 진짜로요."
   },
   {
-   "s": 380.72,
-   "e": 388.56,
-   "en": "that's pros and cons to it you know it's like that word too right you're saying but it's like there's pros and cons to it for example it's like i know if i grind",
-   "ko": "장단점이 있어요. 그 말이 그렇잖아요. 장단점이 있다는 거요. 예를 들어 지금 10년 동안 죽어라 일하면"
+   "s": 381.09,
+   "e": 385.61,
+   "en": "There's pros and cons to it, you know. It's like, that word too, right? You know what I'm saying?",
+   "ko": "장단점이 있어요. 그러니까, 그 말도 그렇잖아요? 무슨 말인지 알죠?"
   },
   {
-   "s": 388.56,
-   "e": 396.08,
-   "en": "for 10 years right now i can chill for 30 years later now do i feel like putting in that do i feel like spending that time you know i'm saying do i feel like leveraging my time for those next",
-   "ko": "나중에 30년은 편히 쉴 수 있다는 걸 알아요. 그런데 그걸 할 마음이 있나? 그 시간을 쓸 마음이 있나? 앞으로 30년을 쉬려고"
+   "s": 385.61,
+   "e": 386.96,
+   "en": "But it's like, there's pros and cons to it.",
+   "ko": "그래도 장단점이 있어요."
   },
   {
-   "s": 396.08,
+   "s": 386.96,
+   "e": 390.59,
+   "en": "For example, it's like, I know if I grind for 10 years right now, I can chill for 30 years later.",
+   "ko": "예를 들어, 지금 10년 동안 죽어라 일하면 나중에 30년 동안 쉴 수 있다는 걸 알아요."
+  },
+  {
+   "s": 390.59,
+   "e": 393.73,
+   "en": "Now, do I feel like putting in that, do I feel like spending that time, you know what I'm saying?",
+   "ko": "그런데 그만큼 쏟아붓고, 그 시간을 쓸 마음이 있냐는 거죠, 무슨 말인지 알죠?"
+  },
+  {
+   "s": 393.73,
+   "e": 397.97,
+   "en": "Do I feel like leveraging my time for those next 10 years to chill out for the next 30 years?",
+   "ko": "앞으로 30년 쉬려고 다음 10년을 걸 마음이 있냐는 거예요."
+  },
+  {
+   "s": 397.97,
+   "e": 399.52,
+   "en": "That's up to you. That's up to me, you know what I'm saying?",
+   "ko": "그건 각자에게 달렸어요. 나한테 달렸죠, 무슨 말인지 알죠?"
+  },
+  {
+   "s": 400.15,
    "e": 403.36,
-   "en": "10 years to chill out for the next 30 years that's up to you that's up to me you know i'm saying however i feel like living however you feel like living that's what you want to do with your life you're going some real [ __ ]",
-   "ko": "다음 10년을 걸 마음이 있나? 그건 각자, 제 선택이에요. 어떻게 살고 싶든 그게 자기 인생에서 하고 싶은 거죠. 진심이에요."
+   "en": "However you feel like living, that's what you want to do with your life. You know what I'm saying? On some real [ __ ].",
+   "ko": "어떻게 살고 싶든, 그게 인생에서 하고 싶은 거예요. 무슨 말인지 알죠? 진짜로요."
   },
   {
    "s": 403.36,
-   "e": 412.24,
-   "en": "but the american dream is definitely it's it's a it's a false promise though because capitalism is not going to allow for that many people to chase their backs at",
-   "ko": "그런데 아메리칸 드림은 분명히 거짓 약속이에요. 자본주의는 그렇게 많은 사람이 동시에 돈을 좇게"
+   "e": 408.28,
+   "en": "But the American Dream is definitely... it's, it's a, it's a false promise, though,",
+   "ko": "그래도 아메리칸 드림은 확실히... 거짓 약속이에요."
   },
   {
-   "s": 412.24,
-   "e": 419.44,
-   "en": "once somebody has to lose and if you're a minority it's probably going to be you so i'm sorry if you're from another country watching this [ __ ]",
-   "ko": "내버려 두지 않아요. 누군가는 져야 하고, 소수자라면 아마 그게 당신일 거예요. 그러니 다른 나라에서 이걸 보고 있다면, 미안해요."
+   "s": 408.28,
+   "e": 412.52,
+   "en": "because capitalism is not going to allow for that many people to chase their bags at once.",
+   "ko": "자본주의는 그렇게 많은 사람이 한꺼번에 돈을 좇게 두지 않거든요."
   },
   {
-   "s": 419.44,
-   "e": 428.4,
-   "en": "my full gangster sorry like you got it next time like i don't know y'all saying like but you know it's like we're also gonna say you should have been white but i'm not gonna that's like",
-   "ko": "솔직히, 미안해요. 다음엔 잘될 거예요. 모르겠어요. 그런데 백인이었어야 했다고 말하는 것 같기도 하고, 그렇게 말하진 않을게요."
+   "s": 412.52,
+   "e": 416.24,
+   "en": "Somebody has to lose, and if you're a minority, it's probably going to be you.",
+   "ko": "누군가는 져야 하고, 소수자라면 아마 그게 당신일 거예요."
   },
   {
-   "s": 428.4,
-   "e": 436.8,
-   "en": "how did you get with that offender if you had to describe the american dream to somebody or if i say that what comes to mind what does that mean to you the american dream i'm not a big expert on",
-   "ko": "아메리칸 드림을 누군가에게 설명한다면, 아니면 제가 그 말을 하면 뭐가 떠올라요? 어떤 의미예요? 아메리칸 드림이요? 저는 그거에 대해 잘 아는 건 아닌데"
+   "s": 416.24,
+   "e": 421.36,
+   "en": "So I'm sorry if you're from another country watching this [ __ ]. My fault, gangster. Sorry.",
+   "ko": "다른 나라에서 이걸 보고 계신다면 죄송해요. 제 잘못이에요. 미안해요."
   },
   {
-   "s": 436.8,
-   "e": 443.52,
-   "en": "that but i think it's just like the idea that you can anyone who is willing to like work hard and",
-   "ko": "그냥, 열심히 일할 마음이 있는 사람이라면 누구나"
+   "s": 421.36,
+   "e": 424.72,
+   "en": "Like, you got it next time. Like, I don't know, y'all, you know what I'm saying?",
+   "ko": "다음엔 잘될 거예요. 모르겠어요, 여러분, 무슨 말인지 알죠?"
   },
   {
-   "s": 443.52,
-   "e": 450.8,
-   "en": "yeah just that um they can come here and they can you know they can better their life their life in a sense um",
-   "ko": "여기 와서 삶을, 어떤 의미에서 자기 삶을 더 낫게 만들 수 있다는 생각인 것 같아요. 음,"
+   "s": 425.03,
+   "e": 428.14,
+   "en": "But, you know, it's like, we're also gonna say you should have been white, but I'm not gonna...",
+   "ko": "그런데 그러니까, 백인으로 태어났어야 했다고도 할 수 있겠지만, 그런 말은 안 할게요..."
   },
   {
-   "s": 450.8,
-   "e": 458.32,
-   "en": "and i'm not sure this is so true like it's probably true for some people maybe not so true for others um but like yeah i",
-   "ko": "그런데 이게 정말 맞는지는 모르겠어요. 어떤 사람에겐 맞고 어떤 사람에겐 아닐 수도 있어요. 음, 그런데 네,"
+   "s": 429.73,
+   "e": 434.52,
+   "en": "If you had to describe the American Dream to somebody, or if I say that, what comes to mind? What does that mean to you?",
+   "ko": "누군가에게 아메리칸 드림을 설명해야 한다면, 아니면 제가 그 말을 하면 뭐가 떠올라요? 어떤 의미예요?"
   },
   {
-   "s": 458.32,
-   "e": 466.08,
-   "en": "i've only heard of this concept like you know reading about and hearing from people i've never like experienced this myself but do you think that's something that's",
-   "ko": "저는 이 개념을 읽거나 사람들한테 들은 것뿐이에요. 직접 겪어 본 적은 없어요. 그럼 그게"
+   "s": 434.52,
+   "e": 442.99,
+   "en": "The American Dream? I'm not a big expert on that, but I think it's just, like, the idea that anyone who is willing to, like, work hard,",
+   "ko": "아메리칸 드림이요? 제가 잘 아는 건 아니지만, 그냥 열심히 일할 의지만 있으면 누구든"
   },
   {
-   "s": 466.08,
-   "e": 472.8,
-   "en": "unique to the united states that idea of like coming here and maybe starting with nothing and working your way up to something big yeah yeah it makes me",
-   "ko": "미국만의 특별한 거라고 생각해요? 여기 와서 아무것도 없이 시작해서 큰 무언가를 이뤄 내는 그 생각이요? 네, 네, 그 말을 들으면"
+   "s": 442.99,
+   "e": 450.35,
+   "en": "and, yeah, just that, um, they can come here and they can, you know, they can better their life, their life, in a sense.",
+   "ko": "네, 그러니까, 음, 여기 와서 어떤 의미에서 삶을 더 낫게 만들 수 있다는 생각 같아요."
   },
   {
-   "s": 472.8,
-   "e": 481.36,
-   "en": "think of america um yeah yeah i think you guys just talk about it a lot what does the american dream mean to you",
-   "ko": "미국이 떠올라요. 음, 네, 네, 여러분이 그 이야기를 많이 하는 것 같아요. 당신에게 아메리칸 드림은 어떤 의미예요?"
+   "s": 450.35,
+   "e": 455.76,
+   "en": "Um, and I'm not sure this is so true. Like, it's probably true for some people, maybe not so true for others.",
+   "ko": "음, 그런데 그게 정말 사실인지는 모르겠어요. 어떤 사람에겐 맞고, 어떤 사람에겐 아닐 수도 있어요."
   },
   {
-   "s": 481.36,
-   "e": 488.64,
-   "en": "oh [ __ ] okay um i mean i mean look where we at right now i mean the american dream is like",
-   "ko": "아, 이런, 좋아요. 음, 그러니까, 지금 우리가 어디 있는지 보세요. 아메리칸 드림은"
+   "s": 455.76,
+   "e": 462.21,
+   "en": "Um, but, like, yeah, I, I've only heard of this concept, like, you know, reading about and hearing from people.",
+   "ko": "음, 그런데 저는 이 개념을 책에서 읽거나 사람들한테 들은 것뿐이에요."
   },
   {
-   "s": 488.64,
-   "e": 497.6,
-   "en": "being free and you know just having your own way instead of being controlled by you know government and",
-   "ko": "자유로운 거예요. 정부 같은 것에 통제당하지 않고 자기 방식대로 사는 거요."
+   "s": 462.21,
+   "e": 465.04,
+   "en": "I've never, like, experienced this myself.",
+   "ko": "직접 경험해 본 적은 없어요."
   },
   {
-   "s": 497.6,
-   "e": 505.12,
-   "en": "you know having having uh endless endless freedom so i say that's american group do you",
-   "ko": "끝없는 자유를 갖는 거요. 그게 아메리칸 드림이라고 할게요."
+   "s": 465.04,
+   "e": 467.33,
+   "en": "But do you think that's something that's unique to the United States,",
+   "ko": "그런데 그게 미국에만 있는 거라고 생각해요?"
   },
   {
-   "s": 505.12,
-   "e": 511.68,
-   "en": "think that dream is attainable to everyone in this country i would say",
-   "ko": "그 꿈이 이 나라의 모든 사람에게 이룰 수 있는 거라고 생각해요? 제 생각엔"
+   "s": 467.33,
+   "e": 471.71,
+   "en": "that idea of, like, coming here, and maybe starting with nothing, and working your way up to something big?",
+   "ko": "여기 와서 무일푼으로 시작해 큰 걸 이뤄 낸다는 생각이요."
   },
   {
-   "s": 511.68,
-   "e": 520.48,
-   "en": "outside homes i would say yes but inside i would say no because certain parents or you know how they do certain",
-   "ko": "집 밖에선 그렇다고 하겠는데, 집 안에선 아니라고 하겠어요. 어떤 부모들은 아이들에게 하는 방식이"
+   "s": 471.71,
+   "e": 478.8,
+   "en": "Yeah. Yeah, it makes me think of America. Um, yeah. Yeah, I think you guys just talk about it a lot.",
+   "ko": "네. 네, 그러면 미국이 떠올라요. 음, 네. 네, 미국 사람들이 그 얘기를 많이 하는 것 같아요."
   },
   {
-   "s": 520.48,
-   "e": 528.16,
-   "en": "things with their children i'll say that's different so it depends on maybe your upbringing your mindset your culture and stuff like that",
-   "ko": "다르니까요. 그러니까 자란 환경이나 사고방식, 문화 같은 것에 따라 다를 수 있다는 거죠?"
+   "s": 478.8,
+   "e": 483.07,
+   "en": "What does the American Dream mean to you? Oh, [ __ ]. Okay.",
+   "ko": "당신에게 아메리칸 드림은 어떤 의미예요? 아, 이런. 좋아요."
   },
   {
-   "s": 528.16,
+   "s": 483.07,
+   "e": 486.38,
+   "en": "Um, I mean, I mean, look where we at right now.",
+   "ko": "음, 그러니까, 지금 우리가 어디에 있는지 보세요."
+  },
+  {
+   "s": 486.38,
+   "e": 497.04,
+   "en": "I mean, the American Dream is, like, being free, and, you know, just having your own way, instead of being controlled by, you know, government,",
+   "ko": "아메리칸 드림은 자유로운 거예요. 정부한테 통제당하지 않고 자기 방식대로 사는 거요."
+  },
+  {
+   "s": 497.04,
+   "e": 504.31,
+   "en": "and, you know, having, having, uh, endless, endless freedom. So I say that's the American Dream.",
+   "ko": "그리고, 음, 끝없는 자유를 갖는 거요. 그래서 그게 아메리칸 드림이라고 해요."
+  },
+  {
+   "s": 504.58,
+   "e": 509.68,
+   "en": "Do you think that dream is attainable to everyone in this country?",
+   "ko": "그 꿈을 이 나라 모든 사람이 이룰 수 있다고 생각해요?"
+  },
+  {
+   "s": 510.08,
+   "e": 516.85,
+   "en": "I would say outside homes, I would say yes, but inside, I would say no,",
+   "ko": "집 밖에서는 그렇다고 하겠지만, 집 안에서는 아니라고 할게요."
+  },
+  {
+   "s": 516.85,
+   "e": 524.4,
+   "en": "because certain parents, or, you know, how they do certain things with their children, I'll say that's different.",
+   "ko": "어떤 부모들은, 그러니까 아이들을 대하는 방식이 다르니까요."
+  },
+  {
+   "s": 524.4,
+   "e": 529.7,
+   "en": "So it depends on, maybe, your upbringing, your mindset, your culture, and stuff like that? I would say so. I would say so.",
+   "ko": "그럼 자란 환경, 사고방식, 문화 같은 것에 달려 있다는 거예요? 그렇다고 봐요. 그렇다고 봐요."
+  },
+  {
+   "s": 529.7,
+   "e": 533.66,
+   "en": "Do you think most people don't even have a chance to achieve that dream?",
+   "ko": "대부분의 사람들은 그 꿈을 이룰 기회조차 없다고 생각해요?"
+  },
+  {
+   "s": 533.66,
    "e": 536.56,
-   "en": "i would say so i would say so do you think most people don't even have a chance to achieve that dream i think they work hard but it takes work",
-   "ko": "그렇다고 할게요, 그렇다고요. 대부분의 사람은 그 꿈을 이룰 기회조차 없다고 생각해요? 열심히 일하긴 하는데, 노력이 필요해요."
+   "en": "I think they work hard, but it takes work.",
+   "ko": "사람들이 열심히 일하긴 하지만, 노력이 필요해요."
   },
   {
    "s": 536.56,
-   "e": 543.28,
-   "en": "people aren't willing to put the work in to attain some of the things that they want so most of the time people don't",
-   "ko": "사람들이 원하는 걸 얻기 위해 노력을 들이려 하지 않아요. 그래서 대부분 사람들은"
+   "e": 541.36,
+   "en": "People aren't willing to put the work in to attain some of the things that they want.",
+   "ko": "사람들은 원하는 걸 얻기 위해 노력을 쏟으려 하지 않아요."
   },
   {
-   "s": 543.28,
-   "e": 551.04,
-   "en": "get it because they don't work for it but they don't try this [ __ ] ain't easy yeah yeah do you think it's just hard work that you need or maybe something",
-   "ko": "그걸 못 얻어요. 노력을 안 하니까요. 시도를 안 해요. 이건 쉽지 않아요. 네, 네. 그냥 열심히만 하면 된다고 생각해요, 아니면 다른 게"
+   "s": 541.36,
+   "e": 545.6,
+   "en": "So most of the time, people don't get it because they don't work for it.",
+   "ko": "그래서 대부분은 노력하지 않아서 못 얻는 거예요."
   },
   {
-   "s": 551.04,
-   "e": 559.28,
-   "en": "else should you need some luck luck happens for everybody yeah you need some fortune luck and fortune fortune not in money but fortune and opportunity",
-   "ko": "필요해요? 운도 좀 필요해요? 운은 누구에게나 와요. 네, 운이랑 행운이 좀 필요해요. 돈 얘기가 아니라 행운과 기회요."
+   "s": 545.6,
+   "e": 548.26,
+   "en": "But they don't try. This [ __ ] ain't easy. Yeah. Yeah.",
+   "ko": "그런데 시도를 안 해요. 이건 쉬운 게 아니에요. 네. 네."
   },
   {
-   "s": 559.28,
-   "e": 567.36,
-   "en": "right right yeah yeah we do know this as like the land of opportunity as well do you think that this country in particular has more opportunities than others yeah",
-   "ko": "그렇죠, 그렇죠. 네, 여기를 기회의 땅이라고도 하잖아요. 특히 이 나라가 다른 나라보다 기회가 더 많다고 생각해요? 네,"
+   "s": 548.26,
+   "e": 553.04,
+   "en": "Do you think it's just hard work that you need, or maybe something else? Do you need some luck?",
+   "ko": "필요한 게 노력뿐이라고 생각해요, 아니면 다른 것도 필요해요? 운도 필요해요?"
   },
   {
-   "s": 567.36,
-   "e": 575.28,
-   "en": "absolutely absolutely first world problems yeah first world situation so other parts of the world you don't have those opportunities there is no middle",
-   "ko": "당연하죠, 당연하죠. '선진국의 고민'이죠. 선진국 상황이에요. 세계 다른 곳엔 그런 기회가 없어요. 세계 대부분엔"
+   "s": 553.04,
+   "e": 556.77,
+   "en": "Luck happens for everybody. Yeah. You need some fortune. Luck and fortune.",
+   "ko": "운은 누구에게나 찾아와요. 네. 행운도 좀 필요해요. 운이랑 행운이요."
   },
   {
-   "s": 575.28,
-   "e": 582.48,
-   "en": "class in most of the world we have a middle class now a lot of people would say that dream is only attainable by certain groups of people in this country",
-   "ko": "중산층이 없어요. 우리는 중산층이 있죠. 그런데 많은 사람이 이 나라에서 그 꿈은 특정 집단만 이룰 수 있다고 하는데"
+   "s": 556.77,
+   "e": 560.83,
+   "en": "Fortune, not in money, but fortune and opportunity. Right, right. Yeah. Yeah.",
+   "ko": "돈이라는 뜻이 아니라, 행운과 기회요. 맞아요, 맞아요. 네. 네."
   },
   {
-   "s": 582.48,
-   "e": 586.64,
-   "en": "how do you feel about that i definitely agree that it's only",
-   "ko": "어떻게 생각해요? 저는 그 꿈이 특정 집단이나"
+   "s": 560.83,
+   "e": 563.21,
+   "en": "We do know this as, like, the land of opportunity as well.",
+   "ko": "여기를 기회의 땅이라고도 하잖아요."
   },
   {
-   "s": 586.64,
-   "e": 594.08,
-   "en": "obtainable by certain groups or certain cultures of people",
-   "ko": "특정 문화의 사람들만 이룰 수 있다는 데 확실히 동의해요."
+   "s": 563.21,
+   "e": 567.0,
+   "en": "Do you think that this country in particular has more opportunities than others?",
+   "ko": "이 나라가 특히 다른 나라보다 기회가 더 많다고 생각해요?"
   },
   {
-   "s": 594.08,
-   "e": 602.56,
-   "en": "just due to the way that the country was built in general african americans of course people of color have always been left behind and",
-   "ko": "그냥 이 나라가 세워진 방식 때문에요. 대체로 아프리카계 미국인, 물론 유색 인종은 항상 뒤처져 왔어요."
+   "s": 567.0,
+   "e": 571.69,
+   "en": "Yeah, absolutely. Absolutely. First-world problems. Yeah. First-world situation.",
+   "ko": "네, 당연하죠. 당연해요. 선진국 문제죠. 네. 선진국 상황이에요."
   },
   {
-   "s": 602.56,
-   "e": 607.76,
-   "en": "that's probably one of the hardest things to find a solution for right like how do you make up for",
-   "ko": "그리고 그건 해결책을 찾기 가장 어려운 문제 중 하나일 거예요. 잃어버린 시간,"
+   "s": 571.69,
+   "e": 574.27,
+   "en": "So other parts of the world, you don't have those opportunities.",
+   "ko": "세계 다른 곳에서는 그런 기회가 없어요."
   },
   {
-   "s": 607.76,
-   "e": 616.32,
-   "en": "lost time lost opportunities systematic things that have been created to work against us so",
-   "ko": "잃어버린 기회, 우리에게 불리하게 작동하도록 만들어진 구조적인 것들을 어떻게 보상하겠어요? 그래서"
+   "s": 574.27,
+   "e": 577.78,
+   "en": "There is no middle class in most of the world. We have a middle class.",
+   "ko": "세계 대부분엔 중산층이 없어요. 우리에겐 중산층이 있죠."
   },
   {
-   "s": 616.32,
-   "e": 624.4,
-   "en": "sometimes it feels impossible but it's like not the message that you want to put out there right so so when you think the american dream you think freedom does anything else come to mind when you",
-   "ko": "가끔은 불가능하게 느껴져요. 그런데 그게 퍼뜨리고 싶은 메시지는 아니잖아요. 그럼 아메리칸 드림 하면 자유가 떠오른다고 했는데, 다른 것도 떠올라요?"
+   "s": 577.78,
+   "e": 584.64,
+   "en": "Now, a lot of people would say that dream is only attainable by certain groups of people in this country. How do you feel about that?",
+   "ko": "많은 사람들이 그 꿈은 이 나라의 특정 집단만 이룰 수 있다고 하는데, 어떻게 생각해요?"
   },
   {
-   "s": 624.4,
-   "e": 632.96,
-   "en": "think of that um well yes and no just just because of",
-   "ko": "음, 그렇기도 하고 아니기도 해요. 그냥"
+   "s": 584.64,
+   "e": 598.08,
+   "en": "I definitely agree that it's only obtainable by certain groups, or certain cultures of people, just due to the way that the country was built in general.",
+   "ko": "이 나라가 세워진 방식 때문에 특정 집단이나 특정 문화권 사람들만 이룰 수 있다는 데 확실히 동의해요."
   },
   {
-   "s": 632.96,
-   "e": 640.48,
-   "en": "how it actually began so i would i would say yes and now how did it begin i mean really i mean for black",
-   "ko": "그게 실제로 어떻게 시작됐는지 때문에요. 그래서 그렇기도 하고 아니기도 하다고 할게요. 어떻게 시작됐는데요? 그러니까, 흑인에겐"
+   "s": 598.08,
+   "e": 602.19,
+   "en": "African Americans, of course, people of color, have always been left behind,",
+   "ko": "아프리카계 미국인, 그리고 유색인종은 늘 뒤처져 왔어요."
   },
   {
-   "s": 640.48,
-   "e": 649.12,
-   "en": "people it's uh it was rough and then how we were brought here",
-   "ko": "어, 힘들었어요. 우리가 여기 어떻게 끌려왔는지,"
+   "s": 602.19,
+   "e": 605.99,
+   "en": "and that's probably one of the hardest things to find a solution for, right?",
+   "ko": "그리고 그게 아마 해결책을 찾기 가장 어려운 문제 중 하나일 거예요, 그렇죠?"
   },
   {
-   "s": 649.12,
-   "e": 657.76,
-   "en": "how we were brought here it just kind of you know made it rough and then so on so forth there so there's kind of",
-   "ko": "우리가 어떻게 여기 끌려왔는지가 그냥 상황을 힘들게 만들었고, 그다음도 계속 그랬어요. 그래서 이 문제엔"
+   "s": 605.99,
+   "e": 615.71,
+   "en": "Like, how do you make up for lost time, lost opportunities, systematic things that have been created to work against us?",
+   "ko": "잃어버린 시간, 잃어버린 기회, 우리에게 불리하게 만들어진 구조적인 것들을 어떻게 보상받겠어요?"
   },
   {
-   "s": 657.76,
-   "e": 666.48,
-   "en": "like two schools i thought on this one because a lot of people will agree with you and say because of the history of this country like certain minorities have the chips stacked against them so it's harder for them to achieve that",
-   "ko": "두 가지 생각이 있어요. 많은 사람이 당신 말에 동의하면서, 이 나라 역사 때문에 특정 소수자들에겐 처음부터 불리한 조건이 쌓여 있어서 그 꿈을 이루기가 더 어렵다고 해요."
+   "s": 615.71,
+   "e": 620.27,
+   "en": "So sometimes it feels impossible, but it's, like, not the message that you want to put out there, right?",
+   "ko": "그래서 가끔은 불가능하게 느껴지지만, 그게 세상에 전하고 싶은 메시지는 아니잖아요, 그렇죠?"
   },
   {
-   "s": 666.48,
-   "e": 675.44,
-   "en": "dream but other people will say in 2022 with the internet social media all that type of stuff all these resources we have available to us that there's really no excuse so how do you",
-   "ko": "그런데 다른 사람들은, 2022년엔 인터넷, SNS 같은 우리가 쓸 수 있는 자원이 이렇게 많으니 핑계 댈 게 없다고 해요. 어떻게"
+   "s": 620.27,
+   "e": 626.0,
+   "en": "So, so when you think \"the American Dream,\" you think freedom. Does anything else come to mind when you think of that?",
+   "ko": "그럼 아메리칸 드림을 생각하면 자유가 떠오른다고 했죠. 다른 것도 떠오르는 게 있어요?"
   },
   {
-   "s": 675.44,
+   "s": 626.0,
+   "e": 637.48,
+   "en": "Um, well, yes and no, just, just because of how it actually began. So I would, I would say yes and no.",
+   "ko": "음, 그렇기도 하고 아니기도 해요. 그게 실제로 어떻게 시작됐는지 때문에요. 그래서 그렇기도 하고 아니기도 하다고 할게요."
+  },
+  {
+   "s": 637.68,
+   "e": 644.4,
+   "en": "How did it begin? I mean, really, I mean, for Black people, it's, uh, it was rough.",
+   "ko": "어떻게 시작됐는데요? 그러니까, 흑인들에겐, 음, 정말 힘들었어요."
+  },
+  {
+   "s": 644.4,
+   "e": 656.56,
+   "en": "And then, how we were brought here, how we were brought here, it just kind of, you know, made it rough, and then so on and so forth.",
+   "ko": "그리고 우리가 여기 어떻게 끌려왔는지가, 그게 힘들게 만들었고, 그다음도 계속 그랬어요."
+  },
+  {
+   "s": 656.8,
+   "e": 659.04,
+   "en": "So there's kind of, like, two schools of thought on this one,",
+   "ko": "이 문제에는 두 가지 생각이 있어요."
+  },
+  {
+   "s": 659.04,
+   "e": 662.42,
+   "en": "because a lot of people will agree with you and say, because of the history of this country,",
+   "ko": "많은 사람들이 당신에게 동의하면서, 이 나라의 역사 때문에"
+  },
+  {
+   "s": 662.42,
+   "e": 666.79,
+   "en": "like, certain minorities have the chips stacked against them, so it's harder for them to achieve that dream.",
+   "ko": "특정 소수자들은 불리한 조건에 놓여 있어서 그 꿈을 이루기가 더 어렵다고 해요."
+  },
+  {
+   "s": 666.79,
+   "e": 671.86,
+   "en": "But other people will say, in 2022, with the internet, social media, all that type of stuff,",
+   "ko": "그런데 다른 사람들은 2022년엔 인터넷, 소셜 미디어 같은 게 있고"
+  },
+  {
+   "s": 671.86,
+   "e": 679.68,
+   "en": "all these resources we have available to us, that there's really no excuse. So how do you feel about that?",
+   "ko": "이 모든 자원을 쓸 수 있으니 핑계가 없다고 해요. 그건 어떻게 생각해요?"
+  },
+  {
+   "s": 680.4,
    "e": 684.24,
-   "en": "feel about that um i don't know how to answer that honestly",
-   "ko": "생각해요? 음, 솔직히 어떻게 대답해야 할지 모르겠어요."
+   "en": "Um, I don't know how to answer that, honestly.",
+   "ko": "음, 솔직히 어떻게 대답해야 할지 모르겠어요."
   },
   {
    "s": 684.24,
-   "e": 692.32,
-   "en": "especially today like with the internet for example somebody said you can really do whatever you want there's nothing stopping you from starting a business or making money and then eventually buying",
-   "ko": "특히 요즘은 인터넷 같은 게 있으니, 누군가는 정말 원하는 건 뭐든 할 수 있다고 했어요. 사업을 시작하거나 돈을 벌어서 결국"
+   "e": 688.37,
+   "en": "Especially today, like, with the internet, for example, somebody said you can really do whatever you want.",
+   "ko": "특히 요즘은, 예를 들어 인터넷이 있으니 정말 뭐든 할 수 있다고 누가 그러더라고요."
   },
   {
-   "s": 692.32,
+   "s": 688.37,
+   "e": 693.7,
+   "en": "There's nothing stopping you from starting a business, or making money, and then eventually buying those assets, and stuff like that.",
+   "ko": "사업을 시작하거나 돈을 벌어서 결국 자산을 사는 걸 막는 건 아무것도 없다고요."
+  },
+  {
+   "s": 693.7,
    "e": 700.48,
-   "en": "those assets and stuff like that but do you still think that even with the internet and tools like that it's still kind of like an unlevel playing field",
-   "ko": "자산 같은 걸 사는 걸 막는 건 아무것도 없다고요. 그런데 인터넷 같은 도구가 있어도 여전히 공정하지 않은 경쟁이라고 생각해요?"
+   "en": "But do you still think that, even with the internet and tools like that, it's still kind of, like, an unlevel playing field?",
+   "ko": "그래도 인터넷 같은 도구가 있어도 여전히 기울어진 운동장이라고 생각해요?"
   },
   {
    "s": 700.48,
+   "e": 703.44,
+   "en": "Absolutely, because ultimately there's still racism,",
+   "ko": "당연하죠. 결국 아직 인종차별이 있으니까요."
+  },
+  {
+   "s": 703.44,
    "e": 708.96,
-   "en": "absolutely because ultimately there's still racism and there's still the possibility of you know getting denied for that loan even if you apply yourself",
-   "ko": "당연하죠. 결국 여전히 인종차별이 있고, 열심히 해도 대출을 거절당할 가능성이 있거나,"
+   "en": "and there's still the possibility of, you know, getting denied for that loan, even if you apply yourself,",
+   "ko": "열심히 노력해도 대출을 거절당할 가능성이 여전히 있어요."
   },
   {
    "s": 708.96,
-   "e": 717.04,
-   "en": "or you know being denied because of just the color of your skin alone but i won't say that it's not impossible right",
-   "ko": "그냥 피부색 하나만으로 거절당할 수도 있으니까요. 그래도 불가능하다고는 하지 않을게요."
+   "e": 713.95,
+   "en": "or, you know, being denied because of just the color of your skin alone.",
+   "ko": "아니면 피부색 하나만으로 거절당할 수도 있고요."
   },
   {
-   "s": 717.04,
+   "s": 713.95,
+   "e": 719.71,
+   "en": "But I won't say that it's impossible, right? Like, people get it out of the mud every day.",
+   "ko": "그래도 불가능하다고는 안 할게요, 그렇죠? 사람들은 매일 바닥에서 일어서니까요."
+  },
+  {
+   "s": 719.71,
    "e": 725.12,
-   "en": "like people get it out of the mud every day and so you know the message has to be that you're capable it is possible",
-   "ko": "사람들은 매일 바닥에서부터 일어나니까요(get it out of the mud). 그러니까 메시지는 '너는 할 수 있다, 가능하다'여야 해요."
+   "en": "And so, you know, the message has to be that you're capable. It is possible.",
+   "ko": "그래서 메시지는 '당신은 할 수 있다, 가능하다'여야 해요."
   },
   {
    "s": 725.12,
-   "e": 733.76,
-   "en": "there are going to be things that work against you but you have to like push through some of those things ultimately it's always easier said than done like",
-   "ko": "불리하게 작용하는 것들이 있겠지만, 그중 일부는 이겨 내야 해요. 결국 말은 쉽고 행동은 어렵죠."
+   "e": 731.47,
+   "en": "There are going to be things that work against you, but you have to, like, push through some of those things.",
+   "ko": "불리한 것들이 있겠지만, 그걸 뚫고 나아가야 해요."
   },
   {
-   "s": 733.76,
+   "s": 731.47,
+   "e": 733.51,
+   "en": "Ultimately, it's always easier said than done.",
+   "ko": "결국 말이야 쉽죠."
+  },
+  {
+   "s": 733.51,
+   "e": 735.61,
+   "en": "Like, you always want to stay optimistic and hopeful,",
+   "ko": "늘 낙관적이고 희망적이고 싶잖아요."
+  },
+  {
+   "s": 735.61,
    "e": 741.6,
-   "en": "you always want to stay optimistic and hopeful and i think that's what people need the most are those positive reinforcements",
-   "ko": "항상 낙관적이고 희망을 갖고 싶잖아요. 사람들에게 가장 필요한 건 그런 긍정적인 격려라고 생각해요."
+   "en": "and I think that's what people need the most, are those positive reinforcements,",
+   "ko": "그리고 사람들에게 가장 필요한 건 그런 긍정적인 격려라고 생각해요."
   },
   {
    "s": 741.6,
-   "e": 750.4,
-   "en": "and then obviously like the resources and knowing where to find the grants find the money to start your business or to",
-   "ko": "그리고 당연히 자원, 그리고 사업을 시작하거나 하려는 일에 쓸 지원금이나 돈을"
+   "e": 746.64,
+   "en": "and then, obviously, like, the resources, and knowing where to find the grants,",
+   "ko": "그리고 당연히 자원, 그리고 지원금을 어디서 찾는지 아는 것,"
   },
   {
-   "s": 750.4,
-   "e": 758.88,
-   "en": "you know fund whatever it is that you're trying to do now a second ago you said people get it out the mud every day so just for anybody listening what does that mean",
-   "ko": "어디서 찾는지 아는 거요. 방금 사람들이 매일 바닥에서 일어난다고 했는데, 듣는 사람들을 위해 그게 무슨 뜻이에요?"
+   "s": 746.64,
+   "e": 754.4,
+   "en": "find the money to start your business, or to, you know, fund whatever it is that you're trying to do.",
+   "ko": "사업을 시작하거나 하려는 일에 쓸 자금을 찾는 법이요."
   },
   {
-   "s": 758.88,
-   "e": 765.6,
-   "en": "what do you mean when you say get out the mud um getting it out of the mud means you know",
-   "ko": "'get out the mud'가 무슨 뜻이에요? 음, 'getting it out of the mud'는, 그러니까,"
+   "s": 754.4,
+   "e": 757.0,
+   "en": "Now, a second ago, you said people get it out the mud every day.",
+   "ko": "아까 사람들이 매일 'get it out the mud' 한다고 했잖아요."
   },
   {
-   "s": 765.6,
-   "e": 775.36,
-   "en": "let me think about this like because everybody's mud is different you know but getting it out of the mud",
-   "ko": "잠깐 생각해 볼게요. 사람마다 진흙탕이 다르니까요. 그런데 'getting it out of the mud'는,"
+   "s": 757.0,
+   "e": 761.36,
+   "en": "So, just for anybody listening, what does that mean? What do you mean when you say \"get it out the mud\"?",
+   "ko": "듣는 분들을 위해서, 그게 무슨 뜻이에요? 'get it out the mud'가 무슨 뜻이에요?"
   },
   {
-   "s": 775.36,
-   "e": 781.92,
-   "en": "getting it out of the mud means coming from at whatever level you're at raising above that you know not staying",
-   "ko": "지금 어느 수준에 있든 거기서 위로 올라간다는 뜻이에요. 안주하지 않고,"
+   "s": 761.36,
+   "e": 771.58,
+   "en": "Um, getting it out of the mud means, you know, let me think about this, like, because everybody's mud is different, you know.",
+   "ko": "음, 'get it out of the mud'는, 잠깐 생각해 볼게요, 사람마다 '진흙'이 다르니까요."
   },
   {
-   "s": 781.92,
-   "e": 790.48,
-   "en": "complacent staying in the same space getting it out of the mud means that even if you are set back and you have you know these",
-   "ko": "같은 자리에 머물지 않는 거요. 'getting it out of the mud'는 뒤처져 있고 나에게 불리하게 만들어진"
+   "s": 771.58,
+   "e": 781.28,
+   "en": "But getting it out of the mud, getting it out of the mud means coming from whatever level you're at, raising above that, you know.",
+   "ko": "그래도 'get it out of the mud'는 지금 어떤 수준에 있든 거기서 위로 올라서는 거예요."
   },
   {
-   "s": 790.48,
+   "s": 781.28,
+   "e": 784.64,
+   "en": "Not staying complacent, staying in the same space.",
+   "ko": "안주하지 않고, 같은 자리에 머물지 않는 거요."
+  },
+  {
+   "s": 784.64,
+   "e": 792.74,
+   "en": "Getting it out of the mud means that even if you are set back, and you have, you know, these obstacles that are made against you,",
+   "ko": "'get it out of the mud'는, 뒤처지거나 나에게 불리한 장애물이 있더라도"
+  },
+  {
+   "s": 792.74,
    "e": 799.04,
-   "en": "obstacles that are made against you that you're going to push through those regardless and not make up excuses for yourself",
-   "ko": "장애물이 있어도 상관없이 이겨 내고, 자기 자신에게 핑계를 대지 않는다는 뜻이에요."
+   "en": "that you're going to push through those regardless, and not make up excuses for yourself,",
+   "ko": "상관없이 뚫고 나아가고, 스스로 핑계를 만들지 않는 거예요."
   },
   {
    "s": 799.04,
    "e": 807.04,
-   "en": "and don't let those excuses be the reason why you feel like you can't go beyond where you are yeah",
-   "ko": "그 핑계가 지금 있는 곳을 넘어설 수 없다고 느끼는 이유가 되게 하지 말라는 거요. 네."
+   "en": "and don't let those excuses be the reason why you feel like you can't go beyond where you are. Yeah.",
+   "ko": "그리고 그 핑계 때문에 지금 있는 곳을 넘어설 수 없다고 느끼지 않는 거요. 네."
   }
- ]
+ ],
+ "enFixed": true
 }

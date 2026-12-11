@@ -7,39 +7,27 @@
  "sentences": [
   {
    "s": 0.0,
-   "e": 1.98,
-   "en": "Hi Easy English Learners.",
-   "ko": "안녕하세요, 이지 잉글리시 학습자 여러분."
-  },
-  {
-   "s": 1.98,
    "e": 6.7,
-   "en": "We're out here on the streets of Old Town Alexandria just outside of Washington D.C.",
-   "ko": "우리는 워싱턴 DC 바로 외곽, 올드타운 알렉산드리아 거리에 나와 있어요."
+   "en": "Hi Easy English Learners. We're out here on the streets of Old Town Alexandria, just outside of Washington D.C.",
+   "ko": "이지 잉글리시 학습자 여러분, 안녕하세요. 워싱턴 D.C. 바로 외곽, 올드타운 알렉산드리아 거리에 나와 있어요."
   },
   {
    "s": 6.7,
    "e": 11.54,
-   "en": "And we're gonna be asking people what they would do if they won the lottery and how this would change their life.",
-   "ko": "사람들에게 복권에 당첨되면 뭘 할지, 그게 삶을 어떻게 바꿀지 물어볼 거예요."
+   "en": "And we're gonna be asking people what they would do if they won the lottery, and how this would change their life.",
+   "ko": "사람들에게 복권에 당첨되면 뭘 할지, 그게 인생을 어떻게 바꿀지 물어볼 거예요."
   },
   {
    "s": 11.54,
    "e": 15.82,
-   "en": "So we hope to get a lot of good answers and we hope you all follow along and enjoy it.",
-   "ko": "좋은 대답을 많이 듣길 바라고, 여러분도 잘 따라오면서 즐기시길 바라요."
+   "en": "So we hope to get a lot of good answers, and we hope you all follow along and enjoy it.",
+   "ko": "좋은 대답을 많이 듣길 바라고, 여러분도 함께 즐겨 주세요."
   },
   {
    "s": 26.86,
-   "e": 28.68,
-   "en": "Okay so the question today is...",
-   "ko": "좋아요, 오늘의 질문은요..."
-  },
-  {
-   "s": 28.68,
    "e": 31.08,
-   "en": "What would you do if you won the lottery?",
-   "ko": "복권에 당첨되면 뭘 하겠어요?"
+   "en": "Okay, so the question today is... What would you do if you won the lottery?",
+   "ko": "자, 오늘의 질문은요... 복권에 당첨되면 뭘 하시겠어요?"
   },
   {
    "s": 31.08,
@@ -49,345 +37,225 @@
   },
   {
    "s": 34.74,
+   "e": 38.28,
+   "en": "Well, if I won the lottery, I would definitely want to be able to travel to see the world,",
+   "ko": "음, 복권에 당첨되면 꼭 여행을 다니면서 세상을 보고 싶어요."
+  },
+  {
+   "s": 38.28,
+   "e": 40.47,
+   "en": "and see different communities and how they live,",
+   "ko": "그리고 여러 공동체와 사람들이 어떻게 사는지 보고 싶어요."
+  },
+  {
+   "s": 40.47,
    "e": 44.92,
-   "en": "Well if I won the lottery I would definitely want to be able to travel to see the world and see different communities and how they live and um... just be able to experience a life beyond our country and our city that we live in now.",
-   "ko": "음, 복권에 당첨되면 꼭 세계를 여행하면서 여러 공동체와 그들이 어떻게 사는지 보고 싶어요. 그리고 음... 지금 사는 우리나라와 도시를 넘어선 삶을 경험해 보고 싶어요."
+   "en": "and um... just be able to experience a life beyond our country and our city that we live in now.",
+   "ko": "그리고, 음... 지금 사는 나라와 도시를 넘어선 삶을 경험해 보고 싶어요."
   },
   {
    "s": 44.92,
    "e": 49.88,
-   "en": "I don't know... have... have some fun but try to show some restraint too and kinda plan for the long haul.",
-   "ko": "모르겠어요... 좀 즐기기도 하겠지만 절제도 좀 하면서 장기적으로(for the long haul) 계획하려고 할 거예요."
+   "en": "I don't know... have... have some fun, but try to show some restraint too, and kinda plan for the long haul.",
+   "ko": "글쎄요... 재밌게 쓰긴 하겠지만, 절제도 좀 하면서 길게 보고 계획을 세울 거예요."
   },
   {
    "s": 49.88,
-   "e": 50.84,
-   "en": "Cause that what I hear is...",
-   "ko": "왜냐하면 듣기로는 그게..."
-  },
-  {
-   "s": 50.84,
    "e": 52.78,
-   "en": "is a problem with lottery winners.",
-   "ko": "복권 당첨자들의 문제래요."
+   "en": "'Cause that's what I hear is... is a problem with lottery winners.",
+   "ko": "복권 당첨자들한테 그게 문제라고 들었거든요."
   },
   {
    "s": 52.78,
    "e": 58.78,
-   "en": "Give some to my family and then I would build a school for kids with special needs.",
-   "ko": "가족에게 좀 주고, 특수 교육이 필요한 아이들을 위한 학교를 지을 거예요."
+   "en": "Give some to my family, and then I would build a school for kids with special needs.",
+   "ko": "가족에게 좀 주고, 장애가 있는 아이들을 위한 학교를 지을 거예요."
   },
   {
    "s": 58.78,
-   "e": 63.06,
-   "en": "I would take a trip around the world. - First class!",
-   "ko": "세계 일주를 할 거예요. - 일등석으로!"
-  },
-  {
-   "s": 63.06,
    "e": 65.08,
-   "en": "First class!",
-   "ko": "일등석으로!"
+   "en": "I would take a trip around the world. - First class! First class!",
+   "ko": "세계 일주를 할 거예요. - 일등석으로! 일등석!"
   },
   {
    "s": 65.08,
-   "e": 67.08,
-   "en": "Um... I would travel the world.",
-   "ko": "음... 세계를 여행할 거예요."
+   "e": 68.23,
+   "en": "Um... I would travel the world. And help people.",
+   "ko": "음... 세계 여행을 할 거예요. 그리고 사람들을 도울 거예요."
   },
   {
-   "s": 67.08,
-   "e": 70.16,
-   "en": "And help people. I'd donate money as well...",
-   "ko": "그리고 사람들을 돕고요. 돈을 기부도 하고요..."
-  },
-  {
-   "s": 70.16,
+   "s": 68.23,
    "e": 71.42,
-   "en": "to different causes.",
-   "ko": "여러 좋은 일에요."
+   "en": "I'd donate money as well... to different causes.",
+   "ko": "여러 좋은 일에 돈도 기부할 거예요."
   },
   {
    "s": 71.42,
-   "e": 73.86,
-   "en": "Um... I think I'd buy uh...",
-   "ko": "음... 제 생각엔 어..."
-  },
-  {
-   "s": 73.86,
-   "e": 78.24,
-   "en": "I'd get some hookers and a lot of cocaine. -Ay!",
-   "ko": "(장난으로 엉뚱한 소리를 해요) -어머!"
-  },
-  {
-   "s": 78.24,
    "e": 79.46,
-   "en": "I'm joking! I'm joking!",
-   "ko": "농담이에요! 농담이에요!"
+   "en": "Um... I think I'd buy uh... I'd get some hookers and a lot of cocaine. -Ay! I'm joking! I'm joking!",
+   "ko": "음... 저는, 음... 매춘부랑 코카인을 잔뜩 살 거예요. -야! 농담이에요! 농담!"
   },
   {
    "s": 79.46,
-   "e": 82.08,
-   "en": "But uh... seriously uh... I think I would...",
-   "ko": "그런데 어... 진지하게 어... 제 생각엔..."
-  },
-  {
-   "s": 82.08,
    "e": 84.62,
-   "en": "I'd buy a private jet... a nice house and I'd go party.",
-   "ko": "전용 제트기랑... 좋은 집을 사고 파티하러 갈 거예요."
+   "en": "But uh... seriously uh... I think I would... I'd buy a private jet... a nice house, and I'd go party.",
+   "ko": "근데, 음... 진지하게, 음... 전용기랑... 좋은 집을 사고 파티하러 갈 거예요."
   },
   {
    "s": 84.62,
    "e": 89.12,
-   "en": "Um... donate to either to like... foster charities or orphanages around the world.",
-   "ko": "음... 위탁 아동 자선 단체나 전 세계 고아원에 기부할 거예요."
+   "en": "Um... donate either to, like... foster charities or orphanages around the world.",
+   "ko": "음... 전 세계의 위탁 아동 자선 단체나 고아원에 기부할 거예요."
   },
   {
    "s": 89.12,
    "e": 92.72,
    "en": "Um... I think it's important to help children that can't really help themselves.",
-   "ko": "음... 스스로를 돕기 힘든 아이들을 돕는 게 중요하다고 생각해요."
+   "ko": "음... 스스로를 돌볼 수 없는 아이들을 돕는 게 중요하다고 생각해요."
   },
   {
    "s": 92.72,
    "e": 95.22,
-   "en": "You can donate my portion. -yeah!",
-   "ko": "제 몫은 기부해도 돼요. -좋아!"
+   "en": "You can donate my portion. -Yeah!",
+   "ko": "내 몫도 기부해. -좋아!"
   },
   {
    "s": 95.22,
-   "e": 97.32,
-   "en": "Oh boy... okay...",
-   "ko": "아이고... 좋아요..."
-  },
-  {
-   "s": 97.32,
-   "e": 100.64,
-   "en": "I think I'd buy a place in the mountains first.",
-   "ko": "먼저 산에 집을 하나 살 것 같아요."
-  },
-  {
-   "s": 100.64,
    "e": 104.3,
-   "en": "And then maybe do some good in the world as well.",
-   "ko": "그리고 세상에 좋은 일도 좀 하고요."
+   "en": "Oh boy... okay... I think I'd buy a place in the mountains first. And then maybe do some good in the world as well.",
+   "ko": "이런... 음... 먼저 산에 집을 살 것 같아요. 그다음에 세상에 좋은 일도 좀 하고요."
   },
   {
    "s": 104.3,
+   "e": 107.0,
+   "en": "I'd pay off my tuition first. -Amen.",
+   "ko": "먼저 학비를 갚을 거예요. -맞아요."
+  },
+  {
+   "s": 107.0,
    "e": 111.14,
-   "en": "I'd pay off my tuition first. -Amen And then I would try to do a lot of charity work in South America.",
-   "ko": "먼저 등록금을 갚을 거예요. -아멘! 그리고 남미에서 자선 활동을 많이 하려고 할 거예요."
+   "en": "And then I would try to do a lot of charity work in South America.",
+   "ko": "그리고 남미에서 자선 활동을 많이 하려고 할 거예요."
   },
   {
    "s": 111.14,
-   "e": 112.8,
-   "en": "Um... Pay off my student debt.",
-   "ko": "음... 학자금 빚을 갚을 거예요."
-  },
-  {
-   "s": 112.8,
    "e": 114.92,
-   "en": "- Oh I don't have student loans... so I don't have to...",
-   "ko": "- 아, 저는 학자금 대출이 없어서... 그럴 필요가 없어요..."
+   "en": "Um... Pay off my student debt. - Oh, I don't have student loans... so I don't have to...",
+   "ko": "음... 학자금 빚을 갚을 거예요. - 아, 저는 학자금 대출이 없어서... 안 해도 돼요..."
   },
   {
    "s": 114.92,
-   "e": 118.08,
-   "en": "And I'd give some to family and friends.",
-   "ko": "그리고 가족이랑 친구들한테 좀 줄 거예요."
-  },
-  {
-   "s": 118.08,
    "e": 118.96,
-   "en": "- Same thing.",
-   "ko": "- 저도 마찬가지예요."
+   "en": "And I'd give some to family and friends. - Same thing.",
+   "ko": "그리고 가족이랑 친구들한테 좀 줄 거예요. - 저도요."
   },
   {
    "s": 118.96,
-   "e": 121.68,
-   "en": "Uh... Pay off her student loans. - Yeah...",
-   "ko": "어... 얘 학자금 대출을 갚아 줄 거예요. - 그래..."
-  },
-  {
-   "s": 121.68,
    "e": 123.16,
-   "en": "I should do that too.",
-   "ko": "나도 그래야겠다."
+   "en": "Uh... Pay off her student loans. - Yeah... I should do that too.",
+   "ko": "음... 이 친구 학자금 대출을 갚아 줄래요. - 네... 저도 그래야겠네요."
   },
   {
    "s": 123.16,
    "e": 127.28,
    "en": "And um... Donate heavily to my church.",
-   "ko": "그리고 음... 우리 교회에 많이 기부할 거예요."
+   "ko": "그리고, 음... 교회에 많이 기부할 거예요."
   },
   {
    "s": 127.28,
-   "e": 132.26,
-   "en": "Once I got past the selfish part of traveling and seeing some of the world I would definitely uh...",
-   "ko": "여행하고 세상 구경하는 이기적인 부분을 끝내고 나면 꼭 어..."
-  },
-  {
-   "s": 132.26,
    "e": 134.48,
-   "en": "help the family and extended family.",
-   "ko": "가족이랑 친척들을 도울 거예요."
+   "en": "Once I got past the selfish part of traveling and seeing some of the world, I would definitely uh... help the family and extended family.",
+   "ko": "여행하고 세상 구경하는 이기적인 부분이 끝나면, 꼭, 음... 가족과 친척들을 도울 거예요."
   },
   {
    "s": 134.48,
-   "e": 136.82,
-   "en": "I mean of course I have to be the greedy one...",
-   "ko": "그러니까 당연히 제가 욕심쟁이 역할을 해야죠..."
+   "e": 137.23,
+   "en": "I mean, of course I have to be the greedy one... and be like...",
+   "ko": "그러니까, 당연히 제가 욕심쟁이 역할을 해야죠... 이렇게요..."
   },
   {
-   "s": 136.82,
-   "e": 138.06,
-   "en": "and be like... Well you know I'd get a...",
-   "ko": "이렇게... 음, 있잖아요, 저는..."
-  },
-  {
-   "s": 138.06,
-   "e": 140.3,
-   "en": "First I'd get myself a really nice fast car.",
-   "ko": "먼저 정말 멋지고 빠른 차를 살 거예요."
-  },
-  {
-   "s": 140.3,
+   "s": 137.23,
    "e": 142.18,
-   "en": "And then I'd... And a nice motorcycle.",
-   "ko": "그리고... 멋진 오토바이도요."
+   "en": "Well, you know, I'd get a... First I'd get myself a really nice fast car. And then I'd... And a nice motorcycle.",
+   "ko": "음, 그러니까... 먼저 정말 좋은 빠른 차를 살 거예요. 그리고... 멋진 오토바이도요."
   },
   {
    "s": 142.18,
-   "e": 145.54,
-   "en": "And then I'd use the motorcycle and do a world tour of the United States... or uh...",
-   "ko": "그리고 오토바이로 미국 세계 일주를... 아니 어..."
-  },
-  {
-   "s": 145.54,
    "e": 148.54,
-   "en": "round tour of the United States on... on a motorcycle.",
-   "ko": "오토바이로 미국 일주를 할 거예요."
+   "en": "And then I'd use the motorcycle and do a world tour of the United States... or uh... round tour of the United States on... on a motorcycle.",
+   "ko": "그리고 그 오토바이로 미국 세계 일주... 아니, 음... 오토바이로 미국 일주를 할 거예요."
   },
   {
    "s": 148.54,
-   "e": 149.44,
-   "en": "Cause I think it'd be awesome.",
-   "ko": "정말 멋질 것 같거든요."
-  },
-  {
-   "s": 149.44,
    "e": 151.54,
-   "en": "I'd get him a motorcycle and take him with me.",
-   "ko": "남편한테 오토바이를 사 주고 같이 갈 거예요."
+   "en": "'Cause I think it'd be awesome. I'd get him a motorcycle and take him with me.",
+   "ko": "정말 멋질 것 같거든요. 이 친구한테도 오토바이를 사 주고 같이 갈 거예요."
   },
   {
    "s": 151.54,
    "e": 155.04,
    "en": "(strong southern U.S. accent) I'd probably take a vacation.",
-   "ko": "(강한 미국 남부 억양) 아마 휴가를 갈 거예요."
+   "ko": "(강한 미국 남부 억양) 아마 휴가를 떠날 거예요."
   },
   {
    "s": 169.5,
-   "e": 171.72,
-   "en": "And how do you think this would change your life...",
-   "ko": "그럼 이 모든 재산이 생기면..."
-  },
-  {
-   "s": 171.72,
    "e": 173.76,
-   "en": "having all this financial wealth?",
-   "ko": "삶이 어떻게 바뀔 것 같아요?"
+   "en": "And how do you think this would change your life... having all this financial wealth?",
+   "ko": "그럼 이렇게 큰 재산이 생기면 인생이 어떻게 바뀔 것 같아요?"
   },
   {
    "s": 173.76,
-   "e": 176.48,
-   "en": "Um... You would think that it would be really great...",
-   "ko": "음... 정말 좋을 거라고 생각하겠죠..."
-  },
-  {
-   "s": 176.48,
-   "e": 177.86,
-   "en": "I mean... having a lot of money.",
-   "ko": "그러니까... 돈이 많다는 거요."
-  },
-  {
-   "s": 177.86,
    "e": 179.54,
-   "en": "But I'm sure it comes with a lot of problems.",
-   "ko": "그런데 분명히 문제도 많이 따라올 거예요."
+   "en": "Um... You would think that it would be really great... I mean... having a lot of money. But I'm sure it comes with a lot of problems.",
+   "ko": "음... 정말 좋을 거라고 생각하겠죠... 그러니까... 돈이 많으면요. 그런데 분명 문제도 많이 따라올 거예요."
   },
   {
    "s": 179.54,
-   "e": 182.08,
-   "en": "You know... I'm sure people would come outta nowhere...",
-   "ko": "있잖아요... 사람들이 갑자기 어디선가 나타나서..."
+   "e": 184.19,
+   "en": "You know... I'm sure people would come outta nowhere... You know... try to get something...",
+   "ko": "그러니까... 분명 사람들이 어디선가 나타나서... 뭔가 얻으려고 할 거예요..."
   },
   {
-   "s": 182.08,
-   "e": 184.9,
-   "en": "You know... try to get something... You know...",
-   "ko": "뭔가 얻으려고 하겠죠... 있잖아요..."
-  },
-  {
-   "s": 184.9,
+   "s": 184.19,
    "e": 187.4,
-   "en": "Find... Become my friend or try to get something from me.",
-   "ko": "찾아와서... 친구가 되거나 저한테서 뭔가 얻어 가려고요."
+   "en": "You know... Find... Become my friend or try to get something from me.",
+   "ko": "그러니까... 저랑 친구가 되려고 하거나 뭔가 얻어 가려고요."
   },
   {
    "s": 187.4,
-   "e": 190.38,
-   "en": "So... It could probably be a little bit of added pressure I would think.",
-   "ko": "그래서... 아마 부담이 좀 더 생길 것 같아요."
+   "e": 191.81,
+   "en": "So... It could probably be a little bit of added pressure, I would think. Money is always an issue.",
+   "ko": "그래서... 아마 부담이 좀 더 생길 것 같아요. 돈은 늘 문제거든요."
   },
   {
-   "s": 190.38,
-   "e": 192.1,
-   "en": "Money is always an issue. So...",
-   "ko": "돈은 항상 문제잖아요. 그래서..."
-  },
-  {
-   "s": 192.1,
+   "s": 191.81,
    "e": 194.32,
-   "en": "And plus it would help all my children.",
-   "ko": "게다가 우리 아이들 모두에게 도움이 될 거예요."
+   "en": "So... And plus it would help all my children.",
+   "ko": "그리고... 게다가 우리 아이들 모두에게 도움이 되겠죠."
   },
   {
    "s": 194.32,
    "e": 196.82,
    "en": "(British accent) I don't think it would change our life at all.",
-   "ko": "(영국 억양) 우리 삶이 전혀 안 바뀔 것 같아요."
+   "ko": "(영국 억양) 저희 인생은 전혀 안 바뀔 것 같아요."
   },
   {
    "s": 196.82,
-   "e": 200.14,
-   "en": "No... In fact... we'd wonder what to do with it all.",
-   "ko": "아뇨... 사실... 그 돈을 다 어떻게 해야 할지 고민할 거예요."
-  },
-  {
-   "s": 200.14,
    "e": 201.9,
-   "en": "And it'd be a problem.",
-   "ko": "그게 문제가 되겠죠."
+   "en": "No... In fact... we'd wonder what to do with it all. And it'd be a problem.",
+   "ko": "아뇨... 사실... 그 돈을 다 어떻게 써야 할지 고민할 거예요. 그게 문제가 될 거예요."
   },
   {
    "s": 201.9,
-   "e": 203.58,
-   "en": "(strong southern U.S. accent) It would uh...",
-   "ko": "(강한 미국 남부 억양) 그건 어..."
-  },
-  {
-   "s": 203.58,
    "e": 209.46,
-   "en": "It would lose... It would cost us our privacy - yes probably. And I wouldn't like that.",
-   "ko": "잃게... 사생활을 잃게 될 거예요. - 네, 아마도요. 그건 싫을 거예요."
+   "en": "(strong southern U.S. accent) It would uh... It would lose... It would cost us our privacy. - Yes, probably. And I wouldn't like that.",
+   "ko": "(강한 미국 남부 억양) 그러면, 음... 잃게... 사생활을 잃게 될 거예요. - 네, 아마도요. 그건 싫을 거예요."
   },
   {
    "s": 209.46,
-   "e": 213.06,
-   "en": "Um... I wouldn't have to worry about bills... my morgage.",
-   "ko": "음... 청구서나... 주택 담보 대출 걱정을 안 해도 되겠죠."
+   "e": 212.7,
+   "en": "Um... I wouldn't have to worry about bills... my mortgage.",
+   "ko": "음... 고지서 걱정을... 주택 대출 걱정을 안 해도 되겠죠."
   },
   {
    "s": 213.06,
@@ -397,39 +265,21 @@
   },
   {
    "s": 216.0,
-   "e": 218.9,
-   "en": "I... I... I know people get like... too like...",
-   "ko": "저... 저... 사람들이 너무..."
-  },
-  {
-   "s": 218.9,
    "e": 219.86,
-   "en": "carried away with that...",
-   "ko": "그것 때문에 들뜨는(carried away) 걸 알아요..."
+   "en": "I... I... I know people get, like... too, like... carried away with that...",
+   "ko": "저는... 사람들이 그거에 너무... 휩쓸린다는 걸 알아요..."
   },
   {
    "s": 219.86,
-   "e": 222.38,
-   "en": "That's why I would rather do something that's not like...",
-   "ko": "그래서 차라리 그런 거 말고..."
+   "e": 224.31,
+   "en": "That's why I would rather do something that's not, like... more for, like... me, I guess.",
+   "ko": "그래서 저는... 저 자신만을 위한 게 아닌 걸 하고 싶어요."
   },
   {
-   "s": 222.38,
-   "e": 224.96,
-   "en": "more for like... me I guess. Cause then...",
-   "ko": "그러니까... 저를 위한 걸 하고 싶어요. 왜냐하면..."
-  },
-  {
-   "s": 224.96,
-   "e": 227.46,
-   "en": "I don't wanna get into the whole like...",
-   "ko": "그런 거에 휘말리고 싶지 않거든요..."
-  },
-  {
-   "s": 227.46,
+   "s": 224.31,
    "e": 229.76,
-   "en": "go crazy over the money thing.",
-   "ko": "돈 때문에 미쳐 버리는 거요."
+   "en": "'Cause then... I don't wanna get into the whole, like... go crazy over the money thing.",
+   "ko": "왜냐하면... 돈 때문에 미쳐 버리는 그런 일엔 휘말리고 싶지 않거든요."
   },
   {
    "s": 229.76,
@@ -439,141 +289,112 @@
   },
   {
    "s": 232.42,
-   "e": 238.9,
-   "en": "Well... I'd hope it would be a positive influence and not... not be too bad but... and make me uh...",
-   "ko": "음... 좋은 영향을 주길 바라요. 너무 나쁘지 않고... 저를 어..."
+   "e": 239.37,
+   "en": "Well... I'd hope it would be a positive influence and not... not be too bad, but... and make me uh... more selfish,",
+   "ko": "음... 좋은 영향을 주길 바라요. 너무 나쁘지 않고... 저를, 음... 더 이기적으로 만들지 않고요."
   },
   {
-   "s": 238.9,
+   "s": 239.37,
    "e": 242.4,
-   "en": "more selfish but I hope that I could use it to help other people.",
-   "ko": "더 이기적으로 만들지 않고, 그 돈으로 다른 사람들을 도울 수 있으면 좋겠어요."
+   "en": "but I hope that I could use it to help other people.",
+   "ko": "그 돈으로 다른 사람들을 도울 수 있으면 좋겠어요."
   },
   {
    "s": 242.4,
    "e": 246.7,
-   "en": "That's a good question. I mean maybe I'll be happier cause I'll be able to do things I wanna do... you know.",
-   "ko": "좋은 질문이네요. 그러니까 하고 싶은 걸 할 수 있으니까 더 행복해질지도 모르죠."
+   "en": "That's a good question. I mean, maybe I'll be happier, 'cause I'll be able to do things I wanna do... you know.",
+   "ko": "좋은 질문이네요. 하고 싶은 걸 할 수 있으니까 아마 더 행복해지겠죠."
   },
   {
    "s": 246.7,
-   "e": 247.86,
-   "en": "I won't have student debt.",
-   "ko": "학자금 빚도 없을 거고요."
-  },
-  {
-   "s": 247.86,
-   "e": 249.0,
-   "en": "I'll be able to own a business.",
-   "ko": "사업체도 가질 수 있을 거고요."
-  },
-  {
-   "s": 249.0,
    "e": 251.0,
-   "en": "I'll be able to help others in my life.",
-   "ko": "제 삶의 다른 사람들을 도울 수 있을 거예요."
+   "en": "I won't have student debt. I'll be able to own a business. I'll be able to help others in my life.",
+   "ko": "학자금 빚도 없을 거고, 사업도 할 수 있고, 주변 사람들도 도울 수 있을 거예요."
   },
   {
    "s": 251.0,
-   "e": 257.08,
-   "en": "I think that I would have relatives coming out of the woodwork... that all of a sudden would decide I'm their favorite cousin...",
-   "ko": "아마 친척들이 여기저기서 우르르 나타날 거예요(coming out of the woodwork)... 갑자기 제가 자기들이 제일 좋아하는 사촌이라고 하면서요..."
+   "e": 253.68,
+   "en": "I think that I would have relatives coming out of the woodwork...",
+   "ko": "어디선가 친척들이 줄줄이 나타날 것 같아요..."
   },
   {
-   "s": 257.08,
+   "s": 253.68,
    "e": 260.14,
-   "en": "their favorite niece... their favorite Aunt and Uncle.",
-   "ko": "제일 좋아하는 조카... 제일 좋아하는 이모, 삼촌이라고요."
+   "en": "that all of a sudden would decide I'm their favorite cousin... their favorite niece... their favorite aunt and uncle.",
+   "ko": "갑자기 제가 제일 좋아하는 사촌... 제일 좋아하는 조카... 제일 좋아하는 이모, 삼촌이라고 하면서요."
   },
   {
    "s": 260.14,
-   "e": 264.22,
-   "en": "And um... I would have to go in hiding for a little bit.",
-   "ko": "그래서 음... 한동안 숨어 지내야 할 거예요."
-  },
-  {
-   "s": 264.22,
    "e": 267.06,
-   "en": "Just to... you know... keep a low profile.",
-   "ko": "그냥... 있잖아요... 조용히 지내려고요(keep a low profile)."
+   "en": "And um... I would have to go in hiding for a little bit. Just to... you know... keep a low profile.",
+   "ko": "그래서, 음... 한동안 숨어 지내야 할 거예요. 그냥... 조용히 지내려고요."
   },
   {
    "s": 267.06,
-   "e": 268.56,
-   "en": "- I would be one of those people.",
-   "ko": "- 저도 그런 사람 중 하나일 거예요."
-  },
-  {
-   "s": 268.56,
    "e": 269.82,
-   "en": "You would come find me? -Just so you know.",
-   "ko": "저를 찾아오겠다고요? -그냥 알아 두라고요."
+   "en": "- I would be one of those people. You would come find me? -Just so you know.",
+   "ko": "- 저도 그런 사람 중 하나일 거예요. 저를 찾아오시겠다고요? -알아 두시라고요."
   },
   {
    "s": 269.82,
    "e": 272.7,
-   "en": "Okay... Well I will remember you... Okay?",
-   "ko": "좋아요... 당신은 기억할게요... 알았죠?"
+   "en": "Okay... Well, I will remember you... Okay?",
+   "ko": "그래요... 그럼 당신을 기억해 둘게요... 알았죠?"
   },
   {
    "s": 272.7,
-   "e": 274.4,
-   "en": "Uh... I'd be funner (more fun).",
-   "ko": "어... 더 재밌는 사람이 될 거예요."
-  },
-  {
-   "s": 274.4,
    "e": 276.84,
-   "en": "It'd be nice to have that much money.",
-   "ko": "그렇게 많은 돈이 있으면 좋겠네요."
+   "en": "Uh... I'd be funner (more fun). It'd be nice to have that much money.",
+   "ko": "음... 저는 더 재밌어질 거예요. 그렇게 돈이 많으면 좋겠네요."
   },
   {
    "s": 276.84,
    "e": 280.96,
    "en": "Alright Easy English learners... Thanks again for coming out and following along with us.",
-   "ko": "좋아요, 이지 잉글리시 학습자 여러분... 나와서 함께 따라와 주셔서 다시 한번 고마워요."
+   "ko": "좋아요, 이지 잉글리시 학습자 여러분... 함께해 주셔서 다시 한번 고마워요."
   },
   {
    "s": 280.96,
-   "e": 286.78,
-   "en": "We got a lot of good answers out here on the streets of Old Town Alexandria. Be sure to subscribe to the channel.",
-   "ko": "올드타운 알렉산드리아 거리에서 좋은 대답을 많이 들었어요. 채널 구독 꼭 하세요."
+   "e": 284.27,
+   "en": "We got a lot of good answers out here on the streets of Old Town Alexandria.",
+   "ko": "올드타운 알렉산드리아 거리에서 좋은 대답을 많이 들었어요."
   },
   {
-   "s": 286.78,
+   "s": 284.27,
    "e": 289.22,
-   "en": "If you enjoy these videos... like the video.",
-   "ko": "영상이 재밌으면... 좋아요를 눌러 주세요."
+   "en": "Be sure to subscribe to the channel. If you enjoy these videos... like the video.",
+   "ko": "채널 구독 꼭 해 주세요. 영상이 재밌으셨다면... 좋아요도 눌러 주세요."
   },
   {
    "s": 289.22,
    "e": 291.28,
    "en": "Comment on the video... we want to hear from you.",
-   "ko": "댓글도 남겨 주세요... 여러분 의견을 듣고 싶어요."
+   "ko": "댓글도 달아 주세요... 여러분의 이야기를 듣고 싶어요."
   },
   {
    "s": 291.28,
    "e": 297.96,
    "en": "Um... If you have any ideas of what we should ask people in our next videos... feel free to share those.",
-   "ko": "음... 다음 영상에서 사람들에게 뭘 물어보면 좋을지 아이디어가 있으면 편하게 알려 주세요."
+   "ko": "음... 다음 영상에서 사람들한테 뭘 물어보면 좋을지 아이디어가 있으면... 편하게 알려 주세요."
   },
   {
    "s": 297.96,
-   "e": 300.42,
-   "en": "And share these videos on Facebook... Twitter...",
-   "ko": "그리고 이 영상들을 페이스북이나... 트위터나..."
+   "e": 301.35,
+   "en": "And share these videos on Facebook... Twitter... wherever you've got.",
+   "ko": "그리고 이 영상을 페이스북... 트위터... 어디든 공유해 주세요."
   },
   {
-   "s": 300.42,
-   "e": 303.22,
-   "en": "wherever you've got. So uh... thanks for your time.",
-   "ko": "어디든 공유해 주세요. 그럼 어... 시간 내 주셔서 고마워요."
+   "s": 301.35,
+   "e": 304.07,
+   "en": "So uh... thanks for your time. Thanks for following along.",
+   "ko": "그럼, 음... 시간 내 주셔서 고마워요. 함께해 주셔서 고마워요."
   },
   {
-   "s": 303.22,
+   "s": 304.07,
    "e": 306.92,
-   "en": "Thanks for following along. We hope you've enjoyed this today. And we certainly have. Thanks!",
-   "ko": "함께해 주셔서 고마워요. 오늘 즐거우셨길 바라요. 우리는 확실히 즐거웠어요. 고마워요!"
+   "en": "We hope you've enjoyed this today. And we certainly have. Thanks!",
+   "ko": "오늘 즐거우셨길 바라요. 저희는 정말 즐거웠어요. 고마워요!"
   }
- ]
+ ],
+ "enFixed": true
 }

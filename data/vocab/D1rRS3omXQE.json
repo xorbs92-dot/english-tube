@@ -10,26 +10,11 @@
     "Different indigenous communities in Canada.",
     "캐나다의 여러 원주민 공동체요."
    ],
-   "i": 0,
+   "i": 2,
    "a": "0ba4c2b9fdfe.m4a",
    "xa": "943c09c73c34.m4a",
    "ab": "af3fb659c670.m4a",
    "xab": "d9ee9de8e468.m4a"
-  },
-  {
-   "w": "artisan",
-   "ipa": "/ˈɑːrtəzən/",
-   "pos": "명사",
-   "ko": "장인, 공예가",
-   "ex": [
-    "Local artisans from across the province.",
-    "주 전역에서 온 지역 공예가들이요."
-   ],
-   "i": 0,
-   "a": "51b918ae8bee.m4a",
-   "xa": "28b2b2765d60.m4a",
-   "ab": "d514bacec3ce.m4a",
-   "xab": "a7887627bd8b.m4a"
   },
   {
    "w": "vendor",
@@ -41,7 +26,7 @@
     "다양한 판매자들을 볼 수 있을 거예요."
    ],
    "find": "vendors?",
-   "i": 1,
+   "i": 2,
    "a": "69996fca10f0.m4a",
    "xa": "9752ab9d2aae.m4a",
    "ab": "c7ceebdf4511.m4a",
@@ -57,11 +42,26 @@
     "유럽에서 처음 건너온 탐험가와 정착민들이요."
    ],
    "find": "settlers?",
-   "i": 8,
+   "i": 11,
    "a": "1e688025170c.m4a",
    "xa": "9ac3177109b2.m4a",
    "ab": "2e9877164125.m4a",
    "xab": "87a8421c9c4b.m4a"
+  },
+  {
+   "w": "artisan",
+   "ipa": "/ˈɑːrtəzən/",
+   "pos": "명사",
+   "ko": "장인, 공예가",
+   "ex": [
+    "Local artisans from across the province.",
+    "주 전역에서 온 지역 공예가들이요."
+   ],
+   "i": 16,
+   "a": "51b918ae8bee.m4a",
+   "xa": "28b2b2765d60.m4a",
+   "ab": "d514bacec3ce.m4a",
+   "xab": "a7887627bd8b.m4a"
   },
   {
    "w": "showcase",
@@ -73,7 +73,7 @@
     "공예가들이 여기서 작품을 선보이고 있어요."
    ],
    "find": "showcasing",
-   "i": 13,
+   "i": 17,
    "a": "97367ce57a50.m4a",
    "xa": "ba2ac244d3f6.m4a",
    "ab": "d937600e0f3b.m4a",
@@ -88,7 +88,7 @@
     "The reservation I'm from is called Georgina Island First Nations.",
     "제가 태어난 보호구역은 조지나 아일랜드 퍼스트 네이션이에요."
    ],
-   "i": 14,
+   "i": 18,
    "a": "71acd3ded12a.m4a",
    "xa": "dabec1d8e24a.m4a",
    "ab": "81f773ac5dca.m4a",
@@ -103,7 +103,7 @@
     "I'm a beekeeper, and so I keep bees in Toronto.",
     "저는 양봉가라서 토론토에서 벌을 키워요."
    ],
-   "i": 19,
+   "i": 27,
    "a": "d67c1ee6b775.m4a",
    "xa": "18c64224fc27.m4a",
    "ab": "88e01f0a9c3b.m4a",
@@ -118,7 +118,7 @@
     "People say it's therapy for me.",
     "사람들은 이게 저에게 치료라고 해요."
    ],
-   "i": 35,
+   "i": 48,
    "a": "550c24dbbce8.m4a",
    "xa": "f069274c0572.m4a",
    "ab": "23a359bda6ff.m4a",
@@ -134,7 +134,7 @@
     "마음 상태가 좋을 때만 작업해요."
    ],
    "find": "state of mind",
-   "i": 35,
+   "i": 49,
    "a": "e5b0b4c66ae4.m4a",
    "xa": "f91b5329bb73.m4a",
    "ab": "fd5b543e674b.m4a",
@@ -150,7 +150,7 @@
     "여기 전시해 둔 솔잎 바구니요."
    ],
    "find": "on display",
-   "i": 43,
+   "i": 60,
    "a": "3dc8bf4c61e8.m4a",
    "xa": "06cd6e55e08f.m4a",
    "ab": "74343cb538ad.m4a",
@@ -165,7 +165,7 @@
     "Because of the prejudice and the persecution.",
     "편견과 박해 때문에요."
    ],
-   "i": 60,
+   "i": 85,
    "a": "e1654c20ae7e.m4a",
    "xa": "c92e20a10430.m4a",
    "ab": "c8fa73519a05.m4a",
@@ -181,7 +181,7 @@
     "그들은 우리 문화를 없애려고 했어요."
    ],
    "find": "do away with",
-   "i": 61,
+   "i": 86,
    "a": "c88c991edfd9.m4a",
    "xa": "bb3a00ac0696.m4a",
    "ab": "17438ca09ebf.m4a",
@@ -197,7 +197,7 @@
     "어른들이 세상을 떠난 뒤에요."
    ],
    "find": "passed on",
-   "i": 66,
+   "i": 92,
    "a": "3550abc42ab4.m4a",
    "xa": "3b2c7c8a38c3.m4a",
    "ab": "b2819b55a6cb.m4a",
@@ -213,7 +213,7 @@
     "우리는 우리 자신을 자랑스러워할 수 있어요."
    ],
    "find": "proud of",
-   "i": 72,
+   "i": 99,
    "a": "a05e98172e66.m4a",
    "xa": "50ca603fccbc.m4a",
    "ab": "00ec49f7f456.m4a",

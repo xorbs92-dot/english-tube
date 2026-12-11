@@ -7,213 +7,382 @@
  "sentences": [
   {
    "s": 0.36,
-   "e": 7.92,
-   "en": "what's up everyone this is Marin and welcome to easy English today we're talking about one of the most important holidays in the United States",
-   "ko": "안녕하세요 여러분, 저는 마린이고 이지 잉글리시에 오신 걸 환영해요. 오늘은 미국에서 가장 중요한 명절 중 하나인"
+   "e": 2.84,
+   "en": "What's up, everyone! This is Marin, and welcome to Easy English.",
+   "ko": "안녕하세요, 여러분! 저는 마린이고, 이지 잉글리시에 오신 걸 환영해요."
   },
   {
-   "s": 20.08,
-   "e": 27.48,
-   "en": "Thanksgiving so are you looking forward to Thanksgiving this year I am looking forward to Thanksgiving this year I am looking forward to Thanksgiving it means",
-   "ko": "추수감사절 이야기를 해요. 올해 추수감사절 기대돼요? 네, 올해 추수감사절 기대돼요. 기대돼요. 추수감사절은"
+   "s": 2.84,
+   "e": 20.41,
+   "en": "Today we're talking about one of the most important holidays in the United States: Thanksgiving.",
+   "ko": "오늘은 미국에서 가장 중요한 명절 중 하나인 추수감사절에 대해 이야기해 볼게요."
   },
   {
-   "s": 27.48,
-   "e": 35.84,
-   "en": "family and food I'm looking forward to it I like it lot one of my favorite holidays it's a good time of year in the fall it's my birthday's coming up and so I always yeah growing up I always liked",
-   "ko": "가족과 음식이니까요. 기대돼요. 정말 좋아해요. 제일 좋아하는 명절 중 하나예요. 가을이라 좋은 계절이고, 제 생일도 다가오거든요. 어릴 때부터 늘"
+   "s": 20.41,
+   "e": 23.0,
+   "en": "So, are you looking forward to Thanksgiving this year?",
+   "ko": "그럼, 올해 추수감사절 기대돼요?"
   },
   {
-   "s": 35.84,
-   "e": 44.08,
-   "en": "Thanksgiving and celebrating my birthday at the same time yeah I mean this is only my second Thanksgiving um I haven't been in America for very long oh where",
-   "ko": "추수감사절이랑 생일을 같이 축하하는 게 좋았어요. 음, 저는 이번이 두 번째 추수감사절이에요. 미국에 온 지 얼마 안 됐거든요. 아,"
+   "s": 23.0,
+   "e": 25.35,
+   "en": "I am looking forward to Thanksgiving this year.",
+   "ko": "네, 올해 추수감사절 기대하고 있어요."
   },
   {
-   "s": 44.08,
-   "e": 52.08,
-   "en": "are you from I'm from England originally um well there are parts that I'm looking forward to and parts that I'm not looking forward to um so I am really",
-   "ko": "어디서 오셨어요? 원래 영국에서요. 음, 기대되는 부분도 있고 기대 안 되는 부분도 있어요. 정말"
+   "s": 25.35,
+   "e": 28.37,
+   "en": "I am looking forward to Thanksgiving. It means family and food.",
+   "ko": "추수감사절 기대돼요. 가족과 음식을 뜻하니까요."
   },
   {
-   "s": 52.08,
-   "e": 59.4,
-   "en": "excited to have a few days off of work um cuz I don't get a break too often um and I'm really looking forward to seeing some of my boyfriend's family but we",
-   "ko": "며칠 쉬는 게 신나요. 쉴 일이 별로 없거든요. 남자 친구네 가족을 보는 것도 정말 기대돼요. 그런데"
+   "s": 28.37,
+   "e": 31.15,
+   "en": "I'm looking forward to it. I like it a lot. One of my favorite holidays.",
+   "ko": "기대돼요. 정말 좋아해요. 제가 제일 좋아하는 명절 중 하나예요."
   },
   {
-   "s": 59.4,
-   "e": 67.24,
-   "en": "have to do it a 6our drive to Pittsburgh um with my dog so that is the part that would probably be least Pleasant um but",
-   "ko": "강아지를 데리고 피츠버그까지 6시간을 운전해야 해서 그게 아마 제일 안 즐거운 부분일 거예요. 그래도"
+   "s": 31.15,
+   "e": 34.79,
+   "en": "It's a good time of year, in the fall. It's, my birthday's coming up, and so I always, yeah.",
+   "ko": "가을이라 1년 중 좋은 때예요. 제 생일도 다가오고, 그래서 늘, 네."
   },
   {
-   "s": 67.24,
-   "e": 76.08,
-   "en": "after we get over that I think it'll be pretty fun you looking forward to Thanksgiving this year yes I am uh we're going to be going down",
-   "ko": "그것만 넘기면 꽤 재밌을 것 같아요. 올해 추수감사절 기대돼요? 네. 해마다 그렇듯이"
+   "s": 34.79,
+   "e": 38.19,
+   "en": "Growing up, I always liked Thanksgiving and celebrating my birthday at the same time.",
+   "ko": "어릴 때부터 추수감사절과 제 생일을 같이 축하하는 게 늘 좋았어요."
   },
   {
-   "s": 76.08,
-   "e": 83.04,
-   "en": "to Maryland to visit my mom's family like we do every year so it's about 20 or 30 people that all get together uh do",
-   "ko": "메릴랜드에 있는 엄마 쪽 가족을 보러 가요. 20~30명 정도가 다 같이 모여요. 혹시"
+   "s": 38.19,
+   "e": 43.41,
+   "en": "Yeah, I mean, this is only my second Thanksgiving. Um, I haven't been in America for very long.",
+   "ko": "네, 그러니까 이번이 제 두 번째 추수감사절이에요. 음, 미국에 온 지 얼마 안 됐거든요."
   },
   {
-   "s": 83.04,
-   "e": 90.84,
-   "en": "you have any like family traditions or family rituals I guess that you do every year Well usually we are um we don't",
-   "ko": "해마다 하는 가족 전통이나 의식 같은 게 있어요? 음, 보통 우리는"
+   "s": 43.41,
+   "e": 46.72,
+   "en": "Oh, where are you from? I'm from England originally.",
+   "ko": "아, 어디서 오셨어요? 원래 영국 출신이에요."
   },
   {
-   "s": 90.84,
-   "e": 98.68,
-   "en": "have we're not a family of cooks um usually we order our Thanksgiving dinner from a local grocery store we pick it up",
-   "ko": "요리하는 집안이 아니라서 보통 동네 마트에서 추수감사절 저녁을 주문해요. 추수감사절 아침에"
+   "s": 46.72,
+   "e": 50.33,
+   "en": "Um, well, there are parts that I'm looking forward to and parts that I'm not looking forward to.",
+   "ko": "음, 기대되는 부분도 있고 기대되지 않는 부분도 있어요."
   },
   {
-   "s": 98.68,
-   "e": 105.64,
-   "en": "on Thanksgiving morning however I'm very excited this year because my aunt stepped up and decided that she was",
-   "ko": "찾아오죠. 그런데 올해는 정말 신나요. 이모가 나서서"
+   "s": 50.33,
+   "e": 56.11,
+   "en": "Um, so I am really excited to have a few days off of work, um, 'cause I don't get a break too often.",
+   "ko": "음, 며칠 쉴 수 있어서 정말 신나요. 음, 쉴 일이 별로 없거든요."
   },
   {
-   "s": 105.64,
-   "e": 112.84,
-   "en": "going to cook us a homemade Thanksgiving dinner this year in Philadelphia usually we stay in Jersey but we're traveling to",
-   "ko": "올해는 직접 만든 추수감사절 저녁을 해 주시기로 했거든요. 보통은 저지에 있는데 올해는"
+   "s": 56.11,
+   "e": 58.94,
+   "en": "Um, and I'm really looking forward to seeing some of my boyfriend's family,",
+   "ko": "음, 그리고 남자친구 가족들을 만나는 것도 정말 기대돼요."
   },
   {
-   "s": 112.84,
+   "s": 58.94,
+   "e": 63.29,
+   "en": "but we have to do a six-hour drive to Pittsburgh, um, with my dog,",
+   "ko": "그런데 강아지를 데리고 피츠버그까지 6시간 운전해야 해요."
+  },
+  {
+   "s": 63.29,
+   "e": 66.58,
+   "en": "so that is the part that would probably be least pleasant.",
+   "ko": "그게 아마 제일 덜 즐거운 부분일 거예요."
+  },
+  {
+   "s": 66.58,
+   "e": 69.93,
+   "en": "Um, but after we get over that, I think it'll be pretty fun.",
+   "ko": "음, 그래도 그걸 넘기고 나면 꽤 재밌을 것 같아요."
+  },
+  {
+   "s": 69.93,
+   "e": 73.4,
+   "en": "You looking forward to Thanksgiving this year? Yes, I am.",
+   "ko": "올해 추수감사절 기대돼요? 네, 기대돼요."
+  },
+  {
+   "s": 73.4,
+   "e": 80.38,
+   "en": "Uh, we're going to be going down to Maryland to visit my mom's family, like we do every year.",
+   "ko": "음, 매년 그렇듯이 메릴랜드에 내려가서 엄마 쪽 가족을 만날 거예요."
+  },
+  {
+   "s": 80.38,
+   "e": 82.6,
+   "en": "So it's about 20 or 30 people that all get together.",
+   "ko": "그래서 20~30명 정도가 다 같이 모여요."
+  },
+  {
+   "s": 82.6,
+   "e": 88.77,
+   "en": "Uh, do you have any, like, family traditions or family rituals, I guess, that you do every year?",
+   "ko": "음, 매년 하는 가족 전통이나 의식 같은 게 있어요?"
+  },
+  {
+   "s": 88.77,
+   "e": 93.22,
+   "en": "Well, usually we are, um, we don't have, we're not a family of cooks.",
+   "ko": "음, 보통 저희는, 음, 요리하는 집안이 아니에요."
+  },
+  {
+   "s": 93.22,
+   "e": 100.52,
+   "en": "Um, usually we order our Thanksgiving dinner from a local grocery store. We pick it up on Thanksgiving morning.",
+   "ko": "음, 보통 동네 식료품점에서 추수감사절 저녁을 주문해요. 추수감사절 아침에 찾아오고요."
+  },
+  {
+   "s": 100.52,
+   "e": 104.38,
+   "en": "However, I'm very excited this year because my aunt stepped up",
+   "ko": "그런데 올해는 정말 신나요. 이모가 나서서"
+  },
+  {
+   "s": 104.38,
+   "e": 110.67,
+   "en": "and decided that she was going to cook us a homemade Thanksgiving dinner this year in Philadelphia.",
+   "ko": "올해 필라델피아에서 직접 만든 추수감사절 저녁을 해 주기로 했거든요."
+  },
+  {
+   "s": 110.67,
+   "e": 114.67,
+   "en": "Usually we stay in Jersey, but we're traveling to Philadelphia, my, uh, aunt's house.",
+   "ko": "보통은 뉴저지에 있는데, 올해는 필라델피아에 있는, 음, 이모 집에 가요."
+  },
+  {
+   "s": 114.67,
    "e": 120.0,
-   "en": "Philadelphia my uh aunt's house so I'm really excited to actually have like homemade Thanksgiving dinner this year",
-   "ko": "필라델피아 이모 집으로 가요. 그래서 올해는 진짜 집밥 추수감사절 저녁을 먹게 돼서 정말 신나요."
+   "en": "So I'm really excited to actually have, like, homemade Thanksgiving dinner this year.",
+   "ko": "그래서 올해는 진짜 집밥 추수감사절 저녁을 먹게 돼서 정말 신나요."
   },
   {
    "s": 120.0,
-   "e": 127.12,
-   "en": "yeah um well my whole F family is Italian so we do the same exact thing every year cuz we don't like breaking",
-   "ko": "네, 음, 저희 가족은 다 이탈리아계라서 해마다 똑같이 해요. 전통을 깨는 걸 싫어하거든요."
+   "e": 127.6,
+   "en": "Yeah, um, well, my whole family is Italian, so we do the same exact thing every year, 'cause we don't like breaking tradition,",
+   "ko": "네, 음, 저희 집은 다 이탈리아계라서 매년 똑같이 해요. 전통 깨는 걸 싫어하거든요."
   },
   {
-   "s": 127.12,
-   "e": 134.68,
-   "en": "tradition which is pretty much sit getting together the grandparents cook all the food and everyone sits around at",
-   "ko": "그러니까 다 같이 모여서 조부모님이 음식을 다 하시고 모두 식탁에 둘러앉아서"
+   "s": 127.6,
+   "e": 133.15,
+   "en": "which is pretty much getting together. The grandparents cook all the food,",
+   "ko": "거의 다 같이 모이는 거예요. 할머니 할아버지가 음식을 다 하시고"
   },
   {
-   "s": 134.68,
-   "e": 142.96,
-   "en": "a table and we eat and talk uh yeah usually uh every year we uh all gather my family gathers to go to my aunt's house and it's always fun like like I",
-   "ko": "먹고 얘기해요. 네, 보통 해마다 가족이 이모 집에 모이는데 항상 재밌어요. 말했듯이"
+   "s": 133.15,
+   "e": 137.42,
+   "en": "and everyone sits around at a table, and we eat and talk.",
+   "ko": "다 같이 식탁에 둘러앉아서 먹고 이야기해요."
   },
   {
-   "s": 142.96,
-   "e": 151.52,
-   "en": "said growing up it was always my birthday so I had like a birthday celebration now I'm not a kid anymore my cousins have kids so I'm not the little kid celebrating his birthday but it's always fun you We Gather good food like",
-   "ko": "어릴 땐 늘 제 생일이어서 생일 파티 같은 걸 했어요. 이제 저는 애가 아니고 사촌들이 애가 있어서 생일 축하받는 꼬마는 아니지만 항상 재밌어요. 모여서 맛있는 거 먹고"
+   "s": 137.42,
+   "e": 142.49,
+   "en": "Uh, yeah, usually, uh, every year we, uh, all gather. My family gathers to go to my aunt's house, and it's always fun.",
+   "ko": "음, 네, 보통, 음, 매년 다 모여요. 가족이 다 이모 집에 모이는데 늘 재밌어요."
   },
   {
-   "s": 151.52,
-   "e": 159.04,
-   "en": "spend time with family watch football it's it's always good uh normally we'll just go to my parents house uh most of my family meets up there and uh I just",
-   "ko": "가족이랑 시간 보내고 미식축구 보고, 항상 좋아요. 보통 그냥 부모님 댁에 가요. 가족 대부분이 거기 모이는데 저는"
+   "s": 142.49,
+   "e": 145.17,
+   "en": "Like, like I said, growing up it was always my birthday, so I had, like, a birthday celebration.",
+   "ko": "아까 말했듯이 어릴 땐 늘 제 생일이었어서 생일 파티 같은 걸 했어요."
   },
   {
-   "s": 159.04,
-   "e": 167.32,
-   "en": "usually watch football while the rest of my family Cooks so that's always fun I do the typical American thing which is go see as many family members as I can",
-   "ko": "보통 나머지 가족이 요리하는 동안 미식축구를 봐요. 그게 늘 재밌어요. 저는 전형적인 미국식으로 해요. 하루에 최대한 많은 가족을 만나고"
+   "s": 145.17,
+   "e": 149.35,
+   "en": "Now I'm not a kid anymore. My cousins have kids, so I'm not the little kid celebrating his birthday,",
+   "ko": "이제 저는 더 이상 애가 아니에요. 사촌들이 애가 있어서 제가 생일 축하받는 꼬마가 아니죠."
   },
   {
-   "s": 167.32,
-   "e": 175.08,
-   "en": "in one day and then don't see them again for a few months so normally I'll go see my mom in the morning and then I'll go see my dad and some of my other",
-   "ko": "그다음 몇 달은 안 보는 거요. 보통 아침엔 엄마를 보러 가고 그다음엔 아빠랑 다른"
+   "s": 149.35,
+   "e": 153.91,
+   "en": "but it's always fun. You, we gather, good food, like, spend time with family, watch football. It's, it's always good.",
+   "ko": "그래도 늘 재밌어요. 모여서 맛있는 거 먹고, 가족이랑 시간 보내고, 미식축구 보고요. 늘 좋아요."
   },
   {
-   "s": 175.08,
-   "e": 182.48,
-   "en": "relatives in the afternoon and then just go home and sleep it all off uh is there a specific Thanksgiving food that you like",
-   "ko": "친척들을 오후에 보러 가요. 그러고 집에 가서 푹 자며 배부른 걸 풀어요. 특히 좋아하는 추수감사절 음식이 있어요?"
+   "s": 153.91,
+   "e": 157.92,
+   "en": "Uh, normally we'll just go to my parents' house. Uh, most of my family meets up there,",
+   "ko": "음, 보통은 그냥 부모님 댁에 가요. 음, 가족 대부분이 거기 모여요."
   },
   {
-   "s": 182.48,
-   "e": 189.12,
-   "en": "yourself I think I have to say uh the smoked turkey and stuffing although probably my favorite part is leftover",
-   "ko": "음, 훈제 칠면조랑 스터핑이라고 해야겠네요. 그런데 아마 제일 좋아하는 건 남은"
+   "s": 157.92,
+   "e": 162.97,
+   "en": "and, uh, I just usually watch football while the rest of my family cooks, so that's always fun.",
+   "ko": "그리고, 음, 다른 가족들이 요리하는 동안 저는 보통 미식축구를 봐요. 그게 늘 재밌어요."
   },
   {
-   "s": 189.12,
-   "e": 196.2,
-   "en": "turkey sandwiches uh later in the day uh I actually really like the canned cranberry sauce I know people a lot of",
-   "ko": "칠면조로 만든 샌드위치예요. 나중에 먹는 거요. 저는 사실 통조림 크랜베리 소스를 정말 좋아해요. 많은"
+   "s": 162.97,
+   "e": 167.88,
+   "en": "I do the typical American thing, which is go see as many family members as I can in one day,",
+   "ko": "저는 전형적인 미국식으로 해요. 하루에 최대한 많은 가족을 만나고"
   },
   {
-   "s": 196.2,
-   "e": 205.04,
-   "en": "people think it's really gross but I love it uh I usually like uh the mashed sweet potatoes um it's like usually a Thanksgiving thing that it's only comes",
-   "ko": "사람들이 진짜 별로라고 하는데 저는 정말 좋아요. 저는 보통 으깬 고구마를 좋아해요. 보통 추수감사절에만"
+   "s": 167.88,
+   "e": 170.21,
+   "en": "and then don't see them again for a few months.",
+   "ko": "그다음 몇 달 동안은 안 만나는 거죠."
   },
   {
-   "s": 205.04,
+   "s": 170.21,
+   "e": 176.09,
+   "en": "So normally I'll go see my mom in the morning, and then I'll go see my dad and some of my other relatives in the afternoon,",
+   "ko": "그래서 보통 아침엔 엄마를 보러 가고, 오후엔 아빠랑 다른 친척들을 보러 가요."
+  },
+  {
+   "s": 176.09,
+   "e": 178.72,
+   "en": "and then just go home and sleep it all off.",
+   "ko": "그러고 나서 집에 가서 푹 자면서 다 소화시켜요."
+  },
+  {
+   "s": 178.72,
+   "e": 182.75,
+   "en": "Uh, is there a specific Thanksgiving food that you like yourself?",
+   "ko": "음, 특별히 좋아하는 추수감사절 음식이 있어요?"
+  },
+  {
+   "s": 182.75,
+   "e": 186.71,
+   "en": "I think I have to say, uh, the smoked turkey and stuffing,",
+   "ko": "음, 훈제 칠면조랑 스터핑이라고 해야겠네요."
+  },
+  {
+   "s": 186.71,
+   "e": 191.64,
+   "en": "although probably my favorite part is leftover turkey sandwiches, uh, later in the day.",
+   "ko": "그래도 아마 제일 좋아하는 건 나중에 남은 칠면조로 만든 샌드위치일 거예요."
+  },
+  {
+   "s": 191.64,
+   "e": 199.22,
+   "en": "Uh, I actually really like the canned cranberry sauce. I know people, a lot of people think it's really gross, but I love it.",
+   "ko": "음, 저는 사실 통조림 크랜베리 소스를 정말 좋아해요. 많은 사람들이 정말 별로라고 생각하는 건 아는데, 저는 좋아요."
+  },
+  {
+   "s": 199.22,
+   "e": 201.84,
+   "en": "Uh, I usually like, uh, the mashed sweet potatoes.",
+   "ko": "음, 저는 보통, 음, 으깬 고구마를 좋아해요."
+  },
+  {
+   "s": 201.84,
+   "e": 205.93,
+   "en": "Um, it's, like, usually a Thanksgiving thing that only comes around that time.",
+   "ko": "음, 보통 추수감사절 때만 나오는 음식이거든요."
+  },
+  {
+   "s": 205.93,
    "e": 213.2,
-   "en": "around that time so it's going to have to be the stuffing because that's something that I think I only eat on Thanksgiving so I look forward to it",
-   "ko": "나오는 거라서요. 저는 스터핑이에요. 추수감사절에만 먹는 것 같아서 기대돼요."
+   "en": "So it's going to have to be the stuffing, because that's something that I think I only eat on Thanksgiving, so I look forward to it.",
+   "ko": "그럼 스터핑이에요. 추수감사절에만 먹는 음식 같아서 기다려지거든요."
   },
   {
    "s": 213.2,
-   "e": 221.92,
-   "en": "it's never really made with any other meal throughout the year um that would be it my favorite Thanksgiving food would have to be stuffing I I won't I",
-   "ko": "일 년 내내 다른 식사에선 거의 안 만들거든요. 그거예요. 제가 제일 좋아하는 추수감사절 음식은 스터핑이에요. 저는"
+   "e": 217.73,
+   "en": "It's never really made with any other meal throughout the year. Um, that would be it.",
+   "ko": "1년 중 다른 식사에선 거의 안 만들어요. 음, 그거예요."
   },
   {
-   "s": 221.92,
-   "e": 230.0,
-   "en": "don't eat turkey not because I'm a vegetarian I just don't like it so I always get like a second helping of stuffing instead no that's good because",
-   "ko": "칠면조를 안 먹어요. 채식주의자라서가 아니라 그냥 안 좋아해서요. 그래서 대신 스터핑을 한 번 더 먹어요. 아뇨, 좋네요."
+   "s": 217.73,
+   "e": 220.78,
+   "en": "My favorite Thanksgiving food would have to be stuffing.",
+   "ko": "제가 제일 좋아하는 추수감사절 음식은 스터핑이에요."
   },
   {
-   "s": 230.0,
-   "e": 238.04,
-   "en": "a lot of people a lot of people I've talked to they say the same thing they might not like to Turkey necessarily but they definitely love the stuffing the stuffing is is a hot commodity on",
-   "ko": "얘기해 본 사람 중에 많은 사람이 똑같이 말해요. 칠면조는 딱히 안 좋아해도 스터핑은 정말 좋아한대요. 스터핑은 추수감사절의"
+   "s": 220.78,
+   "e": 225.5,
+   "en": "I, I won't, I don't eat turkey. Not because I'm a vegetarian, I just don't like it.",
+   "ko": "저는 칠면조를 안 먹어요. 채식주의자라서가 아니라 그냥 안 좋아해요."
   },
   {
-   "s": 238.04,
-   "e": 245.4,
-   "en": "Thanksgiving are you also the type that uh that prefers the stuffing over the turkey cuz that seems to be something that I've uh that I've been hearing from",
-   "ko": "인기 상품이에요. 당신도 칠면조보다 스터핑을 더 좋아하는 편이에요? 그런 얘기를"
+   "s": 225.5,
+   "e": 228.4,
+   "en": "So I always get, like, a second helping of stuffing instead.",
+   "ko": "그래서 대신 늘 스터핑을 한 번 더 먹어요."
   },
   {
-   "s": 245.4,
-   "e": 253.92,
-   "en": "a lot of people I like stuffing in the turkey not over it I think turkeyy is just too cliche um I think everybody",
-   "ko": "많이 듣고 있거든요. 저는 칠면조 '위에' 말고 칠면조 '속에' 든 스터핑이 좋아요. 칠면조는 너무 뻔한 것 같아요. 다들"
+   "s": 228.4,
+   "e": 232.75,
+   "en": "No, that's good, because a lot of people, a lot of people I've talked to, they say the same thing.",
+   "ko": "아니, 좋네요. 제가 이야기해 본 많은 사람들이 똑같은 말을 하거든요."
   },
   {
-   "s": 253.92,
+   "s": 232.75,
+   "e": 235.97,
+   "en": "They might not like turkey necessarily, but they definitely love the stuffing.",
+   "ko": "칠면조는 꼭 좋아하지 않아도 스터핑은 확실히 좋아한대요."
+  },
+  {
+   "s": 235.97,
+   "e": 238.36,
+   "en": "The stuffing is, is a hot commodity on Thanksgiving.",
+   "ko": "추수감사절에 스터핑은 정말 인기 있는 음식이에요."
+  },
+  {
+   "s": 238.36,
+   "e": 242.4,
+   "en": "Are you also the type that, uh, that prefers the stuffing over the turkey?",
+   "ko": "당신도, 음, 칠면조보다 스터핑을 더 좋아하는 타입이에요?"
+  },
+  {
+   "s": 242.68,
+   "e": 246.66,
+   "en": "'Cause that seems to be something that I've, uh, that I've been hearing from a lot of people.",
+   "ko": "그런 말을, 음, 많은 사람들한테 듣고 있거든요."
+  },
+  {
+   "s": 246.66,
+   "e": 249.84,
+   "en": "I like stuffing in the turkey, not over it.",
+   "ko": "저는 칠면조 '속에 넣은' 스터핑을 좋아해요. 칠면조'보다' 좋아하는 게 아니라요."
+  },
+  {
+   "s": 249.84,
+   "e": 256.04,
+   "en": "I think turkey is just too cliché. Um, I think everybody tries to say something different. Uh, switch it up.",
+   "ko": "칠면조는 너무 뻔한 것 같아요. 음, 다들 뭔가 다른 걸 말하려고 하는 것 같아요. 음, 색다르게요."
+  },
+  {
+   "s": 256.04,
+   "e": 259.2,
+   "en": "I'm, I'm another one of the average Americans here, I guess, you know.",
+   "ko": "저도, 그러니까, 평범한 미국인 중 한 명인 것 같아요."
+  },
+  {
+   "s": 259.2,
    "e": 262.2,
-   "en": "tries to say something different uh switch it up I'm I'm another one of the average Americans here I guess you know I I I don't know I don't know why the other people have preference for that",
-   "ko": "뭔가 다른 걸 말하려고 해요. 좀 바꿔 보려고요. 저는 그냥 평범한 미국인 중 하나인가 봐요. 다른 사람들이 왜 그걸 더 좋아하는지 모르겠어요."
+   "en": "I, I, I don't know. I don't know why the other people have preference for that,",
+   "ko": "저는, 잘 모르겠어요. 다른 사람들이 왜 그걸 더 좋아하는지 모르겠지만"
   },
   {
    "s": 262.2,
-   "e": 269.24,
-   "en": "but I guess I can have turkey any day of the year but I can't have sweet potato mashed potatoes with marshmallows on top",
-   "ko": "그런데 칠면조는 일 년 중 아무 때나 먹을 수 있지만, 마시멜로를 올린 으깬 고구마는"
+   "e": 265.42,
+   "en": "but I guess I can have turkey any day of the year,",
+   "ko": "칠면조는 1년 중 아무 때나 먹을 수 있잖아요."
   },
   {
-   "s": 269.24,
-   "e": 276.44,
-   "en": "every day year so I have to maximize my intake that is true all right thanks so much all right thank",
-   "ko": "매일 먹을 수 없잖아요. 그러니까 최대한 많이 먹어야죠. 맞아요. 좋아요, 정말 고마워요. 고마워요."
+   "s": 265.42,
+   "e": 269.97,
+   "en": "but I can't have sweet potato, mashed potatoes with marshmallows on top every day of the year,",
+   "ko": "그런데 마시멜로를 올린 고구마 매시는 1년 내내 먹을 수 있는 게 아니라서"
   },
   {
-   "s": 286.04,
+   "s": 269.97,
+   "e": 271.71,
+   "en": "so I have to maximize my intake.",
+   "ko": "최대한 많이 먹어 둬야 해요."
+  },
+  {
+   "s": 271.71,
    "e": 289.04,
-   "en": "you",
-   "ko": "고마워요."
+   "en": "That is true. All right, thanks so much. All right, thank you.",
+   "ko": "맞는 말이에요. 좋아요, 정말 고마워요. 네, 고마워요."
   }
- ]
+ ],
+ "enFixed": true
 }

@@ -2,21 +2,6 @@
  "videoId": "je6UodDvXwA",
  "words": [
   {
-   "w": "accent",
-   "ipa": "/ˈæksent/",
-   "pos": "명사",
-   "ko": "억양, 사투리",
-   "ex": [
-    "Every state has its own accent.",
-    "주마다 억양이 달라요."
-   ],
-   "i": 5,
-   "a": "1e8e16adbfa0.m4a",
-   "xa": "244ba52db470.m4a",
-   "ab": "c984c86e3fca.m4a",
-   "xab": "0a86414ec8a2.m4a"
-  },
-  {
    "w": "go-to",
    "ipa": "/ˈɡoʊ tuː/",
    "pos": "형용사",
@@ -25,90 +10,11 @@
     "Mall of America is the go-to mall.",
     "몰 오브 아메리카가 단골 쇼핑몰이에요."
    ],
-   "i": 7,
+   "i": 8,
    "a": "edf7a3cbbf62.m4a",
    "xa": "fdf11abbfa49.m4a",
    "ab": "613b58127b1f.m4a",
    "xab": "d472fb4e0315.m4a"
-  },
-  {
-   "w": "don't you know",
-   "ipa": "/doʊnt jə noʊ/",
-   "pos": "표현",
-   "ko": "(미네소타식 말버릇) 그렇잖아",
-   "ex": [
-    "I like to play a little hockey, don't you know.",
-    "하키 좀 하는 거 좋아해, 그렇잖아."
-   ],
-   "find": "don't you know",
-   "i": 12,
-   "a": "682b2a6da2a3.m4a",
-   "xa": "9aa0f4b5e754.m4a",
-   "ab": "eb429ce8e550.m4a",
-   "xab": "343c0b6bb7bd.m4a"
-  },
-  {
-   "w": "hiking trail",
-   "ipa": "/ˈhaɪkɪŋ treɪl/",
-   "pos": "명사",
-   "ko": "하이킹 코스",
-   "ex": [
-    "There are a lot of hiking trails in the area.",
-    "이 지역엔 하이킹 코스가 많아요."
-   ],
-   "find": "hiking trails?",
-   "i": 13,
-   "a": "081c3e1dbfde.m4a",
-   "xa": "dbe514545e9b.m4a",
-   "ab": "925835f720c0.m4a",
-   "xab": "fd67cfb3e02d.m4a"
-  },
-  {
-   "w": "canoe",
-   "ipa": "/kəˈnuː/",
-   "pos": "동사",
-   "ko": "카누를 타다",
-   "ex": [
-    "We're going to go canoeing.",
-    "카누 타러 갈 거예요."
-   ],
-   "find": "canoeing",
-   "i": 18,
-   "a": "1a5c38482137.m4a",
-   "xa": "dbb918baa153.m4a",
-   "ab": "def4609717d4.m4a",
-   "xab": "d950eba88097.m4a"
-  },
-  {
-   "w": "pop",
-   "ipa": "/pɑːp/",
-   "pos": "명사",
-   "ko": "(중서부) 탄산음료",
-   "ex": [
-    "Pop open a pop and watch the game.",
-    "탄산음료 하나 따서 경기 봐요."
-   ],
-   "i": 21,
-   "a": "a08f976c1f3e.m4a",
-   "xa": "c5373d0646e1.m4a",
-   "ab": "19934ef2fa5a.m4a",
-   "xab": "96102ac1405c.m4a"
-  },
-  {
-   "w": "thanks for tuning in",
-   "ipa": "/θæŋks fər ˈtuːnɪŋ ɪn/",
-   "pos": "표현",
-   "ko": "시청해 줘서 고마워요",
-   "ex": [
-    "That's it for today. Thanks for tuning in.",
-    "오늘은 여기까지예요. 봐 주셔서 고마워요."
-   ],
-   "find": "tuning in",
-   "i": 23,
-   "a": "7e5ba3b46024.m4a",
-   "xa": "f545a1191bee.m4a",
-   "ab": "fc0edefc0622.m4a",
-   "xab": "13251e82c25b.m4a"
   },
   {
    "w": "every once in a while",
@@ -123,7 +29,24 @@
    "a": "b68790a78ce3.m4a",
    "xa": "7fb9fb10b19f.m4a",
    "ab": "c4d1966c5d73.m4a",
-   "xab": "aa1c9bf1c3b3.m4a"
+   "xab": "aa1c9bf1c3b3.m4a",
+   "i": 16
+  },
+  {
+   "w": "hiking trail",
+   "ipa": "/ˈhaɪkɪŋ treɪl/",
+   "pos": "명사",
+   "ko": "하이킹 코스",
+   "ex": [
+    "There are a lot of hiking trails in the area.",
+    "이 지역엔 하이킹 코스가 많아요."
+   ],
+   "find": "hiking trails?",
+   "i": 19,
+   "a": "081c3e1dbfde.m4a",
+   "xa": "dbe514545e9b.m4a",
+   "ab": "925835f720c0.m4a",
+   "xab": "fd67cfb3e02d.m4a"
   },
   {
    "w": "you betcha",
@@ -138,7 +61,70 @@
    "a": "72c5f9b06f57.m4a",
    "xa": "05e57d0db6d1.m4a",
    "ab": "68d2ed592069.m4a",
-   "xab": "ffcdb4cf71b0.m4a"
+   "xab": "ffcdb4cf71b0.m4a",
+   "i": 26
+  },
+  {
+   "w": "canoe",
+   "ipa": "/kəˈnuː/",
+   "pos": "동사",
+   "ko": "카누를 타다",
+   "ex": [
+    "We're going to go canoeing.",
+    "카누 타러 갈 거예요."
+   ],
+   "find": "canoeing",
+   "i": 27,
+   "a": "1a5c38482137.m4a",
+   "xa": "dbb918baa153.m4a",
+   "ab": "def4609717d4.m4a",
+   "xab": "d950eba88097.m4a"
+  },
+  {
+   "w": "accent",
+   "ipa": "/ˈæksent/",
+   "pos": "명사",
+   "ko": "억양, 사투리",
+   "ex": [
+    "Every state has its own accent.",
+    "주마다 억양이 달라요."
+   ],
+   "i": 30,
+   "a": "1e8e16adbfa0.m4a",
+   "xa": "244ba52db470.m4a",
+   "ab": "c984c86e3fca.m4a",
+   "xab": "0a86414ec8a2.m4a"
+  },
+  {
+   "w": "don't you know",
+   "ipa": "/doʊnt jə noʊ/",
+   "pos": "표현",
+   "ko": "(미네소타식 말버릇) 그렇잖아",
+   "ex": [
+    "I like to play a little hockey, don't you know.",
+    "하키 좀 하는 거 좋아해, 그렇잖아."
+   ],
+   "find": "don't you know",
+   "i": 31,
+   "a": "682b2a6da2a3.m4a",
+   "xa": "9aa0f4b5e754.m4a",
+   "ab": "eb429ce8e550.m4a",
+   "xab": "343c0b6bb7bd.m4a"
+  },
+  {
+   "w": "pop",
+   "ipa": "/pɑːp/",
+   "pos": "명사",
+   "ko": "(중서부) 탄산음료",
+   "ex": [
+    "Pop open a pop and watch the game.",
+    "탄산음료 하나 따서 경기 봐요."
+   ],
+   "i": 32,
+   "a": "a08f976c1f3e.m4a",
+   "xa": "c5373d0646e1.m4a",
+   "ab": "19934ef2fa5a.m4a",
+   "xab": "96102ac1405c.m4a"
   },
   {
    "w": "Have a good one.",
@@ -153,7 +139,24 @@
    "a": "d47090ad2b87.m4a",
    "xa": "8102560af8a5.m4a",
    "ab": "713874bb3a44.m4a",
-   "xab": "ec956f681e3e.m4a"
+   "xab": "ec956f681e3e.m4a",
+   "i": 35
+  },
+  {
+   "w": "thanks for tuning in",
+   "ipa": "/θæŋks fər ˈtuːnɪŋ ɪn/",
+   "pos": "표현",
+   "ko": "시청해 줘서 고마워요",
+   "ex": [
+    "That's it for today. Thanks for tuning in.",
+    "오늘은 여기까지예요. 봐 주셔서 고마워요."
+   ],
+   "find": "tuning in",
+   "i": 36,
+   "a": "7e5ba3b46024.m4a",
+   "xa": "f545a1191bee.m4a",
+   "ab": "fc0edefc0622.m4a",
+   "xab": "13251e82c25b.m4a"
   }
  ]
 }

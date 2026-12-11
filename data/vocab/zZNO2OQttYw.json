@@ -2,6 +2,22 @@
  "videoId": "zZNO2OQttYw",
  "words": [
   {
+   "w": "behind the scenes",
+   "ipa": "/bɪˈhaɪnd ðə siːnz/",
+   "pos": "숙어",
+   "ko": "무대 뒤의, 비하인드",
+   "ex": [
+    "I helped with some behind-the-scenes footage.",
+    "비하인드 영상을 좀 도왔어요."
+   ],
+   "find": "behind[- ]the[- ]scenes",
+   "a": "678888f4529d.m4a",
+   "xa": "3f44e4727e85.m4a",
+   "ab": "0991da40ebd8.m4a",
+   "xab": "1b83835056c6.m4a",
+   "i": 3
+  },
+  {
    "w": "the meaning of life",
    "ipa": "/ðə ˈmiːnɪŋ əv laɪf/",
    "pos": "숙어",
@@ -11,27 +27,11 @@
     "삶의 의미가 뭐예요?"
    ],
    "find": "meaning of life",
-   "i": 0,
+   "i": 5,
    "a": "0c82a2453f45.m4a",
    "xa": "50bcd3b81348.m4a",
    "ab": "e52f5da40117.m4a",
    "xab": "745699aca3e1.m4a"
-  },
-  {
-   "w": "behind the scenes",
-   "ipa": "/bɪˈhaɪnd ðə siːnz/",
-   "pos": "숙어",
-   "ko": "무대 뒤의, 비하인드",
-   "ex": [
-    "I helped with some behind-the-scenes footage.",
-    "비하인드 영상을 좀 도왔어요."
-   ],
-   "find": "behind the scenes",
-   "i": 1,
-   "a": "678888f4529d.m4a",
-   "xa": "3f44e4727e85.m4a",
-   "ab": "0991da40ebd8.m4a",
-   "xab": "1b83835056c6.m4a"
   },
   {
    "w": "soften",
@@ -42,7 +42,7 @@
     "I'm gonna soften the question a little.",
     "질문을 좀 부드럽게 할게요."
    ],
-   "i": 2,
+   "i": 5,
    "a": "38120ddb9dde.m4a",
    "xa": "1ee91db6a8fe.m4a",
    "ab": "620d8b9f190f.m4a",
@@ -58,7 +58,7 @@
     "우리 현장 학습 중이에요."
    ],
    "find": "field trip",
-   "i": 14,
+   "i": 16,
    "a": "dd4045d9d722.m4a",
    "xa": "91c41347e46b.m4a",
    "ab": "6c604b3a06ec.m4a",
@@ -74,7 +74,7 @@
     "행복하게 해 주는 사람들로 주변을 채우세요."
    ],
    "find": "surround yourself with",
-   "i": 28,
+   "i": 31,
    "a": "ae08aec15cd6.m4a",
    "xa": "c0f1bf2afa7a.m4a",
    "ab": "9e7c6081a207.m4a",
@@ -90,7 +90,7 @@
     "그냥 좋은 기운이요."
    ],
    "find": "good vibes",
-   "i": 28,
+   "i": 32,
    "a": "7d8f0317e120.m4a",
    "xa": "c8e53b4453ef.m4a",
    "ab": "6e13462981f1.m4a",
@@ -106,7 +106,7 @@
     "잘 모르겠을 땐 웃으세요!"
    ],
    "find": "when in doubt",
-   "i": 28,
+   "i": 32,
    "a": "9774f970c0fb.m4a",
    "xa": "fa94d3a9408e.m4a",
    "ab": "14006ddd3a45.m4a",
@@ -122,7 +122,7 @@
     "삶은 자기 성장이에요."
    ],
    "find": "self growth",
-   "i": 30,
+   "i": 34,
    "a": "0b465ee7acc8.m4a",
    "xa": "2a06351606f5.m4a",
    "ab": "09d7490aebb8.m4a",
@@ -137,7 +137,7 @@
     "Make genuine connections with others.",
     "다른 사람들과 진정한 관계를 맺으세요."
    ],
-   "i": 32,
+   "i": 36,
    "a": "cfcf41ff6ad0.m4a",
    "xa": "14e759f24ce8.m4a",
    "ab": "2988a992c942.m4a",
@@ -153,7 +153,7 @@
     "아마 후자일 거예요."
    ],
    "find": "latter",
-   "i": 40,
+   "i": 45,
    "a": "d78f80a52a1d.m4a",
    "xa": "430473b55fde.m4a",
    "ab": "c18318ccb755.m4a",
@@ -168,7 +168,7 @@
     "As you get older you evolve as an individual.",
     "나이가 들면서 사람으로서 발전해요."
    ],
-   "i": 41,
+   "i": 47,
    "a": "76a1ed1c8941.m4a",
    "xa": "f872ca1c8466.m4a",
    "ab": "3b35b0f95aba.m4a",
@@ -183,7 +183,7 @@
     "Life doesn't always unfold as you'd like.",
     "삶은 늘 원하는 대로 펼쳐지지 않아요."
    ],
-   "i": 49,
+   "i": 56,
    "a": "4e609641d882.m4a",
    "xa": "9444c52a12d4.m4a",
    "ab": "52edddf8ce77.m4a",

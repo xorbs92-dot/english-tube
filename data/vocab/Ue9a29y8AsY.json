@@ -11,7 +11,7 @@
     "의문사를 몇 개 줄 거예요."
    ],
    "find": "question words?",
-   "i": 0,
+   "i": 2,
    "a": "dac4842860de.m4a",
    "xa": "b1e97b38ea38.m4a",
    "ab": "fe6ad28f23a1.m4a",
@@ -27,7 +27,7 @@
     "어떤 질문을 떠올리는지 봐요."
    ],
    "find": "come up with",
-   "i": 0,
+   "i": 2,
    "a": "b8e8c4199862.m4a",
    "xa": "92a9e6463b10.m4a",
    "ab": "52f3ea240f7e.m4a",
@@ -43,7 +43,7 @@
     "우버를 탈까, 택시를 탈까?"
    ],
    "find": "should I",
-   "i": 4,
+   "i": 13,
    "a": "1012964a36ce.m4a",
    "xa": "04256c2a0d6c.m4a",
    "ab": "23fab0957e88.m4a",
@@ -59,7 +59,7 @@
     "설탕 좀 건네줄래요?"
    ],
    "find": "could you pass me",
-   "i": 7,
+   "i": 16,
    "a": "dd96684f60a1.m4a",
    "xa": "c0434d44e737.m4a",
    "ab": "7c215fed4e4e.m4a",
@@ -75,7 +75,7 @@
     "차 한잔하실래요?"
    ],
    "find": "would you like",
-   "i": 11,
+   "i": 21,
    "a": "1a7e4dd723da.m4a",
    "xa": "b7a046ea349e.m4a",
    "ab": "ce56770ec061.m4a",
@@ -91,7 +91,7 @@
     "안 드시는 음식 있어요?"
    ],
    "find": "is there anything",
-   "i": 14,
+   "i": 25,
    "a": "a5a1e3e340e0.m4a",
    "xa": "bfaad77a55b2.m4a",
    "ab": "03aa3e42f6e1.m4a",
@@ -107,7 +107,7 @@
     "이따 시간 돼? 커피 마시자."
    ],
    "find": "will you be free later",
-   "i": 20,
+   "i": 29,
    "a": "e5da7ed53531.m4a",
    "xa": "c1b06abf552a.m4a",
    "ab": "076caa651b2b.m4a",
@@ -123,7 +123,7 @@
     "이건 언제 지어졌어요?"
    ],
    "find": "constructed",
-   "i": 22,
+   "i": 32,
    "a": "0ce07f02e175.m4a",
    "xa": "2b7f589bdaa4.m4a",
    "ab": "662f0addef8b.m4a",
@@ -138,7 +138,7 @@
     "Many people got stumped.",
     "많은 사람이 말문이 막혔어요."
    ],
-   "i": 28,
+   "i": 40,
    "a": "2a0096d38444.m4a",
    "xa": "051aa9446650.m4a",
    "ab": "c818c97da281.m4a",
@@ -154,7 +154,7 @@
     "갑자기 질문받으면 어려워요."
    ],
    "find": "put on the spot",
-   "i": 28,
+   "i": 42,
    "a": "9fa6d512993f.m4a",
    "xa": "386be5539b11.m4a",
    "ab": "15c43fda1c4f.m4a",

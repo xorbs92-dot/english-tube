@@ -26,7 +26,7 @@
     "If you and I can live comfortably just like them.",
     "우리도 그들처럼 넉넉하게 살 수 있는지요."
    ],
-   "i": 1,
+   "i": 2,
    "a": "a7e0f003c959.m4a",
    "xa": "d9cb88f4222d.m4a",
    "ab": "f835d9d0c412.m4a",
@@ -42,7 +42,7 @@
     "컴퓨터 공학을 전공했어요."
    ],
    "find": "majored in",
-   "i": 4,
+   "i": 8,
    "a": "24a1cc4ec38b.m4a",
    "xa": "dc6f1cf33115.m4a",
    "ab": "a0d403be4d43.m4a",
@@ -57,7 +57,7 @@
     "I grew up very frugal.",
     "저는 아주 검소하게 자랐어요."
    ],
-   "i": 7,
+   "i": 16,
    "a": "655d6ea0dfe9.m4a",
    "xa": "27886051d7fb.m4a",
    "ab": "1df9b5a8bd7f.m4a",
@@ -73,7 +73,7 @@
     "4만 달러 정도로도 충분히 살 수 있어요."
    ],
    "find": "get by",
-   "i": 9,
+   "i": 19,
    "a": "c8982ef29a16.m4a",
    "xa": "754a8b976c88.m4a",
    "ab": "b526d8b0ebf9.m4a",
@@ -89,7 +89,7 @@
     "뉴욕에서는 맞벌이가 필요해요."
    ],
    "find": "double income",
-   "i": 12,
+   "i": 27,
    "a": "9a8d3841e9d2.m4a",
    "xa": "04dcd3aa3a1d.m4a",
    "ab": "8f6301bc5a42.m4a",
@@ -105,7 +105,7 @@
     "찬사만 바라고 한다면 불행해질 수밖에 없어요."
    ],
    "find": "accolades?",
-   "i": 17,
+   "i": 36,
    "a": "cb197243a3ce.m4a",
    "xa": "3b66195a4ae1.m4a",
    "ab": "4667757ccec5.m4a",
@@ -121,7 +121,7 @@
     "그러면 틀림없이 불행해져요."
    ],
    "find": "bound to",
-   "i": 17,
+   "i": 36,
    "a": "3474703b83ac.m4a",
    "xa": "a827b780936a.m4a",
    "ab": "7f4db62a5919.m4a",
@@ -137,7 +137,7 @@
     "대략적인 수치를 알려 줄 수 있어요?"
    ],
    "find": "ballpark|ballp\\b",
-   "i": 29,
+   "i": 60,
    "a": "8dcb34488f71.m4a",
    "xa": "c13075741094.m4a",
    "ab": "f4bc2eee79a4.m4a",
@@ -152,7 +152,7 @@
     "My dad is an immigrant from England.",
     "우리 아빠는 영국에서 온 이민자예요."
    ],
-   "i": 38,
+   "i": 83,
    "a": "f78cf8cd96c7.m4a",
    "xa": "f3bf6feca69f.m4a",
    "ab": "2dacd5364191.m4a",
@@ -167,7 +167,7 @@
     "What you do is work on commission.",
     "커미션을 받고 일하는 거예요."
    ],
-   "i": 47,
+   "i": 102,
    "a": "96a04b391644.m4a",
    "xa": "032a011534a6.m4a",
    "ab": "53f7632acd33.m4a",
@@ -183,7 +183,7 @@
     "여기저기서 임시직을 해야 할 수도 있어요."
    ],
    "find": "odd jobs?",
-   "i": 51,
+   "i": 111,
    "a": "2e902cfc9924.m4a",
    "xa": "d5809ac6017d.m4a",
    "ab": "3fb7fbd5c87c.m4a",
@@ -198,7 +198,7 @@
     "Know that it's going to be very cumbersome.",
     "아주 번거롭고 힘들 거라는 걸 알아 두세요."
    ],
-   "i": 51,
+   "i": 112,
    "a": "d21ab30f2c0b.m4a",
    "xa": "137b7706191d.m4a",
    "ab": "3f818d543562.m4a",
@@ -214,7 +214,7 @@
     "저는 좀 세상과 떨어져 살아요."
    ],
    "find": "off the grid",
-   "i": 59,
+   "i": 130,
    "a": "bebe132a410e.m4a",
    "xa": "8fc2dfc7b9a9.m4a",
    "ab": "ef71b0c36f5a.m4a",

@@ -7,363 +7,742 @@
  "sentences": [
   {
    "s": 0.04,
-   "e": 8.84,
-   "en": "how many Versace pieces do you have every single bag of Versace every single shoe so what did you get first first how much was it 4,000 4,000 excuse me all",
-   "ko": "베르사체 제품 몇 개나 있어요? 베르사체 가방은 전부, 신발도 전부요. 그럼 오늘 뭐 샀어요? 반지요. 얼마였어요? 4천이요. 4천이요? 실례지만"
+   "e": 3.72,
+   "en": "How many Versace pieces do you have? Every single bag of Versace, every single shoe.",
+   "ko": "베르사체 제품 몇 개나 있어요? 베르사체 가방은 하나도 빠짐없이, 신발도 전부요."
   },
   {
-   "s": 8.84,
+   "s": 3.72,
+   "e": 9.02,
+   "en": "So what did you get? Furs. How much was it? 4,000. 4,000? Excuse me. All right.",
+   "ko": "뭐 샀어요? 모피요. 얼마였어요? 4천 달러요. 4천 달러요? 실례했어요. 그렇군요."
+  },
+  {
+   "s": 9.2,
+   "e": 12.69,
+   "en": "What's the most money you ever spent on one piece? One... 10,000.",
+   "ko": "한 제품에 쓴 돈 중 가장 큰 게 얼마예요? 하나에... 1만 달러요."
+  },
+  {
+   "s": 12.69,
    "e": 15.4,
-   "en": "right my what's the most money you ever spent on One Piece One 10,000 my parents pay me everything",
-   "ko": "좋아요. 한 아이템에 가장 많이 쓴 돈은 얼마예요? 1만 달러요. 부모님이 다 내 줘요."
+   "en": "My parents pay me everything.",
+   "ko": "부모님이 다 내 주세요."
   },
   {
    "s": 15.4,
-   "e": 24.32,
-   "en": "I spent $11,000 on a Dior jacket a 11k I know it's horrible but oh my God today we're in the heart of New York City Manhattan and we're going to be",
-   "ko": "디올 재킷에 1만 1천 달러 썼어요. 1만 1천이요? 끔찍한 거 알아요. 그런데 세상에. 오늘 우리는 뉴욕의 심장, 맨해튼에 와 있어요. 이제"
+   "e": 21.31,
+   "en": "I spent $11,000 on a Dior jacket. 11K? I know, it's horrible, but... Oh my God.",
+   "ko": "디올 재킷에 1만 1천 달러를 썼어요. 1만 1천 달러요? 알아요, 끔찍하죠. 그래도... 세상에."
   },
   {
-   "s": 24.32,
-   "e": 32.68,
-   "en": "going up to luxury store buyers all the way from Gucci Louis Vuitton Rolex and we're going to be trying to see what they do for a living how much money they make and how you and I can get rich just",
-   "ko": "구찌, 루이비통, 롤렉스까지 명품 매장 손님들에게 다가가서 무슨 일을 하는지, 얼마를 버는지, 그리고 우리도 어떻게 그들처럼 부자가 될 수 있는지"
+   "s": 21.31,
+   "e": 23.49,
+   "en": "Today we're in the heart of New York City, Manhattan,",
+   "ko": "오늘은 뉴욕의 심장, 맨해튼에 와 있어요."
   },
   {
-   "s": 32.68,
-   "e": 41.52,
-   "en": "like them let's go we se you walk into Rolex so what do you do for a living I'm in a construction business do you own your own construction company yes what's like the range someone can make doing",
-   "ko": "알아볼 거예요. 가 봐요. 롤렉스 들어가시는 걸 봤어요. 무슨 일 하세요? 건설업을 해요. 건설 회사를 직접 운영해요? 네. 그 일을 하면 보통"
+   "s": 23.49,
+   "e": 27.91,
+   "en": "and we're going to be going up to luxury store buyers, all the way from Gucci, Louis Vuitton, Rolex,",
+   "ko": "구찌, 루이비통, 롤렉스까지 명품 매장에서 쇼핑하는 사람들에게 다가가서"
   },
   {
-   "s": 41.52,
-   "e": 49.68,
-   "en": "what you do half a million half a million do you think buying designer Brands like Rolex or like Louis Vuitton do you think that's worth the money uh if you like it I don't know what's the",
-   "ko": "얼마나 벌 수 있어요? 50만이요. 50만이요? 롤렉스나 루이비통 같은 명품을 사는 게 그만한 가치가 있다고 생각해요? 어, 좋아하면요. 모르겠어요. 지금까지 산 것 중"
+   "s": 27.91,
+   "e": 33.66,
+   "en": "and we're going to be trying to see what they do for a living, how much money they make, and how you and I can get rich just like them. Let's go!",
+   "ko": "무슨 일을 하는지, 얼마나 버는지, 우리도 어떻게 그들처럼 부자가 될 수 있는지 알아볼 거예요. 가 봐요!"
   },
   {
-   "s": 49.68,
-   "e": 57.16,
-   "en": "most expensive thing you've ever bought I don't even remember don't even remember you don't even know yeah like 10K 5K or more more you just see you",
-   "ko": "가장 비싼 건 뭐예요? 기억도 안 나요. 기억도 안 나요? 모르세요? 네. 1만? 5천? 아니면 더요? 더요. 방금"
+   "s": 33.66,
+   "e": 37.77,
+   "en": "We saw you walk into Rolex. So what do you do for a living? I'm in the construction business.",
+   "ko": "롤렉스에 들어가시는 걸 봤어요. 무슨 일 하세요? 건설업을 해요."
   },
   {
-   "s": 57.16,
-   "e": 65.16,
-   "en": "come out of Louis V store so what did you buy I bought a canvas deack how much is it 3,500 damn 3.5 so what do you do for a",
-   "ko": "루이비통 매장에서 나오시는 걸 봤어요. 뭐 샀어요? 캔버스 백팩을 샀어요. 얼마예요? 3,500이요. 와, 3,500이요. 무슨"
+   "s": 37.77,
+   "e": 39.87,
+   "en": "Do you own your own construction company? Yes.",
+   "ko": "건설 회사를 직접 운영하세요? 네."
   },
   {
-   "s": 65.16,
-   "e": 73.88,
-   "en": "living I'm a piano teacher so how much can you make doing I guess being a piano teacher like you mean annually or monthly yeah monthly 8K 8K and what's",
-   "ko": "일 하세요? 피아노 선생님이에요. 피아노 선생님으로 얼마나 벌 수 있어요? 1년이요, 한 달이요? 네, 한 달이요. 8천이요. 8천이요? 그럼"
+   "s": 39.87,
+   "e": 43.67,
+   "en": "What's, like, the range someone can make doing what you do? Half a million. Half a million.",
+   "ko": "그 일을 하면 대략 얼마나 벌어요? 50만 달러요. 50만 달러요."
   },
   {
-   "s": 73.88,
-   "e": 82.16,
-   "en": "the most money you spent on like a designer item was this the most could be the most 3.5k y okay stop repeating the price",
-   "ko": "명품에 가장 많이 쓴 돈은요? 이게 제일 많은 거예요? 제일 많을 수도요. 3,500이요. 네, 그만 가격 얘기하세요."
+   "s": 43.67,
+   "e": 49.35,
+   "en": "Do you think buying designer brands, like Rolex or, like, Louis Vuitton, do you think that's worth the money? Uh, if you like it. I don't know.",
+   "ko": "롤렉스나 루이비통 같은 명품을 사는 게 그만한 가치가 있다고 생각해요? 음, 좋아하면요. 모르겠어요."
   },
   {
-   "s": 82.16,
-   "e": 91.16,
-   "en": "she's like she's like regretting I'm a surgical assistant it starts off probably at 50 and can go into 75 I was",
-   "ko": "후회하는 것 같네요. 저는 수술 보조사예요. 시작은 아마 5만 정도고 7만 5천까지 갈 수 있어요. 저는"
+   "s": 49.35,
+   "e": 52.05,
+   "en": "What's the most expensive thing you've ever bought? I don't even remember.",
+   "ko": "지금까지 산 것 중 가장 비싼 게 뭐예요? 기억도 안 나요."
   },
   {
-   "s": 91.16,
-   "e": 98.12,
-   "en": "a surgical technologist and then went back for a surgical assistant so how long did you go to school for it 1 year one year that's it so what did you get",
-   "ko": "수술 기사였다가 다시 공부해서 수술 보조사가 됐어요. 학교는 얼마나 다녔어요? 1년이요. 1년이요? 그게 다예요? 그럼 뭐 샀어요?"
+   "s": 52.05,
+   "e": 55.77,
+   "en": "Don't even remember? You don't even know? Yeah. Like 10K, 5K, or more? More.",
+   "ko": "기억도 안 나요? 모르세요? 네. 1만 달러, 5천 달러, 아니면 그 이상이요? 그 이상이요."
   },
   {
-   "s": 98.12,
-   "e": 106.68,
-   "en": "if you don't mind me asking first first how much was it 4,000 4,000 oh my God so do you think buying designer brands are worth the money I don't know it's a one",
-   "ko": "실례가 안 된다면요. 반지요. 얼마였어요? 4천이요. 4천이요? 세상에. 명품을 사는 게 그만한 가치가 있다고 생각해요? 모르겠어요. 저한텐 한 번뿐인"
+   "s": 55.77,
+   "e": 60.75,
+   "en": "You just came out of the Louis V store. So what did you buy? I bought a canvas backpack.",
+   "ko": "방금 루이비통 매장에서 나오셨는데, 뭐 샀어요? 캔버스 백팩을 샀어요."
   },
   {
-   "s": 106.68,
-   "e": 115.36,
-   "en": "time deal for me I write books I have a publisher and they give me money in advance what's the most amount of money you ever made from like one book I sold the movies for $25 million was never",
-   "ko": "일이에요. 저는 책을 써요. 출판사가 있고 선인세를 줘요. 책 한 권으로 가장 많이 번 돈은 얼마예요? 영화 판권을 2,500만 달러에 팔았어요. 영화로 만들어지진"
+   "s": 60.99,
+   "e": 63.48,
+   "en": "How much is it? 3,500. Damn. 3.5.",
+   "ko": "얼마예요? 3,500달러요. 와. 3,500달러."
   },
   {
-   "s": 115.36,
+   "s": 63.48,
+   "e": 66.33,
+   "en": "So what do you do for a living? I'm a piano teacher.",
+   "ko": "무슨 일 하세요? 피아노 선생님이에요."
+  },
+  {
+   "s": 66.33,
+   "e": 71.03,
+   "en": "So how much can you make doing, I guess, being a piano teacher? Like, you mean annually, or monthly?",
+   "ko": "피아노 선생님은 얼마나 벌 수 있어요? 1년에요, 아니면 한 달에요?"
+  },
+  {
+   "s": 71.03,
+   "e": 72.93,
+   "en": "Yeah, monthly. 8K. 8K.",
+   "ko": "네, 한 달에요. 8천 달러요. 8천 달러요."
+  },
+  {
+   "s": 72.93,
+   "e": 78.77,
+   "en": "And what's the most money you've spent on, like, a designer item? Was this the most? Could be the most. 3.5K.",
+   "ko": "명품에 쓴 돈 중 가장 큰 게 얼마예요? 이게 제일 비싼 거예요? 그럴 수도 있어요. 3,500달러요."
+  },
+  {
+   "s": 79.33,
+   "e": 83.79,
+   "en": "Okay, stop repeating the price. She's, like, she's, like, regretting.",
+   "ko": "좋아요, 가격 그만 반복해요. 이분 후회하는 것 같잖아요."
+  },
+  {
+   "s": 83.79,
+   "e": 90.22,
+   "en": "I'm a surgical assistant. It starts off probably at 50, and can go into 75.",
+   "ko": "저는 수술 보조사예요. 처음엔 5만 달러쯤에서 시작해서 7만 5천 달러까지 갈 수 있어요."
+  },
+  {
+   "s": 90.22,
+   "e": 94.46,
+   "en": "I was a surgical technologist, and then went back for a surgical assistant.",
+   "ko": "수술 기사로 일하다가 다시 공부해서 수술 보조사가 됐어요."
+  },
+  {
+   "s": 94.46,
+   "e": 97.34,
+   "en": "So how long did you go to school for it? One year. One year? That's it.",
+   "ko": "그걸 위해 학교를 얼마나 다녔어요? 1년이요. 1년이요? 그게 다예요."
+  },
+  {
+   "s": 97.34,
+   "e": 103.64,
+   "en": "So what did you get, if you don't mind me asking? Furs. How much was it? 4,000. 4,000? Oh my God.",
+   "ko": "실례지만 뭐 사셨어요? 모피요. 얼마였어요? 4천 달러요. 4천 달러요? 세상에."
+  },
+  {
+   "s": 103.64,
+   "e": 107.58,
+   "en": "So do you think buying designer brands are worth the money? I don't know. It's a one-time deal for me.",
+   "ko": "명품을 사는 게 그만한 가치가 있다고 생각해요? 모르겠어요. 저한텐 한 번뿐인 일이에요."
+  },
+  {
+   "s": 107.58,
+   "e": 110.51,
+   "en": "I write books. I have a publisher, and they give me money in advance.",
+   "ko": "저는 책을 써요. 출판사가 있어서 선인세를 받아요."
+  },
+  {
+   "s": 110.51,
+   "e": 113.1,
+   "en": "What's the most amount of money you ever made from, like, one book?",
+   "ko": "책 한 권으로 가장 많이 번 돈이 얼마예요?"
+  },
+  {
+   "s": 113.1,
+   "e": 117.56,
+   "en": "I sold the movie rights for $25 million. Never made it into a movie, but I was very rich at that time.",
+   "ko": "영화 판권을 2,500만 달러에 팔았어요. 영화로 만들어지진 않았지만, 그때는 정말 부자였어요."
+  },
+  {
+   "s": 117.56,
+   "e": 119.22,
+   "en": "What did you buy from Ralph... Ralph Lauren?",
+   "ko": "랄프... 랄프 로렌에서 뭐 샀어요?"
+  },
+  {
+   "s": 119.65,
    "e": 123.16,
-   "en": "made in a movie but I was very rich at that time what did you buy from Ralph Ralph Ren hi buy a lot of things I know him you know you know Ralph Len yeah",
-   "ko": "않았지만 그때 아주 부자였어요. 랄프 로렌에서 뭐 샀어요? 랄프 로렌이요? 이것저것 많이 사요. 그 사람 알아요. 랄프 로렌을 알아요? 네,"
+   "en": "I buy a lot of things. I know him. You know... You know Ralph Lauren? Yeah.",
+   "ko": "이것저것 많이 사요. 그 사람을 알아요. 랄프 로렌을 알아요? 네."
   },
   {
    "s": 123.16,
-   "e": 131.6,
-   "en": "he's a wonderful man I know his wife his children I buy some jackets and ties how much do you usually spend on them $200 for $500 I work in real estate you can",
-   "ko": "아주 멋진 사람이에요. 그 아내랑 아이들도 알아요. 재킷이랑 넥타이를 좀 사요. 보통 얼마나 써요? 200에서 500달러요. 저는 부동산 일을 해요. 부동산으로"
+   "e": 125.32,
+   "en": "He's a wonderful man. I know his wife, his children.",
+   "ko": "정말 멋진 사람이에요. 그분 아내도, 자녀들도 알아요."
   },
   {
-   "s": 131.6,
-   "e": 139.44,
-   "en": "make a lot of money in real estate 200 to 500,000 up to a million I don't know go to six figures easy so if I wanted to get into your position to do what you",
-   "ko": "돈을 많이 벌 수 있어요. 20만에서 50만, 100만까지도요. 모르겠어요, 10만 달러는 쉽게 넘어요. 제가 당신 같은 위치에 가서 당신 같은 일을"
+   "s": 125.32,
+   "e": 129.95,
+   "en": "I buy some jackets and ties. How much do you usually spend on them? $200, $500.",
+   "ko": "재킷이랑 넥타이를 좀 사요. 보통 얼마나 써요? 200달러, 500달러요."
   },
   {
-   "s": 139.44,
-   "e": 146.28,
-   "en": "would do what's some advice you would give to me finish school go to school always be determined don't take no for an answer so what' you buy I bought a",
-   "ko": "하고 싶다면 어떤 조언을 하겠어요? 학교를 끝마치세요. 학교에 가세요. 항상 굳은 의지를 갖고, 거절을 받아들이지 마세요. 뭐 샀어요?"
+   "s": 129.95,
+   "e": 134.99,
+   "en": "I work in real estate. You can make a lot of money in real estate. 200 to 500,000, up to a million.",
+   "ko": "저는 부동산 일을 해요. 부동산으로 돈을 많이 벌 수 있어요. 20만에서 50만, 100만 달러까지요."
   },
   {
-   "s": 146.28,
-   "e": 154.52,
-   "en": "bag a cool bag for the fall okay so how much was it ,000 damn 7,000 I was going to ask you what what's like the most amount of money you ever spend on like a",
-   "ko": "가방이요. 가을용 멋진 가방이요. 얼마였어요? 7천이요. 와, 7천이요. 명품에 가장 많이 쓴 돈이 얼마냐고 물어보려고 했는데"
+   "s": 134.99,
+   "e": 137.0,
+   "en": "I don't know. Go to six figures, easy.",
+   "ko": "모르겠어요. 10만 달러는 쉽게 넘어요."
   },
   {
-   "s": 154.52,
-   "e": 162.8,
-   "en": "designer brand but is this it no more 16 what do you guys do for a living a fashion student yeah me too so how do",
-   "ko": "이게 그거예요? 아뇨, 더 많아요. 1만 6천이요. 두 분은 무슨 일 하세요? 패션 전공 학생이에요. 네, 저도요. 그럼"
+   "s": 137.0,
+   "e": 141.68,
+   "en": "So if I wanted to get into your position, to do what you would do, what's some advice you would give to me?",
+   "ko": "제가 당신 같은 위치에 오르려면 어떤 조언을 해 주겠어요?"
   },
   {
-   "s": 162.8,
-   "e": 171.52,
-   "en": "you guys buy this stuff like where do you get the money like do you guys work or parents money parents okay so what did you guys buy I got a swimsuit and a",
-   "ko": "이런 걸 어떻게 사요? 돈은 어디서 나요? 일해요, 아니면 부모님 돈이에요? 부모님이요. 그렇군요. 뭐 샀어요? 저는 수영복이랑"
+   "s": 141.68,
+   "e": 144.85,
+   "en": "Finish school. Go to school. Always be determined. Don't take no for an answer.",
+   "ko": "학교를 마치세요. 학교에 가세요. 늘 결단력을 가지세요. 거절을 받아들이지 마세요."
   },
   {
-   "s": 171.52,
-   "e": 179.84,
-   "en": "ring so how much was it how much was the bathing suit and the ring 600 600 for everything yeah you got the this balenci what are what are these",
-   "ko": "반지요. 얼마였어요? 수영복이랑 반지 합쳐서요? 600이요. 전부 600이요? 네. 이건 발렌시아가... 이건 뭐예요?"
+   "s": 144.85,
+   "e": 148.55,
+   "en": "So what'd you buy? I bought a bag. A cool bag for the fall. Okay.",
+   "ko": "뭐 샀어요? 가방이요. 가을에 들 멋진 가방이요. 그렇군요."
   },
   {
-   "s": 179.84,
-   "e": 185.64,
-   "en": "Dior Dior okay what's the most money you ever spent on one piece maybe 1",
-   "ko": "디올이요. 디올이요? 좋아요. 한 아이템에 가장 많이 쓴 돈은 얼마예요? 아마 1"
+   "s": 148.55,
+   "e": 150.96,
+   "en": "So how much was it? 7,000. Damn. 7,000.",
+   "ko": "얼마였어요? 7천 달러요. 와. 7천 달러요."
   },
   {
-   "s": 185.64,
-   "e": 192.6,
-   "en": "0000 10,000 uh yeah like on coat I think it's from dor it's like the fur fur coat",
-   "ko": "만 달러요. 1만 달러요? 어, 네, 코트에요. 디올이었던 것 같아요. 모피 코트요."
+   "s": 150.96,
+   "e": 158.64,
+   "en": "I was going to ask you what, what's, like, the most amount of money you ever spent on, like, a designer brand, but is this it? No. More. 16.",
+   "ko": "명품에 쓴 돈 중 가장 큰 게 얼마인지 물어보려 했는데, 이게 제일 비싼 거예요? 아뇨. 더 있어요. 1만 6천 달러요."
   },
   {
-   "s": 192.6,
+   "s": 158.64,
+   "e": 162.0,
+   "en": "What do you guys do for a living? A fashion student. Yeah, me too.",
+   "ko": "두 분은 무슨 일 하세요? 패션 전공 학생이에요. 네, 저도요."
+  },
+  {
+   "s": 162.0,
+   "e": 167.01,
+   "en": "So how do you guys buy this stuff? Like, where do you get the money? Like, do you guys work, or parents' money? Parents. Okay.",
+   "ko": "그럼 이런 걸 어떻게 사요? 돈은 어디서 나요? 일해요, 아니면 부모님 돈이에요? 부모님이요. 그렇군요."
+  },
+  {
+   "s": 167.01,
+   "e": 171.68,
+   "en": "So what did you guys buy? I got a swimsuit and a ring.",
+   "ko": "뭐 샀어요? 수영복이랑 반지요."
+  },
+  {
+   "s": 171.68,
+   "e": 176.8,
+   "en": "So how much was it? How much was the bathing suit and the ring? 600. 600 for everything? Yeah.",
+   "ko": "얼마였어요? 수영복이랑 반지 합쳐서 얼마예요? 600달러요. 다 합쳐서 600달러요? 네."
+  },
+  {
+   "s": 176.8,
+   "e": 180.68,
+   "en": "You got the... this Balenciaga? What are, what are these? Dior. Dior. Okay.",
+   "ko": "그거... 발렌시아가예요? 이건 뭐예요? 디올이요. 디올이요. 그렇군요."
+  },
+  {
+   "s": 180.68,
+   "e": 186.57,
+   "en": "What's the most money you ever spent on one piece? Maybe 10,000. 10,000?",
+   "ko": "한 제품에 쓴 돈 중 가장 큰 게 얼마예요? 아마 1만 달러요. 1만 달러요?"
+  },
+  {
+   "s": 186.57,
+   "e": 194.04,
+   "en": "Uh, yeah, like on a coat. I think it's from Dior. It's, like, a fur. Fur coat for 10 grand? Uh, around.",
+   "ko": "음, 네, 코트에요. 디올 거였던 것 같아요. 모피요. 모피 코트에 1만 달러요? 음, 대략요."
+  },
+  {
+   "s": 194.33,
    "e": 199.48,
-   "en": "for 10 grand uh around what' you buy you you buy something from the real wheel a mil dress a dress how much was it $200",
-   "ko": "모피 코트에 1만 달러요? 어, 대략요. 뭐 샀어요? 미우미우에서 뭐 샀어요? 원피스요. 얼마였어요? 200달러요."
+   "en": "What'd you buy? You, you buy something from the... Miu Miu? A dress. A dress. How much was it? $200.",
+   "ko": "뭐 샀어요? 거기서... 미우미우에서 샀어요? 원피스요. 원피스요. 얼마였어요? 200달러요."
   },
   {
    "s": 199.48,
-   "e": 207.48,
-   "en": "my parents pay me everything they pay you every day yeah so that's your job yeah that's my job yo let me know how a student got more money than me a lot of",
-   "ko": "부모님이 다 내 줘요. 매일 내 줘요? 네. 그럼 그게 당신 직업이네요? 네, 그게 제 직업이에요. 와, 학생이 어떻게 나보다 돈이 많아요? 이"
+   "e": 204.63,
+   "en": "My parents pay me everything. They pay you everything? Yeah. So that's your job? Yeah, that's my job.",
+   "ko": "부모님이 다 내 주세요. 전부 다요? 네. 그럼 그게 당신 일이에요? 네, 그게 제 일이에요."
   },
   {
-   "s": 207.48,
-   "e": 215.92,
-   "en": "these students get that parent money and just be balling out here we don't got nothing like that we over here trying to make the money asking the people how they make the money yo look at this car this look this is who we should be",
-   "ko": "학생들 중 많은 수가 부모님 돈을 받아서 여기서 펑펑 써요. 우리는 그런 거 없어요. 우리는 사람들이 어떻게 돈을 버는지 물으면서 돈을 벌려고 하고 있어요. 와, 이 차 좀 보세요. 바로 이런 분한테"
+   "s": 204.63,
+   "e": 206.95,
+   "en": "Yo, let me know how a student got more money than me.",
+   "ko": "학생이 어떻게 저보다 돈이 많은지 좀 알려 주세요."
   },
   {
-   "s": 215.92,
-   "e": 221.88,
-   "en": "asking right here excuse me can I ask you what you okay uh I got the skates so how much you spend on this what was",
-   "ko": "물어봐야 해요. 실례지만 혹시... 좋아요. 어, 스케이트를 샀어요. 이거에 얼마 썼어요? 이거"
+   "s": 206.95,
+   "e": 209.56,
+   "en": "A lot of these students get that parent money and just be balling out here.",
+   "ko": "이 학생들 중 많은 수가 부모님 돈으로 여기서 펑펑 쓰고 있어요."
   },
   {
-   "s": 221.88,
-   "e": 229.16,
-   "en": "these 1548 1,500 ooh okay and what do you do I'm a truck driver so what's like the salary that someone can make doing",
-   "ko": "1,548이요. 1,500이요? 오, 좋아요. 무슨 일 하세요? 트럭 운전사예요. 그 일을 하면 연봉이"
+   "s": 209.56,
+   "e": 213.23,
+   "en": "We don't got nothing like that. We over here trying to make the money, asking the people how they make the money.",
+   "ko": "우린 그런 거 없어요. 우린 사람들한테 어떻게 돈 버는지 물어보면서 돈을 벌려고 애쓰고 있죠."
   },
   {
-   "s": 229.16,
-   "e": 237.56,
-   "en": "that uh 110 100K six figures yeah don't get my slippers in the video man why you I'm elevator mechanic a mechanic",
-   "ko": "얼마나 돼요? 어, 11만, 10만이요. 10만 달러 이상이요? 네. 제 슬리퍼는 영상에 찍지 마세요. 왜요? 저는 엘리베이터 정비사예요. 정비사요?"
+   "s": 213.23,
+   "e": 216.76,
+   "en": "Yo, look at this car. Look, this is who we should be asking right here.",
+   "ko": "이 차 좀 보세요. 바로 이런 사람한테 물어봐야 해요."
   },
   {
-   "s": 237.56,
-   "e": 245.8,
-   "en": "elevator mechanic so what's like the salary that you someone can make doing that they want year 300K oh my God so you're living the rich life so what you get from Louis V you want to see yeah I",
-   "ko": "엘리베이터 정비사요. 그 일을 하면 연봉이 얼마나 돼요? 원하면 1년에 30만이요. 세상에. 그럼 부자로 사시네요. 루이비통에서 뭐 샀어요? 보여 드릴까요? 네,"
+   "s": 216.76,
+   "e": 220.32,
+   "en": "Excuse me, can I ask you what you...? Okay. Uh, I got the skates.",
+   "ko": "실례합니다, 뭘... 물어봐도 될까요? 좋아요. 음, 스케이트를 샀어요."
   },
   {
-   "s": 245.8,
-   "e": 253.16,
-   "en": "want to see I want to see oh we got these we just got someone with the burgundy version of these so do you think buying designer brands are worth the money depends if you like it you you",
-   "ko": "보고 싶어요. 오, 이걸 샀군요. 방금 버건디 색 버전을 산 사람도 봤어요. 명품을 사는 게 그만한 가치가 있다고 생각해요? 좋아한다면요. 꼭"
+   "s": 220.32,
+   "e": 224.43,
+   "en": "So how much did you spend on this? What were these? 1,548. 1,500? Ooh. Okay.",
+   "ko": "이거 얼마 썼어요? 얼마였어요? 1,548달러요. 1,500달러요? 와. 그렇군요."
   },
   {
-   "s": 253.16,
-   "e": 260.64,
-   "en": "know buy you don't need to be rich I see you got the Chanel bag so what do you do for a living military military yeah so what' you buy from Chanel it's just like",
-   "ko": "부자일 필요는 없어요. 샤넬 가방을 들고 있네요. 무슨 일 하세요? 군인이요. 군인이요? 네. 샤넬에서 뭐 샀어요? 그냥"
+   "s": 224.43,
+   "e": 227.16,
+   "en": "And what do you do? I'm a truck driver.",
+   "ko": "무슨 일 하세요? 트럭 운전사예요."
   },
   {
-   "s": 260.64,
-   "e": 269.4,
-   "en": "wallet for my girlfriend it's like around like 3 4K 3 4K yes damn that's that military money right 4k on a wallet",
-   "ko": "여자친구 지갑이요. 3~4천 정도요. 3~4천이요? 네. 와, 그게 군대 월급이죠? 지갑 하나에 4천이라니."
+   "s": 227.16,
+   "e": 231.75,
+   "en": "So what's, like, the salary that someone can make doing that? Uh, 110. 100K? Six figures. Yeah.",
+   "ko": "그 일을 하면 연봉이 얼마 정도예요? 음, 11만 달러요. 10만 달러요? 여섯 자리네요. 네."
   },
   {
-   "s": 269.4,
-   "e": 276.8,
-   "en": "and you in the Army I'm about to enlist in the draft I think I need that Army money my name is no I own a truck repair",
-   "ko": "군대에 계시는데요. 저 입대해야겠어요. 그 군대 월급이 필요해요. 제 이름은 노고, 트럭 수리점을"
+   "s": 231.75,
+   "e": 235.8,
+   "en": "Don't get my slippers in the video, man. Why you...?",
+   "ko": "제 슬리퍼는 영상에 찍지 마세요. 왜...?"
   },
   {
-   "s": 276.8,
-   "e": 285.68,
-   "en": "shop it's a family business for over 35 years so what sets you apart from your competition cuz I'm sure not everybody's running around with one of these speed and customer service I guess people they",
-   "ko": "운영해요. 35년 넘은 가업이에요. 경쟁자들과 다른 점이 뭐예요? 아무나 이런 걸 들고 다니진 않잖아요. 속도랑 고객 서비스인 것 같아요. 사람들은"
+   "s": 235.8,
+   "e": 238.07,
+   "en": "I'm an elevator mechanic. A mechanic? Elevator mechanic.",
+   "ko": "저는 엘리베이터 정비사예요. 정비사요? 엘리베이터 정비사요."
   },
   {
-   "s": 285.68,
+   "s": 238.07,
+   "e": 242.67,
+   "en": "So what's, like, the salary that you, someone can make doing that? A year? 300K. Oh my God.",
+   "ko": "그 일을 하면 연봉이 얼마 정도예요? 1년에요? 30만 달러요. 세상에."
+  },
+  {
+   "s": 242.67,
+   "e": 246.78,
+   "en": "So you're living the rich life. So what'd you get from Louis V? You want to see? Yeah, I want to see. I want to see.",
+   "ko": "부자로 살고 계시네요. 루이비통에서 뭐 샀어요? 보고 싶어요? 네, 보고 싶어요. 보고 싶어요."
+  },
+  {
+   "s": 246.78,
+   "e": 249.19,
+   "en": "Oh, we got these! We just got someone with the burgundy version of these.",
+   "ko": "아, 이거 샀네요! 방금 이것의 버건디 버전을 산 분도 만났어요."
+  },
+  {
+   "s": 249.19,
+   "e": 251.54,
+   "en": "So do you think buying designer brands are worth the money?",
+   "ko": "명품을 사는 게 그만한 가치가 있다고 생각해요?"
+  },
+  {
+   "s": 251.54,
+   "e": 254.82,
+   "en": "Depends. If you like it, you, you know, buy. You don't need to be rich.",
+   "ko": "상황에 따라 달라요. 좋으면 사는 거죠. 부자일 필요는 없어요."
+  },
+  {
+   "s": 254.82,
+   "e": 258.55,
+   "en": "I see you got the Chanel bag. So what do you do for a living? Military. Military? Yeah.",
+   "ko": "샤넬 가방을 드셨네요. 무슨 일 하세요? 군인이에요. 군인이요? 네."
+  },
+  {
+   "s": 258.55,
+   "e": 264.18,
+   "en": "So what'd you buy from Chanel? It's just, like, a wallet for my girlfriend. It's, like, around, like, 3, 4K.",
+   "ko": "샤넬에서 뭐 샀어요? 그냥 여자친구 지갑이에요. 3천, 4천 달러 정도요."
+  },
+  {
+   "s": 264.18,
+   "e": 267.88,
+   "en": "3, 4K? Yes. Damn. That's that military money, right?",
+   "ko": "3천, 4천 달러요? 네. 와. 그게 군인 월급이군요?"
+  },
+  {
+   "s": 267.88,
+   "e": 274.46,
+   "en": "4K on a wallet, and you're in the Army? I'm about to enlist in the draft. I think I need that Army money.",
+   "ko": "지갑 하나에 4천 달러, 그런데 군인이라고요? 저도 입대해야겠어요. 그 군인 월급이 필요한 것 같아요."
+  },
+  {
+   "s": 274.46,
+   "e": 279.03,
+   "en": "My name is Noah. I own a truck repair shop. It's a family business for over 35 years.",
+   "ko": "제 이름은 노아예요. 트럭 정비소를 운영해요. 35년 넘은 가업이에요."
+  },
+  {
+   "s": 279.03,
+   "e": 283.43,
+   "en": "So what sets you apart from your competition? 'Cause I'm sure not everybody's running around with one of these.",
+   "ko": "경쟁 업체들과 뭐가 달라요? 다들 이런 걸 갖고 다니진 않을 테니까요."
+  },
+  {
+   "s": 283.43,
+   "e": 285.11,
+   "en": "Speed and customer service, I guess.",
+   "ko": "속도랑 고객 서비스인 것 같아요."
+  },
+  {
+   "s": 285.11,
+   "e": 287.92,
+   "en": "People, they want their trucks up and running as soon as they break down,",
+   "ko": "사람들은 트럭이 고장 나면 최대한 빨리 다시 굴러가길 원해요."
+  },
+  {
+   "s": 287.92,
+   "e": 291.46,
+   "en": "and if you could offer that, they come back right away. So that's how we beat everybody out.",
+   "ko": "그걸 해 줄 수 있으면 바로 다시 찾아와요. 그렇게 다른 곳들을 이겼어요."
+  },
+  {
+   "s": 291.46,
    "e": 294.64,
-   "en": "want their trucks up and running as soon as they break down and if you could offer that they come back right away so that's how we beat everybody out do you think buying designer brands are still worth it even though you're you're this",
-   "ko": "트럭이 고장 나면 최대한 빨리 다시 굴러가길 원해요. 그걸 해 주면 바로 다시 와요. 그렇게 다른 곳들을 이겨요. 이렇게 부자인데도 명품을 사는 게 그만한 가치가 있다고"
+   "en": "Do you think buying designer brands are still worth it, even though you're, you're this rich?",
+   "ko": "이렇게 부자인데도 명품을 사는 게 여전히 가치 있다고 생각해요?"
   },
   {
-   "s": 294.64,
-   "e": 302.76,
-   "en": "r i do it I'm stupid but I don't recommend it honestly so what's the like the most amount of money you've ever spent on a piece of designer probably 3,000 at an outfit not not not like",
-   "ko": "생각해요? 저는 사요. 어리석긴 한데, 솔직히 추천하진 않아요. 명품 하나에 가장 많이 쓴 돈은 얼마예요? 아마 옷 한 벌에 3천이요. 그러니까"
+   "s": 294.82,
+   "e": 297.0,
+   "en": "I do it. I'm stupid. But I don't recommend it, honestly.",
+   "ko": "저는 사요. 바보 같죠. 그래도 솔직히 추천하진 않아요."
   },
   {
-   "s": 302.76,
-   "e": 309.92,
-   "en": "10,000 20,000 no we're not that do you think buying designer brands or like luxury Brands is worth the money sometimes if you have the money yes but",
-   "ko": "1만, 2만은 아니에요. 우린 그 정도는 아니에요. 명품이나 럭셔리 브랜드를 사는 게 그만한 가치가 있다고 생각해요? 가끔은요. 돈이 있으면 그래요. 그런데"
+   "s": 297.0,
+   "e": 300.57,
+   "en": "So what's, like, the most amount of money you've ever spent on a piece of designer?",
+   "ko": "명품 하나에 쓴 돈 중 가장 큰 게 얼마예요?"
   },
   {
-   "s": 309.92,
-   "e": 317.44,
-   "en": "not everything is good I like I like I like Versace so how many Versace pieces do you have like a lot every single bag",
-   "ko": "다 좋은 건 아니에요. 저는 베르사체를 좋아해요. 베르사체 제품 몇 개나 있어요? 엄청 많아요. 베르사체 가방은"
+   "s": 300.57,
+   "e": 304.23,
+   "en": "Probably 3,000, on an outfit. Not, not, not, like, 10,000, 20,000. No, we're not that.",
+   "ko": "아마 옷 한 벌에 3천 달러요. 1만, 2만 달러 같은 건 아니에요. 저희는 그 정도는 아니에요."
   },
   {
-   "s": 317.44,
-   "e": 324.76,
-   "en": "in Versace every single shoe what should be like the max that people actually spend on their clothes oh for like maybe a full outfit $100 I feel like it's good",
-   "ko": "전부, 신발도 전부요. 사람들이 옷에 실제로 쓰는 최대 금액은 얼마여야 할까요? 아, 옷 한 벌 전체에 100달러 정도면 괜찮은 것 같아요."
+   "s": 304.23,
+   "e": 307.4,
+   "en": "Do you think buying designer brands, or, like, luxury brands, is worth the money?",
+   "ko": "명품이나 럭셔리 브랜드를 사는 게 그만한 가치가 있다고 생각해요?"
   },
   {
-   "s": 324.76,
-   "e": 333.08,
-   "en": "or is that too much I don't know I am a project accountant what's like the salary someone can make from that 75 to 90 so how didd you get into that I just",
-   "ko": "아니면 너무 많나? 모르겠어요. 저는 프로젝트 회계사예요. 그 일로 연봉이 얼마나 돼요? 7만 5천에서 9만이요. 어떻게 그 일을 하게 됐어요? 그냥"
+   "s": 307.4,
+   "e": 311.29,
+   "en": "Sometimes. If you have the money, yes. But not everything is good.",
+   "ko": "가끔은요. 돈이 있으면 그래요. 그래도 다 좋은 건 아니에요."
   },
   {
-   "s": 333.08,
-   "e": 341.56,
-   "en": "kind of took Accounting in school and I just kind of went from there do you think buying designer brands are worth it it's an investment if you buy it just for the trends and just trying to be splashy and all that I don't it's not",
-   "ko": "학교에서 회계를 들었고 거기서부터 쭉 왔어요. 명품을 사는 게 그만한 가치가 있다고 생각해요? 투자예요. 그냥 유행 때문에, 과시하려고 사는 거라면"
+   "s": 311.29,
+   "e": 313.57,
+   "en": "I like, I like, I like Versace.",
+   "ko": "저는 베르사체가 좋아요."
   },
   {
-   "s": 341.56,
-   "e": 348.4,
-   "en": "really worth it but if you buy it for actual classic pieces then yeah what's the most amount of money you ever spend on one piece of clothing I spent oh God",
-   "ko": "별로 가치 없어요. 그런데 진짜 클래식한 제품을 사는 거라면 그래요. 옷 하나에 가장 많이 쓴 돈은 얼마예요? 아, 세상에,"
+   "s": 313.57,
+   "e": 318.87,
+   "en": "So how many Versace pieces do you have? Like, a lot. Every single bag in Versace, every single shoe.",
+   "ko": "베르사체 제품 몇 개나 있어요? 많아요. 베르사체 가방은 하나도 빠짐없이, 신발도 전부요."
   },
   {
-   "s": 348.4,
-   "e": 355.84,
-   "en": "I spent $111,000 on a Dior jacket a sh 11k I know it's horrible but oh my God it's it's it's a very classic piece so",
-   "ko": "디올 재킷에 1만 1천 달러 썼어요. 1만 1천이요? 끔찍한 거 알아요. 그런데 세상에, 아주 클래식한 제품이라서"
+   "s": 318.87,
+   "e": 321.5,
+   "en": "What should be, like, the max that people actually spend on their clothes?",
+   "ko": "사람들이 옷에 실제로 쓰는 최대 금액은 얼마여야 할까요?"
   },
   {
-   "s": 355.84,
-   "e": 363.52,
-   "en": "that's why I bought it wait so this guy spent 11k on a jacket but he makes 75k what is that how do you even take that like what what what percentage is it you",
-   "ko": "샀어요. 잠깐, 이분은 7만 5천 버는데 재킷에 1만 1천을 썼대요. 이게 뭐예요? 이걸 어떻게 계산해요? 몇 퍼센트예요?"
+   "s": 321.5,
+   "e": 326.65,
+   "en": "Oh, for, like, maybe a full outfit, $100? I feel like it's good. Or is that too much? I don't know.",
+   "ko": "아, 옷 한 벌에 아마 100달러요? 그게 적당한 것 같아요. 아니면 너무 많나요? 모르겠어요."
   },
   {
-   "s": 363.52,
+   "s": 326.65,
+   "e": 327.9,
+   "en": "I am a project accountant.",
+   "ko": "저는 프로젝트 회계사예요."
+  },
+  {
+   "s": 327.9,
+   "e": 331.6,
+   "en": "What's, like, the salary someone can make from that? 75 to 90.",
+   "ko": "그 일로 연봉이 얼마 정도예요? 7만 5천에서 9만 달러요."
+  },
+  {
+   "s": 331.6,
+   "e": 335.4,
+   "en": "So how did you get into that? I just kind of took accounting in school, and I just kind of went from there.",
+   "ko": "어떻게 그 일을 하게 됐어요? 학교에서 회계를 배웠고, 거기서부터 시작했어요."
+  },
+  {
+   "s": 335.4,
+   "e": 337.17,
+   "en": "Do you think buying designer brands are worth it?",
+   "ko": "명품을 사는 게 가치 있다고 생각해요?"
+  },
+  {
+   "s": 337.17,
+   "e": 342.01,
+   "en": "It's an investment. If you buy it just for the trends, and just trying to be splashy and all that, I don't... it's not really worth it.",
+   "ko": "투자예요. 그냥 유행 따라, 과시하려고 산다면 별로 가치가 없어요."
+  },
+  {
+   "s": 342.01,
+   "e": 344.45,
+   "en": "But if you buy it for actual classic pieces, then, yeah.",
+   "ko": "그런데 진짜 클래식한 제품을 산다면, 그럼 가치 있어요."
+  },
+  {
+   "s": 344.45,
+   "e": 347.32,
+   "en": "What's the most amount of money you ever spent on one piece of clothing?",
+   "ko": "옷 한 벌에 쓴 돈 중 가장 큰 게 얼마예요?"
+  },
+  {
+   "s": 347.32,
+   "e": 351.43,
+   "en": "I spent... oh God... I spent $11,000 on a Dior jacket. Oh, shh. 11K?",
+   "ko": "저는... 맙소사... 디올 재킷에 1만 1천 달러를 썼어요. 헐. 1만 1천 달러요?"
+  },
+  {
+   "s": 351.43,
+   "e": 356.71,
+   "en": "I know, it's horrible, but... Oh my God. It's, it's, it's a very classic piece, so that's why I bought it.",
+   "ko": "알아요, 끔찍하죠. 그래도... 세상에. 정말 클래식한 제품이라서 샀어요."
+  },
+  {
+   "s": 356.71,
+   "e": 360.68,
+   "en": "Wait, so this guy spent 11K on a jacket, but he makes 75K? What is that?",
+   "ko": "잠깐, 이 사람이 7만 5천 달러 벌면서 재킷에 1만 1천 달러를 썼다고요? 그게 몇이에요?"
+  },
+  {
+   "s": 360.68,
+   "e": 367.62,
+   "en": "How do you even take that...? Like, what, what, what percentage is it? You do 75 times... Not, not times. 11K... No, bro.",
+   "ko": "그걸 어떻게 계산하죠...? 몇 퍼센트예요? 75 곱하기... 아니, 곱하기가 아니라. 1만 1천... 아니야."
+  },
+  {
+   "s": 367.62,
    "e": 370.92,
-   "en": "do 75 times not not times 11k no bro all right these guys over here they look they look smart they got a suit on",
-   "ko": "75 곱하기... 아니, 곱하기가 아니라 1만 1천... 아니야. 좋아요, 저분들 똑똑해 보여요. 정장 입었잖아요."
+   "en": "All right, these guys over here, they look, they look smart. They got a suit on.",
+   "ko": "좋아요, 저기 저분들 똑똑해 보여요. 정장을 입었네요."
   },
   {
    "s": 370.92,
-   "e": 378.96,
-   "en": "excuse me if I made $75,000 a year and I bought something you can all right my bad if I me 75k and I spend",
-   "ko": "실례지만, 제가 1년에 7만 5천 달러를 벌고 뭔가를 샀는데... 아, 죄송해요. 7만 5천을 벌고"
+   "e": 376.75,
+   "en": "Excuse me, if I made $75,000 a year, and I bought something... you can... all right, my bad.",
+   "ko": "실례합니다, 제가 1년에 7만 5천 달러를 벌고 뭔가를 샀다면... 아, 죄송해요."
   },
   {
-   "s": 378.96,
-   "e": 387.2,
-   "en": "11k wait what the was it again all right we got it it was like 15% so don't take Financial advice from that guy or me so what advice would you give to younger",
-   "ko": "1만 1천을 쓰면... 잠깐, 뭐였더라. 좋아요, 알아냈어요. 15% 정도래요. 그러니까 저분이나 저한테 재정 조언은 받지 마세요. 이런 걸 갖고 싶은"
+   "s": 376.75,
+   "e": 380.83,
+   "en": "If I made 75K, and I spent 11K... wait, what the... was it again?",
+   "ko": "7만 5천 달러를 벌고 1만 1천 달러를 썼다면... 잠깐, 얼마였죠?"
   },
   {
-   "s": 387.2,
-   "e": 395.76,
-   "en": "people trying to get some stuff like this trying to get rich like Rich hell I ain't Rich you got to have money to buy Louis V save your money save up and buy",
-   "ko": "젊은 사람들, 부자가 되고 싶은 사람들에게 어떤 조언을 하겠어요? 부자요? 저 부자 아니에요. 루이비통을 사려면 돈이 있어야죠. 돈을 모으세요. 모아서"
+   "s": 380.83,
+   "e": 385.75,
+   "en": "All right, we got it. It was, like, 15%. So don't take financial advice from that guy, or me.",
+   "ko": "좋아요, 알아냈어요. 15% 정도예요. 그러니 그 사람한테든 저한테든 재정 조언은 듣지 마세요."
   },
   {
-   "s": 395.76,
-   "e": 403.2,
-   "en": "what you like don't spend your money on garbage don't just waste your money on a name finish your school don't give up work hard every day just work hard work",
-   "ko": "좋아하는 걸 사세요. 쓰레기에 돈 쓰지 마세요. 이름값에 돈 낭비하지 마세요. 학교를 끝마치세요. 포기하지 마세요. 매일 열심히 일하세요. 그냥 열심히,"
+   "s": 385.75,
+   "e": 390.12,
+   "en": "So what advice would you give to younger people trying to get some stuff like this, trying to get rich?",
+   "ko": "이런 걸 갖고 싶고 부자가 되고 싶은 젊은이들에게 어떤 조언을 하겠어요?"
   },
   {
-   "s": 403.2,
-   "e": 412.0,
-   "en": "hard yeah I start my own like I was 17 I sleep late I wake up early every day how many hours per day do you work I start a job till I finish I don't stop save your",
-   "ko": "열심히요. 네, 저는 17살 때 제 사업을 시작했어요. 늦게 자고 매일 일찍 일어나요. 하루에 몇 시간 일해요? 일을 시작하면 끝날 때까지 안 멈춰요. 돈을"
+   "s": 390.12,
+   "e": 393.52,
+   "en": "Like, rich? Hell, I ain't rich. You got to have money to buy Louis V.",
+   "ko": "부자요? 저 부자 아니에요. 루이비통을 사려면 돈이 있어야죠."
   },
   {
-   "s": 412.0,
-   "e": 419.96,
-   "en": "money and be able to afford what you buy don't use credit cards save for the worst days when there's no work you'll be out spending but if you don't have",
-   "ko": "모으고, 사는 걸 감당할 수 있어야 해요. 신용카드 쓰지 마세요. 일이 없는 최악의 날을 위해 저축하세요. 좋을 때만 쓰고"
+   "s": 393.52,
+   "e": 396.31,
+   "en": "Save your money. Save up and buy what you like.",
+   "ko": "돈을 모으세요. 모아서 좋아하는 걸 사세요."
   },
   {
-   "s": 419.96,
+   "s": 396.31,
+   "e": 399.2,
+   "en": "Don't spend your money on garbage. Don't just waste your money on a name.",
+   "ko": "쓰레기에 돈 쓰지 마세요. 이름값에 돈 낭비하지 마세요."
+  },
+  {
+   "s": 399.2,
+   "e": 403.66,
+   "en": "Finish your school. Don't give up. Work hard every day. Just work hard. Work hard. Yeah.",
+   "ko": "학교를 마치세요. 포기하지 마세요. 매일 열심히 일하세요. 그냥 열심히요. 열심히요. 네."
+  },
+  {
+   "s": 403.66,
+   "e": 407.86,
+   "en": "I started my own, like, I was 17. I sleep late, I wake up early every day.",
+   "ko": "저는 열일곱 살 때 제 사업을 시작했어요. 매일 늦게 자고 일찍 일어나요."
+  },
+  {
+   "s": 407.86,
+   "e": 411.55,
+   "en": "How many hours per day do you work? I start a job till I finish. I don't stop.",
+   "ko": "하루에 몇 시간 일해요? 일을 시작하면 끝날 때까지 해요. 멈추지 않아요."
+  },
+  {
+   "s": 411.55,
+   "e": 415.75,
+   "en": "Save your money, and be able to afford what you buy. Don't use credit cards.",
+   "ko": "돈을 모으고, 살 수 있을 만큼만 사세요. 신용카드를 쓰지 마세요."
+  },
+  {
+   "s": 415.75,
+   "e": 418.18,
+   "en": "Save for the worst days, when there's no work.",
+   "ko": "일이 없는 최악의 날을 위해 저축하세요."
+  },
+  {
+   "s": 418.18,
+   "e": 420.17,
+   "en": "You'll be out spending, but if you don't have money...",
+   "ko": "밖에서 돈을 쓰겠지만, 돈이 없다면..."
+  },
+  {
+   "s": 420.17,
+   "e": 422.36,
+   "en": "spending only when it's good, what are you going to do when it's bad?",
+   "ko": "좋을 때만 쓰다가 나빠지면 어떻게 할 거예요?"
+  },
+  {
+   "s": 422.36,
+   "e": 424.31,
+   "en": "Are you in a relationship, by any chance? Yes, sir. I'm married.",
+   "ko": "혹시 연애 중이세요? 네, 결혼했어요."
+  },
+  {
+   "s": 424.31,
    "e": 428.48,
-   "en": "money spending only when it's good what are you going to do when it's bad are you in a relationship by any chance yes sir I'm married how much does being in a relationship impact your success it helps a lot to have a good woman by your",
-   "ko": "모아 둔 돈이 없으면, 나쁠 땐 어떻게 할 거예요? 혹시 연애 중이세요? 네, 결혼했어요. 연애가 성공에 얼마나 영향을 줘요? 곁에 좋은 여자가 있으면 정말 큰 도움이 돼요."
+   "en": "How much does being in a relationship impact your success? It helps a lot to have a good woman by your side.",
+   "ko": "연애가 성공에 얼마나 영향을 줘요? 곁에 좋은 여자가 있으면 정말 큰 도움이 돼요."
   },
   {
-   "s": 428.48,
-   "e": 436.8,
-   "en": "time had a wife for 64 years so how much has been being in a relationship how much has that affected your success has it been a positive very positive she's a",
-   "ko": "아내와 64년을 함께했어요. 그럼 결혼이 당신의 성공에 얼마나 영향을 줬어요? 긍정적이었어요? 아주 긍정적이었어요. 아내도"
+   "s": 428.75,
+   "e": 430.36,
+   "en": "I've had a wife for 64 years.",
+   "ko": "저는 64년째 아내와 함께하고 있어요."
   },
   {
-   "s": 436.8,
-   "e": 444.96,
-   "en": "publisher himself and I attribute much of My Success to having her as a supporter supportive person it's a very stable relationship a lot of people say",
-   "ko": "출판인인데, 제 성공의 많은 부분은 아내가 지지해 준 덕분이에요. 아주 안정적인 관계예요. 그런데 많은 사람이"
+   "s": 430.36,
+   "e": 435.52,
+   "en": "So how much has been being in a relationship... how much has that affected your success? Has it been a positive?",
+   "ko": "그럼 결혼 생활이 성공에 얼마나 영향을 줬어요? 긍정적이었어요?"
   },
   {
-   "s": 444.96,
-   "e": 453.6,
-   "en": "it's a distraction though so how does it work for you I mean if you have a little girl by your side that is a distraction that's not helping you in your dreams or becoming something you got to find a",
-   "ko": "연애가 방해된다고 하잖아요. 당신에겐 어때요? 그러니까 곁에 있는 여자가 방해가 되고 꿈이나 성장을 도와주지 않는다면, 그런 사람 말고"
+   "s": 435.52,
+   "e": 442.38,
+   "en": "Very positive. She's a publisher herself, and I attribute much of my success to having her as a supporter, supportive person.",
+   "ko": "아주 긍정적이었어요. 아내도 출판인이고, 제 성공의 상당 부분은 아내가 늘 응원해 준 덕분이에요."
   },
   {
-   "s": 453.6,
-   "e": 461.72,
-   "en": "woman you find a woman the right woman by your side this was probably one of my favorite videos ever that we ever filmed meeting these rich people meeting these people that buy like $5,000 pieces is",
-   "ko": "제대로 된 여자를 찾아야 해요. 곁에 맞는 여자를요. 이건 아마 우리가 찍은 영상 중 제가 제일 좋아하는 영상일 거예요. 이런 부자들, 5천 달러짜리 물건을 사는 사람들을 만나는 건"
+   "s": 442.38,
+   "e": 443.85,
+   "en": "It's a very stable relationship.",
+   "ko": "아주 안정적인 관계예요."
   },
   {
-   "s": 461.72,
+   "s": 443.85,
+   "e": 446.69,
+   "en": "A lot of people say it's a distraction, though. So how does it work for you?",
+   "ko": "그런데 많은 사람들이 연애가 방해가 된다고 하잖아요. 당신은 어때요?"
+  },
+  {
+   "s": 446.69,
+   "e": 452.51,
+   "en": "I mean, if you have a little girl by your side, that is a distraction, that's not helping you in your dreams, or becoming something.",
+   "ko": "곁에 철없는 여자가 있으면 그건 방해가 되죠. 꿈을 이루거나 성공하는 데 도움이 안 돼요."
+  },
+  {
+   "s": 452.51,
+   "e": 455.55,
+   "en": "You got to find a woman. You find a woman, the right woman, by your side.",
+   "ko": "진짜 여자를 찾아야 해요. 곁에 맞는 여자를 찾으세요."
+  },
+  {
+   "s": 455.55,
+   "e": 458.36,
+   "en": "This was probably one of my favorite videos ever that we ever filmed.",
+   "ko": "이번 영상은 아마 우리가 찍은 영상 중 제가 가장 좋아하는 영상일 거예요."
+  },
+  {
+   "s": 458.36,
+   "e": 462.17,
+   "en": "Meeting these rich people, meeting these people that buy, like, $5,000 pieces, is kind of crazy.",
+   "ko": "이런 부자들, 5천 달러짜리 물건을 사는 사람들을 만나는 건 정말 신기해요."
+  },
+  {
+   "s": 462.17,
+   "e": 467.95,
+   "en": "If you guys are trying to get rich like we are, follow us, subscribe on the channel right below, to keep up to date when we post these videos.",
+   "ko": "우리처럼 부자가 되고 싶다면, 영상이 올라올 때 바로 볼 수 있게 아래에서 채널을 구독해 주세요."
+  },
+  {
+   "s": 467.95,
    "e": 470.68,
-   "en": "kind of crazy if you guys are trying to get rich like we are follow us subscribe on the channel right below to keep up to date when we post these videos we're going to be posting a whole bunch of these throughout the whole next year",
-   "ko": "좀 미친 경험이에요. 여러분도 우리처럼 부자가 되고 싶다면 아래에서 채널을 구독하고 따라와 주세요. 내년 내내 이런 영상을 잔뜩 올릴 거예요."
+   "en": "We're going to be posting a whole bunch of these throughout the whole next year.",
+   "ko": "내년 내내 이런 영상을 잔뜩 올릴 거예요."
   },
   {
    "s": 470.68,
    "e": 481.2,
-   "en": "comment what city you guys want us to go to next and we'll be there peace",
-   "ko": "다음엔 어느 도시에 가면 좋을지 댓글로 알려 주세요. 거기로 갈게요. 안녕."
+   "en": "Comment what city you guys want us to go to next, and we'll be there. Peace!",
+   "ko": "다음엔 어느 도시에 갔으면 좋겠는지 댓글로 알려 주세요. 갈게요. 안녕!"
   }
- ]
+ ],
+ "enFixed": true
 }

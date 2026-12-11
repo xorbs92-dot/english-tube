@@ -26,7 +26,7 @@
     "제 꿈의 휴가지는 자메이카예요."
    ],
    "find": "vacation spot",
-   "i": 1,
+   "i": 6,
    "a": "bba7b92b3b83.m4a",
    "xa": "32e3091cea15.m4a",
    "ab": "5c27cd39159e.m4a",
@@ -42,7 +42,7 @@
     "어려운 질문이네요."
    ],
    "find": "tough question",
-   "i": 7,
+   "i": 10,
    "a": "2566688a7499.m4a",
    "xa": "780e3001b901.m4a",
    "ab": "e961570328e0.m4a",
@@ -58,7 +58,7 @@
     "여행을 많이 다니진 않았어요."
    ],
    "find": "travell?ed extensively",
-   "i": 13,
+   "i": 18,
    "a": "37905d9b6c57.m4a",
    "xa": "f671feb09261.m4a",
    "ab": "b879bc7a721d.m4a",
@@ -74,73 +74,11 @@
     "뉴욕의 북적거림에서 벗어나."
    ],
    "find": "bustle",
-   "i": 15,
+   "i": 20,
    "a": "bf1b1435f6eb.m4a",
    "xa": "8f2799cb02e3.m4a",
    "ab": "cbf9584114a7.m4a",
    "xab": "fd13fe90cdcb.m4a"
-  },
-  {
-   "w": "tropical",
-   "ipa": "/ˈtrɑːpɪkəl/",
-   "pos": "형용사",
-   "ko": "열대의",
-   "ex": [
-    "It's tropical down there.",
-    "거긴 열대 지방이에요."
-   ],
-   "i": 23,
-   "a": "027f65482a9c.m4a",
-   "xa": "bb2fa815c689.m4a",
-   "ab": "685271dc3364.m4a",
-   "xab": "28a06596703a.m4a"
-  },
-  {
-   "w": "novelty",
-   "ipa": "/ˈnɑːvəlti/",
-   "pos": "명사",
-   "ko": "신기함, 새로움",
-   "ex": [
-    "It was just the novelty of it.",
-    "그냥 신기해서요."
-   ],
-   "i": 30,
-   "a": "2436f4f88221.m4a",
-   "xa": "fa0743662328.m4a",
-   "ab": "1b34fd8db01f.m4a",
-   "xab": "02819e92ff61.m4a"
-  },
-  {
-   "w": "stack up",
-   "ipa": "/stæk ʌp/",
-   "pos": "동사구",
-   "ko": "(비교해) 어떤 수준이다",
-   "ex": [
-    "How does this beach stack up?",
-    "이 해변은 다른 곳과 비교하면 어때요?"
-   ],
-   "find": "stack up",
-   "i": 34,
-   "a": "4a8c34d9911a.m4a",
-   "xa": "babaaa19fc13.m4a",
-   "ab": "129834319658.m4a",
-   "xab": "c4c53eb7f87a.m4a"
-  },
-  {
-   "w": "I'd rather be ...",
-   "ipa": "/aɪd ˈræðər bi/",
-   "pos": "표현",
-   "ko": "차라리 ~에 있고 싶다",
-   "ex": [
-    "There's no other place I'd rather be.",
-    "여기 말고 있고 싶은 곳이 없어요."
-   ],
-   "find": "rather be",
-   "i": 34,
-   "a": "7f365a56480c.m4a",
-   "xa": "1f88463d63e1.m4a",
-   "ab": "4c4f74281c1f.m4a",
-   "xab": "92d57fa18f76.m4a"
   },
   {
    "w": "get away from it all",
@@ -155,7 +93,8 @@
    "a": "01c2f6648889.m4a",
    "xa": "47e569409537.m4a",
    "ab": "f7992466eeeb.m4a",
-   "xab": "43db327948f7.m4a"
+   "xab": "43db327948f7.m4a",
+   "i": 20
   },
   {
    "w": "catch the sights",
@@ -170,7 +109,70 @@
    "a": "4a7d112d38b8.m4a",
    "xa": "06da8bd92cc3.m4a",
    "ab": "c650b43d54c7.m4a",
-   "xab": "7acf7eb52d88.m4a"
+   "xab": "7acf7eb52d88.m4a",
+   "i": 24
+  },
+  {
+   "w": "tropical",
+   "ipa": "/ˈtrɑːpɪkəl/",
+   "pos": "형용사",
+   "ko": "열대의",
+   "ex": [
+    "It's tropical down there.",
+    "거긴 열대 지방이에요."
+   ],
+   "i": 31,
+   "a": "027f65482a9c.m4a",
+   "xa": "bb2fa815c689.m4a",
+   "ab": "685271dc3364.m4a",
+   "xab": "28a06596703a.m4a"
+  },
+  {
+   "w": "novelty",
+   "ipa": "/ˈnɑːvəlti/",
+   "pos": "명사",
+   "ko": "신기함, 새로움",
+   "ex": [
+    "It was just the novelty of it.",
+    "그냥 신기해서요."
+   ],
+   "i": 41,
+   "a": "2436f4f88221.m4a",
+   "xa": "fa0743662328.m4a",
+   "ab": "1b34fd8db01f.m4a",
+   "xab": "02819e92ff61.m4a"
+  },
+  {
+   "w": "I'd rather be ...",
+   "ipa": "/aɪd ˈræðər bi/",
+   "pos": "표현",
+   "ko": "차라리 ~에 있고 싶다",
+   "ex": [
+    "There's no other place I'd rather be.",
+    "여기 말고 있고 싶은 곳이 없어요."
+   ],
+   "find": "rather be",
+   "i": 45,
+   "a": "7f365a56480c.m4a",
+   "xa": "1f88463d63e1.m4a",
+   "ab": "4c4f74281c1f.m4a",
+   "xab": "92d57fa18f76.m4a"
+  },
+  {
+   "w": "stack up",
+   "ipa": "/stæk ʌp/",
+   "pos": "동사구",
+   "ko": "(비교해) 어떤 수준이다",
+   "ex": [
+    "How does this beach stack up?",
+    "이 해변은 다른 곳과 비교하면 어때요?"
+   ],
+   "find": "stack up",
+   "i": 46,
+   "a": "4a8c34d9911a.m4a",
+   "xa": "babaaa19fc13.m4a",
+   "ab": "129834319658.m4a",
+   "xab": "c4c53eb7f87a.m4a"
   }
  ]
 }

@@ -2,21 +2,6 @@
  "videoId": "iO4lwmO5EMY",
  "words": [
   {
-   "w": "hole",
-   "ipa": "/hoʊl/",
-   "pos": "명사",
-   "ko": "구덩이",
-   "ex": [
-    "How much dirt is in the hole?",
-    "구덩이에 흙이 얼마나 있을까요?"
-   ],
-   "i": 1,
-   "a": "f37f596565fd.m4a",
-   "xa": "5dd4978d8d35.m4a",
-   "ab": "4a4f18945d76.m4a",
-   "xab": "c39f3809f1d2.m4a"
-  },
-  {
    "w": "trick question",
    "ipa": "/trɪk ˈkwestʃən/",
    "pos": "명사",
@@ -26,7 +11,7 @@
     "이건 함정 질문이에요."
    ],
    "find": "trick questions?",
-   "i": 2,
+   "i": 3,
    "a": "4dd280029829.m4a",
    "xa": "0929055ca9d8.m4a",
    "ab": "f5c4946352b6.m4a",
@@ -41,7 +26,7 @@
     "They're made to fool you.",
     "속이려고 만든 거예요."
    ],
-   "i": 2,
+   "i": 3,
    "a": "da9239bfc4ae.m4a",
    "xa": "796eeae408f6.m4a",
    "ab": "981361b91128.m4a",
@@ -57,7 +42,7 @@
     "죄송한데 다시 말해 줄래요?"
    ],
    "find": "say it again",
-   "i": 5,
+   "i": 7,
    "a": "90e2e68e2c09.m4a",
    "xa": "d819339730f8.m4a",
    "ab": "4cbfa82bddce.m4a",
@@ -73,27 +58,11 @@
     "그냥 에베레스트로 할게요."
    ],
    "find": "go with",
-   "i": 7,
+   "i": 9,
    "a": "ca7c6678ae0d.m4a",
    "xa": "718b39a69ffc.m4a",
    "ab": "4a2321665a62.m4a",
    "xab": "e47c881fc4da.m4a"
-  },
-  {
-   "w": "It depends.",
-   "ipa": "/ɪt dɪˈpendz/",
-   "pos": "표현",
-   "ko": "경우에 따라 달라",
-   "ex": [
-    "Does it depend on the books?",
-    "책에 따라 달라요?"
-   ],
-   "find": "depends?",
-   "i": 12,
-   "a": "38de472b5e4e.m4a",
-   "xa": "698e7b308ae9.m4a",
-   "ab": "ddb72103c47d.m4a",
-   "xab": "f952320a2973.m4a"
   },
   {
    "w": "one-way street",
@@ -105,7 +74,7 @@
     "일방통행 길을 거꾸로 가고 있어요."
    ],
    "find": "oneway street|one-way street",
-   "i": 17,
+   "i": 20,
    "a": "f0653ef231f4.m4a",
    "xa": "cddb59816427.m4a",
    "ab": "e3de273346e9.m4a",
@@ -121,11 +90,26 @@
     "걷고 있다고요? — 맞혔어요!"
    ],
    "find": "you got it",
-   "i": 26,
+   "i": 36,
    "a": "a09fbb3ea68a.m4a",
    "xa": "5b57905081cd.m4a",
    "ab": "4258443adaa2.m4a",
    "xab": "0589569ef8b0.m4a"
+  },
+  {
+   "w": "hole",
+   "ipa": "/hoʊl/",
+   "pos": "명사",
+   "ko": "구덩이",
+   "ex": [
+    "How much dirt is in the hole?",
+    "구덩이에 흙이 얼마나 있을까요?"
+   ],
+   "i": 43,
+   "a": "f37f596565fd.m4a",
+   "xa": "5dd4978d8d35.m4a",
+   "ab": "4a4f18945d76.m4a",
+   "xab": "c39f3809f1d2.m4a"
   },
   {
    "w": "empty",
@@ -136,11 +120,27 @@
     "You can only put one book in an empty backpack.",
     "빈 배낭엔 한 권만 넣을 수 있어요."
    ],
-   "i": 32,
+   "i": 45,
    "a": "8d1b1cb59fca.m4a",
    "xa": "b206c1e79922.m4a",
    "ab": "27710d56d7d5.m4a",
    "xab": "56136497d30e.m4a"
+  },
+  {
+   "w": "It depends.",
+   "ipa": "/ɪt dɪˈpendz/",
+   "pos": "표현",
+   "ko": "경우에 따라 달라",
+   "ex": [
+    "Does it depend on the books?",
+    "책에 따라 달라요?"
+   ],
+   "find": "depends?",
+   "i": 53,
+   "a": "38de472b5e4e.m4a",
+   "xa": "698e7b308ae9.m4a",
+   "ab": "ddb72103c47d.m4a",
+   "xab": "f952320a2973.m4a"
   }
  ]
 }

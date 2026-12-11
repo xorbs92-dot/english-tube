@@ -7,201 +7,340 @@
  "sentences": [
   {
    "s": 3.04,
-   "e": 11.2,
-   "en": "hi welcome back to another episode of easy english i'm rebecca and we're in toronto where we're asking people what they think about home and homesickness",
-   "ko": "안녕하세요, 이지 잉글리시의 또 다른 에피소드에 다시 오신 걸 환영해요. 저는 레베카고, 토론토에서 사람들에게 집과 향수병에 대해 어떻게 생각하는지 물어볼 거예요."
+   "e": 5.94,
+   "en": "Hi, welcome back to another episode of Easy English. I'm Rebecca,",
+   "ko": "안녕하세요, 이지 잉글리시의 새 에피소드에 다시 오신 걸 환영해요. 저는 레베카예요."
   },
   {
-   "s": 11.2,
+   "s": 5.94,
    "e": 15.58,
-   "en": "ready let's go",
-   "ko": "준비됐죠? 가 봐요."
+   "en": "and we're in Toronto, where we're asking people what they think about home and homesickness. Ready? Let's go!",
+   "ko": "토론토에서 사람들에게 집과 향수병에 대해 어떻게 생각하는지 물어볼 거예요. 준비됐나요? 가 봐요!"
   },
   {
    "s": 20.48,
-   "e": 29.12,
-   "en": "have you ever lived in another country no no i haven't i'm living in another country right now where did you live before el salvador i lived in hong kong",
-   "ko": "다른 나라에 살아 본 적 있어요? 아뇨, 없어요. 지금 다른 나라에 살고 있어요. 전엔 어디 살았어요? 엘살바도르요. 저는 홍콩에"
+   "e": 24.12,
+   "en": "Have you ever lived in another country? No. No, I haven't.",
+   "ko": "다른 나라에서 살아 본 적 있어요? 아뇨. 없어요."
   },
   {
-   "s": 29.12,
-   "e": 37.92,
-   "en": "before and the u.s i came from the united states but that's it i have yeah i've lived in the philippines since i was like i was born",
-   "ko": "살았었고 미국에도 살았어요. 미국에서 왔어요. 그게 다예요. 네, 저는 필리핀에 살았어요. 거기서 태어나서"
+   "s": 24.12,
+   "e": 27.62,
+   "en": "I'm living in another country right now. Where did you live before? El Salvador.",
+   "ko": "지금 다른 나라에 살고 있어요. 전엔 어디 살았어요? 엘살바도르요."
   },
   {
-   "s": 37.92,
-   "e": 46.56,
-   "en": "there until i was eight and then i moved here i was born in taiwan and i was raised there until i was 11 and i came here i've never lived abroad i've traveled abroad but i've never lived",
-   "ko": "여덟 살까지 살다가 여기로 이사 왔어요. 저는 대만에서 태어나서 11살까지 자라다가 여기 왔어요. 저는 외국에 살아 본 적이 없어요. 여행은 해 봤지만 살아 본 적은"
+   "s": 27.62,
+   "e": 30.52,
+   "en": "I lived in Hong Kong before, and the U.S.",
+   "ko": "전엔 홍콩이랑 미국에서 살았어요."
   },
   {
-   "s": 46.56,
-   "e": 55.52,
-   "en": "abroad if you could live in another country where would you like to live um i'm actually thinking about moving to france so i've been learning french on duolingo yeah sweden why sweden",
-   "ko": "없어요. 다른 나라에서 살 수 있다면 어디서 살고 싶어요? 음, 사실 프랑스로 이사 갈까 생각 중이라 듀오링고로 프랑스어를 배우고 있어요. 네. 스웨덴이요. 왜 스웨덴이요?"
+   "s": 30.52,
+   "e": 34.0,
+   "en": "I came from the United States, but that's it.",
+   "ko": "저는 미국에서 왔어요. 그게 다예요."
   },
   {
-   "s": 55.52,
+   "s": 34.0,
+   "e": 39.64,
+   "en": "I have, yeah. I've lived in the Philippines since I was, like, I was born there, until I was eight, and then I moved here.",
+   "ko": "네, 있어요. 필리핀에서 태어나서 여덟 살 때까지 살다가 여기로 이사 왔어요."
+  },
+  {
+   "s": 39.64,
+   "e": 43.61,
+   "en": "I was born in Taiwan, and I was raised there until I was 11, and I came here.",
+   "ko": "저는 대만에서 태어나서 열한 살까지 거기서 자랐고, 그다음에 여기 왔어요."
+  },
+  {
+   "s": 43.61,
+   "e": 46.81,
+   "en": "I've never lived abroad. I've traveled abroad, but I've never lived abroad.",
+   "ko": "해외에서 살아 본 적은 없어요. 여행은 해 봤지만 살아 본 적은 없어요."
+  },
+  {
+   "s": 46.81,
+   "e": 49.65,
+   "en": "If you could live in another country, where would you like to live?",
+   "ko": "다른 나라에서 살 수 있다면 어디에서 살고 싶어요?"
+  },
+  {
+   "s": 49.65,
+   "e": 53.09,
+   "en": "Um, I'm actually thinking about moving to France, so I've been learning French on Duolingo.",
+   "ko": "음, 사실 프랑스로 이사 갈까 생각 중이에요. 그래서 듀오링고로 프랑스어를 배우고 있어요."
+  },
+  {
+   "s": 53.09,
+   "e": 57.44,
+   "en": "Yeah, Sweden. Why Sweden? Healthcare.",
+   "ko": "네, 스웨덴이요. 왜 스웨덴이에요? 의료 제도요."
+  },
+  {
+   "s": 57.44,
    "e": 62.0,
-   "en": "healthcare um maybe in the uk because i have a lot of family there",
-   "ko": "의료 제도요. 음, 아마 영국이요. 거기 가족이 많거든요."
+   "en": "Um, maybe in the UK, because I have a lot of family there.",
+   "ko": "음, 아마 영국이요. 가족이 거기 많이 있거든요."
   },
   {
    "s": 62.0,
-   "e": 69.52,
-   "en": "or i mean dream a reach new york but that's i think a lot of people would say that too but yeah the uk i think if you",
-   "ko": "아니면 그러니까, 꿈이라면 뉴욕이요. 그런데 많은 사람이 그렇게 말할 것 같아요. 그래도 네, 영국이요. 만약"
+   "e": 68.91,
+   "en": "Or, I mean, dream-wise, New York. But that's, I think a lot of people would say that too. But, yeah, the UK, I think.",
+   "ko": "아니면 꿈으로는 뉴욕이요. 그런데 그건 많은 사람들이 그렇게 말할 것 같아요. 그래서, 네, 영국인 것 같아요."
   },
   {
-   "s": 69.52,
-   "e": 77.12,
-   "en": "were to move to france uh what do you think would be the hardest things to get used to living there um i think culture i guess there's a lot of things",
-   "ko": "프랑스로 이사 간다면 거기 사는 데 뭐가 제일 적응하기 어려울 것 같아요? 음, 문화인 것 같아요. 사람들이"
+   "s": 68.91,
+   "e": 74.49,
+   "en": "If you were to move to France, uh, what do you think would be the hardest things to get used to, living there?",
+   "ko": "프랑스로 이사 간다면, 음, 거기 살면서 적응하기 가장 어려운 게 뭐일 것 같아요?"
   },
   {
-   "s": 77.12,
-   "e": 85.36,
-   "en": "that people are just used to being around that you like don't really remember that you have to learn so that and then also language honestly i don't",
-   "ko": "그냥 익숙해서 당연하게 여기는 것들을 새로 배워야 하잖아요. 그리고 언어도요. 솔직히"
+   "s": 74.49,
+   "e": 79.23,
+   "en": "Um, I think culture, I guess. There's a lot of things that people are just used to being around,",
+   "ko": "음, 문화인 것 같아요. 사람들이 당연하게 여기는 게 많잖아요."
   },
   {
-   "s": 85.36,
-   "e": 93.12,
-   "en": "know sweden's like perfect have you noticed any differences living here in toronto um not really honestly it's pretty much",
-   "ko": "모르겠어요. 스웨덴은 완벽한 것 같아요. 여기 토론토에 살면서 차이를 느낀 적 있어요? 음, 솔직히 별로요. 저한텐 거의"
+   "s": 79.23,
+   "e": 84.7,
+   "en": "that you, like, don't really remember that you have to learn. So that, and then also language, honestly.",
+   "ko": "배워야 한다는 걸 잘 의식하지 못하는 것들이요. 그거랑, 솔직히 언어도요."
   },
   {
-   "s": 93.12,
-   "e": 101.12,
-   "en": "the same to me i haven't enjoyed the weather the weather sucks but uh i think i enjoy the people yeah everyone's just really nice have you ever felt",
-   "ko": "똑같아요. 날씨는 별로였어요. 날씨가 최악이에요. 그래도 사람들은 좋아요. 네, 다들 정말 친절해요. 향수병을"
+   "s": 84.7,
+   "e": 86.53,
+   "en": "I don't know, Sweden's, like, perfect.",
+   "ko": "모르겠어요, 스웨덴은 완벽한 것 같아요."
   },
   {
-   "s": 101.12,
-   "e": 110.0,
-   "en": "homesickness yeah definitely so when i first moved to this university i was very homesick i'm like from a kind of rural town so i",
-   "ko": "느껴 본 적 있어요? 네, 확실히요. 이 대학에 처음 왔을 때 향수병이 심했어요. 저는 좀 시골 마을 출신이라"
+   "s": 86.53,
+   "e": 94.0,
+   "en": "Have you noticed any differences living here in Toronto? Um, not really, honestly. It's pretty much the same to me.",
+   "ko": "여기 토론토에 살면서 다른 점을 느꼈어요? 음, 솔직히 별로요. 저한텐 거의 똑같아요."
   },
   {
-   "s": 110.0,
-   "e": 117.44,
-   "en": "missed like fields and trees even though there are a lot of trees just not enough yeah i would say the first couple years when i",
-   "ko": "들판이랑 나무가 그리웠어요. 여기도 나무가 많긴 한데 충분하지 않아요. 네, 저는 여기 처음 이사 와서 처음 몇 년은"
+   "s": 94.0,
+   "e": 99.84,
+   "en": "I haven't enjoyed the weather. The weather sucks. But, uh, I think I enjoy the people. Yeah, everyone's just really nice.",
+   "ko": "날씨는 별로였어요. 날씨가 최악이에요. 그래도, 음, 사람들은 좋아요. 네, 다들 정말 친절해요."
   },
   {
-   "s": 117.44,
-   "e": 125.68,
-   "en": "moved here i was definitely homesick i missed my family my friends but i stopped communicating along the way so like i'm not",
-   "ko": "확실히 향수병이 있었어요. 가족이랑 친구들이 그리웠는데, 중간에 연락을 안 하게 됐어요. 그러니까 저는"
+   "s": 99.84,
+   "e": 101.48,
+   "en": "Have you ever felt homesickness?",
+   "ko": "향수병을 느껴 본 적 있어요?"
   },
   {
-   "s": 125.68,
-   "e": 132.24,
-   "en": "yeah i know i do like i feel bad but i guess homesick it's just not my priority i didn't really get that because my",
-   "ko": "네, 알아요. 미안하긴 한데, 향수병은 그냥 제 우선순위가 아닌 것 같아요. 저는 향수병을 별로 안 느꼈어요."
+   "s": 101.48,
+   "e": 106.64,
+   "en": "Yeah, definitely. So when I first moved to this university, I was very homesick.",
+   "ko": "네, 확실히요. 이 대학에 처음 왔을 때 향수병이 심했어요."
   },
   {
-   "s": 132.24,
+   "s": 106.64,
+   "e": 112.01,
+   "en": "I'm, like, from a kind of rural town, so I missed, like, fields and trees.",
+   "ko": "저는 시골 마을 출신이라서 들판이랑 나무가 그리웠어요."
+  },
+  {
+   "s": 112.01,
+   "e": 115.16,
+   "en": "Even though there are a lot of trees, just not enough.",
+   "ko": "여기도 나무는 많지만 충분하지 않아요."
+  },
+  {
+   "s": 115.16,
+   "e": 121.12,
+   "en": "Yeah, I would say the first couple years when I moved here, I was definitely homesick. I missed my family, my friends.",
+   "ko": "네, 여기 이사 온 첫 2년 정도는 확실히 향수병이 있었어요. 가족이랑 친구들이 그리웠어요."
+  },
+  {
+   "s": 121.12,
+   "e": 127.9,
+   "en": "But I stopped communicating along the way, so, like, I'm not... yeah, I know, I do, like, I feel bad.",
+   "ko": "그런데 중간에 연락을 끊게 됐어요. 그래서... 네, 알아요, 미안한 마음은 있어요."
+  },
+  {
+   "s": 127.9,
+   "e": 130.56,
+   "en": "But I guess homesick, it's just not my priority.",
+   "ko": "그래도 향수병은 그냥 제 우선순위가 아닌 것 같아요."
+  },
+  {
+   "s": 130.56,
+   "e": 134.22,
+   "en": "I didn't really get that, because my whole family moved here with me,",
+   "ko": "저는 별로 안 겪었어요. 가족 전체가 저랑 같이 이사 왔거든요."
+  },
+  {
+   "s": 134.22,
    "e": 141.12,
-   "en": "whole family moved here with me and then it would and now my grandma also visit us so i i didn't really get that much",
-   "ko": "온 가족이 저랑 같이 이사 왔고, 지금은 할머니도 놀러 오셔서 별로 못 느꼈어요."
+   "en": "and then it would, and now my grandma also visits us. So I, I didn't really get that much.",
+   "ko": "그리고 이제 할머니도 저희를 보러 오세요. 그래서 별로 안 겪었어요."
   },
   {
    "s": 141.12,
+   "e": 144.96,
+   "en": "What is something that you would miss about here if you moved abroad?",
+   "ko": "해외로 이사 간다면 여기서 그리울 게 뭐예요?"
+  },
+  {
+   "s": 144.96,
    "e": 149.2,
-   "en": "what is something that you would miss about here if you moved abroad i don't know i guess a sense of community wherever you go everyone's just really",
-   "ko": "외국으로 이사 간다면 여기서 뭐가 그리울 것 같아요? 모르겠어요, 아마 공동체 의식이요. 어딜 가든 다들 정말"
+   "en": "I don't know. I guess a sense of community. Wherever you go, everyone's just really...",
+   "ko": "모르겠어요. 공동체 의식 같아요. 어디를 가든 다들 정말..."
   },
   {
    "s": 149.2,
-   "e": 158.0,
-   "en": "i don't know i don't i wouldn't say that we're perfect but we're very accepting and so i think that i don't know and my friends i'd miss him yeah the food i wouldn't miss because",
-   "ko": "모르겠어요. 우리가 완벽하다고는 안 하겠지만, 아주 포용적이에요. 그래서 그게, 그리고 친구들이 그리울 거예요. 음식은 안 그리울 거예요."
+   "e": 154.0,
+   "en": "I don't know. I don't, I wouldn't say that we're perfect, but we're very accepting. And so I think that... I don't know.",
+   "ko": "모르겠어요. 우리가 완벽하다고는 못 하겠지만, 정말 포용적이에요. 그래서... 모르겠어요."
   },
   {
-   "s": 158.0,
-   "e": 166.88,
-   "en": "the food's not anything special here but yeah what do you do when you feel homesick i try to listen to music from elsa like not from el salvador",
-   "ko": "여기 음식은 별다른 게 없거든요. 향수병이 생기면 뭘 해요? 엘살바도르 음악을 들으려고 해요. 꼭 엘살바도르 음악이 아니더라도"
+   "s": 154.0,
+   "e": 156.49,
+   "en": "And my friends. I'd miss them. Yeah.",
+   "ko": "그리고 친구들이요. 친구들이 그리울 거예요. 네."
   },
   {
-   "s": 166.88,
-   "e": 175.68,
-   "en": "specifically but like music in spanish at least um call my friends stuff like that yeah i like to talk to my family so i would call him when he was abroad or",
-   "ko": "적어도 스페인어 노래요. 친구들한테 전화하고 그런 거요. 네, 저는 가족이랑 이야기하는 걸 좋아해서, 남편이 외국에 있을 때 전화하거나"
+   "s": 156.49,
+   "e": 161.12,
+   "en": "The food I wouldn't miss, because the food's not anything special here. But, yeah.",
+   "ko": "음식은 안 그리울 거예요. 여기 음식은 특별한 게 없거든요. 그래도, 네."
   },
   {
-   "s": 175.68,
-   "e": 183.44,
-   "en": "my mom or something yeah i just forced myself to get out more and to like know more about the city because then it",
-   "ko": "엄마한테 전화해요. 네, 저는 억지로라도 더 밖에 나가서 도시를 더 알아 가려고 했어요. 그러면"
+   "s": 161.12,
+   "e": 163.12,
+   "en": "What do you do when you feel homesick?",
+   "ko": "향수병을 느낄 땐 뭐 해요?"
   },
   {
-   "s": 183.44,
-   "e": 192.4,
-   "en": "kind of starts feeling like you're home like what does home mean to you uh i guess it means like wherever my community is like now i mean i just",
-   "ko": "점점 집처럼 느껴지거든요. 당신에게 집은 어떤 의미예요? 어, 제 공동체가 있는 곳이요. 저는 캐나다에"
+   "s": 163.12,
+   "e": 169.42,
+   "en": "I try to listen to music from El Sal... like, not from El Salvador specifically, but, like, music in Spanish, at least.",
+   "ko": "엘살바도르 음악을 들으려고 해요... 꼭 엘살바도르 음악은 아니어도 적어도 스페인어 음악이요."
   },
   {
-   "s": 192.4,
-   "e": 200.24,
-   "en": "moved to canada but she's been here longer but it feels a lot like home because she's here so um yeah wherever my family and my friends are like i",
-   "ko": "막 왔지만 이 친구는 더 오래 있었는데, 이 친구가 여기 있어서 집처럼 느껴져요. 그러니까, 음, 네, 가족과 친구들이 있는 곳이요."
+   "s": 169.42,
+   "e": 172.0,
+   "en": "Um, call my friends, stuff like that. Yeah.",
+   "ko": "음, 친구들한테 전화하고, 그런 거요. 네."
   },
   {
-   "s": 200.24,
+   "s": 172.0,
+   "e": 177.52,
+   "en": "I like to talk to my family. So I would call him when he was abroad, or my mom, or something. Yeah.",
+   "ko": "저는 가족이랑 이야기하는 걸 좋아해요. 그래서 이 친구가 해외에 있을 때 전화하거나, 엄마한테 전화하거나 했어요. 네."
+  },
+  {
+   "s": 177.52,
+   "e": 182.39,
+   "en": "I just forced myself to get out more, and to, like, know more about the city,",
+   "ko": "그냥 억지로라도 더 밖에 나가서 도시에 대해 더 알아 갔어요."
+  },
+  {
+   "s": 182.39,
+   "e": 184.96,
+   "en": "because then it kind of starts feeling like you're home.",
+   "ko": "그러면 점점 집처럼 느껴지기 시작하거든요."
+  },
+  {
+   "s": 184.96,
+   "e": 187.68,
+   "en": "Like, what does home mean to you?",
+   "ko": "그럼, 당신에게 집은 어떤 의미예요?"
+  },
+  {
+   "s": 187.68,
+   "e": 190.42,
+   "en": "Uh, I guess it means, like, wherever my community is.",
+   "ko": "음, 제 공동체가 있는 곳이라면 어디든 집인 것 같아요."
+  },
+  {
+   "s": 190.42,
+   "e": 197.19,
+   "en": "Like, now, I mean, I just moved to Canada, but she's been here longer, but it feels a lot like home because she's here.",
+   "ko": "그러니까, 저는 캐나다에 막 이사 왔는데, 이 친구는 여기 더 오래 있었어요. 이 친구가 있어서 정말 집 같아요."
+  },
+  {
+   "s": 197.19,
+   "e": 199.82,
+   "en": "So, um, yeah, wherever my family and my friends are.",
+   "ko": "그래서, 음, 네, 가족과 친구들이 있는 곳이면 어디든요."
+  },
+  {
+   "s": 199.82,
+   "e": 204.15,
+   "en": "Like, I definitely feel more at home where my family's there, as opposed to, like, a specific place.",
+   "ko": "특정한 장소보다는 가족이 있는 곳에서 확실히 더 집처럼 느껴요."
+  },
+  {
+   "s": 204.15,
    "e": 207.68,
-   "en": "definitely feel more at home where my family's there as opposed to like a specific place so yeah toronto is home now that he's here",
-   "ko": "특정 장소보다는 가족이 있는 곳이 확실히 더 집처럼 느껴져요. 네, 이제 남편이 여기 있으니 토론토가 집이에요."
+   "en": "So, yeah. Toronto is home now that he's here.",
+   "ko": "그래서, 네. 이 사람이 여기 있으니까 이제 토론토가 집이에요."
   },
   {
    "s": 207.68,
-   "e": 216.08,
-   "en": "what does home mean to you i don't know people the people that you love and care about and who love and care about you as long as you're with",
-   "ko": "당신에게 집은 어떤 의미예요? 모르겠어요, 사람이요. 내가 사랑하고 아끼는 사람, 그리고 나를 사랑하고 아끼는 사람들이요. 그 사람들과"
+   "e": 212.12,
+   "en": "What does home mean to you? I don't know. People.",
+   "ko": "당신에게 집은 어떤 의미예요? 모르겠어요. 사람이요."
   },
   {
-   "s": 216.08,
-   "e": 224.16,
-   "en": "them you can be home anywhere um i think a lot of things home is kind of where you are but it's also like",
-   "ko": "함께라면 어디든 집이 될 수 있어요. 음, 여러 가지인 것 같아요. 집은 내가 있는 곳이기도 하지만"
+   "s": 212.12,
+   "e": 215.08,
+   "en": "The people that you love and care about, and who love and care about you.",
+   "ko": "내가 사랑하고 아끼는 사람, 그리고 나를 사랑하고 아껴 주는 사람이요."
   },
   {
-   "s": 224.16,
-   "e": 232.56,
-   "en": "a feeling like sometimes you can live somewhere and not feel like home until you decorate it um and then sometimes home is just people me",
-   "ko": "하나의 느낌이기도 해요. 어딘가에 살아도 꾸미기 전까지는 집처럼 안 느껴질 때가 있잖아요. 음, 그리고 가끔은 집이 그냥 사람이에요. 저한텐"
+   "s": 215.08,
+   "e": 217.84,
+   "en": "As long as you're with them, you can be home anywhere.",
+   "ko": "그 사람들과 함께라면 어디든 집이 될 수 있어요."
   },
   {
-   "s": 232.56,
-   "e": 238.72,
-   "en": "as long as my family and the people i recognize and consider a family i",
-   "ko": "가족과, 제가 알고 가족이라고 여기는 사람들만 있으면요."
+   "s": 217.84,
+   "e": 224.75,
+   "en": "Um, I think a lot of things. Home is kind of where you are, but it's also, like, a feeling.",
+   "ko": "음, 여러 가지인 것 같아요. 집은 내가 있는 곳이기도 하지만 하나의 느낌이기도 해요."
   },
   {
-   "s": 238.72,
-   "e": 245.68,
-   "en": "i mean i'm here with my family too so yeah we hope you enjoyed today's episode and",
-   "ko": "그러니까 저도 여기 가족이랑 같이 있어요. 네. 오늘 에피소드 재밌으셨길 바라요."
+   "s": 224.75,
+   "e": 228.61,
+   "en": "Like, sometimes you can live somewhere and not feel like home until you decorate it.",
+   "ko": "어딘가에 살아도 꾸미기 전까진 집처럼 안 느껴질 때가 있잖아요."
   },
   {
-   "s": 245.68,
-   "e": 253.84,
-   "en": "hearing people's stories what home means to them and their advice for overcoming homesickness let us know in the comments what home means to you and if you have",
-   "ko": "사람들이 집이 어떤 의미인지, 향수병을 이겨 내는 조언을 들으면서요. 여러분에게 집은 어떤 의미인지, 그리고 외국 생활 팁이 있다면"
+   "s": 228.61,
+   "e": 231.76,
+   "en": "Um, and then sometimes home is just people.",
+   "ko": "음, 그리고 때로는 집이 그냥 사람이에요."
   },
   {
-   "s": 253.84,
+   "s": 231.76,
+   "e": 238.04,
+   "en": "Me, as long as my family and the people I recognize and consider a family...",
+   "ko": "저는, 가족과 제가 가족이라고 여기는 사람들만 있으면..."
+  },
+  {
+   "s": 238.04,
+   "e": 244.0,
+   "en": "I, I mean, I'm here with my family too, so, yeah.",
+   "ko": "저도, 그러니까, 여기 가족이랑 같이 있어서요, 네."
+  },
+  {
+   "s": 244.0,
+   "e": 250.16,
+   "en": "We hope you enjoyed today's episode, and hearing people's stories, what home means to them, and their advice for overcoming homesickness.",
+   "ko": "오늘 에피소드에서 사람들의 이야기, 그들에게 집이 어떤 의미인지, 향수병을 이겨 내는 조언을 즐겁게 들으셨길 바라요."
+  },
+  {
+   "s": 250.16,
    "e": 277.53,
-   "en": "any tips for living abroad thanks and see you next time",
-   "ko": "댓글로 알려 주세요. 고마워요. 다음에 만나요."
-  },
-  {
-   "s": 282.0,
-   "e": 284.16,
-   "en": "foreign",
-   "ko": "(음악)"
+   "en": "Let us know in the comments what home means to you, and if you have any tips for living abroad. Thanks, and see you next time!",
+   "ko": "여러분에게 집은 어떤 의미인지, 해외 생활 팁이 있는지 댓글로 알려 주세요. 고마워요, 다음에 또 만나요!"
   }
- ]
+ ],
+ "enFixed": true
 }
