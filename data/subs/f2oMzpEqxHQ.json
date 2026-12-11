@@ -120,16 +120,16 @@
    "ko": "그래도 영어는 어려울 수 있어요. 여섯 개 언어가 하나인 척하는 거 같거든요. 그래도 그럴 가치가 있는 것 같아요. 모르겠어요."
   },
   {
-   "s": 89.55,
+   "s": 89.98,
    "e": 91.33,
-   "en": "I mean, how many languages do you guys speak?",
-   "ko": "그럼 두 분은 몇 개 언어를 하세요?"
+   "en": "Tell me, how many languages do you guys speak?",
+   "ko": "말해 주세요, 두 분은 몇 개 언어를 하세요?"
   },
   {
    "s": 91.33,
    "e": 96.84,
-   "en": "I'll say one and a quarter. Yeah, that's a good answer. I'm confidently one. Wonderful.",
-   "ko": "1과 4분의 1개라고 할게요. 네, 좋은 대답이네요. 저는 확실하게 하나요. 좋아요."
+   "en": "I'll say one and a quarter. Yeah, that's a good answer. One, confidently. Wonderful.",
+   "ko": "1과 4분의 1개라고 할게요. 네, 좋은 대답이네요. 확실한 건 하나요. 좋아요."
   },
   {
    "s": 97.13,
@@ -230,13 +230,13 @@
   {
    "s": 179.58,
    "e": 183.44,
-   "en": "I mean, I learned Spanish in school, but I'm only fluent in one. Wonderful.",
-   "ko": "학교에서 스페인어를 배우긴 했는데, 유창한 건 하나뿐이에요. 그렇군요."
+   "en": "Just one. I mean, I learned Spanish in school, but I only speak English fluently. Wonderful.",
+   "ko": "하나요. 학교에서 스페인어를 배우긴 했는데, 유창하게 하는 건 영어뿐이에요. 그렇군요."
   },
   {
    "s": 183.44,
    "e": 187.37,
-   "en": "And did you study Spanish in school as well? I did.",
+   "en": "And did you study Spanish in school as well? I did, yeah.",
    "ko": "당신도 학교에서 스페인어를 공부했어요? 네."
   },
   {
@@ -248,8 +248,8 @@
   {
    "s": 199.38,
    "e": 203.68,
-   "en": "I think maybe because we start in high school. Like, most places start in high school.",
-   "ko": "아마 고등학교 때 시작해서 그런 것 같아요. 대부분 고등학교 때 시작하거든요."
+   "en": "I don't know. I feel like I just never, like, had the resources to continue. I think maybe because we started in high school. Like, most places start in high school.",
+   "ko": "모르겠어요. 계속 공부할 여건이 없었던 것 같아요. 아마 고등학교 때 시작해서 그런 것 같아요. 대부분 고등학교 때 시작하거든요."
   },
   {
    "s": 203.68,
@@ -272,8 +272,8 @@
   {
    "s": 220.0,
    "e": 224.88,
-   "en": "And what draws you to German? Spoken language in Europe.",
-   "ko": "독일어는 왜 끌려요? 유럽에서 쓰는 언어라서요."
+   "en": "And what draws you to German? It's the most commonly spoken language in Europe.",
+   "ko": "독일어는 왜 끌려요? 유럽에서 가장 많이 쓰는 언어거든요."
   },
   {
    "s": 224.88,
@@ -284,8 +284,8 @@
   {
    "s": 235.62,
    "e": 239.64,
-   "en": "That's a good idea. Maybe. Yeah. Listen to music. Yeah, yeah.",
-   "ko": "좋은 생각이에요. 아마도요. 네. 음악을 들으세요. 네, 네."
+   "en": "Maybe, like, watch TV shows, like, with subtitles. That's a good idea. Maybe, yeah. Listen to music. Yeah, yeah.",
+   "ko": "자막 켜고 TV 프로그램을 보는 거요. 좋은 생각이에요. 아마도요. 음악을 들으세요. 네, 네."
   },
   {
    "s": 239.64,
@@ -332,7 +332,7 @@
   {
    "s": 264.7,
    "e": 269.46,
-   "en": "Uh, because I think that writing style is really cool, and I want to go see Japan.",
+   "en": "Uh, because I think their writing style is really cool, and I want to go see Japan.",
    "ko": "음, 그 글자가 정말 멋진 것 같고, 일본에 가 보고 싶어서요."
   },
   {

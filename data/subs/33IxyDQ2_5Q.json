@@ -32,8 +32,8 @@
   {
    "s": 28.44,
    "e": 33.44,
-   "en": "Just came into fall. Some of my favorite seasons. Summer. Okay.",
-   "ko": "이제 막 가을이 됐네요. 제가 좋아하는 계절 중 하나예요. 여름이요. 그렇군요."
+   "en": "We just came into fall. Summer's my favorite season. Summer? Okay.",
+   "ko": "이제 막 가을이 됐어요. 여름이 제일 좋아하는 계절이에요. 여름이요? 그렇군요."
   },
   {
    "s": 33.44,
@@ -48,22 +48,22 @@
    "ko": "여름에는 뭐 하는 걸 좋아해요? 호수에 가요."
   },
   {
-   "s": 39.89,
+   "s": 41.39,
    "e": 45.01,
-   "en": "I mean, everything is, uh, fun in the summer, you know. Clubs. Fun in the summer.",
-   "ko": "여름엔 다, 음, 재밌잖아요. 클럽도요. 여름엔 재밌어요."
+   "en": "Man, everything's a lot of fun in the summer, you know. Club's fun in the summer.",
+   "ko": "여름엔 뭐든 정말 재밌잖아요. 여름엔 클럽도 재밌고요."
   },
   {
    "s": 45.01,
    "e": 47.6,
-   "en": "Summer. Just hanging outside. Swim in the summer. Okay.",
-   "ko": "여름이요. 그냥 밖에서 노는 거요. 여름엔 수영이요. 그렇군요."
+   "en": "Summer. Just hanging outside is fun in the summer. Okay.",
+   "ko": "여름이요. 여름엔 그냥 밖에서 노는 것도 재밌어요. 그렇군요."
   },
   {
    "s": 47.6,
    "e": 52.79,
-   "en": "Something you like to do in the summertime? Go to the beach. Riding a bike in the summer. Swim.",
-   "ko": "여름에 좋아하는 거 있어요? 해변에 가요. 여름에 자전거 타기요. 수영이요."
+   "en": "Something you like to do in the summertime? Go to the beach. Riding a bike in the summer is fun.",
+   "ko": "여름에 좋아하는 거 있어요? 해변에 가요. 여름엔 자전거 타는 게 재밌어요."
   },
   {
    "s": 53.05,
@@ -73,9 +73,9 @@
   },
   {
    "s": 58.11,
-   "e": 63.89,
-   "en": "Yeah, I live up, I live in, in Canada, up north. You live in Canada? Yeah. So, so.",
-   "ko": "네, 저는 북쪽 캐나다에 살아요. 캐나다에 살아요? 네. 그래서요."
+   "e": 63.43,
+   "en": "Yeah, I live up, I live in, in Canada, up north. You live in Canada? Yeah. So does he.",
+   "ko": "네, 저는 북쪽 캐나다에 살아요. 캐나다에 살아요? 네. 이 친구도요."
   },
   {
    "s": 63.89,
@@ -156,10 +156,10 @@
    "ko": "당신은요? 여름이 좋지만, 다르게 말할게요. 겨울이요."
   },
   {
-   "s": 124.29,
+   "s": 124.57,
    "e": 127.65,
-   "en": "Just get dressed warm and play around the fire, I guess.",
-   "ko": "그냥 따뜻하게 입고 불가에서 노는 거요."
+   "en": "Get to dress warm, curl up around the fire, I guess.",
+   "ko": "따뜻하게 입고 불가에 웅크리고 있을 수 있잖아요."
   },
   {
    "s": 127.65,
@@ -218,8 +218,8 @@
   {
    "s": 161.82,
    "e": 168.03,
-   "en": "Chill out and hang out. Not well. And chill and be cold. No. Both stay in the house.",
-   "ko": "쉬면서 노는 거요. 별로요. 쉬면서 추워하는 거요. 아뇨. 둘 다 집에 있어요."
+   "en": "Chill as in hang out? Well, and chill and be cold. No, chill as in stay in the house.",
+   "ko": "'칠'이 노는 거라는 뜻이에요? 음, 쉬기도 하고 춥기도 하고요. 아뇨, 집에 있는다는 뜻의 '칠'이요."
   },
   {
    "s": 168.03,
@@ -236,8 +236,8 @@
   {
    "s": 177.07,
    "e": 181.03,
-   "en": "So the winter, sir? Yeah, yeah. I like the winter.",
-   "ko": "그럼 겨울이에요? 네, 네. 저는 겨울이 좋아요."
+   "en": "So the winters here are... yeah. I like the winter.",
+   "ko": "그래서 여기 겨울은... 네. 저는 겨울이 좋아요."
   },
   {
    "s": 181.03,
@@ -260,7 +260,7 @@
   {
    "s": 193.31,
    "e": 199.37,
-   "en": "No, my first, my first one was last year. Y'all got minus 46. I've never had that before.",
+   "en": "No, my first, my first winter was last year, and y'all got negative 46. I've never had that before.",
    "ko": "아뇨, 제 첫 겨울은 작년이었어요. 영하 46도까지 내려갔잖아요. 그런 건 처음이었어요."
   },
   {

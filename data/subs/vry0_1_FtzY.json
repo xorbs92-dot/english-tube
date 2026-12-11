@@ -116,8 +116,8 @@
   {
    "s": 74.3,
    "e": 78.3,
-   "en": "Sorry, we are shooting at 7. So sorry. No worries. No worries. Have a great day.",
-   "ko": "죄송해요, 저희 7시에 촬영이 있어서요. 정말 죄송해요. 괜찮아요. 괜찮아요. 좋은 하루 보내세요."
+   "en": "So sorry, we have a show at seven. So sorry. No worries. No worries. Have a great day.",
+   "ko": "죄송해요, 저희 7시에 쇼가 있어서요. 정말 죄송해요. 괜찮아요. 괜찮아요. 좋은 하루 보내세요."
   },
   {
    "s": 78.3,
@@ -134,14 +134,14 @@
   {
    "s": 86.21,
    "e": 91.5,
-   "en": "Do you mind if we get you for, like, 30 seconds to be interviewed? I'm in a rush right now. You're in a rush? All right, no worries. Sorry.",
+   "en": "Do you mind if we get you for, like, 30 seconds for an interview? I'm in a rush right now. You're in a rush? All right, no worries. Sorry.",
    "ko": "30초만 인터뷰해도 될까요? 지금 바빠요. 바쁘세요? 알겠어요, 괜찮아요. 죄송해요."
   },
   {
-   "s": 91.5,
+   "s": 92.5,
    "e": 96.0,
-   "en": "I'm in a rush, dude, but they're picking us up, like, in one minute right now. No worries. Thanks, though.",
-   "ko": "바빠요, 1분 뒤에 저희 데리러 와요. 괜찮아요. 그래도 고마워요."
+   "en": "I want to do it, but they're picking us up, like, in one minute right now. No worries. Thanks, though.",
+   "ko": "하고 싶은데, 1분 뒤에 저희 데리러 와요. 괜찮아요. 그래도 고마워요."
   },
   {
    "s": 96.0,
@@ -594,10 +594,10 @@
    "ko": "다들 정말 그만한 가치가 있다고 생각하는지 보고 싶어요. 사람들을 더 찾아봐요."
   },
   {
-   "s": 400.19,
+   "s": 402.5,
    "e": 405.3,
-   "en": "It's all right? You know, I'll ask you... you are here. Oh, we can't be in here? Yeah, the company don't want it.",
-   "ko": "괜찮아요? 저기요... 여기 계시면 안 돼요. 아, 여기 있으면 안 돼요? 네, 회사에서 원하지 않아요."
+   "en": "They don't allow to video here. Oh, we can't be in here? Yeah, the company don't want it.",
+   "ko": "여기서는 촬영하면 안 돼요. 아, 여기 있으면 안 돼요? 네, 회사에서 원하지 않아요."
   },
   {
    "s": 405.3,
@@ -704,14 +704,14 @@
   {
    "s": 475.19,
    "e": 477.9,
-   "en": "I mean, at least I have never had an issue with the quality.",
-   "ko": "적어도 품질 때문에 문제가 생긴 적은 없어요."
+   "en": "I mean, it lasts. I have never had an issue with the quality.",
+   "ko": "오래 가요. 품질 때문에 문제가 생긴 적은 없어요."
   },
   {
    "s": 477.9,
    "e": 483.1,
-   "en": "This is breaking. I don't know if it's 'cause I... What? You can send it in for repair.",
-   "ko": "이건 망가지고 있는데요. 제가... 뭐라고요? 수선 보내면 돼요."
+   "en": "This is breaking. I don't know if it's 'cause I got it wet. You can send it in for repair.",
+   "ko": "이건 망가지고 있는데요. 물에 젖어서 그런지 모르겠어요. 수선 보내면 돼요."
   },
   {
    "s": 483.1,
@@ -800,8 +800,8 @@
   {
    "s": 534.9,
    "e": 537.53,
-   "en": "Yeah, to complete your wardrobe. Exactly. 100%. That was good.",
-   "ko": "네, 옷장을 완성하는 거죠. 맞아요. 100%요. 좋은 말이었어요."
+   "en": "Yeah, to complete your wardrobe. Exactly. 100%. Yo, what's good?",
+   "ko": "네, 옷장을 완성하는 거죠. 맞아요. 100%요. (다음 사람에게) 안녕하세요, 잘 지내요?"
   },
   {
    "s": 537.53,
@@ -835,9 +835,9 @@
   },
   {
    "s": 557.1,
-   "e": 559.7,
-   "en": "No, I, I can't say that. No, that's, that's still mine.",
-   "ko": "아뇨, 그건 말 못 해요. 그건 아직 비밀이에요."
+   "e": 559.23,
+   "en": "No, I, I can't say that. No, that's, that's too much.",
+   "ko": "아뇨, 그건 말 못 해요. 그건 너무 많이 말하는 거예요."
   },
   {
    "s": 559.7,

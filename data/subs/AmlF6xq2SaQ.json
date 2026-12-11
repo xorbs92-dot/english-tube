@@ -98,13 +98,13 @@
   {
    "s": 100.91,
    "e": 103.41,
-   "en": "Yes. Where do you come from? From Germany.",
-   "ko": "네. 어디서 오셨어요? 독일에서요."
+   "en": "Yes. And you come from? From Germany.",
+   "ko": "네. 그럼 어디서 오셨어요? 독일에서요."
   },
   {
    "s": 103.41,
    "e": 108.69,
-   "en": "We're from England, so we don't get three months' worth of sunshine like you do over here.",
+   "en": "We're from England, so we don't get three months of sunshine like you do over here.",
    "ko": "저희는 영국에서 왔어요. 그래서 여기처럼 석 달 내내 햇볕이 드는 일은 없어요."
   },
   {
@@ -128,32 +128,32 @@
   {
    "s": 117.47,
    "e": 130.54,
-   "en": "Uh, for college initially, and I just, because I fell in love with the city lifestyle, I guess. Um, so yeah.",
-   "ko": "음, 처음엔 대학 때문에요. 그리고 도시 생활에 반해서인 것 같아요. 음, 그래서요."
+   "en": "Uh, for college initially, and I stayed just because I fell in love with the city lifestyle, I guess. Um, so yeah.",
+   "ko": "음, 처음엔 대학 때문에요. 그리고 계속 머문 건 도시 생활에 반해서인 것 같아요. 음, 그래서요."
   },
   {
-   "s": 130.54,
+   "s": 130.78,
    "e": 134.82,
-   "en": "I came out here for my husband's work, and yeah, we've only been over here for four months.",
-   "ko": "남편 일 때문에 여기 왔어요. 여기 온 지 이제 넉 달밖에 안 됐어요."
+   "en": "We came out here for my husband's work, and yeah, we've only been over here four months.",
+   "ko": "남편 일 때문에 저희가 여기 왔어요. 여기 온 지 이제 넉 달밖에 안 됐어요."
   },
   {
    "s": 134.82,
    "e": 137.15,
-   "en": "Planning on staying here for a few years.",
+   "en": "Planning on staying for a few years.",
    "ko": "몇 년 정도 여기 있을 계획이에요."
   },
   {
    "s": 137.15,
    "e": 142.37,
-   "en": "We, uh, we use them the whole week, so we have them now for, for five days.",
-   "ko": "저희는, 음, 일주일 내내 쓰는데, 지금은 5일 동안 갖고 있어요."
+   "en": "We, uh, we're using the whole week, so we're now here for, for five days.",
+   "ko": "저희는, 음, 일주일을 통째로 쓰고 있어요. 그래서 지금 5일 동안 여기 와 있어요."
   },
   {
    "s": 142.37,
    "e": 148.16,
-   "en": "Um, but yeah, enjoying it for the kinds of stuff that's available to you.",
-   "ko": "음, 그래도 여기서 누릴 수 있는 것들 덕분에 즐겁게 지내고 있어요."
+   "en": "Um, but yeah, enjoying it for the kinds of stuff that's available to... Why are you frowning?",
+   "ko": "음, 그래도 여기서 누릴 수 있는 것들 덕분에 즐겁게 지내고 있어요... 왜 얼굴을 찡그려요?"
   },
   {
    "s": 148.48,
@@ -176,7 +176,7 @@
   {
    "s": 157.76,
    "e": 169.53,
-   "en": "and I, I wish you guys come enjoy it with us, New York.",
+   "en": "and I, I wish you guys could come enjoy it with us, New York.",
    "ko": "여러분도 와서 저희와 함께 뉴욕을 즐기면 좋겠어요."
   }
  ],

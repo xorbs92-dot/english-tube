@@ -62,8 +62,8 @@
   {
    "s": 42.73,
    "e": 46.5,
-   "en": "My name is Denise Hansen, and I'm a software producer and video editor.",
-   "ko": "제 이름은 데니스 핸슨이고, 소프트웨어 프로듀서이자 영상 편집자예요."
+   "en": "My name is Theis Hanson, and I'm a software producer and video editor.",
+   "ko": "제 이름은 테이스 핸슨이고, 소프트웨어 프로듀서이자 영상 편집자예요."
   },
   {
    "s": 46.5,
@@ -132,10 +132,10 @@
    "ko": "의대에 들어가는 순간부터 그걸 안고 살아야 해요. 죽을 때까지 공부해야 해요."
   },
   {
-   "s": 86.04,
+   "s": 86.6,
    "e": 88.95,
-   "en": "Oh, really? So you have to be living with it.",
-   "ko": "아, 정말요? 그걸 안고 살아야 하는군요."
+   "en": "You have to study all the time. So you have to be living with it.",
+   "ko": "늘 공부해야 해요. 그러니까 그걸 안고 살아야 하죠."
   },
   {
    "s": 88.95,
@@ -343,9 +343,9 @@
   },
   {
    "s": 229.49,
-   "e": 234.66,
-   "en": "What's your biggest expense, living-wise? Food. Products? Bag on them right now?",
-   "ko": "생활하면서 가장 큰 지출이 뭐예요? 음식이요. 물건이요? 지금 들고 있는 거요?"
+   "e": 231.6,
+   "en": "What's your biggest expense, living-wise? Food. Probably 'cause I eat a lot.",
+   "ko": "생활하면서 가장 큰 지출이 뭐예요? 음식이요. 아마 제가 많이 먹어서요."
   },
   {
    "s": 234.66,

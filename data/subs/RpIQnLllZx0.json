@@ -74,7 +74,7 @@
   {
    "s": 57.17,
    "e": 60.19,
-   "en": "So what language do you speak together? I would speak English.",
+   "en": "So what language do you speak together? Uh, we speak English.",
    "ko": "그럼 두 분은 무슨 언어로 대화해요? 영어로 해요."
   },
   {
@@ -145,15 +145,15 @@
   },
   {
    "s": 123.5,
-   "e": 125.2,
-   "en": "Seriously, hard language learning.",
-   "ko": "진짜로, 언어 배우기는 어려워요."
+   "e": 124.0,
+   "en": "It's a really hard language to learn.",
+   "ko": "정말 배우기 어려운 언어예요."
   },
   {
    "s": 125.2,
    "e": 131.23,
-   "en": "Are you learning Russian? Uh, I'd like to learn, uh, Ukrainian as well, because my mother is also Ukrainian.",
-   "ko": "러시아어를 배우고 있어요? 음, 우크라이나어도 배우고 싶어요. 어머니도 우크라이나 사람이거든요."
+   "en": "Are you learning Russian? Sometimes. I'm trying to. Uh, I'd like to learn, uh, Ukrainian as well. Okay, sure. Because my mother is also Ukrainian.",
+   "ko": "러시아어를 배우고 있어요? 가끔요. 배우려고 노력 중이에요. 음, 우크라이나어도 배우고 싶어요. 아, 그렇군요. 어머니도 우크라이나 사람이거든요."
   },
   {
    "s": 131.46,
@@ -187,15 +187,15 @@
   },
   {
    "s": 153.84,
-   "e": 161.12,
-   "en": "Because my stepdad and my mom speak German. I can understand a little bit, but I can't really speak. Okay.",
-   "ko": "새아빠랑 엄마가 독일어를 하시거든요. 조금 알아듣긴 하는데 말은 잘 못 해요. 그렇군요."
+   "e": 160.48,
+   "en": "Because my stepdad and my mom speak German. I can understand a little bit, but I can't really speak it. (In German) I speak German too. Oh, very good. So you can practice with me.",
+   "ko": "새아빠랑 엄마가 독일어를 하시거든요. 조금 알아듣긴 하는데 말은 잘 못 해요. (독일어로) 저도 독일어 해요. 오, 좋네요. 그럼 저랑 연습하면 되겠네요."
   },
   {
    "s": 163.36,
    "e": 170.47,
-   "en": "Do you code-switch with your family? Uh, code-switch? Code-switch between English, Swedish... Vietlish.",
-   "ko": "가족이랑 언어를 섞어 써요? 음, 섞어 쓰냐고요? 영어랑 스웨덴어 사이에서... 베트남식 영어요."
+   "en": "Do you code-switch with your family? Uh, code-switch? Code-switch between English, Vietnamese. Yes, yes. Vietlish. Vietlish!",
+   "ko": "가족이랑 언어를 섞어 써요? 음, 섞어 쓰냐고요? 영어랑 베트남어 사이에서요. 네, 네. 베트남식 영어요. 베트남식 영어!"
   },
   {
    "s": 170.47,
