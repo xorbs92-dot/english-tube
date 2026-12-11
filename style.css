@@ -245,3 +245,10 @@ button { touch-action: manipulation; -webkit-tap-highlight-color: transparent; }
 .song-guide { margin: 10px 0 0; padding-left: 0; list-style: none; }
 .song-guide li { padding: 6px 0; border-top: 1px dashed var(--line); line-height: 1.55; font-size: 15px; }
 .song-guide b { color: var(--accent); margin-right: 4px; }
+
+/* 여러 문장 구간 반복 */
+.range-hint { margin: 6px 0 0; padding: 7px 10px; border-radius: 10px; background: var(--accent-soft); color: var(--accent); font-size: 13px; display: flex; align-items: center; gap: 8px; flex-wrap: wrap; }
+.range-hint[hidden] { display: none; }
+.range-hint button { margin-left: auto; padding: 3px 10px; font-size: 12px; }
+.script li.in-range, .read .rs.in-range, .study > li.in-range { box-shadow: inset 4px 0 0 #e8a33d; background: rgba(232,163,61,.10); }
+.script li.rg-a, .read .rs.rg-a, .study > li.rg-a { box-shadow: inset 4px 0 0 #e8a33d; background: rgba(232,163,61,.22); }

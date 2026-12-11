@@ -12,7 +12,7 @@
 <link rel="apple-touch-icon" href="icon-180.png">
 <link rel="icon" href="icon-192.png">
 <title>English Tube</title>
-<link rel="stylesheet" href="style.css?v=5">
+<link rel="stylesheet" href="style.css?v=6">
 </head>
 <body>
 <header class="top">
@@ -36,6 +36,7 @@
           <div class="cur-en"></div>
           <div class="cur-ko"></div>
         </div>
+        <div class="range-hint" id="range-hint" hidden></div>
       </div>
       <div class="controls opts">
         <div class="seg" id="modes">
@@ -56,6 +57,7 @@
         <button id="replay" title="현재 문장 다시 (↓)"><b>↺</b><span>다시</span></button>
         <button id="next" title="다음 문장 (→)"><b>⏭</b><span>다음</span></button>
         <button id="repeat" class="toggle" title="현재 문장 무한 반복 (R)"><b>🔁</b><span>반복</span></button>
+        <button id="range" class="toggle" title="여러 문장 구간 반복: 시작·끝 문장을 차례로 누르기 (A)"><b>🔂</b><span>구간</span></button>
         <button id="autopause" class="toggle" title="문장마다 멈춤, 따라 말하기 (P)"><b>🗣</b><span>쉐도잉</span></button>
         <button id="star" title="복습 문장에 저장 (S)"><b>☆</b><span>저장</span></button>
       </div>
@@ -63,7 +65,7 @@
         <button id="prev-lesson">← 이전 레슨</button>
         <button id="done" class="primary">완료하고 다음 레슨 →</button>
       </div>
-      <p class="keys">단축키: Space 재생/정지 · ←/→ 문장 이동 · ↓ 다시 · R 반복 · P 쉐도잉 · S 저장 · 1~4 자막 모드</p>
+      <p class="keys">단축키: Space 재생/정지 · ←/→ 문장 이동 · ↓ 다시 · R 반복 · A 구간 반복 · P 쉐도잉 · S 저장 · 1~4 자막 모드</p>
     </section>
     <section class="right">
       <div class="script-head">
@@ -88,6 +90,6 @@
 <div class="wpop" id="wpop" hidden><div class="wp-card"><button class="wp-x" title="닫기">✕</button><div class="wp-body"></div></div></div>
 
 <script src="https://www.youtube.com/iframe_api"></script>
-<script src="app.js?v=5"></script>
+<script src="app.js?v=6"></script>
 </body>
 </html>

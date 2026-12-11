@@ -346,6 +346,7 @@ async function showLesson(course, idx, tab0 = "script") {
   };
 
   // 상태
+  let rng = null, pick = -2; // 구간 반복: rng=[시작,끝], pick: -2 꺼짐, -1 시작 고르는 중, n 끝 고르는 중
   let cur = -1, repeat = false, autoPause = false, pausedAt = -1, player = null, timer = null, clipStop = -1;
 
   // 자막 모드
@@ -499,6 +500,7 @@ async function showLesson(course, idx, tab0 = "script") {
       const s = S[cur];
       const end = Math.max(s.e, (S[cur + 1]?.s ?? s.e) - 0.05);
       if (clipStop === cur && t >= end - 0.1) { clipStop = -1; pausedAt = cur; player.pauseVideo(); return; }
+      if (rng && (t >= S[rng[1]].e + 0.2 || t < S[rng[0]].s - 1.5)) { pausedAt = -1; player.seekTo(Math.max(0, S[rng[0]].s - 0.05), true); show(rng[0]); return; }
       if (repeat && t >= s.e + 0.2) { player.seekTo(s.s, true); return; }
       if (autoPause && !repeat && t >= end - 0.15 && pausedAt !== cur) { pausedAt = cur; player.pauseVideo(); return; }
     }
@@ -514,6 +516,7 @@ async function showLesson(course, idx, tab0 = "script") {
   list.onclick = (e) => {
     const li = e.target.closest("li"); if (!li) return;
     const i = +li.dataset.i;
+    if (pickTap(i)) return;
     // 밑줄 표현은 언제나, 일반 단어는 지금 나오는 문장에서만 뜻 보기 (다른 문장은 누르면 그 문장으로 이동)
     const readable = settings.mode !== "hide" || li.classList.contains("revealed");
     if (readable && wordTap(e, i, i === cur)) return;
@@ -522,12 +525,15 @@ async function showLesson(course, idx, tab0 = "script") {
   };
   const readClick = (e) => {
     const r = e.target.closest(".rs"); if (!r) return;
+    if (pickTap(+r.dataset.i)) return;
     if (wordTap(e, +r.dataset.i)) return;
     seekTo(+r.dataset.i);
   };
   readEn.onclick = readClick;
   readKo.onclick = readClick;
   study.onclick = (e) => {
+    const pl = e.target.closest("li[data-i]");
+    if (pl && pickTap(+pl.dataset.i)) return;
     const p = e.target.closest(".st-play");
     if (p) { playClip(+p.dataset.i); return; }
     const ex = e.target.closest(".st-ex li");
@@ -557,6 +563,34 @@ async function showLesson(course, idx, tab0 = "script") {
   const toggleRepeat = () => { repeat = !repeat; $("#repeat").classList.toggle("on", repeat); if (repeat && cur >= 0) seekTo(cur); };
   const toggleAuto = () => { autoPause = !autoPause; pausedAt = cur; $("#autopause").classList.toggle("on", autoPause); };
   $("#repeat").onclick = toggleRepeat;
+  // ---- 여러 문장 구간 반복 ----
+  const hint = $("#range-hint");
+  const paintRange = () => {
+    for (const k in views) views[k].items.forEach((el, j) => {
+      el?.classList.toggle("in-range", !!rng && j >= rng[0] && j <= rng[1]);
+      el?.classList.toggle("rg-a", !rng && pick >= 0 && j === pick);
+    });
+    $("#range").classList.toggle("on", !!rng || pick > -2);
+    hint.hidden = pick === -2 && !rng;
+    hint.innerHTML = pick === -1 ? "구간 반복: <b>시작 문장</b>을 누르세요 <button data-x>취소</button>"
+      : pick >= 0 ? `구간 반복: ${pick + 1}번부터 · <b>끝 문장</b>을 누르세요 <button data-x>취소</button>`
+      : rng ? `🔂 ${rng[0] + 1}~${rng[1] + 1}번 문장 (${rng[1] - rng[0] + 1}문장) 반복 중 <button data-x>끄기</button>` : "";
+  };
+  const clearRange = () => { rng = null; pick = -2; paintRange(); };
+  const pickTap = (i) => {
+    if (pick === -2) return false;
+    if (pick === -1) { pick = i; paintRange(); return true; }
+    rng = [Math.min(pick, i), Math.max(pick, i)]; pick = -2;
+    if (repeat) toggleRepeat();
+    paintRange(); seekTo(rng[0]);
+    return true;
+  };
+  const toggleRange = () => {
+    if (rng || pick > -2) { clearRange(); return; }
+    pick = -1; paintRange();
+  };
+  $("#range").onclick = toggleRange;
+  hint.onclick = (e) => { if (e.target.closest("[data-x]")) clearRange(); };
   $("#autopause").onclick = toggleAuto;
   const toggleStar = () => {
     if (cur < 0) return;
@@ -588,6 +622,7 @@ async function showLesson(course, idx, tab0 = "script") {
     else if (k === "ArrowRight") { e.preventDefault(); seekTo(cur + 1); }
     else if (k === "ArrowDown") { e.preventDefault(); seekTo(cur); }
     else if (k === "r" || k === "R") toggleRepeat();
+    else if (k === "a" || k === "A") toggleRange();
     else if (k === "p" || k === "P") toggleAuto();
     else if (k === "s" || k === "S") toggleStar();
     else if (["1", "2", "3", "4"].includes(k)) setMode(["both", "en", "ko", "hide"][+k - 1]);
