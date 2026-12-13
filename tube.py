@@ -259,6 +259,7 @@ def cmd_add(name, urls):
                 course["lessons"].append({"videoId": vid, "title": title, "channel": ch, "duration": dur,
                                           "sentences": len(d["sentences"]), "ko": d["koSource"]})
                 have.add(vid)
+                course["updated"] = time.strftime("%Y-%m-%dT%H:%M")
                 print(f"  [{n}] ✓ {title}  (문장 {len(d['sentences'])}, 한글: {d['koSource']})")
             except Exception as ex:
                 print(f"  [{n}] ✗ {title}: {type(ex).__name__} {str(ex).splitlines()[0][:100]}")

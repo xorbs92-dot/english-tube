@@ -21,6 +21,7 @@ let courses = [];
 async function loadCourses() {
   const r = await fetch("data/courses.json", { cache: "no-store" }).catch(() => null);
   courses = r && r.ok ? (await r.json()).courses : [];
+  courses.sort((a, b) => (b.updated || "").localeCompare(a.updated || ""));   // 최신 업데이트 코스부터
 }
 
 const ytReady = new Promise((res) => {
