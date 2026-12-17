@@ -1,0 +1,312 @@
+{
+ "videoId": "5H9N9E0F-IM",
+ "words": [
+  {
+   "w": "I'd like",
+   "ipa": "/aɪd laɪk/",
+   "pos": "핵심 표현",
+   "ko": "~ 주세요, ~로 할게요 (I want보다 정중)",
+   "ex": [
+    "I'd like a small latte, please.",
+    "라테 작은 걸로 주세요."
+   ],
+   "find": "i'd like|would like",
+   "i": 24,
+   "a": "17bc7b2a0f98.m4a",
+   "xa": "0e352fdd40a4.m4a",
+   "ab": "58dc5f533f6f.m4a",
+   "xab": "8d7921093ccd.m4a"
+  },
+  {
+   "w": "whole milk",
+   "ipa": "/hoʊl mɪlk/",
+   "pos": "명사",
+   "ko": "일반 우유 (지방을 빼지 않은)",
+   "ex": [
+    "Do you want whole milk or oat milk?",
+    "일반 우유로 할까요, 오트 밀크로 할까요?"
+   ],
+   "i": 26,
+   "a": "2b22c8ed9ca0.m4a",
+   "xa": "e6d88c76a4d4.m4a",
+   "ab": "922faa5a8adf.m4a",
+   "xab": "e55ae074aefb.m4a"
+  },
+  {
+   "w": "for here",
+   "ipa": "/fər hɪr/",
+   "pos": "핵심 표현",
+   "ko": "매장에서 먹고 가는",
+   "ex": [
+    "For here or to go? — For here, please.",
+    "드시고 가세요, 포장이세요? — 먹고 갈게요."
+   ],
+   "i": 27,
+   "a": "ea4c4dd81b69.m4a",
+   "xa": "4fe3c096ea0b.m4a",
+   "ab": "9e84ee9783cd.m4a",
+   "xab": "c2e2a022515e.m4a"
+  },
+  {
+   "w": "medium roast",
+   "ipa": "/ˈmiːdiəm roʊst/",
+   "pos": "명사",
+   "ko": "중간 정도로 볶은 원두",
+   "ex": [
+    "I usually drink medium roast.",
+    "저는 보통 미디엄 로스트를 마셔요."
+   ],
+   "i": 34,
+   "a": "568845ede4f2.m4a",
+   "xa": "67b16e3f53ef.m4a",
+   "ab": "1215749cd024.m4a",
+   "xab": "e44af1ed5db5.m4a"
+  },
+  {
+   "w": "leave room for",
+   "ipa": "/liːv ruːm fər/",
+   "pos": "핵심 표현",
+   "ko": "~ 넣을 자리를 남겨 두다",
+   "ex": [
+    "Please leave room for milk.",
+    "우유 넣을 자리를 남겨 주세요."
+   ],
+   "i": 53,
+   "a": "4e02c4b4ca3c.m4a",
+   "xa": "94231418c9be.m4a",
+   "ab": "f4dc1aa1db2a.m4a",
+   "xab": "3e3afaa02b86.m4a"
+  },
+  {
+   "w": "etiquette",
+   "ipa": "/ˈetɪkət/",
+   "pos": "명사",
+   "ko": "예절",
+   "ex": [
+    "It's good etiquette to say thank you to the barista.",
+    "바리스타에게 고맙다고 하는 게 좋은 예절이에요."
+   ],
+   "i": 68,
+   "a": "2fb34bba90fe.m4a",
+   "xa": "4f1e4a107c1c.m4a",
+   "ab": "665f0e569f28.m4a",
+   "xab": "ffff4916c7dc.m4a"
+  },
+  {
+   "w": "tip",
+   "ipa": "/tɪp/",
+   "pos": "명사·동사",
+   "ko": "팁; 팁을 주다",
+   "ex": [
+    "I left a two-dollar tip.",
+    "팁으로 2달러를 두고 왔어요."
+   ],
+   "find": "\\btip\\b",
+   "i": 70,
+   "a": "87712bd615b3.m4a",
+   "xa": "3d6e6c46567a.m4a",
+   "ab": "e6be91af2b05.m4a",
+   "xab": "5455364572b9.m4a"
+  },
+  {
+   "w": "to go",
+   "ipa": "/tə ɡoʊ/",
+   "pos": "핵심 표현",
+   "ko": "포장해서 가져가는",
+   "ex": [
+    "Can I get this to go?",
+    "이거 포장해 주시겠어요?"
+   ],
+   "find": "take it to go|this to go",
+   "i": 79,
+   "a": "835b38c952bc.m4a",
+   "xa": "cd3353dee61f.m4a",
+   "ab": "f181dcf6239e.m4a",
+   "xab": "5f86569b7a1e.m4a"
+  },
+  {
+   "w": "no matter what",
+   "ipa": "/noʊ ˈmætər wʌt/",
+   "pos": "핵심 표현",
+   "ko": "무조건, 무슨 일이 있어도",
+   "ex": [
+    "I'll be there no matter what.",
+    "무슨 일이 있어도 갈게."
+   ],
+   "i": 80,
+   "a": "f54e7dce4faa.m4a",
+   "xa": "65d44978dd71.m4a",
+   "ab": "42088b9adb45.m4a",
+   "xab": "2ef8d0d0af81.m4a"
+  },
+  {
+   "w": "hang out",
+   "ipa": "/hæŋ aʊt/",
+   "pos": "핵심 표현",
+   "ko": "(편하게) 시간을 보내다 (hangout: 자주 모이는 곳)",
+   "ex": [
+    "We like to hang out at that cafe.",
+    "우리는 그 카페에서 시간 보내는 걸 좋아해요."
+   ],
+   "find": "hang ?out",
+   "i": 88,
+   "a": "0688e2d7a68f.m4a",
+   "xa": "7f01331f5393.m4a",
+   "ab": "1d2c092705f3.m4a",
+   "xab": "eafe633727e9.m4a"
+  },
+  {
+   "w": "on the side",
+   "ipa": "/ɑːn ðə saɪd/",
+   "pos": "핵심 표현",
+   "ko": "(소스 등을) 따로 담아서",
+   "ex": [
+    "Can I have the sauce on the side?",
+    "소스는 따로 주시겠어요?"
+   ],
+   "i": 91,
+   "a": "72ed8a850938.m4a",
+   "xa": "8e4b46d835b2.m4a",
+   "ab": "07935def0eae.m4a",
+   "xab": "985e72e83dac.m4a"
+  },
+  {
+   "w": "drive-thru",
+   "ipa": "/ˈdraɪv θruː/",
+   "pos": "명사",
+   "ko": "차에 탄 채 주문하는 곳",
+   "ex": [
+    "Let's just go through the drive-thru.",
+    "그냥 드라이브스루로 가자."
+   ],
+   "find": "drive-?thru",
+   "i": 130,
+   "a": "b95c53f9134f.m4a",
+   "xa": "82cbc8fdc17c.m4a",
+   "ab": "1a6686251ada.m4a",
+   "xab": "7b8a352afe8f.m4a"
+  },
+  {
+   "w": "pastry",
+   "ipa": "/ˈpeɪstri/",
+   "pos": "명사",
+   "ko": "(크루아상 같은) 페이스트리 빵",
+   "ex": [
+    "I had coffee and a pastry for breakfast.",
+    "아침으로 커피와 빵을 먹었어요."
+   ],
+   "find": "pastr(y|ies)",
+   "i": 132,
+   "a": "8a9b1dca7e49.m4a",
+   "xa": "f1f3e1c29d27.m4a",
+   "ab": "85f2391c7e32.m4a",
+   "xab": "9454a07bdbd8.m4a"
+  },
+  {
+   "w": "embarrassing",
+   "ipa": "/ɪmˈbærəsɪŋ/",
+   "pos": "형용사",
+   "ko": "창피한, 민망한",
+   "ex": [
+    "I forgot her name. It was so embarrassing.",
+    "그분 이름을 잊어버렸어요. 정말 민망했어요."
+   ],
+   "i": 141,
+   "a": "24853683e90f.m4a",
+   "xa": "a15a65c65891.m4a",
+   "ab": "9f3a7bf00bbb.m4a",
+   "xab": "24312d9f88de.m4a"
+  },
+  {
+   "w": "I'm going to get",
+   "ipa": "/aɪm ˈɡoʊɪŋ tə ɡet/",
+   "pos": "핵심 표현",
+   "ko": "~로 할게요 (주문할 때)",
+   "ex": [
+    "I'm going to get a bagel and an orange juice.",
+    "베이글 하나랑 오렌지주스로 할게요."
+   ],
+   "i": 159,
+   "a": "801be72f188a.m4a",
+   "xa": "7692f8acfb17.m4a",
+   "ab": "73b757fdce53.m4a",
+   "xab": "026ab0cc5de3.m4a"
+  },
+  {
+   "w": "in advance",
+   "ipa": "/ɪn ədˈvæns/",
+   "pos": "핵심 표현",
+   "ko": "미리",
+   "ex": [
+    "You should book a table in advance.",
+    "자리를 미리 예약하는 게 좋아요."
+   ],
+   "i": 172,
+   "a": "012a43fe5ad8.m4a",
+   "xa": "36cb03e2053a.m4a",
+   "ab": "0a6b9ced656f.m4a",
+   "xab": "73e6a8f723b5.m4a"
+  },
+  {
+   "w": "Have a good one.",
+   "ipa": "/hæv ə ɡʊd wʌn/",
+   "pos": "핵심 표현",
+   "ko": "좋은 하루 보내세요 (헤어질 때)",
+   "ex": [
+    "Here's your coffee. Have a good one!",
+    "커피 나왔습니다. 좋은 하루 보내세요!"
+   ],
+   "find": "have a good one",
+   "i": 180,
+   "a": "d47090ad2b87.m4a",
+   "xa": "8a7034a6e71c.m4a",
+   "ab": "713874bb3a44.m4a",
+   "xab": "9f42057f8cdd.m4a"
+  },
+  {
+   "w": "barely",
+   "ipa": "/ˈberli/",
+   "pos": "부사",
+   "ko": "거의 ~않게, 간신히",
+   "ex": [
+    "I can barely hear you.",
+    "네 말이 거의 안 들려."
+   ],
+   "i": 195,
+   "a": "d0098f069d4a.m4a",
+   "xa": "a0d69f02b136.m4a",
+   "ab": "884e8dfd4c54.m4a",
+   "xab": "8d8b5b7fca8f.m4a"
+  },
+  {
+   "w": "from scratch",
+   "ipa": "/frəm skrætʃ/",
+   "pos": "핵심 표현",
+   "ko": "맨 처음부터 (직접)",
+   "ex": [
+    "She made the cake from scratch.",
+    "그녀는 케이크를 처음부터 직접 만들었어요."
+   ],
+   "i": 223,
+   "a": "017231374c2a.m4a",
+   "xa": "f1a121e00fb8.m4a",
+   "ab": "dcc81bfadd61.m4a",
+   "xab": "55beb5a83867.m4a"
+  },
+  {
+   "w": "vibe",
+   "ipa": "/vaɪb/",
+   "pos": "명사",
+   "ko": "분위기, 느낌",
+   "ex": [
+    "I love the vibe of this place.",
+    "여기 분위기 정말 좋다."
+   ],
+   "i": 228,
+   "a": "2b6b239f7643.m4a",
+   "xa": "e588cb27e7a8.m4a",
+   "ab": "c64cc987d676.m4a",
+   "xab": "f5fbc5142030.m4a"
+  }
+ ]
+}

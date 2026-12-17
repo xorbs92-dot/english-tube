@@ -1,0 +1,303 @@
+{
+ "videoId": "0N4pdm8OyZM",
+ "words": [
+  {
+   "w": "move into",
+   "ipa": "/muːv ˈɪntuː/",
+   "pos": "핵심 표현",
+   "ko": "~로 이사 들어가다",
+   "ex": [
+    "We moved into a new apartment last month.",
+    "지난달에 새 아파트로 이사했어요."
+   ],
+   "find": "mov(e|ed|ing) (\\w+ )?into",
+   "i": 3,
+   "a": "1fb96cd2f6f8.m4a",
+   "xa": "a02f42b7f8b1.m4a",
+   "ab": "0fe6c98e54f1.m4a",
+   "xab": "1631af95eb97.m4a"
+  },
+  {
+   "w": "unplanned",
+   "ipa": "/ʌnˈplænd/",
+   "pos": "형용사",
+   "ko": "계획에 없던",
+   "ex": [
+    "We made an unplanned stop at the beach.",
+    "계획에 없이 해변에 들렀어요."
+   ],
+   "i": 4,
+   "a": "8424a3f01875.m4a",
+   "xa": "c65ca4d19380.m4a",
+   "ab": "6d23aa1845d0.m4a",
+   "xab": "efa234262ea7.m4a"
+  },
+  {
+   "w": "chaotic",
+   "ipa": "/keɪˈɑːtɪk/",
+   "pos": "형용사",
+   "ko": "정신없는, 혼란스러운",
+   "ex": [
+    "Mornings are chaotic at our house.",
+    "우리 집은 아침이 정신없어요."
+   ],
+   "find": "chaotic|chaos",
+   "i": 29,
+   "a": "481f131d5c37.m4a",
+   "xa": "65f1171b23f5.m4a",
+   "ab": "dc96f724609d.m4a",
+   "xab": "a4a95ee04129.m4a"
+  },
+  {
+   "w": "I'm going to miss",
+   "ipa": "/aɪm ˈɡoʊɪŋ tə mɪs/",
+   "pos": "핵심 표현",
+   "ko": "~가 그리울 거야",
+   "ex": [
+    "I'm going to miss this place.",
+    "여기가 그리울 거야."
+   ],
+   "find": "going to (\\w+ )?miss",
+   "i": 38,
+   "a": "e0cc66a7271f.m4a",
+   "xa": "9604c1a1cb71.m4a",
+   "ab": "e91cf7ae93b9.m4a",
+   "xab": "03623fdc086b.m4a"
+  },
+  {
+   "w": "step on",
+   "ipa": "/step ɑːn/",
+   "pos": "핵심 표현",
+   "ko": "~를 밟다",
+   "ex": [
+    "Ouch! You stepped on my foot.",
+    "아야! 내 발 밟았어."
+   ],
+   "find": "step(ped|ping)? on",
+   "i": 44,
+   "a": "e37ad314c36f.m4a",
+   "xa": "f5675f77c0d6.m4a",
+   "ab": "7ae9fbe8d099.m4a",
+   "xab": "523b41872ce2.m4a"
+  },
+  {
+   "w": "bare feet",
+   "ipa": "/ber fiːt/",
+   "pos": "명사",
+   "ko": "맨발",
+   "ex": [
+    "Don't walk outside in your bare feet.",
+    "밖에 맨발로 다니지 마."
+   ],
+   "i": 46,
+   "a": "511d4aa40064.m4a",
+   "xa": "31908742b38a.m4a",
+   "ab": "f864895e6c3a.m4a",
+   "xab": "36bdc770f870.m4a"
+  },
+  {
+   "w": "tape",
+   "ipa": "/teɪp/",
+   "pos": "명사·동사",
+   "ko": "테이프; 테이프로 붙이다",
+   "ex": [
+    "Tape the box before you send it.",
+    "보내기 전에 상자에 테이프를 붙여."
+   ],
+   "find": "\\btap(e|ing)\\b",
+   "i": 49,
+   "a": "13cda8519a80.m4a",
+   "xa": "981572f7aec3.m4a",
+   "ab": "3dc472fb88d1.m4a",
+   "xab": "be0b6f8bb165.m4a"
+  },
+  {
+   "w": "odds and ends",
+   "ipa": "/ˌɑːdz ən ˈendz/",
+   "pos": "핵심 표현",
+   "ko": "자질구레한 것들",
+   "ex": [
+    "This drawer is full of odds and ends.",
+    "이 서랍엔 자질구레한 게 가득해요."
+   ],
+   "i": 51,
+   "a": "f1723ccf49f6.m4a",
+   "xa": "c7c6ef70a3a5.m4a",
+   "ab": "7052307728de.m4a",
+   "xab": "34cd0cafa496.m4a"
+  },
+  {
+   "w": "cooped up",
+   "ipa": "/kuːpt ʌp/",
+   "pos": "핵심 표현",
+   "ko": "(집 안에) 갇혀 지내는",
+   "ex": [
+    "I've been cooped up at home all week.",
+    "일주일 내내 집에만 갇혀 있었어요."
+   ],
+   "i": 57,
+   "a": "f5786409adfa.m4a",
+   "xa": "82c69f88bfdb.m4a",
+   "ab": "d8f5841a0ff4.m4a",
+   "xab": "1741a9eee25c.m4a"
+  },
+  {
+   "w": "injury",
+   "ipa": "/ˈɪndʒəri/",
+   "pos": "명사",
+   "ko": "부상",
+   "ex": [
+    "He has a knee injury.",
+    "그는 무릎 부상이 있어요."
+   ],
+   "i": 61,
+   "a": "fd88bf5a2fec.m4a",
+   "xa": "4d92f0afa597.m4a",
+   "ab": "d2e65c05d97e.m4a",
+   "xab": "3989fc467a23.m4a"
+  },
+  {
+   "w": "tickle",
+   "ipa": "/ˈtɪkl/",
+   "pos": "동사",
+   "ko": "간지럽히다",
+   "ex": [
+    "Stop it! That tickles!",
+    "그만해! 간지러워!"
+   ],
+   "find": "tickle[ds]?",
+   "i": 64,
+   "a": "2ac47644de3f.m4a",
+   "xa": "33db57983227.m4a",
+   "ab": "5cbd54b2c284.m4a",
+   "xab": "c11e72e12f11.m4a"
+  },
+  {
+   "w": "spackle",
+   "ipa": "/ˈspækl/",
+   "pos": "동사",
+   "ko": "벽 구멍을 메우다",
+   "ex": [
+    "We need to spackle the holes before we paint.",
+    "페인트칠 전에 구멍을 메워야 해요."
+   ],
+   "find": "spackl(e|ing)",
+   "i": 74,
+   "a": "67088e758623.m4a",
+   "xa": "7c1dacc13bb5.m4a",
+   "ab": "c6ad48c1d78b.m4a",
+   "xab": "842508bc0d1d.m4a"
+  },
+  {
+   "w": "mess",
+   "ipa": "/mes/",
+   "pos": "명사",
+   "ko": "엉망, 어질러진 것",
+   "ex": [
+    "Sorry about the mess.",
+    "어질러져 있어서 미안해."
+   ],
+   "find": "\\bmess\\b",
+   "i": 79,
+   "a": "bd7301088942.m4a",
+   "xa": "f2766ddb4058.m4a",
+   "ab": "f16ec8e9bc38.m4a",
+   "xab": "c7f51beeff9d.m4a"
+  },
+  {
+   "w": "~ is the worst",
+   "ipa": "/ɪz ðə wɜːrst/",
+   "pos": "핵심 표현",
+   "ko": "~는 진짜 최악이야 (짜증 날 때)",
+   "ex": [
+    "Waiting for the bus in the rain is the worst.",
+    "비 오는데 버스 기다리는 건 진짜 최악이야."
+   ],
+   "find": "is the worst",
+   "i": 81,
+   "a": "c3942789227c.m4a",
+   "xa": "4f2023e2a948.m4a",
+   "ab": "593cae8552e0.m4a",
+   "xab": "2ba2b903f2bd.m4a"
+  },
+  {
+   "w": "collapse",
+   "ipa": "/kəˈlæps/",
+   "pos": "동사",
+   "ko": "무너지다",
+   "ex": [
+    "The tent collapsed in the wind.",
+    "바람에 텐트가 무너졌어요."
+   ],
+   "find": "collaps(e|es|ed)",
+   "i": 87,
+   "a": "e159942d45bf.m4a",
+   "xa": "6d33f718f2d0.m4a",
+   "ab": "810b48761d8d.m4a",
+   "xab": "faf1ddf420c5.m4a"
+  },
+  {
+   "w": "nostalgic",
+   "ipa": "/nɑːˈstældʒɪk/",
+   "pos": "형용사",
+   "ko": "옛날이 그리운, 아련한",
+   "ex": [
+    "This song makes me nostalgic.",
+    "이 노래를 들으면 아련해져요."
+   ],
+   "i": 97,
+   "a": "ec7155baf0a2.m4a",
+   "xa": "f814da96e5a3.m4a",
+   "ab": "0ae2e2dda967.m4a",
+   "xab": "9c2b5dfb1ae1.m4a"
+  },
+  {
+   "w": "Thank you so much for",
+   "ipa": "/θæŋk juː soʊ mʌtʃ fər/",
+   "pos": "핵심 표현",
+   "ko": "~해 줘서 정말 고마워",
+   "ex": [
+    "Thank you so much for helping me.",
+    "도와줘서 정말 고마워."
+   ],
+   "find": "thank you (guys )?so much for|thanks so much for",
+   "i": 103,
+   "a": "ef2721e771a2.m4a",
+   "xa": "7a2995d9531d.m4a",
+   "ab": "3940f09d19c5.m4a",
+   "xab": "916cb1c354e4.m4a"
+  },
+  {
+   "w": "crawl",
+   "ipa": "/krɔːl/",
+   "pos": "동사",
+   "ko": "기어 다니다",
+   "ex": [
+    "There's a bug crawling on your back.",
+    "네 등에 벌레가 기어가."
+   ],
+   "find": "crawl(ing|s)?",
+   "i": 125,
+   "a": "3cd79eb6dc11.m4a",
+   "xa": "60c8bbef118d.m4a",
+   "ab": "1e6188be5101.m4a",
+   "xab": "09ed8c6e588a.m4a"
+  },
+  {
+   "w": "It was fun knowing you.",
+   "ipa": "/ɪt wəz fʌn ˈnoʊɪŋ juː/",
+   "pos": "핵심 표현",
+   "ko": "그동안 즐거웠어 (헤어질 때, 농담조로도)",
+   "ex": [
+    "You're moving to Paris? It was fun knowing you!",
+    "파리로 이사 가? 그동안 즐거웠어!"
+   ],
+   "find": "fun knowing you",
+   "i": 128,
+   "a": "74525df74c4c.m4a",
+   "xa": "26156692f40a.m4a",
+   "ab": "4303113a83a6.m4a",
+   "xab": "131a1d861f69.m4a"
+  }
+ ]
+}

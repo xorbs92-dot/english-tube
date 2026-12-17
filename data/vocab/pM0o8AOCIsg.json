@@ -1,0 +1,301 @@
+{
+ "videoId": "pM0o8AOCIsg",
+ "words": [
+  {
+   "w": "preheat",
+   "ipa": "/ˌpriːˈhiːt/",
+   "pos": "동사",
+   "ko": "예열하다",
+   "ex": [
+    "Preheat the oven to 400 degrees.",
+    "오븐을 400도로 예열하세요."
+   ],
+   "find": "preheat\\b",
+   "i": 8,
+   "a": "049ab83fd267.m4a",
+   "xa": "3a7cf56ce1d9.m4a",
+   "ab": "2f36781b389a.m4a",
+   "xab": "263a9c9dd108.m4a"
+  },
+  {
+   "w": "while we're waiting",
+   "ipa": "/waɪl wɪr ˈweɪtɪŋ/",
+   "pos": "핵심 표현",
+   "ko": "기다리는 동안",
+   "ex": [
+    "Let's get a coffee while we're waiting.",
+    "기다리는 동안 커피 마시자."
+   ],
+   "i": 10,
+   "a": "f9ec83431f32.m4a",
+   "xa": "2b14ceb559f9.m4a",
+   "ab": "31d8bdb2c95e.m4a",
+   "xab": "c23762afde15.m4a"
+  },
+  {
+   "w": "That's enough.",
+   "ipa": "/ðæts ɪˈnʌf/",
+   "pos": "핵심 표현",
+   "ko": "그만, 그 정도면 됐어",
+   "ex": [
+    "That's enough. Thank you.",
+    "그 정도면 됐어요. 고마워요."
+   ],
+   "find": "that's enough",
+   "i": 13,
+   "a": "aa603a70a539.m4a",
+   "xa": "e638cc0b4d72.m4a",
+   "ab": "d12f19a541fe.m4a",
+   "xab": "c385ffb0a6d8.m4a"
+  },
+  {
+   "w": "vacuum",
+   "ipa": "/ˈvækjuːm/",
+   "pos": "동사",
+   "ko": "청소기를 돌리다",
+   "ex": [
+    "I vacuum the house every Saturday.",
+    "토요일마다 집 청소기를 돌려요."
+   ],
+   "i": 14,
+   "a": "3c52a597e552.m4a",
+   "xa": "866e9108f61c.m4a",
+   "ab": "093d5809872c.m4a",
+   "xab": "8728da82f834.m4a"
+  },
+  {
+   "w": "a little bit more",
+   "ipa": "/ə ˈlɪtl bɪt mɔːr/",
+   "pos": "핵심 표현",
+   "ko": "조금만 더",
+   "ex": [
+    "Can I have a little bit more rice?",
+    "밥 조금만 더 주실래요?"
+   ],
+   "i": 15,
+   "a": "4066b4d12ede.m4a",
+   "xa": "911501342bcf.m4a",
+   "ab": "8c111ffe5511.m4a",
+   "xab": "5bf5acb1a25a.m4a"
+  },
+  {
+   "w": "crack an egg",
+   "ipa": "/kræk ən eɡ/",
+   "pos": "핵심 표현",
+   "ko": "달걀을 깨다",
+   "ex": [
+    "I want to crack it! Let me crack the egg!",
+    "내가 깰래! 달걀은 내가 깰래!"
+   ],
+   "find": "crack (it|an egg|the egg)",
+   "i": 23,
+   "a": "1f5d4ff9c2c6.m4a",
+   "xa": "e182eaf0d11d.m4a",
+   "ab": "6685043d1fba.m4a",
+   "xab": "174581f60429.m4a"
+  },
+  {
+   "w": "gooey",
+   "ipa": "/ˈɡuːi/",
+   "pos": "형용사",
+   "ko": "끈적끈적하고 부드러운",
+   "ex": [
+    "The cookies are warm and gooey.",
+    "쿠키가 따뜻하고 쫀득해요."
+   ],
+   "i": 24,
+   "a": "807d121010b8.m4a",
+   "xa": "d8f7f1e97253.m4a",
+   "ab": "43436ef2f983.m4a",
+   "xab": "3b94a1fb9d49.m4a"
+  },
+  {
+   "w": "yolk",
+   "ipa": "/joʊk/",
+   "pos": "명사",
+   "ko": "(달걀) 노른자 (l은 소리 안 남)",
+   "ex": [
+    "I like my egg yolk soft.",
+    "저는 노른자가 덜 익은 게 좋아요."
+   ],
+   "i": 27,
+   "a": "625aad3a0ca7.m4a",
+   "xa": "1267fc444ff8.m4a",
+   "ab": "69b82aa28203.m4a",
+   "xab": "611a21182bd6.m4a"
+  },
+  {
+   "w": "Now what?",
+   "ipa": "/naʊ wʌt/",
+   "pos": "핵심 표현",
+   "ko": "이제 뭐 하지?",
+   "ex": [
+    "We missed the bus. Now what?",
+    "버스를 놓쳤네. 이제 어쩌지?"
+   ],
+   "find": "now what\\?",
+   "i": 30,
+   "a": "337557ac2775.m4a",
+   "xa": "7a608084bb0f.m4a",
+   "ab": "ff1ad35ead66.m4a",
+   "xab": "07453bc30fbb.m4a"
+  },
+  {
+   "w": "lump",
+   "ipa": "/lʌmp/",
+   "pos": "명사",
+   "ko": "덩어리",
+   "ex": [
+    "Stir it until there are no lumps. I see a lump here.",
+    "덩어리가 없어질 때까지 저어. 여기 하나 있네."
+   ],
+   "find": "\\blump\\b",
+   "i": 31,
+   "a": "914fe503666a.m4a",
+   "xa": "5f5e8a8b4f46.m4a",
+   "ab": "70639720ff21.m4a",
+   "xab": "6f63b8c16cb6.m4a"
+  },
+  {
+   "w": "ingredient",
+   "ipa": "/ɪnˈɡriːdiənt/",
+   "pos": "명사",
+   "ko": "재료",
+   "ex": [
+    "What are the main ingredients?",
+    "주재료가 뭐예요?"
+   ],
+   "find": "ingredients?",
+   "i": 33,
+   "a": "c08d4675c898.m4a",
+   "xa": "a8bf524c6939.m4a",
+   "ab": "5b003e993f69.m4a",
+   "xab": "a76b0c670d09.m4a"
+  },
+  {
+   "w": "clean up",
+   "ipa": "/kliːn ʌp/",
+   "pos": "핵심 표현",
+   "ko": "치우다, 청소하다",
+   "ex": [
+    "Let's clean up the kitchen.",
+    "부엌 치우자."
+   ],
+   "find": "clean (it )?up",
+   "i": 35,
+   "a": "919a7d863c10.m4a",
+   "xa": "c1753bca1547.m4a",
+   "ab": "4d043d331756.m4a",
+   "xab": "e5dc5c70b4f4.m4a"
+  },
+  {
+   "w": "Keep going.",
+   "ipa": "/kiːp ˈɡoʊɪŋ/",
+   "pos": "핵심 표현",
+   "ko": "계속해",
+   "ex": [
+    "You're doing great. Keep going!",
+    "잘하고 있어. 계속해!"
+   ],
+   "find": "keep going",
+   "i": 35,
+   "a": "ccffcae84a13.m4a",
+   "xa": "9c4ee96d25a8.m4a",
+   "ab": "b30f09ca91ce.m4a",
+   "xab": "7e4283e866c6.m4a"
+  },
+  {
+   "w": "grease the pan",
+   "ipa": "/ɡriːs ðə pæn/",
+   "pos": "핵심 표현",
+   "ko": "팬에 기름칠하다",
+   "ex": [
+    "Grease the pan before you add the mix.",
+    "반죽을 붓기 전에 팬에 기름칠하세요."
+   ],
+   "i": 42,
+   "a": "698882e61ec2.m4a",
+   "xa": "8866ef1dcf25.m4a",
+   "ab": "797ee5ef3eec.m4a",
+   "xab": "1f7b67b2b866.m4a"
+  },
+  {
+   "w": "stick to",
+   "ipa": "/stɪk tə/",
+   "pos": "핵심 표현",
+   "ko": "~에 들러붙다",
+   "ex": [
+    "The rice always sticks to the pot.",
+    "밥이 늘 냄비에 들러붙어요."
+   ],
+   "find": "sticks? to",
+   "i": 43,
+   "a": "543a75ca4f90.m4a",
+   "xa": "df47c1b75672.m4a",
+   "ab": "a93064536bc1.m4a",
+   "xab": "42cbce2286a4.m4a"
+  },
+  {
+   "w": "Here we go.",
+   "ipa": "/hɪr wi ɡoʊ/",
+   "pos": "핵심 표현",
+   "ko": "자, 간다 / 시작한다",
+   "ex": [
+    "Ready? Here we go!",
+    "준비됐어? 간다!"
+   ],
+   "find": "here we go",
+   "i": 45,
+   "a": "b28643d65f34.m4a",
+   "xa": "4371066d80e6.m4a",
+   "ab": "4b9e80727399.m4a",
+   "xab": "43ddf6ab4a42.m4a"
+  },
+  {
+   "w": "be supposed to",
+   "ipa": "/bi səˈpoʊzd tə/",
+   "pos": "핵심 표현",
+   "ko": "~하기로 되어 있다, ~해야 하다",
+   "ex": [
+    "You're not supposed to park here.",
+    "여기 주차하면 안 돼요."
+   ],
+   "find": "supposed to",
+   "i": 50,
+   "a": "12cc0b1a8cdb.m4a",
+   "xa": "25a6898d8833.m4a",
+   "ab": "f56be30e5f1f.m4a",
+   "xab": "1fa3bcf20be6.m4a"
+  },
+  {
+   "w": "set a timer",
+   "ipa": "/set ə ˈtaɪmər/",
+   "pos": "핵심 표현",
+   "ko": "타이머를 맞추다",
+   "ex": [
+    "Set a timer for ten minutes.",
+    "타이머를 10분으로 맞춰."
+   ],
+   "i": 53,
+   "a": "c049302f81b5.m4a",
+   "xa": "6a833dd88a8f.m4a",
+   "ab": "a965f0e10c8c.m4a",
+   "xab": "1cda7c0e5984.m4a"
+  },
+  {
+   "w": "blow on",
+   "ipa": "/bloʊ ɑːn/",
+   "pos": "핵심 표현",
+   "ko": "~를 후후 불다",
+   "ex": [
+    "The soup is hot, so blow on it.",
+    "국이 뜨거우니까 후후 불어."
+   ],
+   "i": 56,
+   "a": "dd5d9511a7f9.m4a",
+   "xa": "b30fe1bc22ee.m4a",
+   "ab": "8a722f2deafe.m4a",
+   "xab": "e58213d14fb2.m4a"
+  }
+ ]
+}

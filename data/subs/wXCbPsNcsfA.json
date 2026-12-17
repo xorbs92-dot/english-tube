@@ -1,0 +1,400 @@
+{
+ "videoId": "wXCbPsNcsfA",
+ "title": "Cook with us in American English",
+ "channel": "English with Brittany",
+ "enSource": "auto",
+ "koSource": "claude",
+ "sentences": [
+  {
+   "s": 0.16,
+   "e": 7.48,
+   "en": "Now we're ready. We're ready! Yay! Hi, everybody. Today we are cooking.",
+   "ko": "이제 준비됐어요. 준비됐어! 야호! 여러분, 안녕하세요. 오늘은 요리를 할 거예요."
+  },
+  {
+   "s": 7.48,
+   "e": 11.36,
+   "en": "It is Dory and Mama's cooking show. Dory, say hello. Hello.",
+   "ko": "도리와 엄마의 요리 쇼예요. 도리, 인사해. 안녕."
+  },
+  {
+   "s": 11.36,
+   "e": 22.46,
+   "en": "Say, \"We're going to cook.\" Say, \"We're going to cook.\" Yeah, what are we cooking today? Uh, some rice. Some rice? Yeah.",
+   "ko": "\"우리 요리할 거예요\" 해 봐. \"우리 요리할 거예요.\" 응, 오늘 뭐 만들지? 어, 밥. 밥? 응."
+  },
+  {
+   "s": 22.46,
+   "e": 27.98,
+   "en": "Okay, first let's show the bag. Let's do that first. So this is called a Chef's Plate bag.",
+   "ko": "좋아, 먼저 봉투를 보여 주자. 그것부터 하자. 이건 셰프스 플레이트 봉투예요."
+  },
+  {
+   "s": 27.98,
+   "e": 35.14,
+   "en": "There's all kinds of companies like this here, where they send you prepackaged ingredients, and you cook the recipe yourself at home.",
+   "ko": "여기엔 이런 회사가 정말 많아요. 미리 포장한 재료를 보내 주면 집에서 레시피대로 직접 요리하는 거예요."
+  },
+  {
+   "s": 35.14,
+   "e": 39.9,
+   "en": "Um, we've just been trying these out lately, because there's been a lot of good deals, a lot of good promotions.",
+   "ko": "음, 요즘 좋은 할인이랑 행사가 많아서 한번 써 보고 있어요."
+  },
+  {
+   "s": 39.9,
+   "e": 43.84,
+   "en": "So we'll see what we've got today, huh? We'll see what's in the bag.",
+   "ko": "그럼 오늘은 뭐가 왔는지 볼까? 봉투에 뭐가 들었는지 보자."
+  },
+  {
+   "s": 43.84,
+   "e": 47.8,
+   "en": "Oh, we need to wash our hands first. Let's wash our hands. Do that first.",
+   "ko": "아, 먼저 손부터 씻어야지. 손 씻자. 그것부터 하자."
+  },
+  {
+   "s": 47.8,
+   "e": 54.66,
+   "en": "Um, should I wash my hands first, or you? Me. You first? Okay. All right, come on, buddy.",
+   "ko": "음, 내가 먼저 씻을까, 네가 먼저 씻을래? 나. 너 먼저? 그래. 자, 이리 와."
+  },
+  {
+   "s": 54.66,
+   "e": 59.0,
+   "en": "Your hands. Other one. Dry them off.",
+   "ko": "손. 다른 손도. 물기 닦아."
+  },
+  {
+   "s": 59.0,
+   "e": 68.38,
+   "en": "So before we cook, we want to roll up our sleeves. Do that. Your sleeves. I did. I rolled them up already. Okay.",
+   "ko": "요리하기 전에 소매를 걷어야 해. 그렇게 해. 네 소매. 했어. 벌써 걷었어. 그래."
+  },
+  {
+   "s": 68.38,
+   "e": 73.11,
+   "en": "All right, let's see what's in the bag. You look. Yeah.",
+   "ko": "자, 봉투에 뭐가 있는지 보자. 네가 봐. 응."
+  },
+  {
+   "s": 73.11,
+   "e": 78.59,
+   "en": "So this is the recipe that we're making today. It's jalapeño and beef tacos.",
+   "ko": "오늘 만들 레시피예요. 할라피뇨 소고기 타코예요."
+  },
+  {
+   "s": 78.59,
+   "e": 83.47,
+   "en": "I have to warn you that I am no chef. If you are a professional chef watching this,",
+   "ko": "미리 말씀드리지만 저는 요리사가 아니에요. 전문 셰프가 보고 계신다면"
+  },
+  {
+   "s": 83.47,
+   "e": 88.32,
+   "en": "maybe you should just not watch this, because I'm going to embarrass myself. Okay.",
+   "ko": "안 보시는 게 좋을지도 몰라요. 창피한 꼴을 보일 테니까요. 자."
+  },
+  {
+   "s": 91.05,
+   "e": 100.84,
+   "en": "Okay, put this in the recycling. Dory, what are you peeling right now? An onion. An onion, yeah.",
+   "ko": "자, 이건 재활용에 넣어. 도리, 지금 뭐 까고 있어? 양파. 양파, 그래."
+  },
+  {
+   "s": 101.32,
+   "e": 108.05,
+   "en": "Dory's going to peel the onions. Not yet, not yet. Then I will cut them on the cutting board.",
+   "ko": "도리가 양파 껍질을 깔 거예요. 아직 아니야, 아직. 그다음에 제가 도마에서 썰 거예요."
+  },
+  {
+   "s": 108.05,
+   "e": 113.28,
+   "en": "This is a cutting board. I have a cutting board, too. You have a cutting board, too, that's right.",
+   "ko": "이게 도마예요. 나도 도마 있어. 너도 도마 있지, 맞아."
+  },
+  {
+   "s": 113.28,
+   "e": 120.66,
+   "en": "I peeled it off. Can I put this in the compost? Yeah, you can put it in the compost. Thank you.",
+   "ko": "다 깠어. 이거 음식물 쓰레기통에 넣어도 돼? 응, 넣어도 돼. 고마워."
+  },
+  {
+   "s": 120.66,
+   "e": 128.06,
+   "en": "We put the food scraps in the compost. This is my house. Yeah, this is my house.",
+   "ko": "음식 찌꺼기는 퇴비통에 넣어요. 여긴 우리 집이야. 응, 여긴 우리 집이야."
+  },
+  {
+   "s": 128.06,
+   "e": 132.06,
+   "en": "These are tomatoes. Can you say \"tomato\"? Tomato. Good job.",
+   "ko": "이건 토마토야. \"토마토\" 해 볼래? 토마토. 잘했어."
+  },
+  {
+   "s": 132.06,
+   "e": 138.08,
+   "en": "Sometimes we have a hard time telling the difference between tomato and potato, right? A potato.",
+   "ko": "가끔 토마토랑 포테이토를 구별하기 어려워하지, 그치? 포테이토."
+  },
+  {
+   "s": 138.08,
+   "e": 144.13,
+   "en": "Yeah, potatoes are bigger. They're brown, or white, or purple, and red. Yeah, tomatoes are red.",
+   "ko": "응, 감자는 더 커. 갈색이나 흰색, 보라색, 빨간색이지. 응, 토마토는 빨갛고."
+  },
+  {
+   "s": 144.13,
+   "e": 149.17,
+   "en": "Okay, so let me wash these, and we're going to wash these, too. What are these called? Uh, what?",
+   "ko": "자, 이거 씻을게. 이것도 씻을 거야. 이건 뭐라고 하지? 어, 뭐?"
+  },
+  {
+   "s": 151.31,
+   "e": 152.97,
+   "en": "These peppers? Jalapeños. They're spicy? They're spicy.",
+   "ko": "이 고추? 할라피뇨. 매워? 매워."
+  },
+  {
+   "s": 152.97,
+   "e": 160.85,
+   "en": "The produce is washed. Also, in our bag here, we've got shredded cheddar cheese and some shredded cabbage.",
+   "ko": "채소는 다 씻었어요. 봉투에는 채 썬 체다 치즈랑 양배추도 들어 있어요."
+  },
+  {
+   "s": 160.85,
+   "e": 166.84,
+   "en": "It comes with this recipe card that lists all of the ingredients and how to cook it, of course.",
+   "ko": "물론 재료와 조리법이 모두 적힌 레시피 카드도 같이 와요."
+  },
+  {
+   "s": 166.84,
+   "e": 170.87,
+   "en": "And so the first thing that we need to do, according to this, is to peel and then cut the onion.",
+   "ko": "여기에 따르면 제일 먼저 양파 껍질을 까서 썰어야 해요."
+  },
+  {
+   "s": 170.87,
+   "e": 176.91,
+   "en": "We're going to cut the tomato, we're going to cut the jalapeños, and then we're going to cook the beef mixture.",
+   "ko": "토마토를 썰고, 할라피뇨를 썬 다음, 소고기 양념을 볶을 거예요."
+  },
+  {
+   "s": 176.91,
+   "e": 182.16,
+   "en": "Should I make it spicy? Um, um, yeah. Yeah.",
+   "ko": "맵게 할까? 음, 음, 응. 그래."
+  },
+  {
+   "s": 182.16,
+   "e": 189.59,
+   "en": "Um, we're going to add the chili cumin spice blend, some salt and pepper, the tomato sauce blend.",
+   "ko": "음, 칠리 커민 양념, 소금과 후추, 토마토소스를 넣을 거예요."
+  },
+  {
+   "s": 189.59,
+   "e": 195.34,
+   "en": "All of these things go together to make the meat, and then we'll warm up the tortillas, and that's pretty much it.",
+   "ko": "이걸 다 섞어서 고기를 만들고, 토르티야를 데우면 거의 끝이에요."
+  },
+  {
+   "s": 195.34,
+   "e": 200.66,
+   "en": "We don't do anything complicated around here. Dory has his apron on, but Mama does not.",
+   "ko": "저희 집에선 복잡한 건 안 해요. 도리는 앞치마를 했는데 엄마는 안 했네요."
+  },
+  {
+   "s": 200.66,
+   "e": 204.72,
+   "en": "Now we're ready. We're ready! Yay!",
+   "ko": "이제 준비됐어요. 준비됐어! 야호!"
+  },
+  {
+   "s": 204.72,
+   "e": 209.59,
+   "en": "The thing about cutting onions is that sometimes they make us cry, right, Dory?",
+   "ko": "양파를 썰 때 문제는 가끔 눈물이 난다는 거야, 그치, 도리?"
+  },
+  {
+   "s": 209.59,
+   "e": 217.16,
+   "en": "Sometimes, cutting onions, we start to cry. But not this time. This time, we're not going to cry. We're going to be strong.",
+   "ko": "가끔 양파 썰다가 울잖아. 하지만 이번엔 아니야. 이번엔 안 울 거야. 씩씩할 거야."
+  },
+  {
+   "s": 217.16,
+   "e": 223.95,
+   "en": "Do they make us sad, too? No, those don't make us sad. Do those make us sad? Those make us sad sometimes.",
+   "ko": "그것도 우릴 슬프게 해? 아니, 그건 슬프게 하지 않아. 저건 슬프게 해? 저건 가끔 슬프게 해."
+  },
+  {
+   "s": 223.95,
+   "e": 233.33,
+   "en": "Sometimes they make us cry. So we've got the jalapeños cut, we've got the tomatoes cut.",
+   "ko": "가끔 눈물이 나게 해. 자, 할라피뇨도 썰었고, 토마토도 썰었어요."
+  },
+  {
+   "s": 233.33,
+   "e": 238.46,
+   "en": "We just need to cut the onions. Okay, let's do that. Dory, do you like cooking? Yeah.",
+   "ko": "양파만 썰면 돼요. 좋아, 하자. 도리, 요리하는 거 좋아해? 응."
+  },
+  {
+   "s": 239.33,
+   "e": 248.46,
+   "en": "Do you like helping Mama cook? Yeah. What's your favorite food? My favorite food is this.",
+   "ko": "엄마 요리 돕는 거 좋아? 응. 제일 좋아하는 음식이 뭐야? 내가 제일 좋아하는 건 이거야."
+  },
+  {
+   "s": 248.46,
+   "e": 253.46,
+   "en": "This is your favorite food? Yeah. Look at this. Beautiful.",
+   "ko": "이게 제일 좋아하는 음식이야? 응. 이것 좀 보세요. 예쁘죠."
+  },
+  {
+   "s": 253.46,
+   "e": 261.55,
+   "en": "We've got our chopped tomatoes, chopped jalapeño peppers, and chopped onions ready to go. High five.",
+   "ko": "썬 토마토, 썬 할라피뇨, 썬 양파가 다 준비됐어요. 하이파이브."
+  },
+  {
+   "s": 261.55,
+   "e": 271.91,
+   "en": "Okay, we need a pan. \"In a large non-stick pan, heat one, no, two tablespoons of oil over medium-high heat.\"",
+   "ko": "자, 팬이 필요해. \"큰 코팅 팬에 기름을 한, 아니, 두 큰술 넣고 중강불로 달구세요.\""
+  },
+  {
+   "s": 271.91,
+   "e": 276.14,
+   "en": "Okay. \"When the pan is hot, add beef, jalapeños, and onions.\"",
+   "ko": "좋아. \"팬이 뜨거워지면 소고기, 할라피뇨, 양파를 넣으세요.\""
+  },
+  {
+   "s": 276.14,
+   "e": 282.61,
+   "en": "\"Cook for 4 to 5 minutes, breaking up beef into smaller pieces, until no pink remains.\" Good idea.",
+   "ko": "\"소고기를 잘게 부수면서 분홍빛이 사라질 때까지 4~5분 볶으세요.\" 좋은 생각이네요."
+  },
+  {
+   "s": 282.61,
+   "e": 288.48,
+   "en": "\"Add chili cumin spice blend,\" which is this, \"and tomato sauce base. Season with salt.\"",
+   "ko": "\"칠리 커민 양념\", 이거죠, \"그리고 토마토소스 베이스를 넣으세요. 소금으로 간하세요.\""
+  },
+  {
+   "s": 288.48,
+   "e": 292.8,
+   "en": "\"Cook for 1 minute, stirring often, until fragrant. Remove the pan from heat.\"",
+   "ko": "\"자주 저으면서 향이 날 때까지 1분 볶으세요. 팬을 불에서 내리세요.\""
+  },
+  {
+   "s": 292.8,
+   "e": 302.57,
+   "en": "This is oil. This is oil. I put the oil in. You want to put the oil in? Okay. Ready? Good job.",
+   "ko": "이건 기름이야. 이건 기름이지. 내가 기름 넣을래. 네가 넣을래? 그래. 준비됐어? 잘했어."
+  },
+  {
+   "s": 302.57,
+   "e": 308.82,
+   "en": "Don't touch this, though, because... Why don't we touch this? Because it's hot. It's hot, right.",
+   "ko": "근데 이건 만지지 마, 왜냐면... 왜 만지면 안 되지? 뜨거우니까. 뜨겁지, 맞아."
+  },
+  {
+   "s": 308.82,
+   "e": 316.7,
+   "en": "Yeah, we can't touch this, because it's very, very hot, and you'll get burned if you touch it.",
+   "ko": "응, 이건 만지면 안 돼. 아주아주 뜨거워서 만지면 데거든."
+  },
+  {
+   "s": 316.7,
+   "e": 331.64,
+   "en": "I'm picking my nose. You're picking your nose? Hey, no picking your nose in the kitchen.",
+   "ko": "나 코 파고 있어. 코 파고 있어? 야, 부엌에서 코 파면 안 돼."
+  },
+  {
+   "s": 343.13,
+   "e": 350.36,
+   "en": "This is beef. This is cabbage. Cabbage. This is cabbage. Cabbage. Yeah.",
+   "ko": "이건 소고기예요. 이건 양배추예요. 양배추. 이건 양배추야. 양배추. 응."
+  },
+  {
+   "s": 350.36,
+   "e": 357.68,
+   "en": "This is yummy. Yeah, it's yummy. Making it spicy.",
+   "ko": "이거 맛있다. 응, 맛있지. 맵게 만드는 중이야."
+  },
+  {
+   "s": 360.84,
+   "e": 366.52,
+   "en": "Next, Dory's going to put in the tomato sauce base.",
+   "ko": "다음으로 도리가 토마토소스 베이스를 넣을 거예요."
+  },
+  {
+   "s": 366.52,
+   "e": 375.68,
+   "en": "It's so yummy. This is so yummy. It looks like a poo-poo? Yeah.",
+   "ko": "정말 맛있다. 이거 정말 맛있어. 응가처럼 생겼어? 응."
+  },
+  {
+   "s": 375.68,
+   "e": 379.25,
+   "en": "We're going to take this mix, we're going to put it in the tortilla,",
+   "ko": "이걸 토르티야에 넣고,"
+  },
+  {
+   "s": 379.25,
+   "e": 383.17,
+   "en": "and then we're going to take this chipotle sauce, and we're going to put it on top of the tacos.",
+   "ko": "이 치폴레 소스를 타코 위에 뿌릴 거예요."
+  },
+  {
+   "s": 383.17,
+   "e": 389.8,
+   "en": "Yeah, it's all mixed. It's all mixed together. And so now the next steps are just to plate the tortillas,",
+   "ko": "응, 다 섞였어. 다 잘 섞였네. 이제 토르티야를 접시에 담고,"
+  },
+  {
+   "s": 390.76,
+   "e": 397.81,
+   "en": "put the taco mix in them, with some shredded cheese, some chipotle sauce, and some tomatoes.",
+   "ko": "타코 속을 넣고 채 썬 치즈, 치폴레 소스, 토마토를 올리면 돼요."
+  },
+  {
+   "s": 397.81,
+   "e": 402.55,
+   "en": "Oh, and some shredded cabbage. And that's it. And then we have ourselves a nice, beautiful taco.",
+   "ko": "아, 채 썬 양배추도요. 그러면 끝이에요. 근사하고 예쁜 타코가 완성돼요."
+  },
+  {
+   "s": 402.55,
+   "e": 410.84,
+   "en": "Does that sound good? Yeah. I'm tired. You're tired? Oh, I'm going to sit down. Okay.",
+   "ko": "괜찮을 것 같아? 응. 나 피곤해. 피곤해? 아, 나 앉을래. 그래."
+  },
+  {
+   "s": 410.84,
+   "e": 418.63,
+   "en": "So me and Dory are going to sit down here and eat our dinner in a second. Eat our dinner. Yeah.",
+   "ko": "도리랑 저는 곧 여기 앉아서 저녁을 먹을 거예요. 저녁 먹자. 응."
+  },
+  {
+   "s": 418.63,
+   "e": 425.83,
+   "en": "I mentioned before on this channel that listening to real spoken English, practicing authentic English, is really important.",
+   "ko": "진짜로 쓰는 영어를 듣고 연습하는 게 정말 중요하다고 이 채널에서 말씀드린 적 있죠."
+  },
+  {
+   "s": 425.83,
+   "e": 432.94,
+   "en": "And in this next video, I'm going to let you practice that even more, so make sure you check out this one right now.",
+   "ko": "다음 영상에서 더 연습할 수 있으니 지금 바로 확인해 보세요."
+  },
+  {
+   "s": 432.94,
+   "e": 441.6,
+   "en": "The finished product. Not too bad. Good job, buddy. High five.",
+   "ko": "완성품이에요. 꽤 괜찮네요. 잘했어, 친구. 하이파이브."
+  }
+ ],
+ "enFixed": true
+}

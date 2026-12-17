@@ -1,0 +1,313 @@
+{
+ "videoId": "gLdgEYAxJ8A",
+ "words": [
+  {
+   "w": "produce",
+   "ipa": "/ˈproʊduːs/",
+   "pos": "명사",
+   "ko": "(신선한) 농산물, 채소·과일 (명사는 앞에 강세)",
+   "ex": [
+    "The produce here is always fresh.",
+    "여기 채소와 과일은 늘 신선해요."
+   ],
+   "i": 4,
+   "a": "c7a2b40e1eba.m4a",
+   "xa": "de1e429452a2.m4a",
+   "ab": "9ab0914c71bc.m4a",
+   "xab": "2e270a1e9226.m4a"
+  },
+  {
+   "w": "pre-cut",
+   "ipa": "/ˌpriː ˈkʌt/",
+   "pos": "형용사",
+   "ko": "미리 잘라 놓은",
+   "ex": [
+    "Pre-cut fruit is easy to eat.",
+    "미리 잘라 놓은 과일은 먹기 편해요."
+   ],
+   "i": 7,
+   "a": "bb02bdc61e0c.m4a",
+   "xa": "ad3c7f533f3b.m4a",
+   "ab": "f724596ed0ac.m4a",
+   "xab": "7b69494b0aab.m4a"
+  },
+  {
+   "w": "shopping cart",
+   "ipa": "/ˈʃɑːpɪŋ kɑːrt/",
+   "pos": "명사",
+   "ko": "쇼핑 카트",
+   "ex": [
+    "Can you grab a shopping cart?",
+    "카트 하나 가져다줄래?"
+   ],
+   "i": 8,
+   "a": "eedbf92e607e.m4a",
+   "xa": "c06e7399b6ff.m4a",
+   "ab": "8265e95562ea.m4a",
+   "xab": "948e311279cb.m4a"
+  },
+  {
+   "w": "I'm not a huge fan of",
+   "ipa": "/aɪm nɑːt ə hjuːdʒ fæn əv/",
+   "pos": "핵심 표현",
+   "ko": "~를 그렇게 좋아하진 않다 (부드러운 표현)",
+   "ex": [
+    "I'm not a huge fan of spicy food.",
+    "저는 매운 음식을 그렇게 좋아하진 않아요."
+   ],
+   "find": "not a huge fan of",
+   "i": 15,
+   "a": "8b985cccadc1.m4a",
+   "xa": "3b24ec3cbbc3.m4a",
+   "ab": "bc0bb725bae5.m4a",
+   "xab": "a6babf3fd5f2.m4a"
+  },
+  {
+   "w": "slice",
+   "ipa": "/slaɪs/",
+   "pos": "동사·명사",
+   "ko": "얇게 썰다; 한 조각",
+   "ex": [
+    "Could you slice this ham for me?",
+    "이 햄 좀 썰어 주시겠어요?"
+   ],
+   "find": "\\bslice\\b",
+   "i": 16,
+   "a": "83148772cfa9.m4a",
+   "xa": "9be39105e3d9.m4a",
+   "ab": "57fb41697192.m4a",
+   "xab": "d02bd200f8db.m4a"
+  },
+  {
+   "w": "precooked",
+   "ipa": "/ˌpriːˈkʊkt/",
+   "pos": "형용사",
+   "ko": "미리 조리된",
+   "ex": [
+    "I bought a precooked chicken.",
+    "조리된 치킨을 샀어요."
+   ],
+   "i": 21,
+   "a": "a5424f473da5.m4a",
+   "xa": "0aeb667472e1.m4a",
+   "ab": "4cd512a8a775.m4a",
+   "xab": "a81f9cadf4db.m4a"
+  },
+  {
+   "w": "warm up",
+   "ipa": "/wɔːrm ʌp/",
+   "pos": "핵심 표현",
+   "ko": "데우다",
+   "ex": [
+    "Just warm it up in the microwave.",
+    "전자레인지에 데우기만 해."
+   ],
+   "find": "warm (it |them )?up",
+   "i": 23,
+   "a": "c7b5d228b0d6.m4a",
+   "xa": "ab9b7fedaa22.m4a",
+   "ab": "6f8e6f8d969a.m4a",
+   "xab": "56c5a65ed28a.m4a"
+  },
+  {
+   "w": "bakery",
+   "ipa": "/ˈbeɪkəri/",
+   "pos": "명사",
+   "ko": "빵 코너, 빵집",
+   "ex": [
+    "The bakery is at the back of the store.",
+    "빵 코너는 매장 뒤쪽에 있어요."
+   ],
+   "i": 26,
+   "a": "6eea003ec56b.m4a",
+   "xa": "b2adffa661c8.m4a",
+   "ab": "7506356af3f2.m4a",
+   "xab": "ced97445456e.m4a"
+  },
+  {
+   "w": "vacuum sealed",
+   "ipa": "/ˈvækjuːm siːld/",
+   "pos": "형용사",
+   "ko": "진공 포장된",
+   "ex": [
+    "The meat is vacuum sealed, so it stays fresh.",
+    "고기가 진공 포장돼서 신선하게 유지돼요."
+   ],
+   "i": 31,
+   "a": "6d45f039c847.m4a",
+   "xa": "bcd46bc349b8.m4a",
+   "ab": "a717f904f6ce.m4a",
+   "xab": "88eaa0bc01d8.m4a"
+  },
+  {
+   "w": "check out",
+   "ipa": "/tʃek aʊt/",
+   "pos": "핵심 표현",
+   "ko": "계산하다, (호텔에서) 체크아웃하다",
+   "ex": [
+    "I'm ready to check out.",
+    "계산할게요."
+   ],
+   "i": 39,
+   "a": "0f8ce350114f.m4a",
+   "xa": "421490dde5fc.m4a",
+   "ab": "6c623a3642a1.m4a",
+   "xab": "34784548e41a.m4a"
+  },
+  {
+   "w": "aisle",
+   "ipa": "/aɪl/",
+   "pos": "명사",
+   "ko": "(마트·비행기의) 통로 (s는 소리 안 남)",
+   "ex": [
+    "The rice is in aisle five.",
+    "쌀은 5번 통로에 있어요."
+   ],
+   "find": "\\baisle\\b",
+   "i": 46,
+   "a": "248a79d75f7d.m4a",
+   "xa": "c1c22abb6db9.m4a",
+   "ab": "5b1b3cf3ce95.m4a",
+   "xab": "f7b89d8269e2.m4a"
+  },
+  {
+   "w": "canned",
+   "ipa": "/kænd/",
+   "pos": "형용사",
+   "ko": "통조림으로 된",
+   "ex": [
+    "We have some canned tuna at home.",
+    "집에 참치 통조림이 있어요."
+   ],
+   "i": 48,
+   "a": "a32e9d2065f9.m4a",
+   "xa": "2f1e3d9cd838.m4a",
+   "ab": "24438b8492ec.m4a",
+   "xab": "89c35dfa88cc.m4a"
+  },
+  {
+   "w": "dip",
+   "ipa": "/dɪp/",
+   "pos": "명사·동사",
+   "ko": "찍어 먹는 소스; 찍다",
+   "ex": [
+    "Dip the chips in the salsa.",
+    "칩을 살사에 찍어 먹어."
+   ],
+   "find": "\\bdip\\b",
+   "i": 54,
+   "a": "a1bc20b98f08.m4a",
+   "xa": "0e9ceeab40cd.m4a",
+   "ab": "75e8fc6b7150.m4a",
+   "xab": "aef512fec297.m4a"
+  },
+  {
+   "w": "catch one's eye",
+   "ipa": "/kætʃ wʌnz aɪ/",
+   "pos": "핵심 표현",
+   "ko": "눈길을 끌다",
+   "ex": [
+    "That red jacket caught my eye.",
+    "저 빨간 재킷이 눈에 띄었어요."
+   ],
+   "find": "caught my eye",
+   "i": 60,
+   "a": "41308f954df2.m4a",
+   "xa": "c609e87eaf75.m4a",
+   "ab": "ecb80be19e91.m4a",
+   "xab": "13577dcd4685.m4a"
+  },
+  {
+   "w": "put back",
+   "ipa": "/pʊt bæk/",
+   "pos": "핵심 표현",
+   "ko": "제자리에 다시 놓다",
+   "ex": [
+    "If you don't need it, put it back.",
+    "필요 없으면 다시 갖다 놔."
+   ],
+   "find": "put (it |them )?back",
+   "i": 70,
+   "a": "b1bf47f0efbc.m4a",
+   "xa": "53ffa079d3c8.m4a",
+   "ab": "87637d6a7e6e.m4a",
+   "xab": "be4dd55d1c2b.m4a"
+  },
+  {
+   "w": "instead",
+   "ipa": "/ɪnˈsted/",
+   "pos": "부사",
+   "ko": "대신에",
+   "ex": [
+    "They were out of milk, so I got oat milk instead.",
+    "우유가 없어서 대신 오트 밀크를 샀어요."
+   ],
+   "i": 71,
+   "a": "11d0a9b53122.m4a",
+   "xa": "d0b410b5977d.m4a",
+   "ab": "3936d6d1b567.m4a",
+   "xab": "0c888466016f.m4a"
+  },
+  {
+   "w": "detergent",
+   "ipa": "/dɪˈtɜːrdʒənt/",
+   "pos": "명사",
+   "ko": "세제",
+   "ex": [
+    "We're almost out of laundry detergent.",
+    "빨래 세제가 거의 다 떨어졌어요."
+   ],
+   "find": "detergents?",
+   "i": 81,
+   "a": "6d7c11ccf3ba.m4a",
+   "xa": "4cc2a56f49a2.m4a",
+   "ab": "6cc57344b97c.m4a",
+   "xab": "9d34d5314556.m4a"
+  },
+  {
+   "w": "household necessities",
+   "ipa": "/ˈhaʊshoʊld nəˈsesətiz/",
+   "pos": "명사",
+   "ko": "생활필수품",
+   "ex": [
+    "I buy household necessities once a month.",
+    "생활필수품은 한 달에 한 번 사요."
+   ],
+   "i": 84,
+   "a": "07cfcc3bceba.m4a",
+   "xa": "73e26036d778.m4a",
+   "ab": "e73be3a4d4de.m4a",
+   "xab": "094bf158815e.m4a"
+  },
+  {
+   "w": "ripe",
+   "ipa": "/raɪp/",
+   "pos": "형용사",
+   "ko": "(과일이) 익은",
+   "ex": [
+    "This avocado isn't ripe yet.",
+    "이 아보카도는 아직 안 익었어요."
+   ],
+   "i": 87,
+   "a": "e7446e952f7b.m4a",
+   "xa": "b48d7e570787.m4a",
+   "ab": "60d5c0398f35.m4a",
+   "xab": "56d34715c682.m4a"
+  },
+  {
+   "w": "receipt",
+   "ipa": "/rɪˈsiːt/",
+   "pos": "명사",
+   "ko": "영수증 (p는 소리 안 남)",
+   "ex": [
+    "Would you like your receipt?",
+    "영수증 드릴까요?"
+   ],
+   "i": 101,
+   "a": "4f1d84f6776e.m4a",
+   "xa": "3eebb98efc11.m4a",
+   "ab": "572b810c934d.m4a",
+   "xab": "c0e3df80237f.m4a"
+  }
+ ]
+}

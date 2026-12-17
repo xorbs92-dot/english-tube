@@ -87,7 +87,7 @@ function showHome() {
       <details ${c.lessons.length <= 12 ? "open" : ""}><summary style="cursor:pointer;color:var(--sub);font-size:14px">레슨 목록 · 전체 ${c.lessons.length}강 (눌러서 펼치기)</summary>
       <ul class="lessons">${c.lessons.map((l, i) => {
         const p = progress[l.videoId];
-        const meta = [l.channel, l.duration ? fmt(l.duration) : "", c.type === "song" ? "노래 · 핵심 표현" : l.ko === "none" ? "영어 자막만" : ""].filter(Boolean).join(" · ");
+        const meta = [l.channel, l.duration ? fmt(l.duration) : "", c.type === "song" ? "노래 · 핵심 표현" : c.type === "movie" ? "영화 · 핵심 표현" : l.ko === "none" ? "영어 자막만" : ""].filter(Boolean).join(" · ");
         return `<li class="${p?.done ? "done" : ""}"><a href="#/c/${encodeURIComponent(c.id)}/${i}">
           <span class="n">${i + 1}</span><span class="t">${esc(l.title)}</span><span class="m">${esc(meta)}</span></a></li>`;
       }).join("")}</ul></details></div>`;
@@ -174,7 +174,8 @@ async function showLesson(course, idx, tab0 = "script") {
 
   $("#lb-title").textContent = `${idx + 1}강 · ${lesson.title}`;
   // 팝송 코스: 가사(저작권)는 싣지 않고, 공식 뮤직비디오 + 핵심 표현·단어만 보여 준다
-  const isSong = course.type === "song";
+  const isMovie = course.type === "movie"; // 영화도 팝송처럼: 대사 전체는 싣지 않는다
+  const isSong = course.type === "song" || isMovie;
   if (isSong) { root.classList.add("song"); tab0 = "vocab"; }
   const [subs, vocab] = await Promise.all([
     isSong ? Promise.resolve({ sentences: [] }) : fetch(`data/subs/${vid}.json`, { cache: "no-store" }).then((r) => r.json()),
@@ -268,7 +269,7 @@ async function showLesson(course, idx, tab0 = "script") {
   // ---- 탭 5: 단어장 ----
   const vlist = $("#vocab");
   const nPh = W.filter(isPhrase).length;
-  vlist.innerHTML = (isSong && vocab?.about ? `<li class="song-about"><b>곡 이야기</b><p>${esc(vocab.about)}</p>${vocab.guide ? `<ol class="song-guide">${vocab.guide.map((g) => `<li><b>${esc(g[0])}</b> ${esc(g[1])}</li>`).join("")}</ol>` : ""}<p class="song-note">가사는 저작권 때문에 싣지 않았어요. 영상에 유튜브 공식 영어 자막이 켜져요. 한글로 보려면 영상의 ⚙ 설정 → 자막 → 자동 번역 → 한국어를 고르세요(기계 번역).</p></li>` : "") +
+  vlist.innerHTML = (isSong && vocab?.about ? `<li class="song-about"><b>${isMovie ? "장면 이야기" : "곡 이야기"}</b><p>${esc(vocab.about)}</p>${vocab.guide ? `<ol class="song-guide">${vocab.guide.map((g) => `<li><b>${esc(g[0])}</b> ${esc(g[1])}</li>`).join("")}</ol>` : ""}<p class="song-note">${isMovie ? "대사 전체는 저작권 때문에 싣지 않았고, 예문은 새로 만든 문장이에요. 영어 자막이 있는 영상은 자막이 켜져요(없는 영상도 있어요)." : "가사는 저작권 때문에 싣지 않았어요. 영상에 유튜브 공식 영어 자막이 켜져요."} 한글로 보려면 영상의 ⚙ 설정 → 자막 → 자동 번역 → 한국어를 고르세요(기계 번역).</p></li>` : "") +
     (W.length ? `<li class="vw-filter"><button data-f="all" class="on">전체 ${W.length}</button><button data-f="word">단어 ${W.length - nPh}</button><button data-f="phrase">숙어·표현 ${nPh}</button></li>` +
     W.map((w, k) => `<li data-k="${k}" class="vw-item ${isPhrase(w) ? "is-phrase" : "is-word"}">${cardHTML(w, k)}</li>`).join("")
     : `<li class="vw-empty">이 강의는 아직 단어 정리가 없어요.</li>`);

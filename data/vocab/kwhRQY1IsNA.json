@@ -1,0 +1,216 @@
+{
+ "videoId": "kwhRQY1IsNA",
+ "about": "전학 첫날을 보낸 라일리가 저녁 식탁에서 부모님과 부딪히는 장면이에요. 세 사람의 머릿속 감정들이 동시에 떠들어서 더 재미있어요. 하루가 어땠는지 묻는 말과 짜증 날 때 하는 말이 나와요.",
+ "guide": [
+  [
+   "안부",
+   "엄마가 학교 첫날이 어땠는지 물어요."
+  ],
+  [
+   "눈치",
+   "딸이 평소와 다른 걸 엄마가 알아채요."
+  ],
+  [
+   "폭발",
+   "말다툼 끝에 아빠가 방으로 올라가라고 해요."
+  ]
+ ],
+ "words": [
+  {
+   "w": "How was your first day?",
+   "ipa": "/haʊ wəz jər fɜːrst deɪ/",
+   "pos": "핵심 표현",
+   "ko": "첫날은 어땠어?",
+   "ex": [
+    "How was your first day at work?",
+    "출근 첫날은 어땠어?"
+   ],
+   "a": "95300618153f.m4a",
+   "xa": "5c652b5e95e2.m4a",
+   "ab": "6e9097abebcd.m4a",
+   "xab": "0d6c24e706df.m4a"
+  },
+  {
+   "w": "It was fine, I guess.",
+   "ipa": "/ɪt wəz faɪn aɪ ɡes/",
+   "pos": "핵심 표현",
+   "ko": "그냥 괜찮았던 것 같아 (시큰둥하게)",
+   "ex": [
+    "How was the movie? — It was fine, I guess.",
+    "영화 어땠어? — 그냥 괜찮았어."
+   ],
+   "a": "f3d907043d6a.m4a",
+   "xa": "3a91dc5facf6.m4a",
+   "ab": "7a1d31b9b049.m4a",
+   "xab": "1a732c6f76eb.m4a"
+  },
+  {
+   "w": "Is everything okay?",
+   "ipa": "/ɪz ˈevriθɪŋ oʊˈkeɪ/",
+   "pos": "핵심 표현",
+   "ko": "무슨 일 있어?, 다 괜찮아?",
+   "ex": [
+    "You look tired. Is everything okay?",
+    "피곤해 보이네. 무슨 일 있어?"
+   ],
+   "a": "63f269e4c3d2.m4a",
+   "xa": "9a4a5a9ecf1d.m4a",
+   "ab": "7d0302275b16.m4a",
+   "xab": "380a2fbf2440.m4a"
+  },
+  {
+   "w": "Something's wrong.",
+   "ipa": "/ˈsʌmθɪŋz rɔːŋ/",
+   "pos": "핵심 표현",
+   "ko": "뭔가 이상해, 무슨 문제가 있어",
+   "ex": [
+    "Something's wrong with my phone.",
+    "내 휴대폰이 뭔가 이상해."
+   ],
+   "a": "8509bff223da.m4a",
+   "xa": "ca5ddd765b0b.m4a",
+   "ab": "67b09afe6291.m4a",
+   "xab": "fa5f10675cd8.m4a"
+  },
+  {
+   "w": "pick up on",
+   "ipa": "/pɪk ʌp ɑːn/",
+   "pos": "핵심 표현",
+   "ko": "알아채다, 눈치채다",
+   "ex": [
+    "She picked up on his bad mood.",
+    "그녀는 그의 기분이 나쁜 걸 눈치챘어요."
+   ],
+   "a": "8fcb525f1265.m4a",
+   "xa": "701d131dc245.m4a",
+   "ab": "deb2e2a0cddb.m4a",
+   "xab": "4c9c8b57ecc7.m4a"
+  },
+  {
+   "w": "attitude",
+   "ipa": "/ˈætɪtuːd/",
+   "pos": "명사",
+   "ko": "태도, (버릇없는) 태도",
+   "ex": [
+    "I don't like your attitude.",
+    "네 태도가 마음에 안 들어."
+   ],
+   "a": "13e9130fcaa7.m4a",
+   "xa": "ce8c6b0967b5.m4a",
+   "ab": "f46b4c46690e.m4a",
+   "xab": "aa4050bb803e.m4a"
+  },
+  {
+   "w": "What is your problem?",
+   "ipa": "/wʌt ɪz jər ˈprɑːbləm/",
+   "pos": "핵심 표현",
+   "ko": "너 도대체 왜 그래? (화난 말투)",
+   "ex": [
+    "Why are you yelling? What is your problem?",
+    "왜 소리를 질러? 도대체 왜 그래?"
+   ],
+   "a": "49dc76e6a788.m4a",
+   "xa": "7361b365a292.m4a",
+   "ab": "0d05eaf99a41.m4a",
+   "xab": "2ed153882b6f.m4a"
+  },
+  {
+   "w": "Leave me alone.",
+   "ipa": "/liːv miː əˈloʊn/",
+   "pos": "핵심 표현",
+   "ko": "나 좀 내버려 둬",
+   "ex": [
+    "I'm not in the mood. Leave me alone.",
+    "그럴 기분 아니야. 나 좀 내버려 둬."
+   ],
+   "a": "fb57216969a0.m4a",
+   "xa": "1fcafd4e2b14.m4a",
+   "ab": "718f44e6f733.m4a",
+   "xab": "b1318a25734f.m4a"
+  },
+  {
+   "w": "young lady",
+   "ipa": "/jʌŋ ˈleɪdi/",
+   "pos": "핵심 표현",
+   "ko": "얘야 (부모가 딸을 혼낼 때 부르는 말)",
+   "ex": [
+    "Come back here, young lady!",
+    "이리 돌아와, 얘야!"
+   ],
+   "a": "a840f8ce323e.m4a",
+   "xa": "789335b8a457.m4a",
+   "ab": "989403f31052.m4a",
+   "xab": "d5e6491a36d4.m4a"
+  },
+  {
+   "w": "Go to your room.",
+   "ipa": "/ɡoʊ tə jər ruːm/",
+   "pos": "핵심 표현",
+   "ko": "네 방으로 가 (벌로)",
+   "ex": [
+    "No more TV. Go to your room.",
+    "TV는 그만. 네 방으로 가."
+   ],
+   "a": "5322c10828fa.m4a",
+   "xa": "7425b142e503.m4a",
+   "ab": "524230124479.m4a",
+   "xab": "1fe089d62497.m4a"
+  },
+  {
+   "w": "put one's foot down",
+   "ipa": "/pʊt wʌnz fʊt daʊn/",
+   "pos": "핵심 표현",
+   "ko": "단호하게 나가다",
+   "ex": [
+    "Dad put his foot down and said no.",
+    "아빠는 단호하게 안 된다고 하셨어요."
+   ],
+   "a": "fb392980de20.m4a",
+   "xa": "dabb4d4e4e90.m4a",
+   "ab": "3bc9d8a42eb4.m4a",
+   "xab": "930600fb94ba.m4a"
+  },
+  {
+   "w": "garbage night",
+   "ipa": "/ˈɡɑːrbɪdʒ naɪt/",
+   "pos": "핵심 표현",
+   "ko": "쓰레기 내놓는 날 밤",
+   "ex": [
+    "Don't forget, it's garbage night.",
+    "잊지 마, 오늘 쓰레기 내놓는 날이야."
+   ],
+   "a": "766fdc572afe.m4a",
+   "xa": "95d95ff4d5ca.m4a",
+   "ab": "f1f4280ac601.m4a",
+   "xab": "5c2c172a5ad6.m4a"
+  },
+  {
+   "w": "disaster",
+   "ipa": "/dɪˈzæstər/",
+   "pos": "명사",
+   "ko": "완전히 망한 일, 재앙",
+   "ex": [
+    "The dinner was a disaster.",
+    "저녁 식사는 완전히 망했어요."
+   ],
+   "a": "6cf3aa3f1098.m4a",
+   "xa": "9b56de1c4f41.m4a",
+   "ab": "9b4252a34781.m4a",
+   "xab": "d26cf6d6b615.m4a"
+  },
+  {
+   "w": "You've got to be kidding me.",
+   "ipa": "/juːv ˈɡɑːtə bi ˈkɪdɪŋ miː/",
+   "pos": "핵심 표현",
+   "ko": "말도 안 돼, 장난하는 거지?",
+   "ex": [
+    "It's closed? You've got to be kidding me.",
+    "문 닫았다고? 말도 안 돼."
+   ],
+   "a": "60c7eba73f9a.m4a",
+   "xa": "435066aa455a.m4a",
+   "ab": "cfbd9b8427c9.m4a",
+   "xab": "108b58ac3100.m4a"
+  }
+ ]
+}

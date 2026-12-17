@@ -1,0 +1,314 @@
+{
+ "videoId": "wXCbPsNcsfA",
+ "words": [
+  {
+   "w": "try out",
+   "ipa": "/traɪ aʊt/",
+   "pos": "핵심 표현",
+   "ko": "(새로운 걸) 한번 써 보다",
+   "ex": [
+    "I'm trying out a new recipe.",
+    "새 레시피를 한번 해 보고 있어요."
+   ],
+   "find": "trying (these )?out",
+   "i": 5,
+   "a": "3be888397a51.m4a",
+   "xa": "39318945bcb2.m4a",
+   "ab": "15520761caba.m4a",
+   "xab": "7aa4efe4a9f3.m4a"
+  },
+  {
+   "w": "good deal",
+   "ipa": "/ɡʊd diːl/",
+   "pos": "핵심 표현",
+   "ko": "좋은 할인, 싸게 산 것",
+   "ex": [
+    "I got a good deal on this jacket.",
+    "이 재킷 싸게 잘 샀어요."
+   ],
+   "find": "good deals?",
+   "i": 5,
+   "a": "0c8ab516f633.m4a",
+   "xa": "db3e76ec49b8.m4a",
+   "ab": "906633529101.m4a",
+   "xab": "988b36e5494a.m4a"
+  },
+  {
+   "w": "dry off",
+   "ipa": "/draɪ ɔːf/",
+   "pos": "핵심 표현",
+   "ko": "물기를 닦다",
+   "ex": [
+    "Dry off your hands with this towel.",
+    "이 수건으로 손 닦아."
+   ],
+   "find": "dry (them )?off",
+   "i": 9,
+   "a": "7555238af387.m4a",
+   "xa": "4a7757436248.m4a",
+   "ab": "6abb983d2e31.m4a",
+   "xab": "ceafbc864790.m4a"
+  },
+  {
+   "w": "roll up one's sleeves",
+   "ipa": "/roʊl ʌp wʌnz sliːvz/",
+   "pos": "핵심 표현",
+   "ko": "소매를 걷다",
+   "ex": [
+    "Roll up your sleeves before you wash the dishes.",
+    "설거지하기 전에 소매를 걷어."
+   ],
+   "find": "roll up (our|your) sleeves",
+   "i": 10,
+   "a": "9a3a86f95cc3.m4a",
+   "xa": "801fd347f796.m4a",
+   "ab": "62d4a5dd1185.m4a",
+   "xab": "cfd693c348f3.m4a"
+  },
+  {
+   "w": "embarrass oneself",
+   "ipa": "/ɪmˈbærəs/",
+   "pos": "핵심 표현",
+   "ko": "창피한 꼴을 보이다",
+   "ex": [
+    "I don't want to embarrass myself on stage.",
+    "무대에서 창피당하고 싶지 않아요."
+   ],
+   "find": "embarrass myself",
+   "i": 14,
+   "a": "23b13285a380.m4a",
+   "xa": "5cc9ceb0d1df.m4a",
+   "ab": "255265e239af.m4a",
+   "xab": "ac0a47606bd6.m4a"
+  },
+  {
+   "w": "recycling",
+   "ipa": "/riːˈsaɪklɪŋ/",
+   "pos": "명사",
+   "ko": "재활용(통)",
+   "ex": [
+    "Put the bottles in the recycling.",
+    "병은 재활용통에 넣어."
+   ],
+   "i": 15,
+   "a": "5c534e6fd9ef.m4a",
+   "xa": "359d38e381ed.m4a",
+   "ab": "08ec2cc24a60.m4a",
+   "xab": "cdb957c6fdac.m4a"
+  },
+  {
+   "w": "peel",
+   "ipa": "/piːl/",
+   "pos": "동사",
+   "ko": "껍질을 벗기다",
+   "ex": [
+    "Can you peel the potatoes?",
+    "감자 껍질 좀 벗겨 줄래?"
+   ],
+   "find": "\\bpeel\\b",
+   "i": 16,
+   "a": "76d46d7276e1.m4a",
+   "xa": "25c454875f23.m4a",
+   "ab": "5d5cec40ced1.m4a",
+   "xab": "6dc0caa2f144.m4a"
+  },
+  {
+   "w": "cutting board",
+   "ipa": "/ˈkʌtɪŋ bɔːrd/",
+   "pos": "명사",
+   "ko": "도마",
+   "ex": [
+    "Cut the carrots on the cutting board.",
+    "당근은 도마에서 썰어."
+   ],
+   "i": 16,
+   "a": "3519b9414d1c.m4a",
+   "xa": "056f982bd617.m4a",
+   "ab": "f7d5d3ae97e1.m4a",
+   "xab": "a3529bdcb06a.m4a"
+  },
+  {
+   "w": "compost",
+   "ipa": "/ˈkɑːmpoʊst/",
+   "pos": "명사",
+   "ko": "음식물 퇴비(통)",
+   "ex": [
+    "Banana peels go in the compost.",
+    "바나나 껍질은 퇴비통에 넣어요."
+   ],
+   "i": 18,
+   "a": "0892b8f54435.m4a",
+   "xa": "ad081fa9eaf4.m4a",
+   "ab": "adbd6bc64e31.m4a",
+   "xab": "b2dd12ca67f3.m4a"
+  },
+  {
+   "w": "food scraps",
+   "ipa": "/fuːd skræps/",
+   "pos": "명사",
+   "ko": "음식 찌꺼기",
+   "ex": [
+    "We use food scraps to make compost.",
+    "음식 찌꺼기로 퇴비를 만들어요."
+   ],
+   "i": 19,
+   "a": "7bbca60b776b.m4a",
+   "xa": "fc8b040c4020.m4a",
+   "ab": "0e150c0ef24a.m4a",
+   "xab": "67a544131d4c.m4a"
+  },
+  {
+   "w": "tell the difference",
+   "ipa": "/tel ðə ˈdɪfrəns/",
+   "pos": "핵심 표현",
+   "ko": "구별하다",
+   "ex": [
+    "I can't tell the difference between the twins.",
+    "쌍둥이를 구별할 수가 없어요."
+   ],
+   "find": "telling the difference|tell the difference",
+   "i": 21,
+   "a": "c108e554b653.m4a",
+   "xa": "5eb13d1b7f27.m4a",
+   "ab": "07fb20b87db7.m4a",
+   "xab": "320a73fd8cd7.m4a"
+  },
+  {
+   "w": "shredded",
+   "ipa": "/ˈʃredɪd/",
+   "pos": "형용사",
+   "ko": "잘게 채 썬",
+   "ex": [
+    "Add some shredded cheese on top.",
+    "위에 채 썬 치즈를 올려요."
+   ],
+   "i": 25,
+   "a": "f8e5842497e6.m4a",
+   "xa": "63b6a7105d6f.m4a",
+   "ab": "cc5906c828bc.m4a",
+   "xab": "34bbcba82e0d.m4a"
+  },
+  {
+   "w": "pretty much",
+   "ipa": "/ˈprɪti mʌtʃ/",
+   "pos": "핵심 표현",
+   "ko": "거의, 사실상",
+   "ex": [
+    "I'm pretty much done.",
+    "거의 다 했어."
+   ],
+   "i": 31,
+   "a": "130279e31293.m4a",
+   "xa": "90bb55797c41.m4a",
+   "ab": "87d35629662f.m4a",
+   "xab": "f9bfa676874d.m4a"
+  },
+  {
+   "w": "apron",
+   "ipa": "/ˈeɪprən/",
+   "pos": "명사",
+   "ko": "앞치마",
+   "ex": [
+    "Put on an apron so you don't get dirty.",
+    "옷 안 더러워지게 앞치마 입어."
+   ],
+   "i": 32,
+   "a": "e055a6f79966.m4a",
+   "xa": "f335178b89cb.m4a",
+   "ab": "f903c57516a7.m4a",
+   "xab": "8f73a892dedd.m4a"
+  },
+  {
+   "w": "ready to go",
+   "ipa": "/ˈredi tə ɡoʊ/",
+   "pos": "핵심 표현",
+   "ko": "준비가 다 된",
+   "ex": [
+    "Dinner is ready to go.",
+    "저녁 준비가 다 됐어."
+   ],
+   "i": 41,
+   "a": "294b879c99a4.m4a",
+   "xa": "5781f699add0.m4a",
+   "ab": "5d933561cb6b.m4a",
+   "xab": "301226ab4163.m4a"
+  },
+  {
+   "w": "medium-high heat",
+   "ipa": "/ˌmiːdiəm haɪ hiːt/",
+   "pos": "명사",
+   "ko": "중강불",
+   "ex": [
+    "Cook it over medium-high heat.",
+    "중강불에서 익히세요."
+   ],
+   "i": 42,
+   "a": "710a078ca607.m4a",
+   "xa": "b2aadc706b5b.m4a",
+   "ab": "d6d4d2179ed6.m4a",
+   "xab": "c78545b65d48.m4a"
+  },
+  {
+   "w": "season with",
+   "ipa": "/ˈsiːzn wɪð/",
+   "pos": "핵심 표현",
+   "ko": "~로 간을 하다",
+   "ex": [
+    "Season with salt and pepper.",
+    "소금과 후추로 간하세요."
+   ],
+   "i": 45,
+   "a": "3cd640955cc8.m4a",
+   "xa": "54c936cb4e35.m4a",
+   "ab": "b20b7e707dd4.m4a",
+   "xab": "0178c3140c26.m4a"
+  },
+  {
+   "w": "get burned",
+   "ipa": "/ɡet bɜːrnd/",
+   "pos": "핵심 표현",
+   "ko": "데다, 화상을 입다",
+   "ex": [
+    "Don't touch the pan or you'll get burned.",
+    "팬 만지지 마, 데어."
+   ],
+   "i": 49,
+   "a": "c1058559a9ed.m4a",
+   "xa": "eb50c8f7fd1b.m4a",
+   "ab": "a21eae48921d.m4a",
+   "xab": "8a080fda01f9.m4a"
+  },
+  {
+   "w": "pick one's nose",
+   "ipa": "/pɪk wʌnz noʊz/",
+   "pos": "핵심 표현",
+   "ko": "코를 파다",
+   "ex": [
+    "Stop picking your nose!",
+    "코 좀 그만 파!"
+   ],
+   "find": "picking (my|your) nose",
+   "i": 50,
+   "a": "7a0701d2b3c5.m4a",
+   "xa": "2e95da90e821.m4a",
+   "ab": "c81345bb311e.m4a",
+   "xab": "b4886ce7404d.m4a"
+  },
+  {
+   "w": "Not too bad.",
+   "ipa": "/nɑːt tuː bæd/",
+   "pos": "핵심 표현",
+   "ko": "꽤 괜찮네",
+   "ex": [
+    "How was the test? — Not too bad.",
+    "시험 어땠어? — 꽤 괜찮았어."
+   ],
+   "find": "not too bad",
+   "i": 64,
+   "a": "f815e0d14542.m4a",
+   "xa": "f21643296b7e.m4a",
+   "ab": "03c63ff46d60.m4a",
+   "xab": "92efe91a9bc8.m4a"
+  }
+ ]
+}

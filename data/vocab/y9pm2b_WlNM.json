@@ -1,0 +1,318 @@
+{
+ "videoId": "y9pm2b_WlNM",
+ "words": [
+  {
+   "w": "playful",
+   "ipa": "/ˈpleɪfl/",
+   "pos": "형용사",
+   "ko": "장난스러운, 즐기는",
+   "ex": [
+    "My dog is very playful.",
+    "우리 개는 장난이 아주 심해요."
+   ],
+   "i": 5,
+   "a": "64b111c3130a.m4a",
+   "xa": "08082e3235ed.m4a",
+   "ab": "b9f8153dc73c.m4a",
+   "xab": "454396dd8f5e.m4a"
+  },
+  {
+   "w": "Don't stress.",
+   "ipa": "/doʊnt stres/",
+   "pos": "핵심 표현",
+   "ko": "스트레스 받지 마",
+   "ex": [
+    "Don't stress about it. It's fine.",
+    "그거 가지고 스트레스 받지 마. 괜찮아."
+   ],
+   "find": "don't stress",
+   "i": 6,
+   "a": "2a1d52612a0d.m4a",
+   "xa": "f480b14bbec7.m4a",
+   "ab": "f729b61f5588.m4a",
+   "xab": "6257041182cf.m4a"
+  },
+  {
+   "w": "I'll be right there.",
+   "ipa": "/aɪl bi raɪt ðer/",
+   "pos": "핵심 표현",
+   "ko": "금방 갈게",
+   "ex": [
+    "Wait for me! I'll be right there.",
+    "기다려 줘! 금방 갈게."
+   ],
+   "find": "i'll be right there",
+   "i": 12,
+   "a": "7d2cd8af1d7e.m4a",
+   "xa": "6775be791b02.m4a",
+   "ab": "af415aa41fbf.m4a",
+   "xab": "a118e35ca054.m4a"
+  },
+  {
+   "w": "put out a fire",
+   "ipa": "/pʊt aʊt ə ˈfaɪər/",
+   "pos": "핵심 표현",
+   "ko": "불을 끄다",
+   "ex": [
+    "The firefighters put out the fire in an hour.",
+    "소방관들이 한 시간 만에 불을 껐어요."
+   ],
+   "find": "put out the fire",
+   "i": 13,
+   "a": "7024713d1d24.m4a",
+   "xa": "4ae87edf7ab5.m4a",
+   "ab": "139de6f6c31a.m4a",
+   "xab": "280759c080f6.m4a"
+  },
+  {
+   "w": "How was your work day?",
+   "ipa": "/haʊ wəz jər wɜːrk deɪ/",
+   "pos": "핵심 표현",
+   "ko": "오늘 일은 어땠어?",
+   "ex": [
+    "Hi, honey. How was your work day?",
+    "여보, 왔어? 오늘 일은 어땠어?"
+   ],
+   "find": "how was your work ?day",
+   "i": 19,
+   "a": "156aa2eaff76.m4a",
+   "xa": "0f8e33f7f96b.m4a",
+   "ab": "247d7a52c7ae.m4a",
+   "xab": "95391a105be6.m4a"
+  },
+  {
+   "w": "pay attention",
+   "ipa": "/peɪ əˈtenʃn/",
+   "pos": "핵심 표현",
+   "ko": "집중하다, 신경 쓰다",
+   "ex": [
+    "Sorry, I wasn't paying attention.",
+    "미안, 집중을 안 하고 있었어."
+   ],
+   "find": "pay(ing)? attention",
+   "i": 24,
+   "a": "ab8d5648601e.m4a",
+   "xa": "5e233e4913d4.m4a",
+   "ab": "353badce7571.m4a",
+   "xab": "588f3f1dcf5f.m4a"
+  },
+  {
+   "w": "accidentally",
+   "ipa": "/ˌæksɪˈdentəli/",
+   "pos": "부사",
+   "ko": "실수로",
+   "ex": [
+    "I accidentally sent the email twice.",
+    "실수로 이메일을 두 번 보냈어요."
+   ],
+   "i": 24,
+   "a": "07bafa94f2c8.m4a",
+   "xa": "d4adb2055dcf.m4a",
+   "ab": "c172bdc3be78.m4a",
+   "xab": "b91181f5716e.m4a"
+  },
+  {
+   "w": "next time",
+   "ipa": "/nekst taɪm/",
+   "pos": "핵심 표현",
+   "ko": "다음번에",
+   "ex": [
+    "You can drive next time.",
+    "다음엔 네가 운전해."
+   ],
+   "i": 36,
+   "a": "10e42807ca56.m4a",
+   "xa": "85a1d377be17.m4a",
+   "ab": "4c95d2792280.m4a",
+   "xab": "71161d3bdcb0.m4a"
+  },
+  {
+   "w": "Watch your fingers.",
+   "ipa": "/wɑːtʃ jər ˈfɪŋɡərz/",
+   "pos": "핵심 표현",
+   "ko": "손가락 조심해",
+   "ex": [
+    "The door is closing. Watch your fingers.",
+    "문 닫힌다. 손가락 조심해."
+   ],
+   "find": "watch your fingers",
+   "i": 37,
+   "a": "7f56eaaa60b8.m4a",
+   "xa": "b577282a8651.m4a",
+   "ab": "3d5c039e714a.m4a",
+   "xab": "bf0486ff2d38.m4a"
+  },
+  {
+   "w": "Here you go.",
+   "ipa": "/hɪr jə ɡoʊ/",
+   "pos": "핵심 표현",
+   "ko": "자, 여기 있어 (건네줄 때)",
+   "ex": [
+    "Here you go. Your coffee.",
+    "자, 여기 커피요."
+   ],
+   "find": "here you go",
+   "i": 41,
+   "a": "d9b2de03f583.m4a",
+   "xa": "aade56075c95.m4a",
+   "ab": "98b89ebae157.m4a",
+   "xab": "83dbfca1cf63.m4a"
+  },
+  {
+   "w": "spoonful",
+   "ipa": "/ˈspuːnfʊl/",
+   "pos": "명사",
+   "ko": "한 숟가락(의 양)",
+   "ex": [
+    "Add a spoonful of sugar.",
+    "설탕 한 숟가락을 넣어요."
+   ],
+   "i": 57,
+   "a": "45f4e3e58307.m4a",
+   "xa": "478a42f1b4ec.m4a",
+   "ab": "3aaeff37597a.m4a",
+   "xab": "297e413cf384.m4a"
+  },
+  {
+   "w": "Can I have a bite?",
+   "ipa": "/kæn aɪ hæv ə baɪt/",
+   "pos": "핵심 표현",
+   "ko": "한 입만 먹어도 돼?",
+   "ex": [
+    "That looks good. Can I have a bite?",
+    "맛있겠다. 한 입만 먹어도 돼?"
+   ],
+   "find": "can i have a bite",
+   "i": 59,
+   "a": "a8c31b641ec4.m4a",
+   "xa": "a7555eabae13.m4a",
+   "ab": "4f6f30b3fd65.m4a",
+   "xab": "30703df27871.m4a"
+  },
+  {
+   "w": "share with",
+   "ipa": "/ʃer wɪð/",
+   "pos": "핵심 표현",
+   "ko": "~와 나누다",
+   "ex": [
+    "Thanks for sharing with me.",
+    "나눠 줘서 고마워."
+   ],
+   "find": "sharing (it )?with|share (it )?with",
+   "i": 62,
+   "a": "51dbd27a5277.m4a",
+   "xa": "fcc7083c5f96.m4a",
+   "ab": "a54b7313b645.m4a",
+   "xab": "02f946b1ced9.m4a"
+  },
+  {
+   "w": "on fire",
+   "ipa": "/ɑːn ˈfaɪər/",
+   "pos": "핵심 표현",
+   "ko": "불이 난",
+   "ex": [
+    "Help! The kitchen is on fire!",
+    "도와주세요! 부엌에 불났어요!"
+   ],
+   "i": 67,
+   "a": "ddf41d1ec8a3.m4a",
+   "xa": "9985e549c209.m4a",
+   "ab": "12adcba27f1b.m4a",
+   "xab": "bb50188c264e.m4a"
+  },
+  {
+   "w": "stroller",
+   "ipa": "/ˈstroʊlər/",
+   "pos": "명사",
+   "ko": "유모차",
+   "ex": [
+    "Fold up the stroller before you get on the bus.",
+    "버스 타기 전에 유모차를 접어."
+   ],
+   "i": 76,
+   "a": "d17f20485b9d.m4a",
+   "xa": "8fdcdc6e49a3.m4a",
+   "ab": "beefc71ad20b.m4a",
+   "xab": "8ca9091d8589.m4a"
+  },
+  {
+   "w": "Take your time.",
+   "ipa": "/teɪk jər taɪm/",
+   "pos": "핵심 표현",
+   "ko": "천천히 해",
+   "ex": [
+    "There's no rush. Take your time.",
+    "안 급해. 천천히 해."
+   ],
+   "find": "take your time",
+   "i": 76,
+   "a": "72a5545e91cd.m4a",
+   "xa": "bd9e0bff0df0.m4a",
+   "ab": "4463d1863045.m4a",
+   "xab": "e9418fd35b55.m4a"
+  },
+  {
+   "w": "zip up",
+   "ipa": "/zɪp ʌp/",
+   "pos": "핵심 표현",
+   "ko": "지퍼를 올리다",
+   "ex": [
+    "It's cold. Zip up your jacket.",
+    "추워. 재킷 지퍼 올려."
+   ],
+   "find": "zip (it )?up|zipped (it )?up",
+   "i": 80,
+   "a": "ed310acd14d3.m4a",
+   "xa": "6cb2bef209f5.m4a",
+   "ab": "0c31b70b2176.m4a",
+   "xab": "1c3bb484a129.m4a"
+  },
+  {
+   "w": "wait for",
+   "ipa": "/weɪt fər/",
+   "pos": "핵심 표현",
+   "ko": "~를 기다리다",
+   "ex": [
+    "I'm waiting for my friend.",
+    "친구를 기다리고 있어요."
+   ],
+   "find": "wait(ing)? for",
+   "i": 87,
+   "a": "7f5176834a21.m4a",
+   "xa": "6b2219939541.m4a",
+   "ab": "cd034d476623.m4a",
+   "xab": "3ab6cb9a3b2a.m4a"
+  },
+  {
+   "w": "a bit of a bust",
+   "ipa": "/ə bɪt əv ə bʌst/",
+   "pos": "핵심 표현",
+   "ko": "좀 망한 것, 실패작 (구어)",
+   "ex": [
+    "The party was a bit of a bust.",
+    "파티는 좀 망했어요."
+   ],
+   "find": "bit of a bust",
+   "i": 94,
+   "a": "5439cc118115.m4a",
+   "xa": "4d61f00760d8.m4a",
+   "ab": "0ee92fb36c2c.m4a",
+   "xab": "2cf082f10259.m4a"
+  },
+  {
+   "w": "thrift store",
+   "ipa": "/θrɪft stɔːr/",
+   "pos": "명사",
+   "ko": "중고 물건 가게",
+   "ex": [
+    "I found this coat at a thrift store.",
+    "이 코트를 중고 가게에서 찾았어요."
+   ],
+   "i": 96,
+   "a": "3d66f2fe860a.m4a",
+   "xa": "6e76e88431d4.m4a",
+   "ab": "4255b1353048.m4a",
+   "xab": "8e20b5067651.m4a"
+  }
+ ]
+}

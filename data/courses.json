@@ -1680,6 +1680,149 @@
     }
    ],
    "updated": "2026-11-15T01:05"
+  },
+  {
+   "id": "daily-life",
+   "title": "원어민 생활영어 · 미국·캐나다 일상",
+   "updated": "2026-12-17T15:08",
+   "lessons": [
+    {
+     "videoId": "5H9N9E0F-IM",
+     "title": "Order COFFEE in English: Daily Life English Conversation",
+     "channel": "Speak English With Vanessa",
+     "duration": 1248,
+     "sentences": 280,
+     "ko": "claude"
+    },
+    {
+     "videoId": "gLdgEYAxJ8A",
+     "title": "Learn English Naturally at the Grocery Store",
+     "channel": "Volka English",
+     "duration": 667,
+     "sentences": 112,
+     "ko": "claude"
+    },
+    {
+     "videoId": "z2KlerOvp6Q",
+     "title": "Speak Natural English: FOOD Shopping",
+     "channel": "English with Brittany",
+     "duration": 870,
+     "sentences": 177,
+     "ko": "claude"
+    },
+    {
+     "videoId": "wXCbPsNcsfA",
+     "title": "Cook with us in American English",
+     "channel": "English with Brittany",
+     "duration": 441,
+     "sentences": 65,
+     "ko": "claude"
+    },
+    {
+     "videoId": "pM0o8AOCIsg",
+     "title": "Natural English Conversation at Home",
+     "channel": "English with Brittany",
+     "duration": 423,
+     "sentences": 57,
+     "ko": "claude"
+    },
+    {
+     "videoId": "y9pm2b_WlNM",
+     "title": "Family Life in English",
+     "channel": "English with Brittany",
+     "duration": 595,
+     "sentences": 104,
+     "ko": "claude"
+    },
+    {
+     "videoId": "cqkPEWM1Geo",
+     "title": "Daily English I Use with My Child at the Playground",
+     "channel": "English with Brittany",
+     "duration": 565,
+     "sentences": 146,
+     "ko": "claude"
+    },
+    {
+     "videoId": "LPbUUqzDfyw",
+     "title": "REAL Spoken English with my Child (at the beach!)",
+     "channel": "English with Brittany",
+     "duration": 568,
+     "sentences": 119,
+     "ko": "claude"
+    },
+    {
+     "videoId": "0N4pdm8OyZM",
+     "title": "Everyday English at Home: MOVING DAY vlog",
+     "channel": "English with Brittany",
+     "duration": 949,
+     "sentences": 132,
+     "ko": "claude"
+    },
+    {
+     "videoId": "ipGVQyhK620",
+     "title": "REAL English Conversation (with my brother!)",
+     "channel": "English with Brittany",
+     "duration": 896,
+     "sentences": 218,
+     "ko": "claude"
+    }
+   ]
+  },
+  {
+   "id": "movie-talk",
+   "title": "간단한 영화 대화 · 명장면 표현",
+   "updated": "2026-12-17T15:07",
+   "type": "movie",
+   "lessons": [
+    {
+     "videoId": "w8NzWsA5188",
+     "title": "업 (Up) · 러셀과 칼의 첫 만남",
+     "channel": "Freeform",
+     "duration": 141,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "g2IF5NG2vU4",
+     "title": "토이 스토리 · 우디가 버즈를 만나다",
+     "channel": "Disney Kids",
+     "duration": 150,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "kwhRQY1IsNA",
+     "title": "인사이드 아웃 · 저녁 식탁의 말다툼",
+     "channel": "Prime Video AU & NZ",
+     "duration": 196,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "b2f2Kqt_KcE",
+     "title": "악마는 프라다를 입는다 · 앤디의 면접",
+     "channel": "Movieclips",
+     "duration": 142,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "rLcAQVgMTSY",
+     "title": "금발이 너무해 · 로스쿨 첫날",
+     "channel": "Movieclips",
+     "duration": 121,
+     "sentences": 0,
+     "ko": "song"
+    },
+    {
+     "videoId": "iClIIg_YtAk",
+     "title": "사랑의 블랙홀 · 리타의 이상형",
+     "channel": "Movieclips",
+     "duration": 159,
+     "sentences": 0,
+     "ko": "song"
+    }
+   ]
   }
  ]
 }

@@ -1,0 +1,188 @@
+{
+ "videoId": "w8NzWsA5188",
+ "about": "혼자 사는 할아버지 칼의 집에 꼬마 탐험대원 러셀이 찾아와 초인종을 누르는 장면이에요. 러셀은 '어르신 돕기' 배지를 꼭 받고 싶고, 칼은 어떻게든 돌려보내고 싶어 해요. 도움을 주겠다고 하고 정중히 거절하는 표현을 배우기 좋아요.",
+ "guide": [
+  [
+   "만남",
+   "러셀이 외운 인사말을 또박또박 읽어요."
+  ],
+  [
+   "거절",
+   "칼은 괜찮다고 하지만 러셀이 포기하지 않아요."
+  ],
+  [
+   "부탁",
+   "칼이 러셀을 보내려고 엉뚱한 일을 맡겨요."
+  ]
+ ],
+ "words": [
+  {
+   "w": "in need of",
+   "ipa": "/ɪn niːd əv/",
+   "pos": "핵심 표현",
+   "ko": "~가 필요한 (격식 있는 말)",
+   "ex": [
+    "The old house is in need of repair.",
+    "그 낡은 집은 수리가 필요해요."
+   ],
+   "a": "e1f9ecefbe55.m4a",
+   "xa": "18a146d5494d.m4a",
+   "ab": "d5f4619898fc.m4a",
+   "xab": "d6bf4da2fc41.m4a"
+  },
+  {
+   "w": "assistance",
+   "ipa": "/əˈsɪstəns/",
+   "pos": "명사",
+   "ko": "도움 (help보다 격식체)",
+   "ex": [
+    "Please call this number for assistance.",
+    "도움이 필요하면 이 번호로 전화하세요."
+   ],
+   "a": "d9ff09ff160c.m4a",
+   "xa": "3feb608284bc.m4a",
+   "ab": "c3d5824a42c3.m4a",
+   "xab": "cf7d03428bd6.m4a"
+  },
+  {
+   "w": "Good afternoon.",
+   "ipa": "/ɡʊd ˌæftərˈnuːn/",
+   "pos": "핵심 표현",
+   "ko": "안녕하세요 (오후 인사)",
+   "ex": [
+    "Good afternoon. How can I help you?",
+    "안녕하세요. 무엇을 도와드릴까요?"
+   ],
+   "a": "8722f94283b7.m4a",
+   "xa": "039f41bdbb20.m4a",
+   "ab": "c882eecd38b5.m4a",
+   "xab": "ed39845c44db.m4a"
+  },
+  {
+   "w": "cross the street",
+   "ipa": "/krɔːs ðə striːt/",
+   "pos": "핵심 표현",
+   "ko": "길을 건너다",
+   "ex": [
+    "Look both ways before you cross the street.",
+    "길 건너기 전에 양쪽을 봐."
+   ],
+   "a": "34151275bc35.m4a",
+   "xa": "034c90e80a5d.m4a",
+   "ab": "23810eb69fba.m4a",
+   "xab": "c172ee76ce7f.m4a"
+  },
+  {
+   "w": "yard",
+   "ipa": "/jɑːrd/",
+   "pos": "명사",
+   "ko": "마당",
+   "ex": [
+    "The kids are playing in the yard.",
+    "아이들이 마당에서 놀고 있어요."
+   ],
+   "a": "2649dcbf83e4.m4a",
+   "xa": "c8478be04f8b.m4a",
+   "ab": "5a3fca5fd7a7.m4a",
+   "xab": "3ed335dffbdf.m4a"
+  },
+  {
+   "w": "Thank you, but I don't need any help.",
+   "ipa": "/θæŋk juː bət aɪ doʊnt niːd ˈeni help/",
+   "pos": "핵심 표현",
+   "ko": "고맙지만 도움은 필요 없어요",
+   "ex": [
+    "Can I carry that for you? — Thank you, but I don't need any help.",
+    "들어 드릴까요? — 고맙지만 괜찮아요."
+   ],
+   "a": "bdd5261cd704.m4a",
+   "xa": "7ec1380a7667.m4a",
+   "ab": "b6bb238e1d52.m4a",
+   "xab": "f038b5580fd7.m4a"
+  },
+  {
+   "w": "I'm doing fine.",
+   "ipa": "/aɪm ˈduːɪŋ faɪn/",
+   "pos": "핵심 표현",
+   "ko": "전 잘 지내요, 괜찮아요",
+   "ex": [
+    "Don't worry about me. I'm doing fine.",
+    "내 걱정 마. 난 괜찮아."
+   ],
+   "a": "b74ebb590d12.m4a",
+   "xa": "fc49b58db3b2.m4a",
+   "ab": "84ad46279344.m4a",
+   "xab": "3fe86a048502.m4a"
+  },
+  {
+   "w": "slow down",
+   "ipa": "/sloʊ daʊn/",
+   "pos": "핵심 표현",
+   "ko": "천천히 하다, 속도를 늦추다",
+   "ex": [
+    "Slow down. I can't understand you.",
+    "천천히 말해 줘. 못 알아듣겠어."
+   ],
+   "a": "4b931aef762f.m4a",
+   "xa": "078264866f31.m4a",
+   "ab": "f842f4ea1dc9.m4a",
+   "xab": "89c8b0aa77b5.m4a"
+  },
+  {
+   "w": "I could help you.",
+   "ipa": "/aɪ kʊd help juː/",
+   "pos": "핵심 표현",
+   "ko": "제가 도와드릴 수 있어요",
+   "ex": [
+    "That looks heavy. I could help you.",
+    "무거워 보이네요. 제가 도와드릴게요."
+   ],
+   "a": "09b11bb79627.m4a",
+   "xa": "3e691c13ef6f.m4a",
+   "ab": "3dc8176088bb.m4a",
+   "xab": "2ffe95c5e105.m4a"
+  },
+  {
+   "w": "the elderly",
+   "ipa": "/ði ˈeldərli/",
+   "pos": "명사",
+   "ko": "어르신들",
+   "ex": [
+    "These seats are for the elderly.",
+    "이 자리는 어르신들을 위한 자리예요."
+   ],
+   "a": "73d87472524e.m4a",
+   "xa": "1fd913216f0e.m4a",
+   "ab": "9707d0de9e34.m4a",
+   "xab": "cc0922b3a25e.m4a"
+  },
+  {
+   "w": "sneak into",
+   "ipa": "/sniːk ˈɪntuː/",
+   "pos": "핵심 표현",
+   "ko": "몰래 들어가다 (장면에서는 sneak in)",
+   "ex": [
+    "The cat sneaks into my room every night.",
+    "고양이가 매일 밤 내 방에 몰래 들어와요."
+   ],
+   "a": "e5d4b6eb1040.m4a",
+   "xa": "6f561e97595a.m4a",
+   "ab": "148d27a13da4.m4a",
+   "xab": "ee072c17850b.m4a"
+  },
+  {
+   "w": "bring back",
+   "ipa": "/brɪŋ bæk/",
+   "pos": "핵심 표현",
+   "ko": "다시 가져오다",
+   "ex": [
+    "You can borrow it, but bring it back tomorrow.",
+    "빌려 가도 되는데 내일 다시 가져와."
+   ],
+   "a": "52170a526d87.m4a",
+   "xa": "462282ea68d5.m4a",
+   "ab": "cc522188460f.m4a",
+   "xab": "c0d088709ded.m4a"
+  }
+ ]
+}

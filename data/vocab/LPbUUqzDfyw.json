@@ -1,0 +1,304 @@
+{
+ "videoId": "LPbUUqzDfyw",
+ "words": [
+  {
+   "w": "weigh down",
+   "ipa": "/weɪ daʊn/",
+   "pos": "핵심 표현",
+   "ko": "(날아가지 않게) 무겁게 눌러 두다",
+   "ex": [
+    "Use a rock to weigh down the map.",
+    "돌로 지도를 눌러 둬."
+   ],
+   "find": "weigh(ing)? (it )?down",
+   "i": 7,
+   "a": "568f9d908b93.m4a",
+   "xa": "30810e9527d4.m4a",
+   "ab": "a8ee9a680979.m4a",
+   "xab": "909f04558146.m4a"
+  },
+  {
+   "w": "officially",
+   "ipa": "/əˈfɪʃəli/",
+   "pos": "부사",
+   "ko": "공식적으로, 정식으로",
+   "ex": [
+    "It's officially spring!",
+    "이제 정말 봄이야!"
+   ],
+   "i": 12,
+   "a": "44bb237aefc1.m4a",
+   "xa": "dafa92a53e9f.m4a",
+   "ab": "db772cc9cbdf.m4a",
+   "xab": "3b282aa5d9e8.m4a"
+  },
+  {
+   "w": "take off",
+   "ipa": "/teɪk ɔːf/",
+   "pos": "핵심 표현",
+   "ko": "(옷·신발을) 벗다",
+   "ex": [
+    "Please take off your shoes.",
+    "신발 벗어 주세요."
+   ],
+   "find": "take (my |your )?(shoes )?(and socks )?off|take off",
+   "i": 17,
+   "a": "2e2708578820.m4a",
+   "xa": "441568502e7a.m4a",
+   "ab": "7e752ec9da1b.m4a",
+   "xab": "6b1c6242e334.m4a"
+  },
+  {
+   "w": "sunscreen",
+   "ipa": "/ˈsʌnskriːn/",
+   "pos": "명사",
+   "ko": "선크림",
+   "ex": [
+    "Did you put on sunscreen?",
+    "선크림 발랐어?"
+   ],
+   "i": 23,
+   "a": "5cabf52d10ff.m4a",
+   "xa": "beeac9b951c9.m4a",
+   "ab": "6c9381c13cf8.m4a",
+   "xab": "d41ca8fd9fdc.m4a"
+  },
+  {
+   "w": "point out",
+   "ipa": "/pɔɪnt aʊt/",
+   "pos": "핵심 표현",
+   "ko": "가리키다, 짚어 주다",
+   "ex": [
+    "Thanks for pointing out my mistake.",
+    "제 실수를 짚어 줘서 고마워요."
+   ],
+   "find": "point(ed|ing)? (it )?out",
+   "i": 41,
+   "a": "a9b82030edfc.m4a",
+   "xa": "3d79146eb430.m4a",
+   "ab": "d86017f9f2e4.m4a",
+   "xab": "a9a4740a6304.m4a"
+  },
+  {
+   "w": "carry",
+   "ipa": "/ˈkæri/",
+   "pos": "동사",
+   "ko": "싣고 가다, 나르다",
+   "ex": [
+    "This ship carries cars.",
+    "이 배는 자동차를 실어 날라요."
+   ],
+   "find": "carry(ing)?|carries",
+   "i": 44,
+   "a": "61dbcbea4320.m4a",
+   "xa": "9872b20d759a.m4a",
+   "ab": "302d4a87aa5a.m4a",
+   "xab": "cee89ae48b6e.m4a"
+  },
+  {
+   "w": "scare away",
+   "ipa": "/sker əˈweɪ/",
+   "pos": "핵심 표현",
+   "ko": "겁줘서 쫓아내다",
+   "ex": [
+    "The dog scared away the birds.",
+    "개가 새들을 쫓아냈어요."
+   ],
+   "find": "scared? (him |them )?away",
+   "i": 53,
+   "a": "8405da89e964.m4a",
+   "xa": "0de62abce8a0.m4a",
+   "ab": "f455c6f3500b.m4a",
+   "xab": "75e2f6f1b39a.m4a"
+  },
+  {
+   "w": "chilly",
+   "ipa": "/ˈtʃɪli/",
+   "pos": "형용사",
+   "ko": "쌀쌀한",
+   "ex": [
+    "It's a little chilly tonight.",
+    "오늘 밤은 좀 쌀쌀하네."
+   ],
+   "i": 55,
+   "a": "55ec996c8410.m4a",
+   "xa": "3ba54158b723.m4a",
+   "ab": "7c00d7304c98.m4a",
+   "xab": "980f11c092f8.m4a"
+  },
+  {
+   "w": "It doesn't bother me.",
+   "ipa": "/ɪt ˈdʌznt ˈbɑːðər miː/",
+   "pos": "핵심 표현",
+   "ko": "난 아무렇지 않아",
+   "ex": [
+    "The noise doesn't bother me.",
+    "소음은 아무렇지 않아."
+   ],
+   "find": "doesn't bother",
+   "i": 61,
+   "a": "a0f0bf497a8b.m4a",
+   "xa": "4e4d00169201.m4a",
+   "ab": "45a0b8c5a1ab.m4a",
+   "xab": "b7df99b8b45d.m4a"
+  },
+  {
+   "w": "take a nap",
+   "ipa": "/teɪk ə næp/",
+   "pos": "핵심 표현",
+   "ko": "낮잠을 자다",
+   "ex": [
+    "I usually take a nap on Sundays.",
+    "일요일엔 보통 낮잠을 자요."
+   ],
+   "find": "\\bnap\\b",
+   "i": 65,
+   "a": "0b7a6b3c8d5b.m4a",
+   "xa": "253dfe6caffc.m4a",
+   "ab": "dc90ae427617.m4a",
+   "xab": "a4afa6911fa1.m4a"
+  },
+  {
+   "w": "scooch over",
+   "ipa": "/skuːtʃ ˈoʊvər/",
+   "pos": "핵심 표현",
+   "ko": "옆으로 좀 비키다 (구어)",
+   "ex": [
+    "Scooch over. I want to sit, too.",
+    "옆으로 좀 가 봐. 나도 앉을래."
+   ],
+   "find": "sco+t?ch over|scoot over|move over",
+   "i": 67,
+   "a": "4d72a5b4ae2e.m4a",
+   "xa": "6da37d9841a8.m4a",
+   "ab": "f3a3b26eb512.m4a",
+   "xab": "6c18e0967323.m4a"
+  },
+  {
+   "w": "Sleep tight.",
+   "ipa": "/sliːp taɪt/",
+   "pos": "핵심 표현",
+   "ko": "푹 자",
+   "ex": [
+    "Good night. Sleep tight!",
+    "잘 자. 푹 자!"
+   ],
+   "find": "sleep tight",
+   "i": 71,
+   "a": "1bb31735ccdd.m4a",
+   "xa": "cf35cde79bf4.m4a",
+   "ab": "e05902155efa.m4a",
+   "xab": "5c6bff7551f9.m4a"
+  },
+  {
+   "w": "boo-boo",
+   "ipa": "/ˈbuː buː/",
+   "pos": "명사",
+   "ko": "(아이 말) 다친 데, 아야",
+   "ex": [
+    "Let me kiss your boo-boo.",
+    "아야 한 데 호 해 줄게."
+   ],
+   "i": 80,
+   "a": "165f21ffca33.m4a",
+   "xa": "f9adc653fa1e.m4a",
+   "ab": "2f52639a2fd0.m4a",
+   "xab": "0a14d86fbd2f.m4a"
+  },
+  {
+   "w": "scratch",
+   "ipa": "/skrætʃ/",
+   "pos": "동사",
+   "ko": "긁다, 긁히다",
+   "ex": [
+    "The cat scratched my arm.",
+    "고양이가 내 팔을 긁었어."
+   ],
+   "find": "scratch(ed)?",
+   "i": 81,
+   "a": "5f64d490a517.m4a",
+   "xa": "8ab4e6140593.m4a",
+   "ab": "34aea6e2ec21.m4a",
+   "xab": "00e9775f884d.m4a"
+  },
+  {
+   "w": "band-aid",
+   "ipa": "/ˈbænd eɪd/",
+   "pos": "명사",
+   "ko": "반창고",
+   "ex": [
+    "Do you have a band-aid?",
+    "반창고 있어?"
+   ],
+   "find": "band-?aids?",
+   "i": 84,
+   "a": "d13c76f8fcf2.m4a",
+   "xa": "de737db11014.m4a",
+   "ab": "ebb9dbce1115.m4a",
+   "xab": "fcff3decea55.m4a"
+  },
+  {
+   "w": "sunglasses",
+   "ipa": "/ˈsʌnɡlæsɪz/",
+   "pos": "명사",
+   "ko": "선글라스",
+   "ex": [
+    "I left my sunglasses in the car.",
+    "선글라스를 차에 두고 왔어요."
+   ],
+   "i": 86,
+   "a": "c7aef7001be1.m4a",
+   "xa": "8b323715a876.m4a",
+   "ab": "91a2dabc39a6.m4a",
+   "xab": "61c94b6b581f.m4a"
+  },
+  {
+   "w": "by yourself",
+   "ipa": "/baɪ jərˈself/",
+   "pos": "핵심 표현",
+   "ko": "너 혼자서",
+   "ex": [
+    "Can you do it by yourself?",
+    "혼자 할 수 있어?"
+   ],
+   "find": "by yourself|yourself",
+   "i": 101,
+   "a": "65ebd589d82e.m4a",
+   "xa": "fb51c18a5ac0.m4a",
+   "ab": "e7f2feb098ed.m4a",
+   "xab": "519da59f9cd0.m4a"
+  },
+  {
+   "w": "All better!",
+   "ipa": "/ɔːl ˈbetər/",
+   "pos": "핵심 표현",
+   "ko": "(아이에게) 다 나았다!",
+   "ex": [
+    "There you go. All better!",
+    "자, 됐다. 다 나았다!"
+   ],
+   "find": "all better",
+   "i": 104,
+   "a": "3c0ebb540f78.m4a",
+   "xa": "c7648aef8f0a.m4a",
+   "ab": "fbb965e5041e.m4a",
+   "xab": "739d112b4389.m4a"
+  },
+  {
+   "w": "pack up",
+   "ipa": "/pæk ʌp/",
+   "pos": "핵심 표현",
+   "ko": "짐을 싸다, 정리하다",
+   "ex": [
+    "It's time to pack up and go home.",
+    "짐 싸서 집에 갈 시간이야."
+   ],
+   "find": "pack(ing)? (everything )?up",
+   "i": 117,
+   "a": "492268a49050.m4a",
+   "xa": "30b73fa61922.m4a",
+   "ab": "c737259399c6.m4a",
+   "xab": "7992b334300a.m4a"
+  }
+ ]
+}

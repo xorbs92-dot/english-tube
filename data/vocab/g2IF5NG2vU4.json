@@ -1,0 +1,160 @@
+{
+ "videoId": "g2IF5NG2vU4",
+ "about": "카우보이 인형 우디가 자기 자리인 침대 위에서 새 장난감 버즈를 처음 만나는 장면이에요. 버즈는 자기가 진짜 우주 대원인 줄 알아요. 첫인사, 오해 풀기, '여긴 내 자리예요'라고 말하는 법을 배울 수 있어요.",
+ "guide": [
+  [
+   "첫인사",
+   "버즈가 낯선 별에 온 줄 알고 주위를 살펴요."
+  ],
+  [
+   "오해",
+   "우디가 놀라게 한 걸 사과하고 사정을 설명해요."
+  ],
+  [
+   "자리 다툼",
+   "침대는 자기 자리라고 우디가 말해요."
+  ]
+ ],
+ "words": [
+  {
+   "w": "mix-up",
+   "ipa": "/ˈmɪks ʌp/",
+   "pos": "명사",
+   "ko": "착오, 혼동",
+   "ex": [
+    "There was a mix-up with our tickets.",
+    "우리 표에 착오가 있었어요."
+   ],
+   "a": "c868e84e9a90.m4a",
+   "xa": "48c02444cbb8.m4a",
+   "ab": "9b35b3b1a617.m4a",
+   "xab": "94a4fcd5d51c.m4a"
+  },
+  {
+   "w": "This is my spot.",
+   "ipa": "/ðɪs ɪz maɪ spɑːt/",
+   "pos": "핵심 표현",
+   "ko": "여긴 내 자리야",
+   "ex": [
+    "Sorry, this is my spot.",
+    "죄송하지만 여긴 제 자리예요."
+   ],
+   "a": "7730db3998e0.m4a",
+   "xa": "8e29adfb37bb.m4a",
+   "ab": "4fbe9f3399db.m4a",
+   "xab": "25112e2d7755.m4a"
+  },
+  {
+   "w": "I come in peace.",
+   "ipa": "/aɪ kʌm ɪn piːs/",
+   "pos": "핵심 표현",
+   "ko": "싸우러 온 게 아니야 (농담으로도 씀)",
+   "ex": [
+    "Don't be angry. I come in peace, with pizza.",
+    "화내지 마. 평화롭게 왔어, 피자 들고."
+   ],
+   "a": "9da7177c5a44.m4a",
+   "xa": "505d4f047432.m4a",
+   "ab": "2eb7a0cf8a85.m4a",
+   "xab": "e879dca4de6b.m4a"
+  },
+  {
+   "w": "I'm so glad",
+   "ipa": "/aɪm soʊ ɡlæd/",
+   "pos": "핵심 표현",
+   "ko": "정말 다행이야, 정말 기뻐",
+   "ex": [
+    "I'm so glad you're here.",
+    "네가 와서 정말 기뻐."
+   ],
+   "a": "326394b0e430.m4a",
+   "xa": "dc9dad47c8be.m4a",
+   "ab": "5e3ce780e63e.m4a",
+   "xab": "31fc81b41267.m4a"
+  },
+  {
+   "w": "frighten",
+   "ipa": "/ˈfraɪtn/",
+   "pos": "동사",
+   "ko": "겁주다, 놀라게 하다",
+   "ex": [
+    "Did I frighten you? Sorry!",
+    "놀랐어? 미안!"
+   ],
+   "a": "e27002b82190.m4a",
+   "xa": "adcc5714067a.m4a",
+   "ab": "18f9214e01be.m4a",
+   "xab": "92e3b2ad76c8.m4a"
+  },
+  {
+   "w": "I didn't mean to.",
+   "ipa": "/aɪ ˈdɪdnt miːn tuː/",
+   "pos": "핵심 표현",
+   "ko": "일부러 그런 건 아니야",
+   "ex": [
+    "I broke your cup, but I didn't mean to.",
+    "네 컵을 깼는데 일부러 그런 건 아니야."
+   ],
+   "a": "7a24e18b29ff.m4a",
+   "xa": "427a3971a818.m4a",
+   "ab": "3e2ca43de096.m4a",
+   "xab": "b3bbe644c9fd.m4a"
+  },
+  {
+   "w": "Watch yourself.",
+   "ipa": "/wɑːtʃ jərˈself/",
+   "pos": "핵심 표현",
+   "ko": "조심해",
+   "ex": [
+    "Watch yourself. The floor is wet.",
+    "조심해. 바닥이 젖었어."
+   ],
+   "a": "72cc1777b1c3.m4a",
+   "xa": "db230e059df0.m4a",
+   "ab": "5a60f57e627f.m4a",
+   "xab": "19143b55d6da.m4a"
+  },
+  {
+   "w": "Let's see.",
+   "ipa": "/lets siː/",
+   "pos": "핵심 표현",
+   "ko": "어디 보자",
+   "ex": [
+    "Let's see. Where did I put my keys?",
+    "어디 보자. 열쇠를 어디 뒀더라?"
+   ],
+   "a": "9c35e3613724.m4a",
+   "xa": "a6bc5bd63792.m4a",
+   "ab": "c96a383d1f49.m4a",
+   "xab": "ba9a9427b386.m4a"
+  },
+  {
+   "w": "Where are you from?",
+   "ipa": "/wer ər juː frʌm/",
+   "pos": "핵심 표현",
+   "ko": "어디서 왔어요? (장면에서는 줄여서 말해요)",
+   "ex": [
+    "Where are you from? — I'm from Korea.",
+    "어디서 왔어요? — 한국에서 왔어요."
+   ],
+   "a": "983e9f27172d.m4a",
+   "xa": "9d2643acc5ee.m4a",
+   "ab": "b9e534f832c2.m4a",
+   "xab": "ad3bd91c3f2f.m4a"
+  },
+  {
+   "w": "It's okay.",
+   "ipa": "/ɪts oʊˈkeɪ/",
+   "pos": "핵심 표현",
+   "ko": "괜찮아",
+   "ex": [
+    "It's okay. You can come out now.",
+    "괜찮아. 이제 나와도 돼."
+   ],
+   "a": "8442270a47cb.m4a",
+   "xa": "3b84c443f760.m4a",
+   "ab": "69df5bdb5574.m4a",
+   "xab": "c45121c5f7de.m4a"
+  }
+ ]
+}

@@ -1,0 +1,313 @@
+{
+ "videoId": "z2KlerOvp6Q",
+ "words": [
+  {
+   "w": "underestimate",
+   "ipa": "/ˌʌndərˈestɪmeɪt/",
+   "pos": "동사",
+   "ko": "얕보다, 과소평가하다",
+   "ex": [
+    "I underestimated how long it would take.",
+    "시간이 얼마나 걸릴지 얕봤어요."
+   ],
+   "find": "underestimated?",
+   "i": 1,
+   "a": "6c4dbfaf2455.m4a",
+   "xa": "46c248577be9.m4a",
+   "ab": "ab424f32f4b1.m4a",
+   "xab": "965b9f89c9d5.m4a"
+  },
+  {
+   "w": "toddler",
+   "ipa": "/ˈtɑːdlər/",
+   "pos": "명사",
+   "ko": "걸음마 하는 아이 (1~3세쯤)",
+   "ex": [
+    "Traveling with a toddler is hard.",
+    "어린아이와 여행하는 건 힘들어요."
+   ],
+   "i": 1,
+   "a": "e500469210d8.m4a",
+   "xa": "7b3777a862b1.m4a",
+   "ab": "24f6c80ed29d.m4a",
+   "xab": "9198516fbf6b.m4a"
+  },
+  {
+   "w": "groceries",
+   "ipa": "/ˈɡroʊsəriz/",
+   "pos": "명사",
+   "ko": "식료품, 장 본 것",
+   "ex": [
+    "Can you help me carry the groceries?",
+    "장 본 것 좀 같이 들어 줄래?"
+   ],
+   "i": 4,
+   "a": "7cead82892a8.m4a",
+   "xa": "4b3a8b1009f4.m4a",
+   "ab": "9cd5131d81af.m4a",
+   "xab": "d6000eaff77e.m4a"
+  },
+  {
+   "w": "put away",
+   "ipa": "/pʊt əˈweɪ/",
+   "pos": "핵심 표현",
+   "ko": "(제자리에) 정리해 넣다",
+   "ex": [
+    "Please put away your toys.",
+    "장난감 좀 정리해."
+   ],
+   "find": "put(ting)? (them |it )?away",
+   "i": 4,
+   "a": "b7b6a5a2e972.m4a",
+   "xa": "371f006d3884.m4a",
+   "ab": "62b0fa744128.m4a",
+   "xab": "355a47d4db39.m4a"
+  },
+  {
+   "w": "cashier",
+   "ipa": "/kæˈʃɪr/",
+   "pos": "명사",
+   "ko": "계산원",
+   "ex": [
+    "The cashier gave me my change.",
+    "계산원이 거스름돈을 줬어요."
+   ],
+   "i": 9,
+   "a": "5156197ef813.m4a",
+   "xa": "d7c6e8e733b9.m4a",
+   "ab": "3964bd912c30.m4a",
+   "xab": "6e1764008639.m4a"
+  },
+  {
+   "w": "knock into",
+   "ipa": "/nɑːk ˈɪntuː/",
+   "pos": "핵심 표현",
+   "ko": "~에 부딪히다",
+   "ex": [
+    "Be careful not to knock into the table.",
+    "탁자에 부딪히지 않게 조심해."
+   ],
+   "i": 40,
+   "a": "af90ce511b78.m4a",
+   "xa": "9f04904bcb74.m4a",
+   "ab": "9337ed246117.m4a",
+   "xab": "e32ea27deb3f.m4a"
+  },
+  {
+   "w": "on the shelf",
+   "ipa": "/ɑːn ðə ʃelf/",
+   "pos": "핵심 표현",
+   "ko": "선반 위에",
+   "ex": [
+    "The cereal is on the top shelf. No, on the shelf below.",
+    "시리얼은 맨 위 선반에 있어. 아니, 그 아래 선반에."
+   ],
+   "i": 47,
+   "a": "883b3c3b2622.m4a",
+   "xa": "59c20dff0b1f.m4a",
+   "ab": "2a40fe3d96ef.m4a",
+   "xab": "2d2f5eab001a.m4a"
+  },
+  {
+   "w": "grab",
+   "ipa": "/ɡræb/",
+   "pos": "동사",
+   "ko": "(가볍게) 집다, 가져오다",
+   "ex": [
+    "Can you grab my phone for me?",
+    "내 휴대폰 좀 집어 줄래?"
+   ],
+   "find": "\\bgrab\\b",
+   "i": 51,
+   "a": "3c7ab8ca0d30.m4a",
+   "xa": "f3463c32c74a.m4a",
+   "ab": "86cb9cd4588a.m4a",
+   "xab": "0edfa22585f0.m4a"
+  },
+  {
+   "w": "flavor",
+   "ipa": "/ˈfleɪvər/",
+   "pos": "명사",
+   "ko": "맛",
+   "ex": [
+    "What flavor do you want?",
+    "무슨 맛으로 할래?"
+   ],
+   "i": 60,
+   "a": "f47fbf16a072.m4a",
+   "xa": "c850b8cc99c7.m4a",
+   "ab": "64658beb73f7.m4a",
+   "xab": "89547eaf5d3d.m4a"
+  },
+  {
+   "w": "Excuse me, where are ~?",
+   "ipa": "/ɪkˈskjuːz miː wer ɑːr/",
+   "pos": "핵심 표현",
+   "ko": "실례지만 ~는 어디 있나요?",
+   "ex": [
+    "Excuse me, where are the eggs?",
+    "실례지만 달걀은 어디 있나요?"
+   ],
+   "find": "excuse me, where",
+   "i": 73,
+   "a": "2dbd8b4004a3.m4a",
+   "xa": "3e2b439e4a5c.m4a",
+   "ab": "ac407febb3dc.m4a",
+   "xab": "ff7a60fde44d.m4a"
+  },
+  {
+   "w": "super-duper",
+   "ipa": "/ˌsuːpər ˈduːpər/",
+   "pos": "형용사·부사",
+   "ko": "엄청나게 (아이에게 자주 쓰는 말)",
+   "ex": [
+    "This cake is super-duper good.",
+    "이 케이크 엄청나게 맛있어."
+   ],
+   "find": "super-?duper",
+   "i": 85,
+   "a": "d088d9aa96e7.m4a",
+   "xa": "165f65003a48.m4a",
+   "ab": "79de1a5fbce3.m4a",
+   "xab": "a745f741ea70.m4a"
+  },
+  {
+   "w": "There's no room.",
+   "ipa": "/ðerz noʊ ruːm/",
+   "pos": "핵심 표현",
+   "ko": "자리(공간)가 없어요",
+   "ex": [
+    "There's no room in my bag.",
+    "내 가방엔 자리가 없어."
+   ],
+   "find": "there's no room",
+   "i": 107,
+   "a": "aed57df6ea5d.m4a",
+   "xa": "d6a11f015af1.m4a",
+   "ab": "75e5050c4b0b.m4a",
+   "xab": "be32e3cf04da.m4a"
+  },
+  {
+   "w": "for now",
+   "ipa": "/fər naʊ/",
+   "pos": "핵심 표현",
+   "ko": "일단은, 당분간",
+   "ex": [
+    "Let's leave it here for now.",
+    "일단 여기 두자."
+   ],
+   "i": 111,
+   "a": "59901ef3f071.m4a",
+   "xa": "9cbe2fb2359d.m4a",
+   "ab": "2b43a9f30023.m4a",
+   "xab": "dd90b64c2268.m4a"
+  },
+  {
+   "w": "stand in line",
+   "ipa": "/stænd ɪn laɪn/",
+   "pos": "핵심 표현",
+   "ko": "줄을 서다",
+   "ex": [
+    "We had to stand in line for an hour.",
+    "한 시간이나 줄을 서야 했어요."
+   ],
+   "i": 127,
+   "a": "b67d743e874c.m4a",
+   "xa": "1e6f958430af.m4a",
+   "ab": "ff901e049be2.m4a",
+   "xab": "2d4bad3de27c.m4a"
+  },
+  {
+   "w": "self-checkout",
+   "ipa": "/self ˈtʃekaʊt/",
+   "pos": "명사",
+   "ko": "셀프 계산대",
+   "ex": [
+    "I always use the self-checkout.",
+    "저는 늘 셀프 계산대를 써요."
+   ],
+   "i": 128,
+   "a": "79c7e9678969.m4a",
+   "xa": "d05bd6a903ab.m4a",
+   "ab": "5564741e1e60.m4a",
+   "xab": "ca5c43211d08.m4a"
+  },
+  {
+   "w": "nerve-wracking",
+   "ipa": "/ˈnɜːrv rækɪŋ/",
+   "pos": "형용사",
+   "ko": "긴장되는, 조마조마한",
+   "ex": [
+    "Job interviews are nerve-wracking.",
+    "면접은 정말 긴장돼요."
+   ],
+   "i": 149,
+   "a": "b6c798cc41a7.m4a",
+   "xa": "28f29f757a9c.m4a",
+   "ab": "95771b8581a9.m4a",
+   "xab": "ab8b5749fb2d.m4a"
+  },
+  {
+   "w": "small talk",
+   "ipa": "/ˈsmɔːl tɔːk/",
+   "pos": "명사",
+   "ko": "가벼운 잡담",
+   "ex": [
+    "I'm not good at small talk.",
+    "저는 잡담을 잘 못해요."
+   ],
+   "i": 149,
+   "a": "db2215a45c07.m4a",
+   "xa": "c05955f1136e.m4a",
+   "ab": "8e7d4da0c890.m4a",
+   "xab": "eb5afef3240c.m4a"
+  },
+  {
+   "w": "How would you like to pay?",
+   "ipa": "/haʊ wʊd jə laɪk tə peɪ/",
+   "pos": "핵심 표현",
+   "ko": "결제는 어떻게 하시겠어요?",
+   "ex": [
+    "That's 20 dollars. How would you like to pay?",
+    "20달러입니다. 결제는 어떻게 하시겠어요?"
+   ],
+   "find": "how would you like to pay",
+   "i": 156,
+   "a": "f375c64b9c18.m4a",
+   "xa": "7d7826dcd238.m4a",
+   "ab": "cc271d70546f.m4a",
+   "xab": "73fc6e34e505.m4a"
+  },
+  {
+   "w": "loyalty card",
+   "ipa": "/ˈlɔɪəlti kɑːrd/",
+   "pos": "명사",
+   "ko": "적립 카드, 멤버십 카드",
+   "ex": [
+    "Do you have a loyalty card with us?",
+    "저희 적립 카드 있으세요?"
+   ],
+   "i": 164,
+   "a": "804b31fa71ad.m4a",
+   "xa": "019df73486e7.m4a",
+   "ab": "741ba572b172.m4a",
+   "xab": "20e976039703.m4a"
+  },
+  {
+   "w": "Could you repeat that?",
+   "ipa": "/kʊd jə rɪˈpiːt ðæt/",
+   "pos": "핵심 표현",
+   "ko": "다시 말씀해 주시겠어요?",
+   "ex": [
+    "Sorry, could you repeat that?",
+    "죄송하지만 다시 말씀해 주시겠어요?"
+   ],
+   "find": "could you repeat that",
+   "i": 171,
+   "a": "ed3ce795838b.m4a",
+   "xa": "f99e270eccdc.m4a",
+   "ab": "552b4786b20e.m4a",
+   "xab": "d614c9561cee.m4a"
+  }
+ ]
+}
