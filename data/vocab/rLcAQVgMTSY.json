@@ -1,184 +1,188 @@
 {
  "videoId": "rLcAQVgMTSY",
- "about": "하버드 로스쿨에 들어간 엘이 첫 수업에서 크게 혼이 난 뒤, 복도에서 친절한 선배를 만나는 장면이에요. 준비를 못 했을 때 하는 말과 속상한 사람을 위로하는 표현이 나와요.",
+ "about": "하버드 로스쿨 첫 수업 날, 엘이 강아지 브루저에게 인사하고 집을 나서요. 캠퍼스에서 전 남자친구 워너와 마주치는데, 워너는 엘이 하버드 로스쿨에 붙었다는 걸 믿지 못해요. 반가운 인사, 놀랐을 때 하는 말, 나중에 만나자는 약속 표현을 배우기 좋아요.",
  "guide": [
   [
-   "첫 수업",
-   "엘이 과제를 모른 채 수업에 들어와 곤란해져요."
+   "출발",
+   "엘이 브루저에게 첫 수업에 간다고 말해요."
   ],
   [
-   "복도",
-   "선배가 말을 걸고 수업에 대한 조언을 해 줘요."
+   "재회",
+   "캠퍼스에서 워너를 만나고, 워너는 엘이 이 학교에 다닌다는 말에 깜짝 놀라요."
+  ],
+  [
+   "약속",
+   "엘이 파티 계획을 신나게 말하고, 수업 뒤에 다시 만나기로 해요."
   ]
  ],
  "words": [
   {
-   "w": "I wasn't aware that",
-   "ipa": "/aɪ ˈwʌznt əˈwer ðæt/",
+   "w": "Wish me luck.",
+   "ipa": "/wɪʃ miː lʌk/",
    "pos": "핵심 표현",
-   "ko": "~인 줄 몰랐어요 (didn't know보다 격식체)",
+   "ko": "행운을 빌어 줘",
    "ex": [
-    "I wasn't aware that the store closed early.",
-    "가게가 일찍 닫는 줄 몰랐어요."
+    "I have a job interview today. Wish me luck!",
+    "오늘 면접 있어. 행운을 빌어 줘!"
    ],
-   "a": "c8fb021b19b2.m4a",
-   "xa": "829ff569c970.m4a",
-   "ab": "e9cff62089d5.m4a",
-   "xab": "45c5e3e4130a.m4a"
+   "a": "6738c4dc3598.m4a",
+   "xa": "82b3f1e01781.m4a",
+   "ab": "1fb8f01f1bbd.m4a",
+   "xab": "a0fbdac0778b.m4a"
   },
   {
-   "w": "be prepared",
-   "ipa": "/bi prɪˈperd/",
+   "w": "look the part",
+   "ipa": "/lʊk ðə pɑːrt/",
    "pos": "핵심 표현",
-   "ko": "준비가 되어 있다",
+   "ko": "그럴듯해 보이다, 딱 그 사람처럼 보이다",
    "ex": [
-    "I was not prepared for the test.",
-    "시험 준비가 안 돼 있었어요."
+    "With that suit and tie, you really look the part.",
+    "그 정장에 넥타이까지 하니까 진짜 그럴듯해 보여."
    ],
-   "a": "90146954a55d.m4a",
-   "xa": "bfdff473716b.m4a",
-   "ab": "f3faa0837bbf.m4a",
-   "xab": "e664de799a8a.m4a"
+   "a": "db105368f583.m4a",
+   "xa": "7d165681f160.m4a",
+   "ab": "8433952bbf0f.m4a",
+   "xab": "f5389705e754.m4a"
   },
   {
-   "w": "call on",
-   "ipa": "/kɔːl ɑːn/",
-   "pos": "핵심 표현",
-   "ko": "(수업에서) 지목하다, 시키다",
-   "ex": [
-    "I hope the teacher doesn't call on me.",
-    "선생님이 나를 안 시켰으면 좋겠어."
-   ],
-   "a": "5d4fc8f87208.m4a",
-   "xa": "6ae3d46e30d1.m4a",
-   "ab": "68c285e8ceac.m4a",
-   "xab": "9b5718332076.m4a"
-  },
-  {
-   "w": "acceptable",
-   "ipa": "/əkˈseptəbl/",
+   "w": "serious",
+   "ipa": "/ˈsɪriəs/",
    "pos": "형용사",
-   "ko": "받아들일 수 있는, 괜찮은",
+   "ko": "진지한, 제대로 하는",
    "ex": [
-    "Being late is not acceptable.",
-    "지각은 용납되지 않아요."
+    "I'm a serious runner now. I run every morning.",
+    "나 이제 제대로 달리는 사람이야. 매일 아침 뛰어."
    ],
-   "a": "6ccbee91bbeb.m4a",
-   "xa": "4e9501cb1ac6.m4a",
-   "ab": "c92e57b9406d.m4a",
-   "xab": "9f6b30b88e51.m4a"
+   "a": "9b67e0ff4d2e.m4a",
+   "xa": "5a5bde9b98ac.m4a",
+   "ab": "1ee3bcd94154.m4a",
+   "xab": "679216b95edc.m4a"
   },
   {
-   "w": "put someone on the spot",
-   "ipa": "/pʊt ˈsʌmwʌn ɑːn ðə spɑːt/",
+   "w": "I totally forgot",
+   "ipa": "/aɪ ˈtoʊtəli fərˈɡɑːt/",
    "pos": "핵심 표현",
-   "ko": "갑자기 곤란하게 만들다",
+   "ko": "완전히 잊고 있었어",
    "ex": [
-    "Sorry to put you on the spot, but can you sing?",
-    "갑자기 곤란하게 해서 미안한데, 노래할 수 있어?"
+    "Oh no, I totally forgot your birthday!",
+    "어떡해, 네 생일을 완전히 잊고 있었어!"
    ],
-   "a": "cf699d3ad303.m4a",
-   "xa": "bc66a84102af.m4a",
-   "ab": "30ba5ce328ba.m4a",
-   "xab": "2628415ca196.m4a"
+   "a": "af0af1199bd8.m4a",
+   "xa": "41885d7c0d65.m4a",
+   "ab": "32695d9404b7.m4a",
+   "xab": "f05f73cf99ce.m4a"
   },
   {
-   "w": "all the time",
-   "ipa": "/ɔːl ðə taɪm/",
+   "w": "Are you here to see me?",
+   "ipa": "/ɑːr juː hɪr tuː siː miː/",
    "pos": "핵심 표현",
-   "ko": "늘, 항상",
+   "ko": "나 보러 온 거야?",
    "ex": [
-    "He's on his phone all the time.",
-    "그는 늘 휴대폰만 봐요."
+    "Oh, hi! Are you here to see me?",
+    "어, 안녕! 나 보러 온 거야?"
    ],
-   "a": "5b3a711956a5.m4a",
-   "xa": "9179f7947312.m4a",
-   "ab": "3e784bb1e4f3.m4a",
-   "xab": "5dbc91ed8533.m4a"
+   "a": "0ebf12d34746.m4a",
+   "xa": "97114f456031.m4a",
+   "ab": "19c523b8b095.m4a",
+   "xab": "78dea276c461.m4a"
   },
   {
-   "w": "Are you okay?",
-   "ipa": "/ər juː oʊˈkeɪ/",
+   "w": "I go here.",
+   "ipa": "/aɪ ɡoʊ hɪr/",
    "pos": "핵심 표현",
-   "ko": "괜찮아요?",
+   "ko": "나 여기 다녀 (학교에)",
    "ex": [
-    "You look pale. Are you okay?",
-    "얼굴이 창백해요. 괜찮아요?"
+    "I'm not visiting. I go here.",
+    "놀러 온 거 아니야. 나 여기 다녀."
    ],
-   "a": "e9b74d5262b2.m4a",
-   "xa": "496de4dff003.m4a",
-   "ab": "b2e6f7960c13.m4a",
-   "xab": "93654265b465.m4a"
+   "a": "619e8662b634.m4a",
+   "xa": "803b8ded7259.m4a",
+   "ab": "30f164dcd3ee.m4a",
+   "xab": "38a02a3ca711.m4a"
   },
   {
-   "w": "Don't worry.",
-   "ipa": "/doʊnt ˈwɜːri/",
+   "w": "get into",
+   "ipa": "/ɡet ˈɪntuː/",
    "pos": "핵심 표현",
-   "ko": "걱정 마요",
+   "ko": "(학교에) 합격하다, 들어가다",
    "ex": [
-    "Don't worry. Everyone makes mistakes.",
-    "걱정 마. 누구나 실수해."
+    "She got into her dream college.",
+    "그녀는 꿈꾸던 대학에 합격했어."
    ],
-   "a": "e315b6a1b670.m4a",
-   "xa": "3f8607e5bdf3.m4a",
-   "ab": "d20a4a397ba2.m4a",
-   "xab": "6765fbb8c4b3.m4a"
+   "a": "dc40a447162b.m4a",
+   "xa": "dc840a41a14e.m4a",
+   "ab": "5e2a660ffe3e.m4a",
+   "xab": "2b457bf1c7d6.m4a"
   },
   {
-   "w": "It gets better.",
-   "ipa": "/ɪt ɡets ˈbetər/",
+   "w": "What, like it's hard?",
+   "ipa": "/wʌt laɪk ɪts hɑːrd/",
    "pos": "핵심 표현",
-   "ko": "점점 나아져요 (위로할 때)",
+   "ko": "뭐, 그게 어렵기라도 해? (아무렇지 않은 척)",
    "ex": [
-    "The first week is hard, but it gets better.",
-    "첫 주는 힘들지만 점점 나아져."
+    "You made this cake yourself? — What, like it's hard?",
+    "이 케이크 직접 만들었어? — 뭐, 그게 어렵기라도 해?"
    ],
-   "a": "851f0a4aa45b.m4a",
-   "xa": "88a54a02f01c.m4a",
-   "ab": "0afc0262a7e2.m4a",
-   "xab": "b9cdf4e1b4c2.m4a"
+   "a": "348b3e39d815.m4a",
+   "xa": "7e7d90244208.m4a",
+   "ab": "3e5e2f263c8f.m4a",
+   "xab": "aef4523c1cb3.m4a"
   },
   {
-   "w": "make sure",
-   "ipa": "/meɪk ʃʊr/",
-   "pos": "핵심 표현",
-   "ko": "꼭 ~하다, 확인하다",
+   "w": "mixer",
+   "ipa": "/ˈmɪksər/",
+   "pos": "명사",
+   "ko": "친목 파티, 사람들끼리 어울리는 모임",
    "ex": [
-    "Make sure you lock the door.",
-    "문 꼭 잠가."
+    "The school is having a mixer for new students.",
+    "학교에서 신입생 친목 파티를 열어요."
    ],
-   "a": "19cefb19de46.m4a",
-   "xa": "7ae497f25821.m4a",
-   "ab": "2700fff02f3a.m4a",
-   "xab": "dff4179b4ad9.m4a"
+   "a": "612a662b6c47.m4a",
+   "xa": "41ed19ad3a49.m4a",
+   "ab": "00e40293b947.m4a",
+   "xab": "29c508481405.m4a"
   },
   {
-   "w": "Thanks for all your help.",
-   "ipa": "/θæŋks fər ɔːl jər help/",
+   "w": "You totally have to",
+   "ipa": "/juː ˈtoʊtəli hæv tuː/",
    "pos": "핵심 표현",
-   "ko": "여러모로 도와줘서 고마워요",
+   "ko": "너 꼭 ~해야 돼 (강하게 권할 때)",
    "ex": [
-    "I passed the exam! Thanks for all your help.",
-    "시험 합격했어! 도와줘서 고마워."
+    "You totally have to try this pizza.",
+    "이 피자 꼭 먹어 봐야 돼."
    ],
-   "a": "bff6f2fc8375.m4a",
-   "xa": "b1de1cf89675.m4a",
-   "ab": "2a536ba52538.m4a",
-   "xab": "5a68a70ac15c.m4a"
+   "a": "88e025279cf0.m4a",
+   "xa": "4090ab1d5a3d.m4a",
+   "ab": "16678d0fdc33.m4a",
+   "xab": "00ee99212ba5.m4a"
   },
   {
-   "w": "Good luck.",
-   "ipa": "/ɡʊd lʌk/",
+   "w": "Time to go.",
+   "ipa": "/taɪm tuː ɡoʊ/",
    "pos": "핵심 표현",
-   "ko": "행운을 빌어, 잘해 봐",
+   "ko": "갈 시간이야",
    "ex": [
-    "Good luck on your interview!",
-    "면접 잘 봐!"
+    "It's almost nine. Time to go.",
+    "벌써 9시 다 됐네. 갈 시간이야."
    ],
-   "a": "a2016221c99e.m4a",
-   "xa": "88ca9b7c22f2.m4a",
-   "ab": "2ebbf27a77a8.m4a",
-   "xab": "204e4f81fa1a.m4a"
+   "a": "84759b4a49b4.m4a",
+   "xa": "62dc60514d2d.m4a",
+   "ab": "8901bb601387.m4a",
+   "xab": "767adb395ae4.m4a"
+  },
+  {
+   "w": "Meet me after",
+   "ipa": "/miːt miː ˈæftər/",
+   "pos": "핵심 표현",
+   "ko": "끝나고 만나자",
+   "ex": [
+    "Meet me after work at the coffee shop.",
+    "퇴근하고 커피숍에서 만나자."
+   ],
+   "a": "ccb292291cc9.m4a",
+   "xa": "4ec4db306986.m4a",
+   "ab": "0b2581080a67.m4a",
+   "xab": "987b8da2475e.m4a"
   }
  ]
 }

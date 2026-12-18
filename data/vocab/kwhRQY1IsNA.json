@@ -17,18 +17,18 @@
  ],
  "words": [
   {
-   "w": "How was your first day?",
-   "ipa": "/haʊ wəz jər fɜːrst deɪ/",
+   "w": "How was the first day of school?",
+   "ipa": "/haʊ wʌz ðə fɝːst deɪ əv skuːl/",
    "pos": "핵심 표현",
-   "ko": "첫날은 어땠어?",
+   "ko": "학교 첫날은 어땠어?",
    "ex": [
-    "How was your first day at work?",
-    "출근 첫날은 어땠어?"
+    "How was the first day of school? Did you make any friends?",
+    "학교 첫날 어땠어? 친구는 사귀었어?"
    ],
-   "a": "95300618153f.m4a",
-   "xa": "5c652b5e95e2.m4a",
-   "ab": "6e9097abebcd.m4a",
-   "xab": "0d6c24e706df.m4a"
+   "a": "4fc13ce4cfb9.m4a",
+   "xa": "1d9eee9238a9.m4a",
+   "ab": "5022374633ca.m4a",
+   "xab": "232c8a8fdbb9.m4a"
   },
   {
    "w": "It was fine, I guess.",
@@ -157,18 +157,18 @@
    "xab": "1fe089d62497.m4a"
   },
   {
-   "w": "put one's foot down",
-   "ipa": "/pʊt wʌnz fʊt daʊn/",
+   "w": "put the foot down",
+   "ipa": "/pʊt ðə fʊt daʊn/",
    "pos": "핵심 표현",
-   "ko": "단호하게 나가다",
+   "ko": "단호하게 나가다 (원래 표현은 put one's foot down)",
    "ex": [
-    "Dad put his foot down and said no.",
-    "아빠는 단호하게 안 된다고 하셨어요."
+    "If you keep coming home late, I'll have to put my foot down.",
+    "계속 늦게 들어오면 나도 단호하게 할 수밖에 없어."
    ],
-   "a": "fb392980de20.m4a",
-   "xa": "dabb4d4e4e90.m4a",
-   "ab": "3bc9d8a42eb4.m4a",
-   "xab": "930600fb94ba.m4a"
+   "a": "5ed1be86c096.m4a",
+   "xa": "85de3ecb4736.m4a",
+   "ab": "6434aab37e32.m4a",
+   "xab": "c69766ce747d.m4a"
   },
   {
    "w": "garbage night",
@@ -199,18 +199,18 @@
    "xab": "d26cf6d6b615.m4a"
   },
   {
-   "w": "You've got to be kidding me.",
-   "ipa": "/juːv ˈɡɑːtə bi ˈkɪdɪŋ miː/",
+   "w": "No kidding.",
+   "ipa": "/noʊ ˈkɪdɪŋ/",
    "pos": "핵심 표현",
-   "ko": "말도 안 돼, 장난하는 거지?",
+   "ko": "당연하지, 그러게 말이야 (뻔한 말에 맞장구)",
    "ex": [
-    "It's closed? You've got to be kidding me.",
-    "문 닫았다고? 말도 안 돼."
+    "It's really cold today. — No kidding.",
+    "오늘 진짜 춥다. — 그러게 말이야."
    ],
-   "a": "60c7eba73f9a.m4a",
-   "xa": "435066aa455a.m4a",
-   "ab": "cfbd9b8427c9.m4a",
-   "xab": "108b58ac3100.m4a"
+   "a": "2a50bc8914ae.m4a",
+   "xa": "d7ef995dcfa1.m4a",
+   "ab": "ac27c70d13f4.m4a",
+   "xab": "ac9c4ecd9892.m4a"
   }
  ]
 }
